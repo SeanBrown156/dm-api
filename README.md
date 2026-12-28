@@ -144,7 +144,7 @@ The quickest way is `card.face.en` for English and `card.face.ja` for Japanese. 
 - Either language can be missing, so check before you use it.
 - Every printing has its own `face`, for showing a particular version of a card.
 
-English pictures are chosen in this order: Duel Surfer's translated faces, the real English card when it matches, then cards made by Wolfvane, Raz and Lazy.
+English pictures are chosen in this order: the real English card when it matches, then cards made by Wolfvane, then Duel Surfer's translated faces, then Raz and Lazy. Where duelsurfer.com itself shows its own face instead, the record also has a `duelsurfer_face`; you can ignore it.
 
 **Please be kind to the picture addresses.** Load pictures as people look at them and keep a copy in your app. Don't download the whole collection in one go: that slows it down for everyone. Pictures on the wikis also refuse requests with no `Referer` header, which browsers send for you.
 
