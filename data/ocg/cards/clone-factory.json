@@ -1,0 +1,640 @@
+{
+ "id": "ocg:clone-factory",
+ "game": "ocg",
+ "faces": [
+  {
+   "name": {
+    "ja": {
+     "value": "クローン・ファクトリー",
+     "status": "official"
+    },
+    "en": {
+     "value": "Clone Factory",
+     "status": "official"
+    }
+   },
+   "reading": "Kurōn Fakutorī",
+   "type": "Spell",
+   "civilizations": [
+    "Water"
+   ],
+   "cost": 3,
+   "power": null,
+   "mana": 1,
+   "races": [],
+   "keywords": [],
+   "text": {
+    "ja": {
+     "value": "■ 自分のマナゾーンから2枚まで選び、手札に戻してもよい。",
+     "status": "official"
+    },
+    "en": {
+     "value": "■ Return up to 2 cards from your mana zone to your hand.",
+     "status": "community"
+    }
+   }
+  }
+ ],
+ "printings": [
+  {
+   "id": "dm-04-044",
+   "game": "ocg",
+   "card": "ocg:clone-factory",
+   "set": "dm-04",
+   "lang": "ja",
+   "rarity": "Common",
+   "artist": "Naoki Saito",
+   "flavor": {
+    "ja": {
+     "value": "禁忌に触れる研究が昼夜を問わず行われている。",
+     "status": "official"
+    },
+    "en": {
+     "value": "Research that touches on taboos is being conducted day and night.",
+     "status": "community"
+    }
+   },
+   "number": "44/55",
+   "variant": null,
+   "images": [
+    {
+     "kind": "official-en",
+     "lang": "en",
+     "host": "duelmastersarena.com",
+     "url": "https://duelmastersarena.com/art/0266.webp",
+     "width": 1000,
+     "height": 1410,
+     "source": "DM Arena",
+     "credit": "DM Arena",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "printing": "dm-04-044",
+     "card": "tcg:clone-factory",
+     "twin": "dm-04-021",
+     "art_crop": {
+      "box": [
+       0.12,
+       0.2698987,
+       0.78,
+       0.34008683
+      ],
+      "focal_point": [
+       0.51,
+       0.43994212
+      ],
+      "status": "default",
+      "source": "DM Arena",
+      "frame": "spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DM-04/DM04-021-English.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DM-04/DM04-021-English.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DM-04/DM04-021-English.webp",
+     "width": 1490,
+     "height": 2080,
+     "rights": "third-party, hosted",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "embeddable": true,
+     "printing": "dm-04-044",
+     "art_crop": {
+      "box": [
+       0.135,
+       0.29,
+       0.72,
+       0.3
+      ],
+      "focal_point": [
+       0.495,
+       0.44
+      ],
+      "status": "default",
+      "source": "Wolfvane (English proxies)",
+      "frame": "old-spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/DM-04/Clone-Factory-jpg.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/DM-04/Clone-Factory-jpg.webp",
+     "width": 745,
+     "height": 1013,
+     "rights": "third-party, hosted",
+     "source": "Raz (English proxies, MakePlayingCards upscale by spectralpumpkin12)",
+     "credit": "Raz (English proxies, MakePlayingCards upscale by spectralpumpkin12)",
+     "embeddable": true,
+     "printing": "dm-04-044",
+     "path": "DM-04/Clone Factory.jpg",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Raz (English proxies, MakePlayingCards upscale by spectralpumpkin12)",
+      "frame": "old-spell"
+     },
+     "trim": [
+      0.04653,
+      0.03521,
+      0.91097,
+      0.93156
+     ],
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/DM-04/Clone-Factory_1-jpg.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/DM-04/Clone-Factory_1-jpg.webp",
+     "width": 745,
+     "height": 1013,
+     "rights": "third-party, hosted",
+     "source": "Raz (English proxies, MakePlayingCards upscale by spectralpumpkin12)",
+     "credit": "Raz (English proxies, MakePlayingCards upscale by spectralpumpkin12)",
+     "embeddable": true,
+     "printing": "dm-04-044",
+     "path": "DM-04/Clone Factory_1.jpg",
+     "alternate": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Raz (English proxies, MakePlayingCards upscale by spectralpumpkin12)",
+      "frame": "old-spell"
+     },
+     "trim": [
+      0.04653,
+      0.03521,
+      0.91097,
+      0.93156
+     ],
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm04-044.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm04-044.jpg",
+     "id": "dm04-044",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.12,
+       0.27012128,
+       0.77076923,
+       0.33958104
+      ],
+      "focal_point": [
+       0.50538461,
+       0.4399118
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "old-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dm04/dm04-044.webp",
+     "id": "dm04-044",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "old-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/3/3e/Dm4-44.jpg/revision/latest",
+     "file": "dm4-44.jpg",
+     "width": 650,
+     "height": 907,
+     "rights": "third-party, linked",
+     "printing": "dm-04-044",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "old-spell"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "C",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dm04-044",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://duelmastersarena.com/art/0266.webp",
+     "kind": "official-en",
+     "lang": "en",
+     "source": "DM Arena",
+     "credit": "DM Arena",
+     "width": 1000,
+     "height": 1410
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm04-044.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm04-044.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "naoki-saito"
+  },
+  {
+   "id": "dmc-34-042",
+   "game": "ocg",
+   "card": "ocg:clone-factory",
+   "set": "dmc-34",
+   "lang": "ja",
+   "rarity": "Common",
+   "artist": "Naoki Saito",
+   "flavor": {
+    "ja": {
+     "value": "禁忌に触れる研究が昼夜を問わず行われている。",
+     "status": "official"
+    },
+    "en": {
+     "value": "Research that touches on taboos is being conducted day and night.",
+     "status": "community"
+    }
+   },
+   "number": "42/55",
+   "variant": null,
+   "images": [
+    {
+     "kind": "generated-translation",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmc-34/full/dmc-34-042-2e7e9a62.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmc-34/thumb/dmc-34-042-2e7e9a62.webp",
+     "width": 1300,
+     "height": 1816,
+     "rights": "third-party, hosted",
+     "source": "Duel Surfer translation",
+     "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+     "embeddable": true,
+     "printing": "dmc-34-042",
+     "generated": {
+      "by": "duelsurfer-generated",
+      "method": "Duel Surfer: Japanese text removed, English set from DM API; edited by hand",
+      "date": "2026-12-27",
+      "from": null,
+      "fromNote": "Japanese card picture; no source address recorded",
+      "decision": "0066",
+      "issue": 362,
+      "text": [
+       {
+        "status": "community",
+        "sources": []
+       }
+      ],
+      "aiPlate": false,
+      "rightsNote": "Card art belongs to Takara Tomy, Wizards of the Coast and Shogakukan. English lettering by Duel Surfer. Taken down on request.",
+      "approvedBy": "Duel Surfer"
+     },
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmc-34/tile/dmc-34-042-2e7e9a62.webp",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Surfer translation",
+      "frame": "old-spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmc34-042.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmc34-042.jpg",
+     "id": "dmc34-042",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.12,
+       0.27012128,
+       0.77076923,
+       0.33958104
+      ],
+      "focal_point": [
+       0.50538461,
+       0.4399118
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "old-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmc34/dmc34-042.webp",
+     "id": "dmc34-042",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "old-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/8/80/Dmc34-42.jpg/revision/latest",
+     "file": "dmc34-42.jpg",
+     "width": 650,
+     "height": 909,
+     "rights": "third-party, linked",
+     "printing": "dmc-34-042",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "old-spell"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "C",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmc34-042",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmc-34/full/dmc-34-042-2e7e9a62.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmc-34/tile/dmc-34-042-2e7e9a62.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmc-34/thumb/dmc-34-042-2e7e9a62.webp",
+     "kind": "generated-translation",
+     "lang": "en",
+     "source": "Duel Surfer translation",
+     "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+     "width": 1300,
+     "height": 1816
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmc34-042.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmc34-042.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "naoki-saito"
+  }
+ ],
+ "related": [
+  {
+   "id": "tcg:clone-factory",
+   "relation": "same-card",
+   "differs": [],
+   "verified": true,
+   "check": {
+    "method": "stats and English text compared; Japanese vs English text compared for numbers, keywords and ability count; flagged cards and DM wiki Trivia notes read by a reviewer (data/versions.json same_card_check)",
+    "date": "2026-10-22"
+   }
+  },
+  {
+   "id": "kaijudo:morphing-pod",
+   "relation": "shares-art",
+   "evidence": [
+    "art"
+   ],
+   "differs": [
+    "name",
+    "text",
+    "text-numbers",
+    "cost"
+   ],
+   "verified": false
+  }
+ ],
+ "tags": [
+  "TCG",
+  "OCG",
+  "Mana Recovery"
+ ],
+ "images": [
+  {
+   "kind": "artwork",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/c/c0/Clone_Factory_artwork.jpg/revision/latest",
+   "file": "Clone Factory artwork.jpg",
+   "width": 604,
+   "height": 514,
+   "rights": "third-party, linked",
+   "credit": "Artwork by Naoki Saito",
+   "art_crop": {
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "focal_point": [
+     0.5,
+     0.5
+    ],
+    "status": "artwork",
+    "source": "Duel Masters Wiki",
+    "frame": "artwork"
+   },
+   "orientation": "landscape"
+  }
+ ],
+ "source": {
+  "url": "https://duelmasters.fandom.com/wiki/Clone_Factory",
+  "revid": 711619,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26"
+ },
+ "aliases": [
+  {
+   "value": "Clone",
+   "lang": "en",
+   "kind": "short"
+  }
+ ],
+ "frame_classification": {
+  "status": "draft",
+  "method": "card-type-and-printing-date-v1",
+  "types": [
+   "old-spell"
+  ],
+  "printings": {
+   "dm-04-044": "old-spell",
+   "dmc-34-042": "old-spell"
+  }
+ },
+ "layout": "portrait",
+ "layout_basis": "default",
+ "face": {
+  "img": {
+   "kind": "generated-translation",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmc-34/full/dmc-34-042-2e7e9a62.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmc-34/thumb/dmc-34-042-2e7e9a62.webp",
+   "width": 1300,
+   "height": 1816,
+   "rights": "third-party, hosted",
+   "source": "Duel Surfer translation",
+   "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+   "embeddable": true,
+   "printing": "dmc-34-042",
+   "generated": {
+    "by": "duelsurfer-generated",
+    "method": "Duel Surfer: Japanese text removed, English set from DM API; edited by hand",
+    "date": "2026-12-27",
+    "from": null,
+    "fromNote": "Japanese card picture; no source address recorded",
+    "decision": "0066",
+    "issue": 362,
+    "text": [
+     {
+      "status": "community",
+      "sources": []
+     }
+    ],
+    "aiPlate": false,
+    "rightsNote": "Card art belongs to Takara Tomy, Wizards of the Coast and Shogakukan. English lettering by Duel Surfer. Taken down on request.",
+    "approvedBy": "Duel Surfer"
+   },
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmc-34/tile/dmc-34-042-2e7e9a62.webp",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Surfer translation",
+    "frame": "old-spell"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "generated-translation",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmc-34/full/dmc-34-042-2e7e9a62.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmc-34/thumb/dmc-34-042-2e7e9a62.webp",
+   "width": 1300,
+   "height": 1816,
+   "rights": "third-party, hosted",
+   "source": "Duel Surfer translation",
+   "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+   "embeddable": true,
+   "printing": "dmc-34-042",
+   "generated": {
+    "by": "duelsurfer-generated",
+    "method": "Duel Surfer: Japanese text removed, English set from DM API; edited by hand",
+    "date": "2026-12-27",
+    "from": null,
+    "fromNote": "Japanese card picture; no source address recorded",
+    "decision": "0066",
+    "issue": 362,
+    "text": [
+     {
+      "status": "community",
+      "sources": []
+     }
+    ],
+    "aiPlate": false,
+    "rightsNote": "Card art belongs to Takara Tomy, Wizards of the Coast and Shogakukan. English lettering by Duel Surfer. Taken down on request.",
+    "approvedBy": "Duel Surfer"
+   },
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmc-34/tile/dmc-34-042-2e7e9a62.webp",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Surfer translation",
+    "frame": "old-spell"
+   },
+   "orientation": "portrait"
+  },
+  "ja": {
+   "kind": "official-scan",
+   "lang": "ja",
+   "host": "dm.takaratomy.co.jp",
+   "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmc34-042.jpg",
+   "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmc34-042.jpg",
+   "id": "dmc34-042",
+   "source": "Takara Tomy",
+   "credit": "Takara Tomy",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": [
+     0.12,
+     0.27012128,
+     0.77076923,
+     0.33958104
+    ],
+    "focal_point": [
+     0.50538461,
+     0.4399118
+    ],
+    "status": "default",
+    "source": "Takara Tomy",
+    "frame": "old-spell"
+   }
+  },
+  "rarity": "Common",
+  "foil": "none",
+  "lazy": false,
+  "printing": "dmc-34-042",
+  "jaPrinting": "dmc-34-042"
+ }
+}

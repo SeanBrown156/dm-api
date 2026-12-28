@@ -1,0 +1,775 @@
+{
+ "id": "ocg:vess-the-oracle",
+ "game": "ocg",
+ "faces": [
+  {
+   "name": {
+    "ja": {
+     "value": "予言者ジェス",
+     "status": "official"
+    },
+    "en": {
+     "value": "Vess, the Oracle",
+     "status": "official"
+    }
+   },
+   "reading": "Yogensha Jesu",
+   "type": "Creature",
+   "civilizations": [
+    "Light"
+   ],
+   "cost": 1,
+   "power": "2000",
+   "mana": 1,
+   "races": [
+    "Light Bringer"
+   ],
+   "keywords": [
+    "Blocker"
+   ],
+   "text": {
+    "ja": {
+     "value": "ブロッカー（このクリーチャーをタップして、相手クリーチャーの攻撃先をこのクリーチャーに変更してもよい）\n\n■ このクリーチャーは、相手プレイヤーを攻撃できない。",
+     "status": "official"
+    },
+    "en": {
+     "value": "Blocker (Whenever an opponent's creature attacks, you may tap this creature to stop the attack. Then the 2 creatures battle.)\n\n■ This creature can't attack players.",
+     "status": "community"
+    }
+   }
+  }
+ ],
+ "printings": [
+  {
+   "id": "dm-06-077",
+   "game": "ocg",
+   "card": "ocg:vess-the-oracle",
+   "set": "dm-06",
+   "lang": "ja",
+   "rarity": "Common",
+   "artist": "Yocky",
+   "flavor": {
+    "ja": {
+     "value": "予言者の体を包む光は、精霊達の祈りの言葉。",
+     "status": "official"
+    },
+    "en": {
+     "value": "The light that envelops the oracles's body is the prayer of the spirits.",
+     "status": "community"
+    }
+   },
+   "number": "77/110",
+   "variant": null,
+   "images": [
+    {
+     "kind": "official-en",
+     "lang": "en",
+     "host": "duelmastersarena.com",
+     "url": "https://duelmastersarena.com/art/0399.webp",
+     "width": 1000,
+     "height": 1410,
+     "source": "DM Arena",
+     "credit": "DM Arena",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "printing": "dm-06-077",
+     "card": "tcg:vess-the-oracle",
+     "twin": "dm-06-029",
+     "art_crop": {
+      "box": [
+       0.15963855,
+       0.15991471,
+       0.79016064,
+       0.43994314
+      ],
+      "focal_point": [
+       0.55471887,
+       0.37988628
+      ],
+      "status": "default",
+      "source": "DM Arena",
+      "frame": "creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DM-06/DM06-029-English.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DM-06/DM06-029-English.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DM-06/DM06-029-English.webp",
+     "width": 1490,
+     "height": 2080,
+     "rights": "third-party, hosted",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "embeddable": true,
+     "printing": "dm-06-077",
+     "art_crop": {
+      "box": [
+       0.205,
+       0.195,
+       0.68,
+       0.39
+      ],
+      "focal_point": [
+       0.545,
+       0.39
+      ],
+      "status": "default",
+      "source": "Wolfvane (English proxies)",
+      "frame": "old-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/DM-06/Vess-the-Oracle-jpg.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/DM-06/Vess-the-Oracle-jpg.webp",
+     "width": 745,
+     "height": 1013,
+     "rights": "third-party, hosted",
+     "source": "Raz (English proxies, MakePlayingCards upscale by spectralpumpkin12)",
+     "credit": "Raz (English proxies, MakePlayingCards upscale by spectralpumpkin12)",
+     "embeddable": true,
+     "printing": "dm-06-077",
+     "path": "DM-06/Vess, the Oracle.jpg",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Raz (English proxies, MakePlayingCards upscale by spectralpumpkin12)",
+      "frame": "old-creature"
+     },
+     "trim": [
+      0.04659,
+      0.0392,
+      0.9095,
+      0.92653
+     ],
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm06-077.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm06-077.jpg",
+     "id": "dm06-077",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.2,
+       0.16979052,
+       0.74,
+       0.42998897
+      ],
+      "focal_point": [
+       0.57,
+       0.38478501
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "old-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dm06/dm06-077.webp",
+     "id": "dm06-077",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "old-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/5/58/Dm6-77.jpg/revision/latest",
+     "file": "dm6-77.jpg",
+     "width": 650,
+     "height": 892,
+     "rights": "third-party, linked",
+     "printing": "dm-06-077",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "old-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "C",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dm06-077",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://duelmastersarena.com/art/0399.webp",
+     "kind": "official-en",
+     "lang": "en",
+     "source": "DM Arena",
+     "credit": "DM Arena",
+     "width": 1000,
+     "height": 1410
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm06-077.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm06-077.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "yocky"
+  },
+  {
+   "id": "dm-18-097",
+   "game": "ocg",
+   "card": "ocg:vess-the-oracle",
+   "set": "dm-18",
+   "lang": "ja",
+   "rarity": "Common",
+   "artist": "Ken Sugawara",
+   "flavor": {
+    "ja": {
+     "value": "予言者に刻まれた霊紋から、天使は未来を感じ取る。",
+     "status": "official"
+    },
+    "en": {
+     "value": "From the spiritual markings etched on the oracle, the angels sense the future.",
+     "status": "community"
+    }
+   },
+   "number": "97/140",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/DM-18/Vess-the-Oracle-jpg.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/DM-18/Vess-the-Oracle-jpg.webp",
+     "width": 745,
+     "height": 1013,
+     "rights": "third-party, hosted",
+     "source": "Raz (English proxies, MakePlayingCards upscale by spectralpumpkin12)",
+     "credit": "Raz (English proxies, MakePlayingCards upscale by spectralpumpkin12)",
+     "embeddable": true,
+     "printing": "dm-18-097",
+     "path": "DM-18/Vess, the Oracle.jpg",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Raz (English proxies, MakePlayingCards upscale by spectralpumpkin12)",
+      "frame": "old-creature"
+     },
+     "trim": [
+      0.04659,
+      0.0392,
+      0.9095,
+      0.92653
+     ],
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm18-097.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm18-097.jpg",
+     "id": "dm18-097",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.2,
+       0.16979052,
+       0.74,
+       0.42998897
+      ],
+      "focal_point": [
+       0.57,
+       0.38478501
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "old-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dm18/dm18-097.webp",
+     "id": "dm18-097",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "old-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/2/2d/Dm18-97.jpg/revision/latest",
+     "file": "dm18-97.jpg",
+     "width": 650,
+     "height": 909,
+     "rights": "third-party, linked",
+     "printing": "dm-18-097",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "old-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "C",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dm18-097",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/DM-18/Vess-the-Oracle-jpg.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/DM-18/Vess-the-Oracle-jpg.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Raz (English proxies, MakePlayingCards upscale by spectralpumpkin12)",
+     "credit": "Raz (English proxies, MakePlayingCards upscale by spectralpumpkin12)",
+     "width": 745,
+     "height": 1013
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm18-097.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm18-097.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "ken-sugawara"
+  },
+  {
+   "id": "dmc-05-048",
+   "game": "ocg",
+   "card": "ocg:vess-the-oracle",
+   "set": "dmc-05",
+   "lang": "ja",
+   "rarity": "Common",
+   "artist": "Ken Sugawara",
+   "flavor": {
+    "ja": {
+     "value": "予言者の体を包む光は、精霊達の祈りの言葉。",
+     "status": "official"
+    },
+    "en": {
+     "value": "The light that envelops the oracles's body is the prayer of the spirits.",
+     "status": "community"
+    }
+   },
+   "number": "48/82",
+   "variant": null,
+   "images": [
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/0/02/Dmc5-48.jpg/revision/latest",
+     "file": "dmc5-48.jpg",
+     "width": 275,
+     "height": 383,
+     "rights": "third-party, linked",
+     "printing": "dmc-05-048",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "old-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "C",
+    "source": {
+     "url": "https://duelmasters.fandom.com/wiki/Vess%2C_the_Oracle",
+     "revid": 655918,
+     "licence": "CC-BY-SA",
+     "retrieved": "2026-12-26",
+     "credit": "Duel Masters Wiki rarity \"Common\", read as C (5165 of 5185 printings with that rarity have C on Takara Tomy); Takara Tomy lists no code for this printing"
+    }
+   },
+   "face": {
+    "en": null,
+    "ja": {
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/0/02/Dmc5-48.jpg/revision/latest",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "width": 275,
+     "height": 383
+    }
+   },
+   "illustrator": "ken-sugawara"
+  },
+  {
+   "id": "dmc-10-031",
+   "game": "ocg",
+   "card": "ocg:vess-the-oracle",
+   "set": "dmc-10",
+   "lang": "ja",
+   "rarity": "Common",
+   "artist": "Ken Sugawara",
+   "flavor": {
+    "ja": {
+     "value": "予言者の体を包む光は、精霊達の祈りの言葉。",
+     "status": "official"
+    },
+    "en": {
+     "value": "The light that envelops the oracles's body is the prayer of the spirits.",
+     "status": "community"
+    }
+   },
+   "number": "31/44",
+   "variant": null,
+   "images": [
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/5/54/Dmc10-31.jpg/revision/latest",
+     "file": "dmc10-31.jpg",
+     "width": 254,
+     "height": 354,
+     "rights": "third-party, linked",
+     "printing": "dmc-10-031",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "old-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "C",
+    "source": {
+     "url": "https://duelmasters.fandom.com/wiki/Vess%2C_the_Oracle",
+     "revid": 655918,
+     "licence": "CC-BY-SA",
+     "retrieved": "2026-12-26",
+     "credit": "Duel Masters Wiki rarity \"Common\", read as C (5165 of 5185 printings with that rarity have C on Takara Tomy); Takara Tomy lists no code for this printing"
+    }
+   },
+   "face": {
+    "en": null,
+    "ja": {
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/5/54/Dmc10-31.jpg/revision/latest",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "width": 254,
+     "height": 354
+    }
+   },
+   "illustrator": "ken-sugawara"
+  },
+  {
+   "id": "dmc-20-058",
+   "game": "ocg",
+   "card": "ocg:vess-the-oracle",
+   "set": "dmc-20",
+   "lang": "ja",
+   "rarity": "Common",
+   "artist": "Ken Sugawara",
+   "flavor": {
+    "ja": {
+     "value": "予言者の体を包む光は、精霊達の祈りの言葉。",
+     "status": "official"
+    },
+    "en": {
+     "value": "The light that envelops the oracles's body is the prayer of the spirits.",
+     "status": "community"
+    }
+   },
+   "number": "58/102",
+   "variant": null,
+   "images": [
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/4/46/Dmc20-58.jpg/revision/latest",
+     "file": "dmc20-58.jpg",
+     "width": 393,
+     "height": 550,
+     "rights": "third-party, linked",
+     "printing": "dmc-20-058",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "old-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "C",
+    "source": {
+     "url": "https://duelmasters.fandom.com/wiki/Vess%2C_the_Oracle",
+     "revid": 655918,
+     "licence": "CC-BY-SA",
+     "retrieved": "2026-12-26",
+     "credit": "Duel Masters Wiki rarity \"Common\", read as C (5165 of 5185 printings with that rarity have C on Takara Tomy); Takara Tomy lists no code for this printing"
+    }
+   },
+   "face": {
+    "en": null,
+    "ja": {
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/4/46/Dmc20-58.jpg/revision/latest",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "width": 393,
+     "height": 550
+    }
+   },
+   "illustrator": "ken-sugawara"
+  }
+ ],
+ "related": [
+  {
+   "id": "tcg:vess-the-oracle",
+   "relation": "same-card",
+   "differs": [],
+   "verified": true,
+   "check": {
+    "method": "stats and English text compared; Japanese vs English text compared for numbers, keywords and ability count; flagged cards and DM wiki Trivia notes read by a reviewer (data/versions.json same_card_check)",
+    "date": "2026-10-22"
+   }
+  },
+  {
+   "id": "plays:vess-the-oracle",
+   "relation": "same-card",
+   "differs": [
+    "text"
+   ],
+   "verified": false
+  }
+ ],
+ "tags": [
+  "TCG",
+  "OCG",
+  "Light",
+  "Light Bringer",
+  "2000 Power Creatures"
+ ],
+ "images": [
+  {
+   "kind": "artwork",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/0/0f/Vess%2C_the_Oracle_artwork.jpg/revision/latest",
+   "file": "Vess, the Oracle artwork.jpg",
+   "width": 914,
+   "height": 799,
+   "rights": "third-party, linked",
+   "credit": "Artwork by Yocky",
+   "art_crop": {
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "focal_point": [
+     0.5,
+     0.5
+    ],
+    "status": "artwork",
+    "source": "Duel Masters Wiki",
+    "frame": "artwork"
+   },
+   "orientation": "landscape"
+  }
+ ],
+ "source": {
+  "url": "https://duelmasters.fandom.com/wiki/Vess%2C_the_Oracle",
+  "revid": 655918,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26"
+ },
+ "aliases": [
+  {
+   "value": "Vess",
+   "lang": "en",
+   "kind": "short"
+  }
+ ],
+ "frame_classification": {
+  "status": "draft",
+  "method": "card-type-and-printing-date-v1",
+  "types": [
+   "old-creature"
+  ],
+  "printings": {
+   "dm-06-077": "old-creature",
+   "dm-18-097": "old-creature",
+   "dmc-05-048": "old-creature",
+   "dmc-10-031": "old-creature",
+   "dmc-20-058": "old-creature"
+  }
+ },
+ "layout": "portrait",
+ "layout_basis": "default",
+ "face": {
+  "img": {
+   "kind": "official-en",
+   "lang": "en",
+   "host": "duelmastersarena.com",
+   "url": "https://duelmastersarena.com/art/0399.webp",
+   "width": 1000,
+   "height": 1410,
+   "source": "DM Arena",
+   "credit": "DM Arena",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "printing": "dm-06-077",
+   "card": "tcg:vess-the-oracle",
+   "twin": "dm-06-029",
+   "art_crop": {
+    "box": [
+     0.15963855,
+     0.15991471,
+     0.79016064,
+     0.43994314
+    ],
+    "focal_point": [
+     0.55471887,
+     0.37988628
+    ],
+    "status": "default",
+    "source": "DM Arena",
+    "frame": "creature"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "official-en",
+   "lang": "en",
+   "host": "duelmastersarena.com",
+   "url": "https://duelmastersarena.com/art/0399.webp",
+   "width": 1000,
+   "height": 1410,
+   "source": "DM Arena",
+   "credit": "DM Arena",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "printing": "dm-06-077",
+   "card": "tcg:vess-the-oracle",
+   "twin": "dm-06-029",
+   "art_crop": {
+    "box": [
+     0.15963855,
+     0.15991471,
+     0.79016064,
+     0.43994314
+    ],
+    "focal_point": [
+     0.55471887,
+     0.37988628
+    ],
+    "status": "default",
+    "source": "DM Arena",
+    "frame": "creature"
+   },
+   "orientation": "portrait"
+  },
+  "ja": {
+   "kind": "official-scan",
+   "lang": "ja",
+   "host": "dm.takaratomy.co.jp",
+   "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm06-077.jpg",
+   "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm06-077.jpg",
+   "id": "dm06-077",
+   "source": "Takara Tomy",
+   "credit": "Takara Tomy",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": [
+     0.2,
+     0.16979052,
+     0.74,
+     0.42998897
+    ],
+    "focal_point": [
+     0.57,
+     0.38478501
+    ],
+    "status": "default",
+    "source": "Takara Tomy",
+    "frame": "old-creature"
+   }
+  },
+  "rarity": "Common",
+  "foil": "none",
+  "lazy": false,
+  "printing": "dm-06-077",
+  "jaPrinting": "dm-06-077"
+ }
+}

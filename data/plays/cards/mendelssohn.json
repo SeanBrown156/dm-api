@@ -1,0 +1,839 @@
+{
+ "id": "plays:mendelssohn",
+ "game": "plays",
+ "faces": [
+  {
+   "name": {
+    "ja": {
+     "value": "メンデルスゾーン",
+     "status": "official"
+    },
+    "en": {
+     "value": "Mendelssohn",
+     "status": "community"
+    }
+   },
+   "reading": "Menderusuzōn",
+   "type": "Spell",
+   "civilizations": [
+    "Fire",
+    "Nature"
+   ],
+   "cost": 2,
+   "power": null,
+   "mana": 1,
+   "races": [],
+   "keywords": [],
+   "text": {
+    "ja": {
+     "value": "■ 自分の山札の上から2枚を公開する。その中のドラゴンをすべてマナゾーンに置き、それ以外のカードを墓地に置く。（ただし、使用可能マナは増えない）",
+     "status": "official"
+    },
+    "en": {
+     "value": "■ Reveal the top 2 cards of your deck. Put all Dragons from among them into your mana zone and the put the rest into your graveyard. (This effect doesn't increase available mana.)",
+     "status": "community"
+    }
+   }
+  }
+ ],
+ "printings": [
+  {
+   "id": "dmpp-19-mendelssohn",
+   "game": "plays",
+   "card": "plays:mendelssohn",
+   "set": "dmpp-19",
+   "lang": "ja",
+   "rarity": "Rare",
+   "artist": "Sato Masanori",
+   "flavor": {
+    "ja": {
+     "value": "その炎が織りなす旋律は、まるで真夏の夜の夢のごとく戦慄させる。",
+     "status": "official"
+    },
+    "en": {
+     "value": "The melody woven by that flame is as chilling as a midsummer's dream.",
+     "status": "community"
+    }
+   },
+   "number": null,
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/full/337800-b2442670.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/thumb/337800-b2442670.webp",
+     "width": 728,
+     "height": 1020,
+     "rights": "third-party, hosted",
+     "source": "Duel Surfer render (Play's client assets)",
+     "credit": "Takara Tomy (Play's client art and frames); English text from DM API",
+     "embeddable": true,
+     "printing": "dmpp-19-mendelssohn",
+     "id": 337800,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Surfer render (Play's client assets)",
+      "frame": "spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "digital",
+     "lang": "ja",
+     "host": "dmps.takaratomy.co.jp",
+     "url": "https://dmps.takaratomy.co.jp/card/img/card/337800.png",
+     "width": 360,
+     "height": 504,
+     "id": 337800,
+     "source": "Takara Tomy (Play's)",
+     "credit": "Takara Tomy (Play's)",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Takara Tomy (Play's)",
+      "frame": "spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "digital",
+     "lang": "ja",
+     "source": "Duel Masters Play's Wiki",
+     "host": "duelmastersplays.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmastersplays/images/2/23/Mendelssohn.png/revision/latest",
+     "file": "Mendelssohn.png",
+     "width": 360,
+     "height": 504,
+     "rights": "third-party, linked",
+     "credit": "DMPP-19 GREAT DESTINY",
+     "printing": "dmpp-19-mendelssohn",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Play's Wiki",
+      "frame": "spell"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/full/337800-b2442670.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/thumb/337800-b2442670.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Duel Surfer render (Play's client assets)",
+     "credit": "Takara Tomy (Play's client art and frames); English text from DM API",
+     "width": 728,
+     "height": 1020
+    },
+    "ja": {
+     "url": "https://dmps.takaratomy.co.jp/card/img/card/337800.png",
+     "kind": "digital",
+     "lang": "ja",
+     "source": "Takara Tomy (Play's)",
+     "credit": "Takara Tomy (Play's)",
+     "width": 360,
+     "height": 504
+    }
+   },
+   "illustrator": "sato-masanori",
+   "dmp": {
+    "generate": 300,
+    "dismantle": 70,
+    "source": {
+     "url": "https://dmps.takaratomy.co.jp/card/",
+     "licence": "Publisher reference; no redistribution licence asserted",
+     "retrieved": "2026-12-17",
+     "credit": "Takara Tomy; official card_id 337800"
+    }
+   }
+  },
+  {
+   "id": "dmpb-04-mendelssohn",
+   "game": "plays",
+   "card": "plays:mendelssohn",
+   "set": "dmpb-04",
+   "lang": "ja",
+   "rarity": "Rare",
+   "artist": "Naoya Hashimoto",
+   "flavor": {
+    "ja": {
+     "value": "勇気と愛が世界を救う。",
+     "status": "official"
+    },
+    "en": {
+     "value": "You have no chance of victory.",
+     "status": "community"
+    }
+   },
+   "number": null,
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/full/496400-754a20f3.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/thumb/496400-754a20f3.webp",
+     "width": 728,
+     "height": 1020,
+     "rights": "third-party, hosted",
+     "source": "Duel Surfer render (Play's client assets)",
+     "credit": "Takara Tomy (Play's client art and frames); English text from DM API",
+     "embeddable": true,
+     "printing": "dmpb-04-mendelssohn",
+     "id": 496400,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Surfer render (Play's client assets)",
+      "frame": "spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "digital",
+     "lang": "ja",
+     "host": "dmps.takaratomy.co.jp",
+     "url": "https://dmps.takaratomy.co.jp/card/img/card/496400.png",
+     "width": 360,
+     "height": 504,
+     "id": 496400,
+     "source": "Takara Tomy (Play's)",
+     "credit": "Takara Tomy (Play's)",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Takara Tomy (Play's)",
+      "frame": "spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "digital",
+     "lang": "ja",
+     "source": "Duel Masters Play's Wiki",
+     "host": "duelmastersplays.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmastersplays/images/0/0a/Mendelssohn_%28DMPB-04%29.png/revision/latest",
+     "file": "Mendelssohn (DMPB-04).png",
+     "width": 360,
+     "height": 504,
+     "rights": "third-party, linked",
+     "credit": "DMPB-04 LEGEND OF PLAY´S 2024",
+     "printing": "dmpb-04-mendelssohn",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Play's Wiki",
+      "frame": "spell"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/full/496400-754a20f3.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/thumb/496400-754a20f3.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Duel Surfer render (Play's client assets)",
+     "credit": "Takara Tomy (Play's client art and frames); English text from DM API",
+     "width": 728,
+     "height": 1020
+    },
+    "ja": {
+     "url": "https://dmps.takaratomy.co.jp/card/img/card/496400.png",
+     "kind": "digital",
+     "lang": "ja",
+     "source": "Takara Tomy (Play's)",
+     "credit": "Takara Tomy (Play's)",
+     "width": 360,
+     "height": 504
+    }
+   },
+   "illustrator": "naoya-hashimoto",
+   "dmp": {
+    "generate": null,
+    "dismantle": 70,
+    "source": {
+     "url": "https://dmps.takaratomy.co.jp/card/",
+     "licence": "Publisher reference; no redistribution licence asserted",
+     "retrieved": "2026-12-17",
+     "credit": "Takara Tomy; official card_id 496400"
+    }
+   }
+  },
+  {
+   "id": "dmpx-01-mendelssohn",
+   "game": "plays",
+   "card": "plays:mendelssohn",
+   "set": "dmpx-01",
+   "lang": "ja",
+   "rarity": "Rare",
+   "artist": "Yuukoo009",
+   "flavor": {
+    "ja": {
+     "value": "戦いの道は果てしないぜ!",
+     "status": "official"
+    },
+    "en": {
+     "value": "\"The path of battle is endless!\" ―Glen, Guardian of Fire",
+     "status": "community"
+    }
+   },
+   "number": null,
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/full/630950-c385f0f6.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/thumb/630950-c385f0f6.webp",
+     "width": 728,
+     "height": 1020,
+     "rights": "third-party, hosted",
+     "source": "Duel Surfer render (Play's client assets)",
+     "credit": "Takara Tomy (Play's client art and frames); English text from DM API",
+     "embeddable": true,
+     "printing": "dmpx-01-mendelssohn",
+     "id": 630950,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Surfer render (Play's client assets)",
+      "frame": "spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "digital",
+     "lang": "ja",
+     "host": "dmps.takaratomy.co.jp",
+     "url": "https://dmps.takaratomy.co.jp/card/img/card/630950.png",
+     "width": 360,
+     "height": 504,
+     "id": 630950,
+     "source": "Takara Tomy (Play's)",
+     "credit": "Takara Tomy (Play's)",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Takara Tomy (Play's)",
+      "frame": "spell"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/full/630950-c385f0f6.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/thumb/630950-c385f0f6.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Duel Surfer render (Play's client assets)",
+     "credit": "Takara Tomy (Play's client art and frames); English text from DM API",
+     "width": 728,
+     "height": 1020
+    },
+    "ja": {
+     "url": "https://dmps.takaratomy.co.jp/card/img/card/630950.png",
+     "kind": "digital",
+     "lang": "ja",
+     "source": "Takara Tomy (Play's)",
+     "credit": "Takara Tomy (Play's)",
+     "width": 360,
+     "height": 504
+    }
+   },
+   "illustrator": "yuukoo009",
+   "dmp": {
+    "generate": null,
+    "dismantle": 70,
+    "source": {
+     "url": "https://dmps.takaratomy.co.jp/card/",
+     "licence": "Publisher reference; no redistribution licence asserted",
+     "retrieved": "2026-12-17",
+     "credit": "Takara Tomy; official card_id 630950"
+    }
+   }
+  },
+  {
+   "id": "dmpp-32-mendelssohn",
+   "game": "plays",
+   "card": "plays:mendelssohn",
+   "set": "dmpp-32",
+   "lang": "ja",
+   "rarity": "Rare",
+   "artist": "Katsuya",
+   "flavor": {
+    "ja": {
+     "value": "龍の力は大地を潤し、天翔る星々にも届くだろう。",
+     "status": "official"
+    },
+    "en": {
+     "value": "The power of dragons will nourish the earth and reach even the stars that soar through the heavens.",
+     "status": "community"
+    }
+   },
+   "number": null,
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/full/859760-467d6778.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/thumb/859760-467d6778.webp",
+     "width": 728,
+     "height": 1020,
+     "rights": "third-party, hosted",
+     "source": "Duel Surfer render (Play's client assets)",
+     "credit": "Takara Tomy (Play's client art and frames); English text from DM API",
+     "embeddable": true,
+     "printing": "dmpp-32-mendelssohn",
+     "id": 859760,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Surfer render (Play's client assets)",
+      "frame": "spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "digital",
+     "lang": "ja",
+     "host": "dmps.takaratomy.co.jp",
+     "url": "https://dmps.takaratomy.co.jp/card/img/card/859760.png",
+     "width": 360,
+     "height": 504,
+     "id": 859760,
+     "source": "Takara Tomy (Play's)",
+     "credit": "Takara Tomy (Play's)",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Takara Tomy (Play's)",
+      "frame": "spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "digital",
+     "lang": "ja",
+     "source": "Duel Masters Play's Wiki",
+     "host": "duelmastersplays.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmastersplays/images/0/0c/Mendelssohn_%28UGC%29.png/revision/latest",
+     "file": "Mendelssohn (UGC).png",
+     "width": 360,
+     "height": 504,
+     "rights": "third-party, linked",
+     "credit": "DMPP-32 JUSTICE OF EXPLOSION!!\n (Ultra Golden Card)",
+     "printing": "dmpp-32-mendelssohn",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Play's Wiki",
+      "frame": "spell"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/full/859760-467d6778.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/thumb/859760-467d6778.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Duel Surfer render (Play's client assets)",
+     "credit": "Takara Tomy (Play's client art and frames); English text from DM API",
+     "width": 728,
+     "height": 1020
+    },
+    "ja": {
+     "url": "https://dmps.takaratomy.co.jp/card/img/card/859760.png",
+     "kind": "digital",
+     "lang": "ja",
+     "source": "Takara Tomy (Play's)",
+     "credit": "Takara Tomy (Play's)",
+     "width": 360,
+     "height": 504
+    }
+   },
+   "illustrator": "katsuya",
+   "dmp": {
+    "generate": null,
+    "dismantle": 70,
+    "source": {
+     "url": "https://dmps.takaratomy.co.jp/card/",
+     "licence": "Publisher reference; no redistribution licence asserted",
+     "retrieved": "2026-12-17",
+     "credit": "Takara Tomy; official card_id 859760"
+    }
+   }
+  },
+  {
+   "id": "dmpb-08-mendelssohn",
+   "game": "plays",
+   "card": "plays:mendelssohn",
+   "set": "dmpb-08",
+   "lang": "ja",
+   "rarity": "Rare",
+   "artist": "Sato Masanori",
+   "flavor": {
+    "ja": {
+     "value": "あふれる龍の力が大地を潤す。",
+     "status": "official"
+    },
+    "en": {
+     "value": "The overflowing power of dragons moistens the earth.",
+     "status": "community"
+    }
+   },
+   "number": null,
+   "variant": null,
+   "images": [
+    {
+     "kind": "digital",
+     "lang": "ja",
+     "host": "dmps.takaratomy.co.jp",
+     "url": "https://dmps.takaratomy.co.jp/card/img/card/1261000.png",
+     "width": 360,
+     "height": 504,
+     "id": 1261000,
+     "source": "Takara Tomy (Play's)",
+     "credit": "Takara Tomy (Play's)",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Takara Tomy (Play's)",
+      "frame": "spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "digital",
+     "lang": "ja",
+     "source": "Duel Masters Play's Wiki",
+     "host": "duelmastersplays.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmastersplays/images/0/03/Mendelssohn_%28DMPB-08%29.png/revision/latest",
+     "file": "Mendelssohn (DMPB-08).png",
+     "width": 360,
+     "height": 504,
+     "rights": "third-party, linked",
+     "credit": "DMPB-08 LEGEND OF PLAY´S 2026",
+     "printing": "dmpb-08-mendelssohn",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Play's Wiki",
+      "frame": "spell"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "face": {
+    "en": null,
+    "ja": {
+     "url": "https://dmps.takaratomy.co.jp/card/img/card/1261000.png",
+     "kind": "digital",
+     "lang": "ja",
+     "source": "Takara Tomy (Play's)",
+     "credit": "Takara Tomy (Play's)",
+     "width": 360,
+     "height": 504
+    }
+   },
+   "illustrator": "sato-masanori",
+   "dmp": {
+    "generate": null,
+    "dismantle": 70,
+    "source": {
+     "url": "https://dmps.takaratomy.co.jp/card/",
+     "licence": "Publisher reference; no redistribution licence asserted",
+     "retrieved": "2026-12-17",
+     "credit": "Takara Tomy; official card_id 1261000"
+    }
+   }
+  }
+ ],
+ "related": [
+  {
+   "id": "ocg:mendelssohn",
+   "relation": "same-card",
+   "differs": [
+    "text"
+   ],
+   "verified": true,
+   "check": {
+    "method": "read against the official Japanese",
+    "date": "2026-11-12"
+   },
+   "source": {
+    "url": "https://dm.takaratomy.co.jp/card/detail/?id=dm26ex5-DP019",
+    "licence": "Publisher reference; card facts only; no redistribution licence asserted",
+    "retrieved": "2026-11-12",
+    "credit": "Takara Tomy / Wizards of the Coast"
+   }
+  }
+ ],
+ "tags": [
+  "Mana Acceleration"
+ ],
+ "images": [
+  {
+   "kind": "digital",
+   "lang": "ja",
+   "source": "Duel Masters Play's Wiki",
+   "host": "duelmastersplays.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmastersplays/images/f/f6/Mendelssohn_%28PCC%29.png/revision/latest",
+   "file": "Mendelssohn (PCC).png",
+   "width": 360,
+   "height": 504,
+   "rights": "third-party, linked",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Masters Play's Wiki",
+    "frame": "spell"
+   },
+   "orientation": "portrait"
+  },
+  {
+   "kind": "artwork",
+   "source": "Duel Masters Play's Wiki",
+   "host": "duelmastersplays.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmastersplays/images/4/43/Mendelssohn_promotional_artwork.jpg/revision/latest",
+   "file": "Mendelssohn promotional artwork.jpg",
+   "width": 964,
+   "height": 1168,
+   "rights": "third-party, linked",
+   "credit": "Artwork by Yuukoo009.",
+   "art_crop": {
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "focal_point": [
+     0.5,
+     0.5
+    ],
+    "status": "artwork",
+    "source": "Duel Masters Play's Wiki",
+    "frame": "artwork"
+   },
+   "orientation": "portrait"
+  },
+  {
+   "kind": "digital",
+   "lang": "ja",
+   "source": "Duel Masters Play's Wiki",
+   "host": "duelmastersplays.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmastersplays/images/d/dd/Mendelssohn_%28Prize%29.png/revision/latest",
+   "file": "Mendelssohn (Prize).png",
+   "width": 360,
+   "height": 504,
+   "rights": "third-party, linked",
+   "credit": "Prize",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Masters Play's Wiki",
+    "frame": "spell"
+   },
+   "orientation": "portrait"
+  },
+  {
+   "kind": "artwork",
+   "source": "Duel Masters Play's Wiki",
+   "host": "duelmastersplays.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmastersplays/images/4/42/Mendelssohn_character_card_artwork.jpg/revision/latest",
+   "file": "Mendelssohn character card artwork.jpg",
+   "width": 750,
+   "height": 1108,
+   "rights": "third-party, linked",
+   "credit": "Artwork by Yuukoo009.",
+   "art_crop": {
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "focal_point": [
+     0.5,
+     0.5
+    ],
+    "status": "artwork",
+    "source": "Duel Masters Play's Wiki",
+    "frame": "artwork"
+   },
+   "orientation": "portrait"
+  },
+  {
+   "kind": "digital",
+   "lang": "ja",
+   "source": "Duel Masters Play's Wiki",
+   "host": "duelmastersplays.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmastersplays/images/d/dd/Mendelssohn_%28Prize_2%29.png/revision/latest",
+   "file": "Mendelssohn (Prize 2).png",
+   "width": 360,
+   "height": 504,
+   "rights": "third-party, linked",
+   "credit": "Prize 2",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Masters Play's Wiki",
+    "frame": "spell"
+   },
+   "orientation": "portrait"
+  }
+ ],
+ "source": {
+  "url": "https://duelmastersplays.fandom.com/wiki/Mendelssohn",
+  "revid": 87673,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26"
+ },
+ "voice": {
+  "ja": {
+   "value": "江口拓也",
+   "status": "official"
+  }
+ },
+ "frame_classification": {
+  "status": "draft",
+  "method": "card-type-and-printing-date-v1",
+  "types": [
+   "spell"
+  ],
+  "printings": {
+   "dmpp-19-mendelssohn": "spell",
+   "dmpb-04-mendelssohn": "spell",
+   "dmpx-01-mendelssohn": "spell",
+   "dmpp-32-mendelssohn": "spell",
+   "dmpb-08-mendelssohn": "spell"
+  }
+ },
+ "layout": "portrait",
+ "layout_basis": "default",
+ "officialId": 337800,
+ "dmp": {
+  "generate": 300,
+  "dismantle": 70,
+  "source": {
+   "url": "https://dmps.takaratomy.co.jp/card/",
+   "licence": "Publisher reference; no redistribution licence asserted",
+   "retrieved": "2026-12-17",
+   "credit": "Takara Tomy; official card_id 337800"
+  }
+ },
+ "face": {
+  "img": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/full/859760-467d6778.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/thumb/859760-467d6778.webp",
+   "width": 728,
+   "height": 1020,
+   "rights": "third-party, hosted",
+   "source": "Duel Surfer render (Play's client assets)",
+   "credit": "Takara Tomy (Play's client art and frames); English text from DM API",
+   "embeddable": true,
+   "printing": "dmpp-32-mendelssohn",
+   "id": 859760,
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Surfer render (Play's client assets)",
+    "frame": "spell"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/full/859760-467d6778.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/thumb/859760-467d6778.webp",
+   "width": 728,
+   "height": 1020,
+   "rights": "third-party, hosted",
+   "source": "Duel Surfer render (Play's client assets)",
+   "credit": "Takara Tomy (Play's client art and frames); English text from DM API",
+   "embeddable": true,
+   "printing": "dmpp-32-mendelssohn",
+   "id": 859760,
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Surfer render (Play's client assets)",
+    "frame": "spell"
+   },
+   "orientation": "portrait"
+  },
+  "ja": {
+   "kind": "digital",
+   "lang": "ja",
+   "host": "dmps.takaratomy.co.jp",
+   "url": "https://dmps.takaratomy.co.jp/card/img/card/859760.png",
+   "width": 360,
+   "height": 504,
+   "id": 859760,
+   "source": "Takara Tomy (Play's)",
+   "credit": "Takara Tomy (Play's)",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Takara Tomy (Play's)",
+    "frame": "spell"
+   },
+   "orientation": "portrait"
+  },
+  "rarity": "Rare",
+  "foil": "none",
+  "lazy": false,
+  "printing": "dmpp-32-mendelssohn",
+  "jaPrinting": "dmpp-32-mendelssohn"
+ }
+}

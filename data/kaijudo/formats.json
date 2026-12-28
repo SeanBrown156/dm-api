@@ -1,0 +1,452 @@
+[
+ {
+  "id": "kaijudo-historical",
+  "game": "kaijudo",
+  "name": {
+   "en": "Kaijudo Open"
+  },
+  "status": "official-retired",
+  "kind": "constructed",
+  "introduced": "2012-06-26",
+  "retired": "2014-12-03",
+  "updated": "2014-05-30",
+  "pool": {
+   "all": true,
+   "note": "Every Kaijudo card. From 30 May 2014 this all-cards format was called Open, beside the new rotating Standard.",
+   "cards": 1139
+  },
+  "deck_size": {
+   "min": 40,
+   "max": null
+  },
+  "copies": 3,
+  "ban_list": "own",
+  "banned": [],
+  "limits": [
+   {
+    "copies": 1,
+    "cards": [
+     {
+      "card": "kaijudo:bottle-of-wishes",
+      "name": "Bottle of Wishes"
+     }
+    ]
+   }
+  ],
+  "history": [
+   {
+    "updated": "2012-06-26",
+    "deck_size": {
+     "min": 40,
+     "max": null
+    },
+    "banned": [],
+    "limits": [],
+    "source": "https://kaijudo.fandom.com/wiki/Deck"
+   },
+   {
+    "updated": "2013-11-06",
+    "deck_size": {
+     "min": 40,
+     "max": null
+    },
+    "banned": [
+     {
+      "card": "kaijudo:bottle-of-wishes",
+      "name": "Bottle of Wishes"
+     }
+    ],
+    "limits": [],
+    "source": "https://web.archive.org/web/2014/http://www.kaijudo.com/blog/news/bottle-of-wishes-retired"
+   }
+  ],
+  "special_rules": [
+   "Bottle of Wishes, the only card Wizards ever restricted, was retired (banned) on 6 Nov 2013 and limited to 1 in Open from 30 May 2014.",
+   "Wizards ended web support on 3 Dec 2014; the last paper set was Vortex (29 Aug 2014) and the final event the Winter Championship (10–12 Oct 2014)."
+  ],
+  "checkable": true,
+  "sources": [
+   {
+    "url": "https://kaijudo.fandom.com/wiki/Deck",
+    "credit": "Kaijudo Wiki (Fandom), CC BY-SA"
+   },
+   {
+    "url": "https://kaijudo.fandom.com/wiki/Retired",
+    "credit": "Kaijudo Wiki (Fandom), CC BY-SA"
+   },
+   {
+    "url": "https://kaijudo.fandom.com/wiki/Open_Constructed",
+    "credit": "Kaijudo Wiki (Fandom), CC BY-SA"
+   },
+   {
+    "url": "https://web.archive.org/web/2014/http://www.kaijudo.com/new-play-formats-for-kaijudo",
+    "credit": "Wizards of the Coast, New play formats for Kaijudo (29 Jan 2014, archive.org)"
+   },
+   {
+    "url": "https://web.archive.org/web/2014/http://www.kaijudo.com/blog/news/bottle-of-wishes-retired",
+    "credit": "Wizards of the Coast, Bottle of Wishes retired (archive.org)"
+   }
+  ],
+  "notes": "decklists-api/data/sites.json's kaijudo-open is this format."
+ },
+ {
+  "id": "kaijudo-standard",
+  "game": "kaijudo",
+  "name": {
+   "en": "Kaijudo Standard"
+  },
+  "status": "official-retired",
+  "kind": "constructed",
+  "introduced": "2014-05-30",
+  "retired": "2014-12-03",
+  "pool": {
+   "sets": [
+    "clash-of-the-duel-masters",
+    "psychic-assault",
+    "skycrusher-s-might",
+    "shattered-alliances",
+    "solar-eclipse",
+    "invasion-earth",
+    "choten-s-army",
+    "booster-brawl",
+    "the-5-mystics",
+    "quest-for-the-gauntlet",
+    "evolution-swarm",
+    "horde-onslaught",
+    "eye-of-the-storm",
+    "vortex",
+    "re-volution"
+   ],
+   "promo_years": [
+    2
+   ],
+   "promo_sets": [
+    9,
+    13,
+    15
+   ],
+   "note": "The Clash of the Duel Masters block (7CLA, 9SHA, 10INV, 11BBR, 12MYS, with their decks and the year 2 promos) plus the Gauntlet block of 2014 (Quest for the Gauntlet and its promos, and the later 2014 sets). The planned early-2015 rotation never came: the game was retired on 3 Dec 2014, so this is the only pool Standard ever had.",
+   "cards": 796
+  },
+  "deck_size": {
+   "min": 40,
+   "max": null
+  },
+  "copies": 3,
+  "ban_list": "own",
+  "banned": [],
+  "limits": [],
+  "special_rules": [
+   "Bottle of Wishes is out by rotation."
+  ],
+  "checkable": true,
+  "sources": [
+   {
+    "url": "https://web.archive.org/web/2014/http://www.kaijudo.com/new-play-formats-for-kaijudo",
+    "credit": "Wizards of the Coast, New play formats for Kaijudo (29 Jan 2014, archive.org)",
+    "note": "Text supplied by Duel Surfer 28 Oct 2026. Standard at launch (30 May 2014): 7CLA Clash of the Duel Masters booster and decks, 9SHA Shattered Alliances booster and deck, 10INV Invasion Earth booster and deck, 11BBR Booster Brawl premium cards, 12MYS The 5 Mystics booster, all Y2PRM promos, 13GA1 Quest for the Gauntlet booster and deck, all released 13PRM promos (promos are tied to the set they release with). Open adds the Rise of the Duel Masters block: Tatsurion vs. Razorkinder Battle Decks, The Dojo Edition booster and deck, Rise of the Duel Masters boosters and decks, Evo Fury booster and deck, DragonStrike Infernus booster, the Elite Series Triple Strike deck, the Dragon Master Collection Kit premium cards and all Y1PRM promos. The Gauntlet block has 3 sets in 2014; the next block (Anvil) was due in early 2015 and would move the Clash block to Open only. Retired and Restricted lists are separate per format; Bottle of Wishes is Restricted in Open (1 copy) and no longer listed in Standard."
+   },
+   {
+    "url": "https://kaijudo.fandom.com/wiki/Open_Constructed",
+    "credit": "Kaijudo Wiki (Fandom), CC BY-SA"
+   }
+  ],
+  "unconfirmed": [
+   "Which decks belong to which booster, and which later 2014 sets are the Gauntlet block: the announcement names only Quest for the Gauntlet (13GA1) and says the block has three sets in 2014. Decks are placed by sharing their booster's release date; Horde Onslaught, Eye of the Storm, Vortex and Re:Volution are placed in the Gauntlet block by their 2014 dates.",
+   "Promo cards numbered 9 and 15: the announcement ties promos to the set they release with, so 9/PRM is read as 9SHA (Shattered Alliances) and 15/PRM as the third Gauntlet set."
+  ]
+ },
+ {
+  "id": "kaijudo-booster-draft",
+  "game": "kaijudo",
+  "name": {
+   "en": "Kaijudo Booster Draft"
+  },
+  "status": "official-retired",
+  "kind": "limited",
+  "introduced": "2014-05-30",
+  "retired": "2014-12-03",
+  "pool": {
+   "note": "The boosters drafted at the event."
+  },
+  "deck_size": {
+   "min": 30,
+   "max": null
+  },
+  "copies": null,
+  "ban_list": "none",
+  "banned": [],
+  "limits": [],
+  "special_rules": [
+   "An official limited format from Quest for the Gauntlet, with 30-card decks."
+  ],
+  "checkable": false,
+  "sources": [
+   {
+    "url": "https://web.archive.org/web/2014/http://www.kaijudo.com/new-play-formats-for-kaijudo",
+    "credit": "Wizards of the Coast (archive.org)"
+   },
+   {
+    "url": "https://kaijudo.fandom.com/wiki/Booster_Draft",
+    "credit": "Kaijudo Wiki (Fandom), CC BY-SA"
+   }
+  ],
+  "rule_gaps": [
+   "Whether 30 is a minimum or exact; sealed is named as a category but no deck size was found."
+  ]
+ },
+ {
+  "id": "kaijudo-community",
+  "game": "kaijudo",
+  "name": {
+   "en": "Community"
+  },
+  "status": "community-active",
+  "kind": "constructed",
+  "introduced": "2023-07-12",
+  "updated": "2026-09-19",
+  "pool": {
+   "all": true,
+   "excluded_sets": [
+    "eye-of-the-storm"
+   ],
+   "note": "Open events played with house bans: Eye of the Storm left out of the pool and, from 2025, a changing ban list for Bottle of Wishes, Keeper of Laws and Herald. Each dated entry in history is the rule in force from its date, read from the event posts."
+  },
+  "deck_size": {
+   "min": 40,
+   "max": null
+  },
+  "copies": 3,
+  "ban_list": "own",
+  "banned": [
+   {
+    "card": "kaijudo:bottle-of-wishes",
+    "name": "Bottle of Wishes"
+   },
+   {
+    "card": "kaijudo:keeper-of-laws",
+    "name": "Keeper of Laws"
+   },
+   {
+    "card": "kaijudo:herald-of-infernus",
+    "name": "Herald of Infernus"
+   }
+  ],
+  "limits": [],
+  "history": [
+   {
+    "updated": "2023-07-12",
+    "deck_size": {
+     "min": 40,
+     "max": null
+    },
+    "excluded_sets": [
+     "eye-of-the-storm"
+    ],
+    "banned": [],
+    "limits": [],
+    "source": "https://discord.com/channels/614938298648887315/1128513211709259827/1128519071936286760",
+    "note": "Quarantine Series 1: Open without Eye of the Storm; no other restriction stated. Dated by the Discord post day (a proxy).",
+    "sources": [
+     "https://discord.com/channels/614938298648887315/1128513211709259827/1128519071936286760"
+    ]
+   },
+   {
+    "updated": "2025-04-18",
+    "deck_size": {
+     "min": 40,
+     "max": null
+    },
+    "excluded_sets": [
+     "eye-of-the-storm"
+    ],
+    "banned": [],
+    "limits": [
+     {
+      "copies": 1,
+      "cards": [
+       {
+        "card": "kaijudo:bottle-of-wishes",
+        "name": "Bottle of Wishes"
+       }
+      ]
+     }
+    ],
+    "source": "https://discord.com/channels/614938298648887315/1128513211709259827/1362815251032051995",
+    "note": "Kaijudo Open #15: no Eye of the Storm, Bottle of Wishes at 1, proxies legal.",
+    "sources": [
+     "https://discord.com/channels/614938298648887315/1128513211709259827/1362815251032051995"
+    ]
+   },
+   {
+    "updated": "2025-06-13",
+    "deck_size": {
+     "min": 40,
+     "max": null
+    },
+    "excluded_sets": [
+     "eye-of-the-storm"
+    ],
+    "banned": [
+     {
+      "card": "kaijudo:bottle-of-wishes",
+      "name": "Bottle of Wishes"
+     },
+     {
+      "card": "kaijudo:keeper-of-laws",
+      "name": "Keeper of Laws"
+     },
+     {
+      "card": "kaijudo:herald-of-infernus",
+      "name": "Herald of Infernus"
+     }
+    ],
+    "limits": [],
+    "source": "https://discord.com/channels/614938298648887315/1128513211709259827/1383206892209438842",
+    "note": "Kaijudo Open #16, titled Vortex Open banlist: no Eye of the Storm; Bottle, Laws and Herald banned. Herald is Herald of Infernus (Duel Surfer, 24 Nov 2026).",
+    "sources": [
+     "https://discord.com/channels/614938298648887315/1128513211709259827/1383206892209438842"
+    ]
+   },
+   {
+    "updated": "2025-07-20",
+    "deck_size": {
+     "min": 40,
+     "max": null
+    },
+    "excluded_sets": [],
+    "banned": [
+     {
+      "card": "kaijudo:bottle-of-wishes",
+      "name": "Bottle of Wishes"
+     },
+     {
+      "card": "kaijudo:keeper-of-laws",
+      "name": "Keeper of Laws"
+     },
+     {
+      "card": "kaijudo:herald-of-infernus",
+      "name": "Herald of Infernus"
+     }
+    ],
+    "limits": [],
+    "source": "https://discord.com/channels/614938298648887315/1128513211709259827/1396517888877137940",
+    "note": "Kaijudo Open #17, titled Eye Open banlist: Eye of the Storm allowed; Bottle, Laws and Herald banned. Herald is Herald of Infernus (Duel Surfer, 24 Nov 2026).",
+    "sources": [
+     "https://discord.com/channels/614938298648887315/1128513211709259827/1396517888877137940"
+    ]
+   },
+   {
+    "updated": "2025-08-17",
+    "deck_size": {
+     "min": 40,
+     "max": null
+    },
+    "excluded_sets": [
+     "eye-of-the-storm"
+    ],
+    "banned": [],
+    "limits": [
+     {
+      "copies": 1,
+      "cards": [
+       {
+        "card": "kaijudo:bottle-of-wishes",
+        "name": "Bottle of Wishes"
+       }
+      ]
+     }
+    ],
+    "source": "https://discord.com/channels/614938298648887315/1128513211709259827/1406750670517702898",
+    "note": "Kaijudo Open #18 (no Eye, Bottle at 1, proxies legal), then the same no-Eye Open in #19 to #23 and Krick's webcam event, which state only Open without Eye of the Storm.",
+    "sources": [
+     "https://discord.com/channels/614938298648887315/1128513211709259827/1406750670517702898",
+     "https://discord.com/channels/614938298648887315/1128513211709259827/1434304645806952641",
+     "https://discord.com/channels/614938298648887315/1128513211709259827/1484294808708059317",
+     "https://discord.com/channels/614938298648887315/1128513211709259827/1484295009862684744",
+     "https://discord.com/channels/614938298648887315/1128513211709259827/1511949590591701132",
+     "https://discord.com/channels/614938298648887315/1128513211709259827/1519788506182975550",
+     "https://discord.com/channels/614938298648887315/1128513211709259827/1533173969782575216"
+    ]
+   }
+  ],
+  "special_rules": [
+   "Open events played with house bans (no Eye of the Storm, the Vortex ban list, or Bottle, Laws and Herald banned).",
+   "Dates are the day each result was posted in Rangers Dojo's Discord, a proxy for the event date.",
+   "Not checkable yet: the deck checker reads dated bans and limits but not a dated excluded set, so Eye of the Storm cannot be enforced.",
+   "Herald is Herald of Infernus (Duel Surfer, 24 Nov 2026)."
+  ],
+  "checkable": false,
+  "unconfirmed": [
+   "Whether 'Laws' is Keeper of Laws (the only Kaijudo card with Laws in its name); Herald is Herald of Infernus (Duel Surfer, 24 Nov 2026)."
+  ],
+  "sources": [
+   {
+    "url": "https://discord.com/channels/614938298648887315/1128513211709259827/1550725284058243092",
+    "credit": "Rangers Dojo Discord, Kaijunity Open #1 post"
+   },
+   {
+    "url": "https://discord.com/channels/614938298648887315/1128513211709259827/1383206892209438842",
+    "credit": "Rangers Dojo Discord, Kaijudo Open #16 post"
+   },
+   {
+    "url": "https://github.com/SeanBrown156/duelsurfer/issues/369",
+    "credit": "Duel Surfer, Kaijudo format grouping (24 November 2026)"
+   }
+  ]
+ },
+ {
+  "id": "kaijudo-side-deck",
+  "game": "kaijudo",
+  "name": {
+   "en": "Side Deck"
+  },
+  "status": "community-active",
+  "kind": "constructed",
+  "pool": {
+   "note": "The Side Deck Challenge: Open played with a side deck."
+  },
+  "deck_size": null,
+  "copies": null,
+  "ban_list": null,
+  "banned": [],
+  "limits": [],
+  "checkable": false,
+  "special_rules": [
+   "Played with a side deck. It does not establish legality."
+  ],
+  "sources": [
+   {
+    "url": "https://github.com/SeanBrown156/duelsurfer/issues/369",
+    "credit": "Duel Surfer, Duel Surfer’s Kaijudo format grouping decision (24 November 2026)"
+   }
+  ]
+ },
+ {
+  "id": "kaijudo-no-restrictions",
+  "game": "kaijudo",
+  "name": {
+   "en": "No Restrictions"
+  },
+  "status": "community-active",
+  "kind": "constructed",
+  "pool": {
+   "note": "No card restrictions. Official Open limited Bottle of Wishes to one copy; this format does not."
+  },
+  "deck_size": null,
+  "copies": null,
+  "ban_list": null,
+  "banned": [],
+  "limits": [],
+  "checkable": false,
+  "special_rules": [
+   "No restrictions on the card pool. It does not establish legality."
+  ],
+  "sources": [
+   {
+    "url": "https://github.com/SeanBrown156/duelsurfer/issues/369",
+    "credit": "Duel Surfer, Duel Surfer’s Kaijudo format grouping decision (24 November 2026)"
+   }
+  ]
+ }
+]

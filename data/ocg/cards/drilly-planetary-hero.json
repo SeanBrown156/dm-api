@@ -1,0 +1,428 @@
+{
+ "id": "ocg:drilly-planetary-hero",
+ "game": "ocg",
+ "faces": [
+  {
+   "name": {
+    "ja": {
+     "value": "惑星の勇者ドリッピー",
+     "status": "official"
+    },
+    "en": {
+     "value": "Drilly, Planetary Hero",
+     "status": "community"
+    }
+   },
+   "reading": null,
+   "type": "Creature",
+   "civilizations": [
+    "Fire"
+   ],
+   "cost": 3,
+   "power": "1000",
+   "mana": 1,
+   "races": [
+    "Machine Eater",
+    "Origin"
+   ],
+   "keywords": [],
+   "text": {
+    "ja": {
+     "value": "■ 自分の他のクリーチャーが破壊された時、または自分の進化クリーチャーの下にあるカードが墓地に置かれた時、好きな数字をひとつ選んでもよい。そうした場合、自分の山札の上から1枚目を表向きにする。そのカードのコストが選んだ数字と同じであれば、相手のパワー5000以下のクリーチャーを1体破壊する。",
+     "status": "official"
+    },
+    "en": {
+     "value": "■ Whenever one of your other creatures is destroyed, or one of the cards under your evolution creatures is put in your graveyard, you may choose a number. If you do, reveal the top card of your deck. If that card costs the same as your chosen number, destroy one of your opponent's creatures that has power 5000 or less.",
+     "status": "community"
+    }
+   }
+  }
+ ],
+ "printings": [
+  {
+   "id": "dm-34-032",
+   "game": "ocg",
+   "card": "ocg:drilly-planetary-hero",
+   "set": "dm-34",
+   "lang": "ja",
+   "rarity": "Uncommon",
+   "artist": "Hiroshi Tanigawa",
+   "flavor": {
+    "ja": {
+     "value": "空に輝く魔月「オリジナル・ハート」より、太古の戦士達が次々目覚めていった。",
+     "status": "official"
+    },
+    "en": {
+     "value": "The light from the \"Original Heart\" shining in the sky caused one ancient warrior after another to awaken.",
+     "status": "community"
+    }
+   },
+   "number": "32/55",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DM-34/DM34-032-English.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DM-34/DM34-032-English.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DM-34/DM34-032-English.webp",
+     "width": 1490,
+     "height": 2080,
+     "rights": "third-party, hosted",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "embeddable": true,
+     "printing": "dm-34-032",
+     "art_crop": {
+      "box": [
+       0.205,
+       0.195,
+       0.68,
+       0.39
+      ],
+      "focal_point": [
+       0.545,
+       0.39
+      ],
+      "status": "default",
+      "source": "Wolfvane (English proxies)",
+      "frame": "old-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/raz/DM-34/Drilly%2C%20Planetary%20Hero.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/raz/DM-34/Drilly%2C%20Planetary%20Hero.webp",
+     "width": 744,
+     "height": 1039,
+     "rights": "third-party, hosted",
+     "source": "Raz (English proxies)",
+     "credit": "Raz (English proxies)",
+     "embeddable": true,
+     "printing": "dm-34-032",
+     "path": "DM-34/Drilly, Planetary Hero.png",
+     "sha1": "b7c95390d9d05ecb56976680cbdcff55dca45b4f",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Raz (English proxies)",
+      "frame": "old-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/DM-34/Drilly-Planetary-Hero-jpg.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/DM-34/Drilly-Planetary-Hero-jpg.webp",
+     "width": 745,
+     "height": 1013,
+     "rights": "third-party, hosted",
+     "source": "Raz (English proxies, MakePlayingCards upscale by spectralpumpkin12)",
+     "credit": "Raz (English proxies, MakePlayingCards upscale by spectralpumpkin12)",
+     "embeddable": true,
+     "printing": "dm-34-032",
+     "path": "DM-34/Drilly, Planetary Hero.jpg",
+     "alternate": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Raz (English proxies, MakePlayingCards upscale by spectralpumpkin12)",
+      "frame": "old-creature"
+     },
+     "trim": [
+      0.04827,
+      0.03648,
+      0.90213,
+      0.92703
+     ],
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm34-032.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm34-032.jpg",
+     "id": "dm34-032",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.2,
+       0.16979052,
+       0.74,
+       0.42998897
+      ],
+      "focal_point": [
+       0.57,
+       0.38478501
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "old-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dm34/dm34-032.webp",
+     "id": "dm34-032",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "old-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/4/43/Dm34-32.jpg/revision/latest",
+     "file": "dm34-32.jpg",
+     "width": 650,
+     "height": 909,
+     "rights": "third-party, linked",
+     "printing": "dm-34-032",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "old-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "U",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dm34-032",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DM-34/DM34-032-English.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DM-34/DM34-032-English.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DM-34/DM34-032-English.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "width": 1490,
+     "height": 2080
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm34-032.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm34-032.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "hiroshi-tanigawa"
+  }
+ ],
+ "related": [],
+ "tags": [
+  "OCG",
+  "OCG Only",
+  "Fire",
+  "Machine Eater",
+  "Origin",
+  "1000 Power Creatures",
+  "Power Based Removal",
+  "Put Into Graveyard"
+ ],
+ "images": [
+  {
+   "kind": "official-scan",
+   "lang": "ja",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/4/43/Dm34-32.jpg/revision/latest",
+   "file": "dm34-32.jpg",
+   "width": 650,
+   "height": 909,
+   "rights": "third-party, linked",
+   "printing": "dm-34-032",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Masters Wiki",
+    "frame": "old-creature"
+   },
+   "orientation": "portrait"
+  },
+  {
+   "kind": "artwork",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/e/eb/Drilly%2C_Planetary_Hero_artwork.jpg/revision/latest",
+   "file": "Drilly, Planetary Hero artwork.jpg",
+   "width": 559,
+   "height": 479,
+   "rights": "third-party, linked",
+   "credit": "Artwork by Hiroshi Tanigawa",
+   "art_crop": {
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "focal_point": [
+     0.5,
+     0.5
+    ],
+    "status": "artwork",
+    "source": "Duel Masters Wiki",
+    "frame": "artwork"
+   },
+   "orientation": "landscape"
+  }
+ ],
+ "source": {
+  "url": "https://duelmasters.fandom.com/wiki/Drilly%2C_Planetary_Hero",
+  "revid": 706265,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26"
+ },
+ "aliases": [
+  {
+   "value": "Drilly",
+   "lang": "en",
+   "kind": "short"
+  }
+ ],
+ "frame_classification": {
+  "status": "draft",
+  "method": "card-type-and-printing-date-v1",
+  "types": [
+   "old-creature"
+  ],
+  "printings": {
+   "dm-34-032": "old-creature"
+  }
+ },
+ "layout": "portrait",
+ "layout_basis": "image",
+ "face": {
+  "img": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DM-34/DM34-032-English.webp",
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DM-34/DM34-032-English.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DM-34/DM34-032-English.webp",
+   "width": 1490,
+   "height": 2080,
+   "rights": "third-party, hosted",
+   "source": "Wolfvane (English proxies)",
+   "credit": "Wolfvane",
+   "embeddable": true,
+   "printing": "dm-34-032",
+   "art_crop": {
+    "box": [
+     0.205,
+     0.195,
+     0.68,
+     0.39
+    ],
+    "focal_point": [
+     0.545,
+     0.39
+    ],
+    "status": "default",
+    "source": "Wolfvane (English proxies)",
+    "frame": "old-creature"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DM-34/DM34-032-English.webp",
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DM-34/DM34-032-English.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DM-34/DM34-032-English.webp",
+   "width": 1490,
+   "height": 2080,
+   "rights": "third-party, hosted",
+   "source": "Wolfvane (English proxies)",
+   "credit": "Wolfvane",
+   "embeddable": true,
+   "printing": "dm-34-032",
+   "art_crop": {
+    "box": [
+     0.205,
+     0.195,
+     0.68,
+     0.39
+    ],
+    "focal_point": [
+     0.545,
+     0.39
+    ],
+    "status": "default",
+    "source": "Wolfvane (English proxies)",
+    "frame": "old-creature"
+   },
+   "orientation": "portrait"
+  },
+  "ja": {
+   "kind": "official-scan",
+   "lang": "ja",
+   "host": "dm.takaratomy.co.jp",
+   "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm34-032.jpg",
+   "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm34-032.jpg",
+   "id": "dm34-032",
+   "source": "Takara Tomy",
+   "credit": "Takara Tomy",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": [
+     0.2,
+     0.16979052,
+     0.74,
+     0.42998897
+    ],
+    "focal_point": [
+     0.57,
+     0.38478501
+    ],
+    "status": "default",
+    "source": "Takara Tomy",
+    "frame": "old-creature"
+   }
+  },
+  "rarity": "Uncommon",
+  "foil": "none",
+  "lazy": false,
+  "printing": "dm-34-032",
+  "jaPrinting": "dm-34-032"
+ }
+}

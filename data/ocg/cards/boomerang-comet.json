@@ -1,0 +1,661 @@
+{
+ "id": "ocg:boomerang-comet",
+ "game": "ocg",
+ "faces": [
+  {
+   "name": {
+    "ja": {
+     "value": "ライト・ブーメラン",
+     "status": "official"
+    },
+    "en": {
+     "value": "Boomerang Comet",
+     "status": "official"
+    }
+   },
+   "reading": "Raito Būmeran (Light Boomerang)",
+   "type": "Spell",
+   "civilizations": [
+    "Light"
+   ],
+   "cost": 6,
+   "power": null,
+   "mana": 1,
+   "races": [],
+   "keywords": [
+    "Shield Trigger"
+   ],
+   "text": {
+    "ja": {
+     "value": "S・トリガー （この呪文をシールドゾーンから手札に加える時、コストを支払わずにすぐ唱えてもよい）\n\n■ この呪文を、自分の墓地ではなく自分のマナゾーンに置く。その後、自分のマナゾーンからカードを1枚選び、自分の手札に戻す。",
+     "status": "official"
+    },
+    "en": {
+     "value": "Shield trigger (When this spell is put into your hand from your shield zone, you may cast it immediately for no cost.)\n\n■ Return a card from your mana zone to your hand.\n\n■ After you cast this spell, put it into your mana zone instead of your graveyard.",
+     "status": "community"
+    }
+   }
+  }
+ ],
+ "printings": [
+  {
+   "id": "dm-03-023",
+   "game": "ocg",
+   "card": "ocg:boomerang-comet",
+   "set": "dm-03",
+   "lang": "ja",
+   "rarity": "Uncommon",
+   "artist": "Youichi Kai",
+   "flavor": {},
+   "number": "23/55",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DM-03/DM03-003-English.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DM-03/DM03-003-English.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DM-03/DM03-003-English.webp",
+     "width": 1490,
+     "height": 2080,
+     "rights": "third-party, hosted",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "embeddable": true,
+     "printing": "dm-03-023",
+     "art_crop": {
+      "box": [
+       0.135,
+       0.29,
+       0.72,
+       0.3
+      ],
+      "focal_point": [
+       0.495,
+       0.44
+      ],
+      "status": "default",
+      "source": "Wolfvane (English proxies)",
+      "frame": "old-spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/DM-03/Boomerang-Comet-jpg.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/DM-03/Boomerang-Comet-jpg.webp",
+     "width": 745,
+     "height": 1013,
+     "rights": "third-party, hosted",
+     "source": "Raz (English proxies, MakePlayingCards upscale by spectralpumpkin12)",
+     "credit": "Raz (English proxies, MakePlayingCards upscale by spectralpumpkin12)",
+     "embeddable": true,
+     "printing": "dm-03-023",
+     "path": "DM-03/Boomerang Comet.jpg",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Raz (English proxies, MakePlayingCards upscale by spectralpumpkin12)",
+      "frame": "old-spell"
+     },
+     "trim": [
+      0.04505,
+      0.03511,
+      0.91392,
+      0.93077
+     ],
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm03-023.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm03-023.jpg",
+     "id": "dm03-023",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.12,
+       0.27012128,
+       0.77076923,
+       0.33958104
+      ],
+      "focal_point": [
+       0.50538461,
+       0.4399118
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "old-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dm03/dm03-023.webp",
+     "id": "dm03-023",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "old-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/f/f2/Dm3-23.jpg/revision/latest",
+     "file": "dm3-23.jpg",
+     "width": 650,
+     "height": 907,
+     "rights": "third-party, linked",
+     "printing": "dm-03-023",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "old-spell"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "U",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dm03-023",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DM-03/DM03-003-English.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DM-03/DM03-003-English.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DM-03/DM03-003-English.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "width": 1490,
+     "height": 2080
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm03-023.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm03-023.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "youichi-kai"
+  }
+ ],
+ "related": [
+  {
+   "id": "tcg:boomerang-comet",
+   "relation": "same-card",
+   "differs": [
+    "text"
+   ],
+   "verified": true,
+   "note": "The Japanese text puts this spell into your mana zone first, then returns a card from your mana zone, so it can return itself; the English returns a card first.",
+   "source": {
+    "url": "https://duelmasters.fandom.com/wiki/Boomerang_Comet%2FTrivia",
+    "revid": 483458,
+    "licence": "CC-BY-SA",
+    "retrieved": "2026-12-26"
+   }
+  }
+ ],
+ "tags": [
+  "TCG",
+  "OCG",
+  "Light",
+  "Shield Trigger",
+  "Spell",
+  "Mana Recovery"
+ ],
+ "images": [],
+ "source": {
+  "url": "https://duelmasters.fandom.com/wiki/Boomerang_Comet",
+  "revid": 603419,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26"
+ },
+ "frame_classification": {
+  "status": "draft",
+  "method": "card-type-and-printing-date-v1",
+  "types": [
+   "old-spell"
+  ],
+  "printings": {
+   "dm-03-023": "old-spell"
+  }
+ },
+ "layout": "portrait",
+ "layout_basis": "default",
+ "face": {
+  "img": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DM-03/DM03-003-English.webp",
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DM-03/DM03-003-English.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DM-03/DM03-003-English.webp",
+   "width": 1490,
+   "height": 2080,
+   "rights": "third-party, hosted",
+   "source": "Wolfvane (English proxies)",
+   "credit": "Wolfvane",
+   "embeddable": true,
+   "printing": "dm-03-023",
+   "art_crop": {
+    "box": [
+     0.135,
+     0.29,
+     0.72,
+     0.3
+    ],
+    "focal_point": [
+     0.495,
+     0.44
+    ],
+    "status": "default",
+    "source": "Wolfvane (English proxies)",
+    "frame": "old-spell"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DM-03/DM03-003-English.webp",
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DM-03/DM03-003-English.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DM-03/DM03-003-English.webp",
+   "width": 1490,
+   "height": 2080,
+   "rights": "third-party, hosted",
+   "source": "Wolfvane (English proxies)",
+   "credit": "Wolfvane",
+   "embeddable": true,
+   "printing": "dm-03-023",
+   "art_crop": {
+    "box": [
+     0.135,
+     0.29,
+     0.72,
+     0.3
+    ],
+    "focal_point": [
+     0.495,
+     0.44
+    ],
+    "status": "default",
+    "source": "Wolfvane (English proxies)",
+    "frame": "old-spell"
+   },
+   "orientation": "portrait"
+  },
+  "ja": {
+   "kind": "official-scan",
+   "lang": "ja",
+   "host": "dm.takaratomy.co.jp",
+   "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm03-023.jpg",
+   "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm03-023.jpg",
+   "id": "dm03-023",
+   "source": "Takara Tomy",
+   "credit": "Takara Tomy",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": [
+     0.12,
+     0.27012128,
+     0.77076923,
+     0.33958104
+    ],
+    "focal_point": [
+     0.50538461,
+     0.4399118
+    ],
+    "status": "default",
+    "source": "Takara Tomy",
+    "frame": "old-spell"
+   }
+  },
+  "rarity": "Uncommon",
+  "foil": "none",
+  "lazy": false,
+  "printing": "dm-03-023",
+  "jaPrinting": "dm-03-023"
+ },
+ "rulings": [
+  {
+   "id": "38773",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/38773/",
+   "date": "2020-11-13",
+   "verdict": null,
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "It goes to the mana zone, because the replacement effect of 《Clanvia, Night Castle Ship》 does not apply.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "自分の《不夜城艦 クランヴィア》がいる状況で、《ライト・ブーメラン》を唱えました。唱えた後、このカードはどのゾーンに移動しますか？",
+    "en": {
+     "value": "While I have my 《Clanvia, Night Castle Ship》, I cast 《Boomerang Comet》. After casting it, which zone does this card go to?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "マナゾーンにあります。《不夜城艦 クランヴィア》の置換効果は適用されません。\n（総合ルール　609.2）",
+    "en": {
+     "value": "It is in the mana zone. The replacement effect of 《Clanvia, Night Castle Ship》 does not apply.\n(Comprehensive Rules 609.2)",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:clanvia-night-castle-ship"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《ライト・ブーメラン》",
+     "url": "https://dmwiki.net/%E3%80%8A%E3%83%A9%E3%82%A4%E3%83%88%E3%83%BB%E3%83%96%E3%83%BC%E3%83%A1%E3%83%A9%E3%83%B3%E3%80%8B",
+     "by": "similarity"
+    },
+    {
+     "source": "dmwiki",
+     "page": "《不夜城艦 クランヴィア》",
+     "url": "https://dmwiki.net/%E3%80%8A%E4%B8%8D%E5%A4%9C%E5%9F%8E%E8%89%A6+%E3%82%AF%E3%83%A9%E3%83%B3%E3%83%B4%E3%82%A3%E3%82%A2%E3%80%8B",
+     "by": "similarity"
+    }
+   ]
+  },
+  {
+   "id": "38772",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/38772/",
+   "date": "2020-11-13",
+   "verdict": null,
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "It goes to the mana zone, because the replacement effect of 《Unidentified Objective》 or 《Sr Spellcyclica, Dragment Symbol》 does not apply.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "《目的不明の作戦》や《龍素記号Sr スペルサイクリカ》の効果で、墓地にある《ライト・ブーメラン》を唱えました。唱えた後、このカードはどのゾーンに移動しますか？",
+    "en": {
+     "value": "I cast 《Boomerang Comet》 from my graveyard with the effect of 《Unidentified Objective》 or 《Sr Spellcyclica, Dragment Symbol》. After casting it, which zone does this card move to?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "マナゾーンにあります。《目的不明の作戦》や《龍素記号Sr スペルサイクリカ》の置換効果は適用されません。\n（総合ルール　609.2）",
+    "en": {
+     "value": "It is in the mana zone. The replacement effect of 《Unidentified Objective》 or 《Sr Spellcyclica, Dragment Symbol》 is not applied.\n(Comprehensive Rules 609.2)",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:unidentified-objective",
+    "ocg:sr-spellcyclica-dragment-symbol"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《ライト・ブーメラン》",
+     "url": "https://dmwiki.net/%E3%80%8A%E3%83%A9%E3%82%A4%E3%83%88%E3%83%BB%E3%83%96%E3%83%BC%E3%83%A1%E3%83%A9%E3%83%B3%E3%80%8B",
+     "by": "similarity"
+    },
+    {
+     "source": "dmwiki",
+     "page": "《龍素記号Sr スペルサイクリカ》",
+     "url": "https://dmwiki.net/%E3%80%8A%E9%BE%8D%E7%B4%A0%E8%A8%98%E5%8F%B7Sr+%E3%82%B9%E3%83%9A%E3%83%AB%E3%82%B5%E3%82%A4%E3%82%AF%E3%83%AA%E3%82%AB%E3%80%8B",
+     "by": "similarity"
+    },
+    {
+     "source": "dmwiki",
+     "page": "《目的不明の作戦》",
+     "url": "https://dmwiki.net/%E3%80%8A%E7%9B%AE%E7%9A%84%E4%B8%8D%E6%98%8E%E3%81%AE%E4%BD%9C%E6%88%A6%E3%80%8B",
+     "by": "similarity"
+    }
+   ]
+  },
+  {
+   "id": "38771",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/38771/",
+   "date": "2020-11-13",
+   "verdict": null,
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "It is in the graveyard, because 《Reality Void》 prevents 《Boomerang Comet》 from being put into the mana zone from the hand.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "相手が前のターンに《リアリティ・ヴォイド》を唱えています。《ライト・ブーメラン》の「マナゾーンのカードを手札に戻す」処理を行っている時点で、このカードはどのゾーンにありますか？",
+    "en": {
+     "value": "The opponent cast 《Reality Void》 on the previous turn. At the point when the process of 'returning a card in the mana zone to the hand' for 《Boomerang Comet》 is being performed, which zone is this card in?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "《リアリティ・ヴォイド》の効果で、手札から《ライト・ブーメラン》をマナゾーンに置くけないので、このカードは墓地にあります。\n（総合ルール　606.2）",
+    "en": {
+     "value": "Because of the effect of 《Reality Void》, 《Boomerang Comet》 cannot be put from the hand into the mana zone, so this card is in the graveyard.\n(Comprehensive Rules 606.2)",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:reality-void"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《ライト・ブーメラン》",
+     "url": "https://dmwiki.net/%E3%80%8A%E3%83%A9%E3%82%A4%E3%83%88%E3%83%BB%E3%83%96%E3%83%BC%E3%83%A1%E3%83%A9%E3%83%B3%E3%80%8B",
+     "by": "similarity"
+    },
+    {
+     "source": "dmwiki",
+     "page": "《リアリティ・ヴォイド》",
+     "url": "https://dmwiki.net/%E3%80%8A%E3%83%AA%E3%82%A2%E3%83%AA%E3%83%86%E3%82%A3%E3%83%BB%E3%83%B4%E3%82%A9%E3%82%A4%E3%83%89%E3%80%8B",
+     "by": "similarity"
+    }
+   ]
+  },
+  {
+   "id": "38770",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/38770/",
+   "date": "2020-11-13",
+   "verdict": "yes",
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "Yes for Space Charge: Light, but not for Solemn Duty, because Solemn Duty only triggers when another creature leaves, not a spell.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "《ライト・ブーメラン》の効果で自身を手札に戻した場合、「スペース・チャージ：光」や「仁義」を持つクリーチャーの能力は発動しますか？",
+    "en": {
+     "value": "If you return 《Boomerang Comet》 to your hand with its own effect, will the abilities of creatures with \"Space Charge: Light\" or \"Solemn Duty\" activate?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "はい、「スペース・チャージ：光」は発動します。「仁義」は「自分の他のクリーチャーがバトルゾーンまたはマナゾーンを離れた時」なので、呪文が離れた場合は誘発しません。\n（総合ルール　603.5）",
+    "en": {
+     "value": "Yes, \"Space Charge: Light\" will activate. \"Solemn Duty\" is \"when another creature of yours leaves the battle zone or the mana zone\", so it does not trigger when a spell leaves.\n(Comprehensive Rules 603.5)",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《ライト・ブーメラン》",
+     "url": "https://dmwiki.net/%E3%80%8A%E3%83%A9%E3%82%A4%E3%83%88%E3%83%BB%E3%83%96%E3%83%BC%E3%83%A1%E3%83%A9%E3%83%B3%E3%80%8B",
+     "by": "similarity"
+    }
+   ]
+  },
+  {
+   "id": "38769",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/38769/",
+   "date": "2020-11-13",
+   "verdict": "yes",
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "Yes, the cast 《Boomerang Comet》 can be returned to your hand, and it does not move to another zone afterward.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "《ライト・ブーメラン》の「マナゾーンのカードを手札に戻す」能力で、このカード自身を手札に戻せますか？手札に戻せる場合、その後他のゾーンに移動しますか？",
+    "en": {
+     "value": "With the \"return a card from your mana zone to your hand\" ability of 《Boomerang Comet》, can you return this card itself to your hand? If it can be returned to your hand, does it then move to another zone?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "はい、この唱えた《ライト・ブーメラン》を手札に戻せます。その後、他のゾーンに移動はしません。\n（総合ルール　400.8）",
+    "en": {
+     "value": "Yes, you can return this 《Boomerang Comet》 that you cast to your hand. After that, it does not move to any other zone.\n(Comprehensive Rules 400.8)",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《ライト・ブーメラン》",
+     "url": "https://dmwiki.net/%E3%80%8A%E3%83%A9%E3%82%A4%E3%83%88%E3%83%BB%E3%83%96%E3%83%BC%E3%83%A1%E3%83%A9%E3%83%B3%E3%80%8B",
+     "by": "similarity"
+    }
+   ]
+  },
+  {
+   "id": "38768",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/38768/",
+   "date": "2020-11-13",
+   "verdict": null,
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "It is in the mana zone while that process is being performed.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "《ライト・ブーメラン》の「マナゾーンのカードを手札に戻す」処理を行っている時点で、このカードはどのゾーンにありますか？",
+    "en": {
+     "value": "At the point when you are performing the \"return a card from your mana zone to your hand\" process of 《Boomerang Comet》, which zone is this card in?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "この処理を行っている《ライト・ブーメラン》はマナゾーンにあります。\n（総合ルール　302.2）",
+    "en": {
+     "value": "The 《Boomerang Comet》 performing this process is in the mana zone.\n(Comprehensive Rules 302.2)",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《ライト・ブーメラン》",
+     "url": "https://dmwiki.net/%E3%80%8A%E3%83%A9%E3%82%A4%E3%83%88%E3%83%BB%E3%83%96%E3%83%BC%E3%83%A1%E3%83%A9%E3%83%B3%E3%80%8B",
+     "by": "similarity"
+    }
+   ]
+  }
+ ]
+}

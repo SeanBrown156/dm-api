@@ -1,0 +1,313 @@
+{
+ "id": "plays:titan-crash-crawler",
+ "game": "plays",
+ "faces": [
+  {
+   "name": {
+    "ja": {
+     "value": "タイタンクラッシュ・クロウラー",
+     "status": "official"
+    },
+    "en": {
+     "value": "Titan Crash Crawler",
+     "status": "community"
+    }
+   },
+   "reading": "Taitankurasshu Kurourā",
+   "type": "Creature",
+   "civilizations": [
+    "Water"
+   ],
+   "cost": 6,
+   "power": "6000",
+   "mana": 1,
+   "races": [
+    "Earth Eater"
+   ],
+   "keywords": [
+    "Blocker"
+   ],
+   "text": {
+    "ja": {
+     "value": "ブロッカー (このクリーチャーをタップして、相手クリーチャーの攻撃先をこのクリーチャーに変更してもよい)\n\n■ 各ターン、このクリーチャーが初めてタップした時、アンタップする。",
+     "status": "official"
+    },
+    "en": {
+     "value": "Blocker (Tap this creature to change your opponent's attacking creature to this creature.)\n\n■ Each turn, this creature untaps the first time it's tapped.",
+     "status": "community"
+    }
+   }
+  }
+ ],
+ "printings": [
+  {
+   "id": "dmpp-20-titan-crash-crawler",
+   "game": "plays",
+   "card": "plays:titan-crash-crawler",
+   "set": "dmpp-20",
+   "lang": "ja",
+   "rarity": "Common",
+   "artist": "Nakagawa",
+   "flavor": {
+    "ja": {
+     "value": "巨大な大陸さえ飲み込むほど、押して押して押しよせる。それがタイタンクラッシュ！",
+     "status": "official"
+    },
+    "en": {
+     "value": "Pushing, pushing and surging on, enough to swallow even a vast continent. That's Titan Crash!",
+     "status": "duelsurfer",
+     "source": {
+      "url": "https://duelmastersplays.fandom.com/wiki/Titan_Crash_Crawler",
+      "licence": "Duel Surfer translation of the official Japanese",
+      "retrieved": "2026-11-18",
+      "credit": "Duel Surfer translation"
+     }
+    }
+   },
+   "number": null,
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/full/352400-5a7b062e.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/thumb/352400-5a7b062e.webp",
+     "width": 728,
+     "height": 1020,
+     "rights": "third-party, hosted",
+     "source": "Duel Surfer render (Play's client assets)",
+     "credit": "Takara Tomy (Play's client art and frames); English text from DM API",
+     "embeddable": true,
+     "printing": "dmpp-20-titan-crash-crawler",
+     "id": 352400,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Surfer render (Play's client assets)",
+      "frame": "creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "digital",
+     "lang": "ja",
+     "host": "dmps.takaratomy.co.jp",
+     "url": "https://dmps.takaratomy.co.jp/card/img/card/352400.png",
+     "width": 360,
+     "height": 504,
+     "id": 352400,
+     "source": "Takara Tomy (Play's)",
+     "credit": "Takara Tomy (Play's)",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Takara Tomy (Play's)",
+      "frame": "creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "digital",
+     "lang": "ja",
+     "source": "Duel Masters Play's Wiki",
+     "host": "duelmastersplays.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmastersplays/images/d/d3/Titan_Crash_Crawler.png/revision/latest",
+     "file": "Titan Crash Crawler.png",
+     "width": 360,
+     "height": 504,
+     "rights": "third-party, linked",
+     "printing": "dmpp-20-titan-crash-crawler",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Play's Wiki",
+      "frame": "creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/full/352400-5a7b062e.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/thumb/352400-5a7b062e.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Duel Surfer render (Play's client assets)",
+     "credit": "Takara Tomy (Play's client art and frames); English text from DM API",
+     "width": 728,
+     "height": 1020
+    },
+    "ja": {
+     "url": "https://dmps.takaratomy.co.jp/card/img/card/352400.png",
+     "kind": "digital",
+     "lang": "ja",
+     "source": "Takara Tomy (Play's)",
+     "credit": "Takara Tomy (Play's)",
+     "width": 360,
+     "height": 504
+    }
+   },
+   "illustrator": "nakagawa",
+   "dmp": {
+    "generate": 50,
+    "dismantle": 10,
+    "source": {
+     "url": "https://dmps.takaratomy.co.jp/card/",
+     "licence": "Publisher reference; no redistribution licence asserted",
+     "retrieved": "2026-12-17",
+     "credit": "Takara Tomy; official card_id 352400"
+    }
+   }
+  }
+ ],
+ "related": [
+  {
+   "id": "ocg:titan-crash-crawler",
+   "relation": "same-card",
+   "differs": [
+    "text"
+   ],
+   "verified": false
+  }
+ ],
+ "tags": [
+  "Self Untap"
+ ],
+ "images": [
+  {
+   "kind": "digital",
+   "lang": "ja",
+   "source": "Duel Masters Play's Wiki",
+   "host": "duelmastersplays.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmastersplays/images/d/d3/Titan_Crash_Crawler.png/revision/latest",
+   "file": "Titan Crash Crawler.png",
+   "width": 360,
+   "height": 504,
+   "rights": "third-party, linked",
+   "printing": "dmpp-20-titan-crash-crawler",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Masters Play's Wiki",
+    "frame": "creature"
+   },
+   "orientation": "portrait"
+  }
+ ],
+ "source": {
+  "url": "https://duelmastersplays.fandom.com/wiki/Titan_Crash_Crawler",
+  "revid": 43334,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26"
+ },
+ "voice": {
+  "ja": {
+   "value": "ちゃんなべ",
+   "status": "official"
+  }
+ },
+ "frame_classification": {
+  "status": "draft",
+  "method": "card-type-and-printing-date-v1",
+  "types": [
+   "creature"
+  ],
+  "printings": {
+   "dmpp-20-titan-crash-crawler": "creature"
+  }
+ },
+ "layout": "portrait",
+ "layout_basis": "default",
+ "officialId": 352400,
+ "dmp": {
+  "generate": 50,
+  "dismantle": 10,
+  "source": {
+   "url": "https://dmps.takaratomy.co.jp/card/",
+   "licence": "Publisher reference; no redistribution licence asserted",
+   "retrieved": "2026-12-17",
+   "credit": "Takara Tomy; official card_id 352400"
+  }
+ },
+ "face": {
+  "img": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/full/352400-5a7b062e.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/thumb/352400-5a7b062e.webp",
+   "width": 728,
+   "height": 1020,
+   "rights": "third-party, hosted",
+   "source": "Duel Surfer render (Play's client assets)",
+   "credit": "Takara Tomy (Play's client art and frames); English text from DM API",
+   "embeddable": true,
+   "printing": "dmpp-20-titan-crash-crawler",
+   "id": 352400,
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Surfer render (Play's client assets)",
+    "frame": "creature"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/full/352400-5a7b062e.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/thumb/352400-5a7b062e.webp",
+   "width": 728,
+   "height": 1020,
+   "rights": "third-party, hosted",
+   "source": "Duel Surfer render (Play's client assets)",
+   "credit": "Takara Tomy (Play's client art and frames); English text from DM API",
+   "embeddable": true,
+   "printing": "dmpp-20-titan-crash-crawler",
+   "id": 352400,
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Surfer render (Play's client assets)",
+    "frame": "creature"
+   },
+   "orientation": "portrait"
+  },
+  "ja": {
+   "kind": "digital",
+   "lang": "ja",
+   "host": "dmps.takaratomy.co.jp",
+   "url": "https://dmps.takaratomy.co.jp/card/img/card/352400.png",
+   "width": 360,
+   "height": 504,
+   "id": 352400,
+   "source": "Takara Tomy (Play's)",
+   "credit": "Takara Tomy (Play's)",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Takara Tomy (Play's)",
+    "frame": "creature"
+   },
+   "orientation": "portrait"
+  },
+  "rarity": "Common",
+  "foil": "none",
+  "lazy": false,
+  "printing": "dmpp-20-titan-crash-crawler",
+  "jaPrinting": "dmpp-20-titan-crash-crawler"
+ }
+}

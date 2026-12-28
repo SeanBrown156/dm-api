@@ -1,0 +1,144 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://duelsurfer.com/schema/v1/manifest.schema.json",
+  "title": "Manifest",
+  "description": "The first file an app fetches. If data_version hasn't changed, nothing else needs downloading.",
+  "type": "object",
+  "required": [
+    "api_version",
+    "data_version",
+    "generated_at",
+    "licence",
+    "attribution",
+    "games",
+    "files"
+  ],
+  "properties": {
+    "api_version": {
+      "const": "v1"
+    },
+    "data_version": {
+      "description": "The release date, YYYY-MM-DD, with a.N suffix for a second release on the same day.",
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}(\\.\\d+)?$"
+    },
+    "generated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "licence": {
+      "type": "object",
+      "required": [
+        "data",
+        "code"
+      ],
+      "properties": {
+        "data": {
+          "type": "string"
+        },
+        "code": {
+          "type": "string"
+        },
+        "note": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "attribution": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "games": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "cards",
+          "printings",
+          "sets"
+        ],
+        "properties": {
+          "cards": {
+            "type": "integer"
+          },
+          "printings": {
+            "type": "integer"
+          },
+          "sets": {
+            "type": "integer"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "files": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "path",
+          "bytes",
+          "sha256"
+        ],
+        "properties": {
+          "path": {
+            "type": "string"
+          },
+          "bytes": {
+            "type": "integer"
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "source": {
+      "description": "What the build came from: the commit, git's hash of each path the API carries, and paths with uncommitted changes.",
+      "type": "object",
+      "required": [
+        "kind",
+        "commit",
+        "paths",
+        "uncommitted"
+      ],
+      "properties": {
+        "kind": {
+          "const": "api"
+        },
+        "commit": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{40}$"
+        },
+        "committedAt": {
+          "type": "string"
+        },
+        "builtAt": {
+          "type": "string"
+        },
+        "paths": {
+          "type": "object",
+          "additionalProperties": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "uncommitted": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}

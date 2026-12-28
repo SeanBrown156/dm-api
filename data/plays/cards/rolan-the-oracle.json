@@ -1,0 +1,307 @@
+{
+ "id": "plays:rolan-the-oracle",
+ "game": "plays",
+ "faces": [
+  {
+   "name": {
+    "ja": {
+     "value": "予言者ローラン",
+     "status": "official"
+    },
+    "en": {
+     "value": "Rolan, the Oracle",
+     "status": "community"
+    }
+   },
+   "reading": null,
+   "type": "Creature",
+   "civilizations": [
+    "Light"
+   ],
+   "cost": 7,
+   "power": "2000+",
+   "mana": 1,
+   "races": [
+    "Light Bringer"
+   ],
+   "keywords": [],
+   "text": {
+    "ja": {
+     "value": "■ このクリーチャーを召喚するコストは、自分のシールド1つにつき1少なくなる。ただし、コストは1より少なくならない。\n\n■ 自分のシールドが2つ以下の時、このクリーチャーのパワーは+4000され、「ブロッカー」を得る。",
+     "status": "official"
+    },
+    "en": {
+     "value": "■ This creature costs 1 less to summon for each of your shields. It can't cost less than 1.\n\n■ While you have 2 shields or less, this creature gets +4000 and has \"Blocker\".",
+     "status": "community"
+    }
+   }
+  }
+ ],
+ "printings": [
+  {
+   "id": "dmpx-01-rolan-the-oracle",
+   "game": "plays",
+   "card": "plays:rolan-the-oracle",
+   "set": "dmpx-01",
+   "lang": "ja",
+   "rarity": "Uncommon",
+   "artist": "NINNIN",
+   "flavor": {
+    "ja": {
+     "value": "異なる世界の行く末を見守るのも、ライトブリンガーの役割だ。",
+     "status": "official"
+    },
+    "en": {
+     "value": "Watching over the fate of other worlds is also the duty of the Light Bringers.",
+     "status": "duelsurfer",
+     "source": {
+      "url": "https://duelmastersplays.fandom.com/wiki/Rolan%2C_the_Oracle",
+      "licence": "Duel Surfer translation of the official Japanese",
+      "retrieved": "2026-11-18",
+      "credit": "Duel Surfer translation"
+     }
+    }
+   },
+   "number": null,
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/full/620800-4462ef9d.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/thumb/620800-4462ef9d.webp",
+     "width": 728,
+     "height": 1020,
+     "rights": "third-party, hosted",
+     "source": "Duel Surfer render (Play's client assets)",
+     "credit": "Takara Tomy (Play's client art and frames); English text from DM API",
+     "embeddable": true,
+     "printing": "dmpx-01-rolan-the-oracle",
+     "id": 620800,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Surfer render (Play's client assets)",
+      "frame": "creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "digital",
+     "lang": "ja",
+     "host": "dmps.takaratomy.co.jp",
+     "url": "https://dmps.takaratomy.co.jp/card/img/card/620800.png",
+     "width": 360,
+     "height": 504,
+     "id": 620800,
+     "source": "Takara Tomy (Play's)",
+     "credit": "Takara Tomy (Play's)",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Takara Tomy (Play's)",
+      "frame": "creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "digital",
+     "lang": "ja",
+     "source": "Duel Masters Play's Wiki",
+     "host": "duelmastersplays.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmastersplays/images/0/00/Rolan%2C_the_Oracle.png/revision/latest",
+     "file": "Rolan, the Oracle.png",
+     "width": 360,
+     "height": 504,
+     "rights": "third-party, linked",
+     "printing": "dmpx-01-rolan-the-oracle",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Play's Wiki",
+      "frame": "creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/full/620800-4462ef9d.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/thumb/620800-4462ef9d.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Duel Surfer render (Play's client assets)",
+     "credit": "Takara Tomy (Play's client art and frames); English text from DM API",
+     "width": 728,
+     "height": 1020
+    },
+    "ja": {
+     "url": "https://dmps.takaratomy.co.jp/card/img/card/620800.png",
+     "kind": "digital",
+     "lang": "ja",
+     "source": "Takara Tomy (Play's)",
+     "credit": "Takara Tomy (Play's)",
+     "width": 360,
+     "height": 504
+    }
+   },
+   "illustrator": "ninnin",
+   "dmp": {
+    "generate": 100,
+    "dismantle": 20,
+    "source": {
+     "url": "https://dmps.takaratomy.co.jp/card/",
+     "licence": "Publisher reference; no redistribution licence asserted",
+     "retrieved": "2026-12-17",
+     "credit": "Takara Tomy; official card_id 620800"
+    }
+   }
+  }
+ ],
+ "related": [
+  {
+   "id": "ocg:rolan-the-oracle",
+   "relation": "same-card",
+   "differs": [
+    "text"
+   ],
+   "verified": false
+  }
+ ],
+ "tags": [
+  "Cost Reduction",
+  "Self Increase Power",
+  "Conditional Blocker"
+ ],
+ "images": [
+  {
+   "kind": "digital",
+   "lang": "ja",
+   "source": "Duel Masters Play's Wiki",
+   "host": "duelmastersplays.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmastersplays/images/0/00/Rolan%2C_the_Oracle.png/revision/latest",
+   "file": "Rolan, the Oracle.png",
+   "width": 360,
+   "height": 504,
+   "rights": "third-party, linked",
+   "printing": "dmpx-01-rolan-the-oracle",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Masters Play's Wiki",
+    "frame": "creature"
+   },
+   "orientation": "portrait"
+  }
+ ],
+ "source": {
+  "url": "https://duelmastersplays.fandom.com/wiki/Rolan%2C_the_Oracle",
+  "revid": 55168,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26"
+ },
+ "frame_classification": {
+  "status": "draft",
+  "method": "card-type-and-printing-date-v1",
+  "types": [
+   "creature"
+  ],
+  "printings": {
+   "dmpx-01-rolan-the-oracle": "creature"
+  }
+ },
+ "layout": "portrait",
+ "layout_basis": "default",
+ "officialId": 620800,
+ "dmp": {
+  "generate": 100,
+  "dismantle": 20,
+  "source": {
+   "url": "https://dmps.takaratomy.co.jp/card/",
+   "licence": "Publisher reference; no redistribution licence asserted",
+   "retrieved": "2026-12-17",
+   "credit": "Takara Tomy; official card_id 620800"
+  }
+ },
+ "face": {
+  "img": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/full/620800-4462ef9d.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/thumb/620800-4462ef9d.webp",
+   "width": 728,
+   "height": 1020,
+   "rights": "third-party, hosted",
+   "source": "Duel Surfer render (Play's client assets)",
+   "credit": "Takara Tomy (Play's client art and frames); English text from DM API",
+   "embeddable": true,
+   "printing": "dmpx-01-rolan-the-oracle",
+   "id": 620800,
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Surfer render (Play's client assets)",
+    "frame": "creature"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/full/620800-4462ef9d.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/thumb/620800-4462ef9d.webp",
+   "width": 728,
+   "height": 1020,
+   "rights": "third-party, hosted",
+   "source": "Duel Surfer render (Play's client assets)",
+   "credit": "Takara Tomy (Play's client art and frames); English text from DM API",
+   "embeddable": true,
+   "printing": "dmpx-01-rolan-the-oracle",
+   "id": 620800,
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Surfer render (Play's client assets)",
+    "frame": "creature"
+   },
+   "orientation": "portrait"
+  },
+  "ja": {
+   "kind": "digital",
+   "lang": "ja",
+   "host": "dmps.takaratomy.co.jp",
+   "url": "https://dmps.takaratomy.co.jp/card/img/card/620800.png",
+   "width": 360,
+   "height": 504,
+   "id": 620800,
+   "source": "Takara Tomy (Play's)",
+   "credit": "Takara Tomy (Play's)",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Takara Tomy (Play's)",
+    "frame": "creature"
+   },
+   "orientation": "portrait"
+  },
+  "rarity": "Uncommon",
+  "foil": "none",
+  "lazy": false,
+  "printing": "dmpx-01-rolan-the-oracle",
+  "jaPrinting": "dmpx-01-rolan-the-oracle"
+ }
+}

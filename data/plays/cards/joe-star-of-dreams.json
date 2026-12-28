@@ -1,0 +1,298 @@
+{
+ "id": "plays:joe-star-of-dreams",
+ "game": "plays",
+ "faces": [
+  {
+   "name": {
+    "ja": {
+     "value": "夢のジョー星",
+     "status": "official"
+    },
+    "en": {
+     "value": "Joe Star of Dreams",
+     "status": "community"
+    }
+   },
+   "reading": null,
+   "ruby": "夢のジョースター",
+   "type": "Spell",
+   "civilizations": [],
+   "cost": 5,
+   "power": null,
+   "mana": 1,
+   "races": [
+    "Jokers"
+   ],
+   "keywords": [],
+   "text": {
+    "ja": {
+     "value": "■ コストを支払うかわりに、自分のジョーカーズを4体タップして、この呪文を唱えてもよい。\n\n■ 自分の山札の上から4枚を見る。その中から1枚ずつ、手札、山札の下、マナゾーンに置き、もう1枚を山札の上に戻す。（ただし、使用可能マナは増えない）",
+     "status": "official"
+    },
+    "en": {
+     "value": "■ Instead of paying the cost, you may tap 4 of your Jokers creatures to cast this spell.\n\n■ Look at the top 4 cards of your deck. Put one of them into your hand, the bottom of your deck, your mana zone and put the rest on the top of your deck.",
+     "status": "community"
+    }
+   }
+  }
+ ],
+ "printings": [
+  {
+   "id": "dmpp-33-joe-star-of-dreams",
+   "game": "plays",
+   "card": "plays:joe-star-of-dreams",
+   "set": "dmpp-33",
+   "lang": "ja",
+   "rarity": "Rare",
+   "artist": "Tutui Misa",
+   "flavor": {
+    "ja": {
+     "value": "戦いは終わった。ジョーカーズのマスターは新たに、自分だけのドラゴンを描き始める。",
+     "status": "official"
+    },
+    "en": {
+     "value": "The battle is over. The Jokers’ master now begins to draw a dragon of their own.",
+     "status": "community"
+    }
+   },
+   "number": null,
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/full/1098000-94366313.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/thumb/1098000-94366313.webp",
+     "width": 728,
+     "height": 1020,
+     "rights": "third-party, hosted",
+     "source": "Duel Surfer render (Play's client assets)",
+     "credit": "Takara Tomy (Play's client art and frames); English text from DM API",
+     "embeddable": true,
+     "printing": "dmpp-33-joe-star-of-dreams",
+     "id": 1098000,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Surfer render (Play's client assets)",
+      "frame": "spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "digital",
+     "lang": "ja",
+     "host": "dmps.takaratomy.co.jp",
+     "url": "https://dmps.takaratomy.co.jp/card/img/card/1098000.png",
+     "width": 360,
+     "height": 504,
+     "id": 1098000,
+     "source": "Takara Tomy (Play's)",
+     "credit": "Takara Tomy (Play's)",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Takara Tomy (Play's)",
+      "frame": "spell"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/full/1098000-94366313.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/thumb/1098000-94366313.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Duel Surfer render (Play's client assets)",
+     "credit": "Takara Tomy (Play's client art and frames); English text from DM API",
+     "width": 728,
+     "height": 1020
+    },
+    "ja": {
+     "url": "https://dmps.takaratomy.co.jp/card/img/card/1098000.png",
+     "kind": "digital",
+     "lang": "ja",
+     "source": "Takara Tomy (Play's)",
+     "credit": "Takara Tomy (Play's)",
+     "width": 360,
+     "height": 504
+    }
+   },
+   "illustrator": "tutui-misa",
+   "dmp": {
+    "generate": 300,
+    "dismantle": 70,
+    "source": {
+     "url": "https://dmps.takaratomy.co.jp/card/",
+     "licence": "Publisher reference; no redistribution licence asserted",
+     "retrieved": "2026-12-17",
+     "credit": "Takara Tomy; official card_id 1098000"
+    }
+   }
+  },
+  {
+   "id": "dmpb-10-joe-star-of-dreams",
+   "game": "plays",
+   "card": "plays:joe-star-of-dreams",
+   "set": "dmpb-10",
+   "lang": "ja",
+   "rarity": "Rare",
+   "artist": "Tutui Misa",
+   "flavor": {},
+   "number": null,
+   "variant": null,
+   "images": [],
+   "face": {
+    "en": null,
+    "ja": null
+   },
+   "illustrator": "tutui-misa"
+  }
+ ],
+ "related": [
+  {
+   "id": "ocg:joe-star-of-dreams",
+   "relation": "same-card",
+   "differs": [
+    "text"
+   ],
+   "verified": false
+  }
+ ],
+ "tags": [
+  "Hand Addition",
+  "Mana Acceleration",
+  "Deck Manipulation"
+ ],
+ "images": [
+  {
+   "kind": "digital",
+   "lang": "ja",
+   "source": "Duel Masters Play's Wiki",
+   "host": "duelmastersplays.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmastersplays/images/6/6d/Joe_Star_of_Dreams.png/revision/latest",
+   "file": "Joe Star of Dreams.png",
+   "width": 360,
+   "height": 504,
+   "rights": "third-party, linked",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Masters Play's Wiki",
+    "frame": "spell"
+   },
+   "orientation": "portrait"
+  }
+ ],
+ "source": {
+  "url": "https://duelmastersplays.fandom.com/wiki/Joe_Star_of_Dreams",
+  "revid": 88086,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26"
+ },
+ "frame_classification": {
+  "status": "draft",
+  "method": "card-type-and-printing-date-v1",
+  "types": [
+   "spell"
+  ],
+  "printings": {
+   "dmpp-33-joe-star-of-dreams": "spell",
+   "dmpb-10-joe-star-of-dreams": "spell"
+  }
+ },
+ "layout": "portrait",
+ "layout_basis": "default",
+ "officialId": 1098000,
+ "dmp": {
+  "generate": 300,
+  "dismantle": 70,
+  "source": {
+   "url": "https://dmps.takaratomy.co.jp/card/",
+   "licence": "Publisher reference; no redistribution licence asserted",
+   "retrieved": "2026-12-17",
+   "credit": "Takara Tomy; official card_id 1098000"
+  }
+ },
+ "face": {
+  "img": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/full/1098000-94366313.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/thumb/1098000-94366313.webp",
+   "width": 728,
+   "height": 1020,
+   "rights": "third-party, hosted",
+   "source": "Duel Surfer render (Play's client assets)",
+   "credit": "Takara Tomy (Play's client art and frames); English text from DM API",
+   "embeddable": true,
+   "printing": "dmpp-33-joe-star-of-dreams",
+   "id": 1098000,
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Surfer render (Play's client assets)",
+    "frame": "spell"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/full/1098000-94366313.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/thumb/1098000-94366313.webp",
+   "width": 728,
+   "height": 1020,
+   "rights": "third-party, hosted",
+   "source": "Duel Surfer render (Play's client assets)",
+   "credit": "Takara Tomy (Play's client art and frames); English text from DM API",
+   "embeddable": true,
+   "printing": "dmpp-33-joe-star-of-dreams",
+   "id": 1098000,
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Surfer render (Play's client assets)",
+    "frame": "spell"
+   },
+   "orientation": "portrait"
+  },
+  "ja": {
+   "kind": "digital",
+   "lang": "ja",
+   "host": "dmps.takaratomy.co.jp",
+   "url": "https://dmps.takaratomy.co.jp/card/img/card/1098000.png",
+   "width": 360,
+   "height": 504,
+   "id": 1098000,
+   "source": "Takara Tomy (Play's)",
+   "credit": "Takara Tomy (Play's)",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Takara Tomy (Play's)",
+    "frame": "spell"
+   },
+   "orientation": "portrait"
+  },
+  "rarity": "Rare",
+  "foil": "none",
+  "lazy": false,
+  "printing": "dmpp-33-joe-star-of-dreams",
+  "jaPrinting": "dmpp-33-joe-star-of-dreams"
+ }
+}

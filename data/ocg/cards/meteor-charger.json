@@ -1,0 +1,973 @@
+{
+ "id": "ocg:meteor-charger",
+ "game": "ocg",
+ "faces": [
+  {
+   "name": {
+    "ja": {
+     "value": "メテオ・チャージャー",
+     "status": "official"
+    },
+    "en": {
+     "value": "Meteor Charger",
+     "status": "community"
+    }
+   },
+   "reading": "Meteo Chājā",
+   "type": "Spell",
+   "civilizations": [
+    "Fire"
+   ],
+   "cost": 3,
+   "power": null,
+   "mana": 1,
+   "races": [],
+   "keywords": [
+    "Charger"
+   ],
+   "text": {
+    "ja": {
+     "value": "■ 相手の「ブロッカー」を持つクリーチャーを1体破壊する。\n\n■ チャージャー（この呪文を唱えた後、墓地に置くかわりにマナゾーンに置く）",
+     "status": "official"
+    },
+    "en": {
+     "value": "■ Destroy one of your opponent's creatures that has \"blocker\".\n\n■ Charger (After you cast this spell, put it into your mana zone instead of your graveyard.)",
+     "status": "community"
+    }
+   }
+  }
+ ],
+ "printings": [
+  {
+   "id": "dmr-13-101",
+   "game": "ocg",
+   "card": "ocg:meteor-charger",
+   "set": "dmr-13",
+   "lang": "ja",
+   "rarity": "Common",
+   "artist": "SHURIKEN",
+   "flavor": {
+    "ja": {
+     "value": "降り注ぐ火の玉が、精霊龍軍団を強襲する!!! 逃げろ!ヴァルハラナイツ!",
+     "status": "official"
+    },
+    "en": {
+     "value": "Raining orbs of fire attack the forces of the Elemental Dragons! Run! Valhalla Knight!",
+     "status": "community"
+    }
+   },
+   "number": "101/110",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DMR-13/DMR13-101-Meteor-Charger.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DMR-13/DMR13-101-Meteor-Charger.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DMR-13/DMR13-101-Meteor-Charger.webp",
+     "width": 1490,
+     "height": 2080,
+     "rights": "third-party, hosted",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "embeddable": true,
+     "printing": "dmr-13-101",
+     "art_crop": {
+      "box": [
+       0.11946309,
+       0.23969319,
+       0.8,
+       0.37008629
+      ],
+      "focal_point": [
+       0.51946309,
+       0.42473633
+      ],
+      "status": "default",
+      "source": "Wolfvane (English proxies)",
+      "frame": "round-spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/150-DMR-13-Dragsolution-Gaiginga/Dmr13-101.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/150-DMR-13-Dragsolution-Gaiginga/Dmr13-101.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dmr-13-101",
+     "path": "150 DMR-13 Dragsolution Gaiginga/Dmr13-101.png",
+     "art_crop": {
+      "box": [
+       0.11946309,
+       0.23969319,
+       0.8,
+       0.37008629
+      ],
+      "focal_point": [
+       0.51946309,
+       0.42473633
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "round-spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmr13-101.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmr13-101.jpg",
+     "id": "dmr13-101",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.12,
+       0.23017621,
+       0.82,
+       0.37004405
+      ],
+      "focal_point": [
+       0.53,
+       0.41519823
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "round-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmr13/dmr13-101.webp",
+     "id": "dmr13-101",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "round-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/0/09/Dmr13-101.jpg/revision/latest",
+     "file": "dmr13-101.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dmr-13-101",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "round-spell"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "C",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmr13-101",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DMR-13/DMR13-101-Meteor-Charger.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DMR-13/DMR13-101-Meteor-Charger.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DMR-13/DMR13-101-Meteor-Charger.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "width": 1490,
+     "height": 2080
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmr13-101.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmr13-101.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "shuriken"
+  },
+  {
+   "id": "dmd-18-020",
+   "game": "ocg",
+   "card": "ocg:meteor-charger",
+   "set": "dmd-18",
+   "lang": "ja",
+   "rarity": "Common",
+   "artist": "SHURIKEN",
+   "flavor": {
+    "ja": {
+     "value": "エネルギー溢れる数々の呪文。そのエネルギーこそが勝利への近道!",
+     "status": "official"
+    },
+    "en": {
+     "value": "This spell is full of energy! Only energy is required for victory!",
+     "status": "community"
+    }
+   },
+   "number": "20/20",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/152-DMD-18-Super-Victory-Deck-Blaze-Up-Dragon-Sword-Gaial/Dmd18-20.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/152-DMD-18-Super-Victory-Deck-Blaze-Up-Dragon-Sword-Gaial/Dmd18-20.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dmd-18-020",
+     "path": "152 DMD-18 Super Victory Deck - Blaze Up Dragon Sword Gaial/Dmd18-20.png",
+     "art_crop": {
+      "box": [
+       0.11946309,
+       0.23969319,
+       0.8,
+       0.37008629
+      ],
+      "focal_point": [
+       0.51946309,
+       0.42473633
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "round-spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmd18-020.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmd18-020.jpg",
+     "id": "dmd18-020",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.12,
+       0.23017621,
+       0.82,
+       0.37004405
+      ],
+      "focal_point": [
+       0.53,
+       0.41519823
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "round-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmd18/dmd18-020.webp",
+     "id": "dmd18-020",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "round-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/c/c6/Dmd18-20.jpg/revision/latest",
+     "file": "dmd18-20.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dmd-18-020",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "round-spell"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "C",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmd18-020",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/152-DMD-18-Super-Victory-Deck-Blaze-Up-Dragon-Sword-Gaial/Dmd18-20.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/152-DMD-18-Super-Victory-Deck-Blaze-Up-Dragon-Sword-Gaial/Dmd18-20.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "width": 745,
+     "height": 1041
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmd18-020.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmd18-020.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "shuriken"
+  },
+  {
+   "id": "dmx-20-064",
+   "game": "ocg",
+   "card": "ocg:meteor-charger",
+   "set": "dmx-20",
+   "lang": "ja",
+   "rarity": "Common",
+   "artist": "SHURIKEN",
+   "flavor": {
+    "ja": {
+     "value": "とにかく3ターン目に打とう。 勝利が近づくぜ!",
+     "status": "official"
+    },
+    "en": {
+     "value": "Anyway, lets use it on the third turn. Victory is getting closer!",
+     "status": "community"
+    }
+   },
+   "number": "64/68",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/174-DMX-20-Deck-Ultimate-Perfection-Due-Max-160-Revolution-Invasion/Dmx20-64.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/174-DMX-20-Deck-Ultimate-Perfection-Due-Max-160-Revolution-Invasion/Dmx20-64.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dmx-20-064",
+     "path": "174 DMX-20 Deck Ultimate Perfection!! Due-Max 160 ~Revolution & Invasion~/Dmx20-64.png",
+     "art_crop": {
+      "box": [
+       0.11946309,
+       0.23969319,
+       0.8,
+       0.37008629
+      ],
+      "focal_point": [
+       0.51946309,
+       0.42473633
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "round-spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmx20-064.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmx20-064.jpg",
+     "id": "dmx20-064",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.12,
+       0.23017621,
+       0.82,
+       0.37004405
+      ],
+      "focal_point": [
+       0.53,
+       0.41519823
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "round-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmx20/dmx20-064.webp",
+     "id": "dmx20-064",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "round-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/a/a5/Dmx20-64.jpg/revision/latest",
+     "file": "dmx20-64.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dmx-20-064",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "round-spell"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "C",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmx20-064",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/174-DMX-20-Deck-Ultimate-Perfection-Due-Max-160-Revolution-Invasion/Dmx20-64.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/174-DMX-20-Deck-Ultimate-Perfection-Due-Max-160-Revolution-Invasion/Dmx20-64.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "width": 745,
+     "height": 1041
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmx20-064.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmx20-064.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "shuriken"
+  },
+  {
+   "id": "dmd-27-013",
+   "game": "ocg",
+   "card": "ocg:meteor-charger",
+   "set": "dmd-27",
+   "lang": "ja",
+   "rarity": "Common",
+   "artist": "SHURIKEN",
+   "flavor": {
+    "ja": {
+     "value": "ここからアサルトにつなげば、ドラッケンAをもってこれるぞ!",
+     "status": "official"
+    },
+    "en": {
+     "value": "If we get to Assault from here, Dracken A will be brought too!",
+     "status": "community"
+    }
+   },
+   "number": "13/20",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/182-DMD-27-Custom-Transformation-Deck-Revolution-vs.-Invasion-Explosive-Passion-Fire-Civilization/Dmd27-13.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/182-DMD-27-Custom-Transformation-Deck-Revolution-vs.-Invasion-Explosive-Passion-Fire-Civilization/Dmd27-13.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dmd-27-013",
+     "path": "182 DMD-27 Custom Transformation Deck Revolution vs. Invasion - Explosive Passion Fire Civilization/Dmd27-13.png",
+     "art_crop": {
+      "box": [
+       0.11946309,
+       0.23969319,
+       0.8,
+       0.37008629
+      ],
+      "focal_point": [
+       0.51946309,
+       0.42473633
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "round-spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmd27-013.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmd27-013.jpg",
+     "id": "dmd27-013",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.12,
+       0.23017621,
+       0.82,
+       0.37004405
+      ],
+      "focal_point": [
+       0.53,
+       0.41519823
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "round-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmd27/dmd27-013.webp",
+     "id": "dmd27-013",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "round-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/b/bf/Dmd27-13.jpg/revision/latest",
+     "file": "dmd27-13.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dmd-27-013",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "round-spell"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "C",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmd27-013",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/182-DMD-27-Custom-Transformation-Deck-Revolution-vs.-Invasion-Explosive-Passion-Fire-Civilization/Dmd27-13.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/182-DMD-27-Custom-Transformation-Deck-Revolution-vs.-Invasion-Explosive-Passion-Fire-Civilization/Dmd27-13.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "width": 745,
+     "height": 1041
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmd27-013.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmd27-013.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "shuriken"
+  },
+  {
+   "id": "dmsp-01-046",
+   "game": "ocg",
+   "card": "ocg:meteor-charger",
+   "set": "dmsp-01",
+   "lang": "ja",
+   "rarity": "Common",
+   "artist": "SHURIKEN",
+   "flavor": {
+    "ja": {
+     "value": "攻撃しまくるビートジョッキーの最大の敵はブロッカー!  ブロッカーを破壊して、戦う道を切り開け!  ついでにマナも増えるぞ!",
+     "status": "official"
+    },
+    "en": {
+     "value": "The biggest enemy of an attacking Beat Jockey is a blocker! Destroy the block and open the way to fight! Mana will also incidentally increase!",
+     "status": "community"
+    }
+   },
+   "number": "46/48",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/222-DMSP-01-Fancy-Grandy-JoeDeckie-BOX-_/Dmsp1-46.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/222-DMSP-01-Fancy-Grandy-JoeDeckie-BOX-_/Dmsp1-46.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dmsp-01-046",
+     "path": "222 DMSP-01 Fancy! Grandy!! JoeDeckie BOX!!_/Dmsp1-46.png",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.22958694,
+       0.86040268,
+       0.36023055
+      ],
+      "focal_point": [
+       0.5,
+       0.40970221
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "modern-spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmsp01-046.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmsp01-046.jpg",
+     "id": "dmsp01-046",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.07076923,
+       0.23017621,
+       0.86,
+       0.36013216
+      ],
+      "focal_point": [
+       0.50076923,
+       0.41024229
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "modern-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmsp01/dmsp01-046.webp",
+     "id": "dmsp01-046",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "modern-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/c/c4/Dmsp1-46.jpg/revision/latest",
+     "file": "Dmsp1-46.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dmsp-01-046",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "modern-spell"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "C",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmsp01-046",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/222-DMSP-01-Fancy-Grandy-JoeDeckie-BOX-_/Dmsp1-46.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/222-DMSP-01-Fancy-Grandy-JoeDeckie-BOX-_/Dmsp1-46.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "width": 745,
+     "height": 1041
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmsp01-046.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmsp01-046.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "shuriken"
+  }
+ ],
+ "related": [
+  {
+   "id": "plays:meteor-charger",
+   "relation": "same-card",
+   "differs": [
+    "text"
+   ],
+   "verified": false
+  }
+ ],
+ "tags": [
+  "Blocker Based Removal",
+  "OCG",
+  "OCG Only"
+ ],
+ "images": [
+  {
+   "kind": "official-scan",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/c/c4/Dmsp1-46.jpg/revision/latest",
+   "file": "dmsp1-46.jpg",
+   "width": 650,
+   "height": 908,
+   "rights": "third-party, linked",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Masters Wiki",
+    "frame": "unknown"
+   },
+   "orientation": "portrait"
+  }
+ ],
+ "source": {
+  "url": "https://duelmasters.fandom.com/wiki/Meteor_Charger",
+  "revid": 628092,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26"
+ },
+ "frame_classification": {
+  "status": "draft",
+  "method": "card-type-and-printing-date-v1",
+  "types": [
+   "modern-spell",
+   "round-spell"
+  ],
+  "printings": {
+   "dmr-13-101": "round-spell",
+   "dmd-18-020": "round-spell",
+   "dmx-20-064": "round-spell",
+   "dmd-27-013": "round-spell",
+   "dmsp-01-046": "modern-spell"
+  }
+ },
+ "layout": "portrait",
+ "layout_basis": "image",
+ "face": {
+  "img": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DMR-13/DMR13-101-Meteor-Charger.webp",
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DMR-13/DMR13-101-Meteor-Charger.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DMR-13/DMR13-101-Meteor-Charger.webp",
+   "width": 1490,
+   "height": 2080,
+   "rights": "third-party, hosted",
+   "source": "Wolfvane (English proxies)",
+   "credit": "Wolfvane",
+   "embeddable": true,
+   "printing": "dmr-13-101",
+   "art_crop": {
+    "box": [
+     0.11946309,
+     0.23969319,
+     0.8,
+     0.37008629
+    ],
+    "focal_point": [
+     0.51946309,
+     0.42473633
+    ],
+    "status": "default",
+    "source": "Wolfvane (English proxies)",
+    "frame": "round-spell"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DMR-13/DMR13-101-Meteor-Charger.webp",
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DMR-13/DMR13-101-Meteor-Charger.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DMR-13/DMR13-101-Meteor-Charger.webp",
+   "width": 1490,
+   "height": 2080,
+   "rights": "third-party, hosted",
+   "source": "Wolfvane (English proxies)",
+   "credit": "Wolfvane",
+   "embeddable": true,
+   "printing": "dmr-13-101",
+   "art_crop": {
+    "box": [
+     0.11946309,
+     0.23969319,
+     0.8,
+     0.37008629
+    ],
+    "focal_point": [
+     0.51946309,
+     0.42473633
+    ],
+    "status": "default",
+    "source": "Wolfvane (English proxies)",
+    "frame": "round-spell"
+   },
+   "orientation": "portrait"
+  },
+  "ja": {
+   "kind": "official-scan",
+   "lang": "ja",
+   "host": "dm.takaratomy.co.jp",
+   "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmr13-101.jpg",
+   "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmr13-101.jpg",
+   "id": "dmr13-101",
+   "source": "Takara Tomy",
+   "credit": "Takara Tomy",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": [
+     0.12,
+     0.23017621,
+     0.82,
+     0.37004405
+    ],
+    "focal_point": [
+     0.53,
+     0.41519823
+    ],
+    "status": "default",
+    "source": "Takara Tomy",
+    "frame": "round-spell"
+   }
+  },
+  "rarity": "Common",
+  "foil": "none",
+  "lazy": false,
+  "printing": "dmr-13-101",
+  "jaPrinting": "dmr-13-101"
+ }
+}

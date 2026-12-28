@@ -1,0 +1,106 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://duelsurfer.com/schema/v1/hall-of-fame.schema.json",
+  "title": "Play's Hall of Fame",
+  "description": "Every card that has been on Duel Masters Play's Hall of Fame (DP殿堂, AD殿堂), with the dates it applied. The OCG's lists are regulations.json.",
+  "type": "object",
+  "required": [
+    "game",
+    "note",
+    "lists",
+    "entries",
+    "sources"
+  ],
+  "properties": {
+    "game": {
+      "const": "plays"
+    },
+    "note": {
+      "type": "string"
+    },
+    "lists": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "ja",
+          "copies",
+          "applies"
+        ],
+        "properties": {
+          "ja": {
+            "type": "string"
+          },
+          "copies": {
+            "type": "integer"
+          },
+          "applies": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "entries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "card",
+          "name_ja",
+          "list",
+          "from",
+          "to"
+        ],
+        "properties": {
+          "card": {
+            "type": "string"
+          },
+          "name_ja": {
+            "type": "string"
+          },
+          "list": {
+            "description": "A key of lists.",
+            "type": "string"
+          },
+          "from": {
+            "type": "string",
+            "format": "date"
+          },
+          "to": {
+            "description": "The date it was released; null while it applies.",
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "url"
+        ],
+        "properties": {
+          "url": {
+            "type": "string"
+          },
+          "credit": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "retrieved": {
+      "type": "string",
+      "format": "date"
+    }
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,307 @@
+{
+ "id": "plays:submarine-project",
+ "game": "plays",
+ "faces": [
+  {
+   "name": {
+    "ja": {
+     "value": "サブマリン・プロジェクト",
+     "status": "official"
+    },
+    "en": {
+     "value": "Submarine Project",
+     "status": "community"
+    }
+   },
+   "reading": "Sabumarin Purojekuto",
+   "type": "Spell",
+   "civilizations": [
+    "Water"
+   ],
+   "cost": 3,
+   "power": null,
+   "mana": 1,
+   "races": [],
+   "keywords": [
+    "Shield Trigger"
+   ],
+   "text": {
+    "ja": {
+     "value": "S・トリガー (シールドソゾーンから手札に加える時、コストを支払わずにすぐプレイしてもよい)\n\n■ 自分の山札からカードをし、1枚を公開してから手札に加える。その後、山札をシャッフルする。",
+     "status": "official"
+    },
+    "en": {
+     "value": "Shield Trigger (When added to your hand from your shield zone, you may use it immediately for no cost.)\n\n■ Search (Look at 3 specified random cards.) your deck for cards, reveal one and put it into your hand. Then shuffle your deck.",
+     "status": "community"
+    }
+   }
+  }
+ ],
+ "printings": [
+  {
+   "id": "dmpp-05-submarine-project",
+   "game": "plays",
+   "card": "plays:submarine-project",
+   "set": "dmpp-05",
+   "lang": "ja",
+   "rarity": "Common",
+   "artist": "Norikatsu Miyoshi",
+   "flavor": {
+    "ja": {
+     "value": "計画無き戦争に、勝利なし。",
+     "status": "official"
+    },
+    "en": {
+     "value": "There is no victory in a war without a plan.",
+     "status": "community",
+     "source": {
+      "url": "https://duelmasters.fandom.com/wiki/Submarine_Project",
+      "licence": "CC-BY-SA",
+      "retrieved": "2026-12-26",
+      "credit": "Duel Masters Wiki: the same Japanese line, printed on dm-09-026"
+     }
+    }
+   },
+   "number": null,
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/full/72700-44e19e63.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/thumb/72700-44e19e63.webp",
+     "width": 728,
+     "height": 1020,
+     "rights": "third-party, hosted",
+     "source": "Duel Surfer render (Play's client assets)",
+     "credit": "Takara Tomy (Play's client art and frames); English text from DM API",
+     "embeddable": true,
+     "printing": "dmpp-05-submarine-project",
+     "id": 72700,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Surfer render (Play's client assets)",
+      "frame": "spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "digital",
+     "lang": "ja",
+     "host": "dmps.takaratomy.co.jp",
+     "url": "https://dmps.takaratomy.co.jp/card/img/card/72700.png",
+     "width": 360,
+     "height": 504,
+     "id": 72700,
+     "source": "Takara Tomy (Play's)",
+     "credit": "Takara Tomy (Play's)",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Takara Tomy (Play's)",
+      "frame": "spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "digital",
+     "lang": "ja",
+     "source": "Duel Masters Play's Wiki",
+     "host": "duelmastersplays.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmastersplays/images/b/bf/Submarine_Project.png/revision/latest",
+     "file": "Submarine Project.png",
+     "width": 360,
+     "height": 504,
+     "rights": "third-party, linked",
+     "printing": "dmpp-05-submarine-project",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Play's Wiki",
+      "frame": "spell"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/full/72700-44e19e63.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/thumb/72700-44e19e63.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Duel Surfer render (Play's client assets)",
+     "credit": "Takara Tomy (Play's client art and frames); English text from DM API",
+     "width": 728,
+     "height": 1020
+    },
+    "ja": {
+     "url": "https://dmps.takaratomy.co.jp/card/img/card/72700.png",
+     "kind": "digital",
+     "lang": "ja",
+     "source": "Takara Tomy (Play's)",
+     "credit": "Takara Tomy (Play's)",
+     "width": 360,
+     "height": 504
+    }
+   },
+   "illustrator": "norikatsu-miyoshi",
+   "dmp": {
+    "generate": 50,
+    "dismantle": 10,
+    "source": {
+     "url": "https://dmps.takaratomy.co.jp/card/",
+     "licence": "Publisher reference; no redistribution licence asserted",
+     "retrieved": "2026-12-17",
+     "credit": "Takara Tomy; official card_id 72700"
+    }
+   }
+  }
+ ],
+ "related": [
+  {
+   "id": "ocg:submarine-project",
+   "relation": "same-card",
+   "differs": [
+    "text",
+    "text-numbers"
+   ],
+   "verified": false
+  }
+ ],
+ "tags": [
+  "Deck Search",
+  "Card Search"
+ ],
+ "images": [
+  {
+   "kind": "digital",
+   "lang": "ja",
+   "source": "Duel Masters Play's Wiki",
+   "host": "duelmastersplays.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmastersplays/images/b/bf/Submarine_Project.png/revision/latest",
+   "file": "Submarine Project.png",
+   "width": 360,
+   "height": 504,
+   "rights": "third-party, linked",
+   "printing": "dmpp-05-submarine-project",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Masters Play's Wiki",
+    "frame": "spell"
+   },
+   "orientation": "portrait"
+  }
+ ],
+ "source": {
+  "url": "https://duelmastersplays.fandom.com/wiki/Submarine_Project",
+  "revid": 40315,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26"
+ },
+ "frame_classification": {
+  "status": "draft",
+  "method": "card-type-and-printing-date-v1",
+  "types": [
+   "spell"
+  ],
+  "printings": {
+   "dmpp-05-submarine-project": "spell"
+  }
+ },
+ "layout": "portrait",
+ "layout_basis": "default",
+ "officialId": 72700,
+ "dmp": {
+  "generate": 50,
+  "dismantle": 10,
+  "source": {
+   "url": "https://dmps.takaratomy.co.jp/card/",
+   "licence": "Publisher reference; no redistribution licence asserted",
+   "retrieved": "2026-12-17",
+   "credit": "Takara Tomy; official card_id 72700"
+  }
+ },
+ "face": {
+  "img": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/full/72700-44e19e63.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/thumb/72700-44e19e63.webp",
+   "width": 728,
+   "height": 1020,
+   "rights": "third-party, hosted",
+   "source": "Duel Surfer render (Play's client assets)",
+   "credit": "Takara Tomy (Play's client art and frames); English text from DM API",
+   "embeddable": true,
+   "printing": "dmpp-05-submarine-project",
+   "id": 72700,
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Surfer render (Play's client assets)",
+    "frame": "spell"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/full/72700-44e19e63.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/thumb/72700-44e19e63.webp",
+   "width": 728,
+   "height": 1020,
+   "rights": "third-party, hosted",
+   "source": "Duel Surfer render (Play's client assets)",
+   "credit": "Takara Tomy (Play's client art and frames); English text from DM API",
+   "embeddable": true,
+   "printing": "dmpp-05-submarine-project",
+   "id": 72700,
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Surfer render (Play's client assets)",
+    "frame": "spell"
+   },
+   "orientation": "portrait"
+  },
+  "ja": {
+   "kind": "digital",
+   "lang": "ja",
+   "host": "dmps.takaratomy.co.jp",
+   "url": "https://dmps.takaratomy.co.jp/card/img/card/72700.png",
+   "width": 360,
+   "height": 504,
+   "id": 72700,
+   "source": "Takara Tomy (Play's)",
+   "credit": "Takara Tomy (Play's)",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Takara Tomy (Play's)",
+    "frame": "spell"
+   },
+   "orientation": "portrait"
+  },
+  "rarity": "Common",
+  "foil": "none",
+  "lazy": false,
+  "printing": "dmpp-05-submarine-project",
+  "jaPrinting": "dmpp-05-submarine-project"
+ }
+}

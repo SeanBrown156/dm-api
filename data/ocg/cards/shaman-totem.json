@@ -1,0 +1,993 @@
+{
+ "id": "ocg:shaman-totem",
+ "game": "ocg",
+ "faces": [
+  {
+   "name": {
+    "ja": {
+     "value": "口寄の化身",
+     "status": "official"
+    },
+    "en": {
+     "value": "Shaman Totem",
+     "status": "community"
+    }
+   },
+   "reading": null,
+   "ruby": "シャーマン・トーテム",
+   "type": "Creature",
+   "civilizations": [
+    "Nature"
+   ],
+   "cost": 6,
+   "power": "4000",
+   "mana": 1,
+   "races": [
+    "Mystery Totem"
+   ],
+   "keywords": [],
+   "text": {
+    "ja": {
+     "value": "■ このクリーチャーをバトルゾーンに出した時、バトルゾーンにある自分の、ミステリー・トーテム以外の種族1種類につき1枚、カードを引いてもよい。",
+     "status": "official"
+    },
+    "en": {
+     "value": "■ When you put this creature into the battle zone, you may draw a card for each race you have in the battle zone other than Mystery Totem.",
+     "status": "community"
+    }
+   }
+  }
+ ],
+ "printings": [
+  {
+   "id": "dm-14-010",
+   "game": "ocg",
+   "card": "ocg:shaman-totem",
+   "set": "dm-14",
+   "lang": "ja",
+   "rarity": "Very Rare",
+   "artist": "Shishizaru",
+   "flavor": {
+    "ja": {
+     "value": "手の一掻き、足の一蹴り。荘厳な舞いの全てが、見る者に新たな力を与えた。",
+     "status": "official"
+    },
+    "en": {
+     "value": "The hand's first sweep, the leg's first kick. Everything in this majestic dance gives power to those who watch it.",
+     "status": "community"
+    }
+   },
+   "number": "10/110",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DM-14/DM14-010-English.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DM-14/DM14-010-English.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DM-14/DM14-010-English.webp",
+     "width": 1490,
+     "height": 2080,
+     "rights": "third-party, hosted",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "embeddable": true,
+     "printing": "dm-14-010",
+     "art_crop": {
+      "box": [
+       0.205,
+       0.195,
+       0.68,
+       0.39
+      ],
+      "focal_point": [
+       0.545,
+       0.39
+      ],
+      "status": "default",
+      "source": "Wolfvane (English proxies)",
+      "frame": "old-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/raz/DM-14/Shaman%20Totem.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/raz/DM-14/Shaman%20Totem.webp",
+     "width": 744,
+     "height": 1033,
+     "rights": "third-party, hosted",
+     "source": "Raz (English proxies)",
+     "credit": "Raz (English proxies)",
+     "embeddable": true,
+     "printing": "dm-14-010",
+     "path": "DM-14/Shaman Totem.png",
+     "sha1": "9ce9b26b7ee3d7bea0201c355cd683658df1ea06",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Raz (English proxies)",
+      "frame": "old-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/DM-14/Shaman-Totem-jpg.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/DM-14/Shaman-Totem-jpg.webp",
+     "width": 745,
+     "height": 1013,
+     "rights": "third-party, hosted",
+     "source": "Raz (English proxies, MakePlayingCards upscale by spectralpumpkin12)",
+     "credit": "Raz (English proxies, MakePlayingCards upscale by spectralpumpkin12)",
+     "embeddable": true,
+     "printing": "dm-14-010",
+     "path": "DM-14/Shaman Totem.jpg",
+     "alternate": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Raz (English proxies, MakePlayingCards upscale by spectralpumpkin12)",
+      "frame": "old-creature"
+     },
+     "trim": [
+      0.04666,
+      0.03826,
+      0.90802,
+      0.92742
+     ],
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm14-010.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm14-010.jpg",
+     "id": "dm14-010",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.2,
+       0.16979052,
+       0.74,
+       0.42998897
+      ],
+      "focal_point": [
+       0.57,
+       0.38478501
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "old-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dm14/dm14-010.webp",
+     "id": "dm14-010",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "old-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/6/6d/Dm14-10.jpg/revision/latest",
+     "file": "dm14-10.jpg",
+     "width": 650,
+     "height": 909,
+     "rights": "third-party, linked",
+     "printing": "dm-14-010",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "old-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "VR",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dm14-010",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DM-14/DM14-010-English.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DM-14/DM14-010-English.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DM-14/DM14-010-English.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "width": 1490,
+     "height": 2080
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm14-010.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm14-010.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "shishizaru"
+  },
+  {
+   "id": "dmc-42-015",
+   "game": "ocg",
+   "card": "ocg:shaman-totem",
+   "set": "dmc-42",
+   "lang": "ja",
+   "rarity": "Very Rare",
+   "artist": "Shishizaru",
+   "flavor": {
+    "ja": {
+     "value": "手の一掻き、足の一蹴り。荘厳な舞いの全てが、見る者に新たな力を与えた。",
+     "status": "official"
+    },
+    "en": {
+     "value": "The hand's first sweep, the leg's first kick. Everything in this majestic dance gives power to those who watch it.",
+     "status": "community"
+    }
+   },
+   "number": "15/90",
+   "variant": null,
+   "images": [
+    {
+     "kind": "generated-translation",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmc-42/full/dmc-42-015-44c0f590.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmc-42/thumb/dmc-42-015-44c0f590.webp",
+     "width": 1300,
+     "height": 1816,
+     "rights": "third-party, hosted",
+     "source": "Duel Surfer translation",
+     "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+     "embeddable": true,
+     "printing": "dmc-42-015",
+     "generated": {
+      "by": "duelsurfer-generated",
+      "method": "Duel Surfer: Japanese text removed, English set from DM API",
+      "date": "2026-12-27",
+      "from": null,
+      "fromNote": "Japanese card picture; no source address recorded",
+      "decision": "0066",
+      "issue": 362,
+      "text": [
+       {
+        "status": "community",
+        "sources": []
+       }
+      ],
+      "aiPlate": false,
+      "rightsNote": "Card art belongs to Takara Tomy, Wizards of the Coast and Shogakukan. English lettering by Duel Surfer. Taken down on request.",
+      "approvedBy": "Duel Surfer"
+     },
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmc-42/tile/dmc-42-015-44c0f590.webp",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Surfer translation",
+      "frame": "old-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmc42-015.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmc42-015.jpg",
+     "id": "dmc42-015",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.2,
+       0.16979052,
+       0.74,
+       0.42998897
+      ],
+      "focal_point": [
+       0.57,
+       0.38478501
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "old-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmc42/dmc42-015.webp",
+     "id": "dmc42-015",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "old-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/2/2a/Dmc42-15.jpg/revision/latest",
+     "file": "dmc42-15.jpg",
+     "width": 650,
+     "height": 909,
+     "rights": "third-party, linked",
+     "printing": "dmc-42-015",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "old-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "VR",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmc42-015",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmc-42/full/dmc-42-015-44c0f590.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmc-42/tile/dmc-42-015-44c0f590.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmc-42/thumb/dmc-42-015-44c0f590.webp",
+     "kind": "generated-translation",
+     "lang": "en",
+     "source": "Duel Surfer translation",
+     "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+     "width": 1300,
+     "height": 1816
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmc42-015.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmc42-015.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "shishizaru"
+  },
+  {
+   "id": "dmc-57-015",
+   "game": "ocg",
+   "card": "ocg:shaman-totem",
+   "set": "dmc-57",
+   "lang": "ja",
+   "rarity": "Very Rare",
+   "artist": "Shishizaru",
+   "flavor": {},
+   "number": "15/39",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/065-DMC-57-The-God-Kingdom/Dmc57-15.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/065-DMC-57-The-God-Kingdom/Dmc57-15.webp",
+     "width": 745,
+     "height": 1042,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dmc-57-015",
+     "path": "065 DMC-57 The God Kingdom/Dmc57-15.png",
+     "art_crop": {
+      "box": [
+       0.205,
+       0.195,
+       0.68,
+       0.39
+      ],
+      "focal_point": [
+       0.545,
+       0.39
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "old-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmc57-015.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmc57-015.jpg",
+     "id": "dmc57-015",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.2,
+       0.16979052,
+       0.74,
+       0.42998897
+      ],
+      "focal_point": [
+       0.57,
+       0.38478501
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "old-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmc57/dmc57-015.webp",
+     "id": "dmc57-015",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "old-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/4/4a/Dmc57-15.jpg/revision/latest",
+     "file": "dmc57-15.jpg",
+     "width": 650,
+     "height": 909,
+     "rights": "third-party, linked",
+     "printing": "dmc-57-015",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "old-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "VR",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmc57-015",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/065-DMC-57-The-God-Kingdom/Dmc57-15.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/065-DMC-57-The-God-Kingdom/Dmc57-15.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "width": 745,
+     "height": 1042
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmc57-015.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmc57-015.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "shishizaru"
+  },
+  {
+   "id": "dmc-61-010",
+   "game": "ocg",
+   "card": "ocg:shaman-totem",
+   "set": "dmc-61",
+   "lang": "ja",
+   "rarity": "Very Rare",
+   "artist": "Shishizaru",
+   "flavor": {
+    "ja": {
+     "value": "手の一掻き、足の一蹴り。荘厳な舞いの全てが、見る者に新たな力を与えた。",
+     "status": "official"
+    },
+    "en": {
+     "value": "The hand's first sweep, the leg's first kick. Everything in this majestic dance gives power to those who watch it.",
+     "status": "community"
+    }
+   },
+   "number": "10/94",
+   "variant": null,
+   "images": [
+    {
+     "kind": "generated-translation",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmc-61/full/dmc-61-010-483282d6.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmc-61/thumb/dmc-61-010-483282d6.webp",
+     "width": 1300,
+     "height": 1816,
+     "rights": "third-party, hosted",
+     "source": "Duel Surfer translation",
+     "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+     "embeddable": true,
+     "printing": "dmc-61-010",
+     "generated": {
+      "by": "duelsurfer-generated",
+      "method": "Duel Surfer: Japanese text removed, English set from DM API",
+      "date": "2026-12-27",
+      "from": null,
+      "fromNote": "Japanese card picture; no source address recorded",
+      "decision": "0066",
+      "issue": 362,
+      "text": [
+       {
+        "status": "community",
+        "sources": []
+       }
+      ],
+      "aiPlate": false,
+      "rightsNote": "Card art belongs to Takara Tomy, Wizards of the Coast and Shogakukan. English lettering by Duel Surfer. Taken down on request.",
+      "approvedBy": "Duel Surfer"
+     },
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmc-61/tile/dmc-61-010-483282d6.webp",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Surfer translation",
+      "frame": "old-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmc61-010.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmc61-010.jpg",
+     "id": "dmc61-010",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.2,
+       0.16979052,
+       0.74,
+       0.42998897
+      ],
+      "focal_point": [
+       0.57,
+       0.38478501
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "old-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmc61/dmc61-010.webp",
+     "id": "dmc61-010",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "old-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/9/9f/Dmc61-10.jpg/revision/latest",
+     "file": "dmc61-10.jpg",
+     "width": 650,
+     "height": 909,
+     "rights": "third-party, linked",
+     "printing": "dmc-61-010",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "old-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "VR",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmc61-010",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmc-61/full/dmc-61-010-483282d6.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmc-61/tile/dmc-61-010-483282d6.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmc-61/thumb/dmc-61-010-483282d6.webp",
+     "kind": "generated-translation",
+     "lang": "en",
+     "source": "Duel Surfer translation",
+     "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+     "width": 1300,
+     "height": 1816
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmc61-010.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmc61-010.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "shishizaru"
+  },
+  {
+   "id": "dmx-12-b58",
+   "game": "ocg",
+   "card": "ocg:shaman-totem",
+   "set": "dmx-12",
+   "lang": "ja",
+   "rarity": "Very Rare",
+   "artist": "Shishizaru",
+   "flavor": {
+    "ja": {
+     "value": "様々な種族の意見を聞き、その知識を元に、知識の化身となる! それがアンちゃん26の秘密のひとつ! 『シャーマン・トーテム』!",
+     "status": "official"
+    },
+    "en": {
+     "value": "\" Listen to the opinions of various races and become the incarnation of knowledge based on that knowledge! That is one of Annee-chan 's secrets! Shaman Totem!\" ―Anne",
+     "status": "community"
+    }
+   },
+   "number": "b58/???",
+   "variant": null,
+   "images": [
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmx12b-058.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmx12b-058.jpg",
+     "id": "dmx12b-058",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.13076923,
+       0.15969163,
+       0.81076923,
+       0.46035242
+      ],
+      "focal_point": [
+       0.53615384,
+       0.38986784
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "round-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmx12b/dmx12b-058.webp",
+     "id": "dmx12b-058",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "round-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/1/11/Dmx12b-58.jpg/revision/latest",
+     "file": "dmx12b-58.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dmx-12-b58",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "round-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "VR",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmx12b-058",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": null,
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmx12b-058.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmx12b-058.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "shishizaru"
+  }
+ ],
+ "related": [
+  {
+   "id": "plays:shaman-totem",
+   "relation": "same-card",
+   "differs": [
+    "text"
+   ],
+   "verified": false
+  }
+ ],
+ "tags": [
+  "OCG",
+  "OCG Only",
+  "Card Draw",
+  "Come Into Play Trigger"
+ ],
+ "images": [
+  {
+   "kind": "official-scan",
+   "lang": "ja",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/1/11/Dmx12b-58.jpg/revision/latest",
+   "file": "dmx12b-58.jpg",
+   "width": 650,
+   "height": 908,
+   "rights": "third-party, linked",
+   "printing": "dmx-12-b58",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Masters Wiki",
+    "frame": "round-creature"
+   },
+   "orientation": "portrait"
+  }
+ ],
+ "source": {
+  "url": "https://duelmasters.fandom.com/wiki/Shaman_Totem",
+  "revid": 635974,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26"
+ },
+ "frame_classification": {
+  "status": "draft",
+  "method": "card-type-and-printing-date-v1",
+  "types": [
+   "old-creature",
+   "round-creature"
+  ],
+  "printings": {
+   "dm-14-010": "old-creature",
+   "dmc-42-015": "old-creature",
+   "dmc-57-015": "old-creature",
+   "dmc-61-010": "old-creature",
+   "dmx-12-b58": "round-creature"
+  }
+ },
+ "layout": "portrait",
+ "layout_basis": "image",
+ "face": {
+  "img": {
+   "kind": "generated-translation",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmc-61/full/dmc-61-010-483282d6.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmc-61/thumb/dmc-61-010-483282d6.webp",
+   "width": 1300,
+   "height": 1816,
+   "rights": "third-party, hosted",
+   "source": "Duel Surfer translation",
+   "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+   "embeddable": true,
+   "printing": "dmc-61-010",
+   "generated": {
+    "by": "duelsurfer-generated",
+    "method": "Duel Surfer: Japanese text removed, English set from DM API",
+    "date": "2026-12-27",
+    "from": null,
+    "fromNote": "Japanese card picture; no source address recorded",
+    "decision": "0066",
+    "issue": 362,
+    "text": [
+     {
+      "status": "community",
+      "sources": []
+     }
+    ],
+    "aiPlate": false,
+    "rightsNote": "Card art belongs to Takara Tomy, Wizards of the Coast and Shogakukan. English lettering by Duel Surfer. Taken down on request.",
+    "approvedBy": "Duel Surfer"
+   },
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmc-61/tile/dmc-61-010-483282d6.webp",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Surfer translation",
+    "frame": "old-creature"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "generated-translation",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmc-61/full/dmc-61-010-483282d6.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmc-61/thumb/dmc-61-010-483282d6.webp",
+   "width": 1300,
+   "height": 1816,
+   "rights": "third-party, hosted",
+   "source": "Duel Surfer translation",
+   "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+   "embeddable": true,
+   "printing": "dmc-61-010",
+   "generated": {
+    "by": "duelsurfer-generated",
+    "method": "Duel Surfer: Japanese text removed, English set from DM API",
+    "date": "2026-12-27",
+    "from": null,
+    "fromNote": "Japanese card picture; no source address recorded",
+    "decision": "0066",
+    "issue": 362,
+    "text": [
+     {
+      "status": "community",
+      "sources": []
+     }
+    ],
+    "aiPlate": false,
+    "rightsNote": "Card art belongs to Takara Tomy, Wizards of the Coast and Shogakukan. English lettering by Duel Surfer. Taken down on request.",
+    "approvedBy": "Duel Surfer"
+   },
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmc-61/tile/dmc-61-010-483282d6.webp",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Surfer translation",
+    "frame": "old-creature"
+   },
+   "orientation": "portrait"
+  },
+  "ja": {
+   "kind": "official-scan",
+   "lang": "ja",
+   "host": "dm.takaratomy.co.jp",
+   "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmc61-010.jpg",
+   "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmc61-010.jpg",
+   "id": "dmc61-010",
+   "source": "Takara Tomy",
+   "credit": "Takara Tomy",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": [
+     0.2,
+     0.16979052,
+     0.74,
+     0.42998897
+    ],
+    "focal_point": [
+     0.57,
+     0.38478501
+    ],
+    "status": "default",
+    "source": "Takara Tomy",
+    "frame": "old-creature"
+   }
+  },
+  "rarity": "Very Rare",
+  "foil": "foil",
+  "lazy": false,
+  "printing": "dmc-61-010",
+  "jaPrinting": "dmc-61-010"
+ }
+}

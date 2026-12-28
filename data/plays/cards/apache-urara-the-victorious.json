@@ -1,0 +1,333 @@
+{
+ "id": "plays:apache-urara-the-victorious",
+ "game": "plays",
+ "faces": [
+  {
+   "name": {
+    "ja": {
+     "value": "勝利のアパッチ・ウララー",
+     "status": "official"
+    },
+    "en": {
+     "value": "Apache Urara, the Victorious",
+     "status": "community"
+    }
+   },
+   "reading": null,
+   "type": "Creature",
+   "civilizations": [
+    "Darkness",
+    "Fire"
+   ],
+   "cost": 6,
+   "power": "3000",
+   "mana": 1,
+   "races": [
+    "Melt Warrior",
+    "Dark Lord",
+    "Hunter"
+   ],
+   "keywords": [],
+   "text": {
+    "ja": {
+     "value": "■ バトルゾーンに出た時または破壊された時、相手のランダムな手札1枚を公開させる。そのカードと同じ文明を1つでも持つ、コスト8以下のハンター・サイキック・クリーチャー1枚を自分の超次元ゾーンから出す。",
+     "status": "official"
+    },
+    "en": {
+     "value": "■ When this enters the battle zone or is destroyed, reveal a card from your opponent's hand at random. Put a Hunter psychic creature that costs 8 or less that has at least one of the same civilizations as that card from your hyperspatial zone.",
+     "status": "community"
+    }
+   }
+  }
+ ],
+ "printings": [
+  {
+   "id": "dmps-13-apache-urara-the-victorious",
+   "game": "plays",
+   "card": "plays:apache-urara-the-victorious",
+   "set": "dmps-13",
+   "lang": "ja",
+   "rarity": "Rare",
+   "artist": "SHURIKEN",
+   "flavor": {
+    "ja": {
+     "value": "その雄叫びが、勝利を呼び込む。",
+     "status": "official"
+    },
+    "en": {
+     "value": "That battle cry calls forth victory.",
+     "status": "community",
+     "source": {
+      "url": "https://duelmasters.fandom.com/wiki/Apache_Urara%2C_the_Victorious",
+      "licence": "CC-BY-SA",
+      "retrieved": "2026-12-26",
+      "credit": "Duel Masters Wiki: the same Japanese line, printed on dm25-ex4-t17"
+     }
+    }
+   },
+   "number": null,
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/full/688200-887f6cf6.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/thumb/688200-887f6cf6.webp",
+     "width": 728,
+     "height": 1020,
+     "rights": "third-party, hosted",
+     "source": "Duel Surfer render (Play's client assets)",
+     "credit": "Takara Tomy (Play's client art and frames); English text from DM API",
+     "embeddable": true,
+     "printing": "dmps-13-apache-urara-the-victorious",
+     "id": 688200,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Surfer render (Play's client assets)",
+      "frame": "creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "digital",
+     "lang": "ja",
+     "host": "dmps.takaratomy.co.jp",
+     "url": "https://dmps.takaratomy.co.jp/card/img/card/688200.png",
+     "width": 360,
+     "height": 504,
+     "id": 688200,
+     "source": "Takara Tomy (Play's)",
+     "credit": "Takara Tomy (Play's)",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Takara Tomy (Play's)",
+      "frame": "creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "digital",
+     "lang": "ja",
+     "source": "Duel Masters Play's Wiki",
+     "host": "duelmastersplays.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmastersplays/images/b/b4/Victorious_Apache_Urara.png/revision/latest",
+     "file": "Victorious Apache Urara.png",
+     "width": 360,
+     "height": 504,
+     "rights": "third-party, linked",
+     "printing": "dmps-13-apache-urara-the-victorious",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Play's Wiki",
+      "frame": "creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/full/688200-887f6cf6.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/thumb/688200-887f6cf6.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Duel Surfer render (Play's client assets)",
+     "credit": "Takara Tomy (Play's client art and frames); English text from DM API",
+     "width": 728,
+     "height": 1020
+    },
+    "ja": {
+     "url": "https://dmps.takaratomy.co.jp/card/img/card/688200.png",
+     "kind": "digital",
+     "lang": "ja",
+     "source": "Takara Tomy (Play's)",
+     "credit": "Takara Tomy (Play's)",
+     "width": 360,
+     "height": 504
+    }
+   },
+   "illustrator": "shuriken",
+   "dmp": {
+    "generate": 300,
+    "dismantle": 70,
+    "source": {
+     "url": "https://dmps.takaratomy.co.jp/card/",
+     "licence": "Publisher reference; no redistribution licence asserted",
+     "retrieved": "2026-12-17",
+     "credit": "Takara Tomy; official card_id 688200"
+    }
+   }
+  }
+ ],
+ "related": [
+  {
+   "id": "ocg:apache-urara-the-victorious",
+   "relation": "same-card",
+   "differs": [
+    "text",
+    "text-numbers"
+   ],
+   "verified": false
+  }
+ ],
+ "tags": [
+  "Puts Psychic"
+ ],
+ "images": [
+  {
+   "kind": "digital",
+   "lang": "ja",
+   "source": "Duel Masters Play's Wiki",
+   "host": "duelmastersplays.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmastersplays/images/b/b4/Victorious_Apache_Urara.png/revision/latest",
+   "file": "Victorious Apache Urara.png",
+   "width": 360,
+   "height": 504,
+   "rights": "third-party, linked",
+   "printing": "dmps-13-apache-urara-the-victorious",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Masters Play's Wiki",
+    "frame": "creature"
+   },
+   "orientation": "portrait"
+  }
+ ],
+ "source": {
+  "url": "https://duelmastersplays.fandom.com/wiki/Apache_Urara%2C_the_Victorious",
+  "revid": 80487,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26"
+ },
+ "voice": {
+  "ja": {
+   "value": "木島隆一",
+   "status": "official"
+  }
+ },
+ "frame_classification": {
+  "status": "draft",
+  "method": "card-type-and-printing-date-v1",
+  "types": [
+   "creature"
+  ],
+  "printings": {
+   "dmps-13-apache-urara-the-victorious": "creature"
+  }
+ },
+ "layout": "portrait",
+ "layout_basis": "default",
+ "changes": [
+  {
+   "date": "2026-06-25",
+   "change": "buff",
+   "summary": {
+    "en": {
+     "value": "Ability also triggers when destroyed.",
+     "status": "community",
+     "source": {
+      "url": "https://duelmastersplays.fandom.com/wiki/Card_Adjustments%2F2026",
+      "licence": "CC-BY-SA",
+      "retrieved": "2026-11-07"
+     }
+    }
+   },
+   "news": "https://dmps.takaratomy.co.jp/news/15460"
+  }
+ ],
+ "officialId": 688200,
+ "dmp": {
+  "generate": 300,
+  "dismantle": 70,
+  "source": {
+   "url": "https://dmps.takaratomy.co.jp/card/",
+   "licence": "Publisher reference; no redistribution licence asserted",
+   "retrieved": "2026-12-17",
+   "credit": "Takara Tomy; official card_id 688200"
+  }
+ },
+ "face": {
+  "img": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/full/688200-887f6cf6.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/thumb/688200-887f6cf6.webp",
+   "width": 728,
+   "height": 1020,
+   "rights": "third-party, hosted",
+   "source": "Duel Surfer render (Play's client assets)",
+   "credit": "Takara Tomy (Play's client art and frames); English text from DM API",
+   "embeddable": true,
+   "printing": "dmps-13-apache-urara-the-victorious",
+   "id": 688200,
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Surfer render (Play's client assets)",
+    "frame": "creature"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/full/688200-887f6cf6.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/thumb/688200-887f6cf6.webp",
+   "width": 728,
+   "height": 1020,
+   "rights": "third-party, hosted",
+   "source": "Duel Surfer render (Play's client assets)",
+   "credit": "Takara Tomy (Play's client art and frames); English text from DM API",
+   "embeddable": true,
+   "printing": "dmps-13-apache-urara-the-victorious",
+   "id": 688200,
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Surfer render (Play's client assets)",
+    "frame": "creature"
+   },
+   "orientation": "portrait"
+  },
+  "ja": {
+   "kind": "digital",
+   "lang": "ja",
+   "host": "dmps.takaratomy.co.jp",
+   "url": "https://dmps.takaratomy.co.jp/card/img/card/688200.png",
+   "width": 360,
+   "height": 504,
+   "id": 688200,
+   "source": "Takara Tomy (Play's)",
+   "credit": "Takara Tomy (Play's)",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Takara Tomy (Play's)",
+    "frame": "creature"
+   },
+   "orientation": "portrait"
+  },
+  "rarity": "Rare",
+  "foil": "none",
+  "lazy": false,
+  "printing": "dmps-13-apache-urara-the-victorious",
+  "jaPrinting": "dmps-13-apache-urara-the-victorious"
+ }
+}

@@ -1,0 +1,735 @@
+{
+ "id": "ocg:crystal-spinslicer",
+ "game": "ocg",
+ "faces": [
+  {
+   "name": {
+    "ja": {
+     "value": "クリスタル・ブレイダー",
+     "status": "official"
+    },
+    "en": {
+     "value": "Crystal Spinslicer",
+     "status": "official"
+    }
+   },
+   "reading": "Kurisutaru Bureidā",
+   "type": "Evolution Creature",
+   "civilizations": [
+    "Water"
+   ],
+   "cost": 2,
+   "power": "5000",
+   "mana": 1,
+   "races": [
+    "Liquid People"
+   ],
+   "keywords": [
+    "Blocker"
+   ],
+   "text": {
+    "ja": {
+     "value": "ブロッカー（このクリーチャーをタップして、相手クリーチャーの攻撃先をこのクリーチャーに変更してもよい）\n\n■ 進化－自分のリキッド・ピープル1体の上に置く。",
+     "status": "official"
+    },
+    "en": {
+     "value": "Blocker (Whenever an opponent's creature attacks, you may tap this creature to stop the attack. Then the 2 creatures battle.)\n\n■ Evolution—Put on one of your Liquid People.",
+     "status": "community"
+    }
+   }
+  }
+ ],
+ "printings": [
+  {
+   "id": "dm-10-017",
+   "game": "ocg",
+   "card": "ocg:crystal-spinslicer",
+   "set": "dm-10",
+   "lang": "ja",
+   "rarity": "Rare",
+   "artist": "Seki",
+   "flavor": {
+    "ja": {
+     "value": "クリスタルの盾よ、古の契約より汝を解放する!",
+     "status": "official"
+    },
+    "en": {
+     "value": "Crystal shield, I release you from the ancient pact!",
+     "status": "community"
+    }
+   },
+   "number": "17/110",
+   "variant": null,
+   "images": [
+    {
+     "kind": "official-en",
+     "lang": "en",
+     "host": "duelmastersarena.com",
+     "url": "https://duelmastersarena.com/art/0703.webp",
+     "width": 1000,
+     "height": 1410,
+     "source": "DM Arena",
+     "credit": "DM Arena",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "printing": "dm-10-017",
+     "card": "tcg:crystal-spinslicer",
+     "twin": "dm-10-033",
+     "art_crop": {
+      "box": [
+       0.16028226,
+       0.16028881,
+       0.79032258,
+       0.43971119
+      ],
+      "focal_point": [
+       0.55544355,
+       0.38014441
+      ],
+      "status": "default",
+      "source": "DM Arena",
+      "frame": "evolution"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DM-10/DM10-033-English.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DM-10/DM10-033-English.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DM-10/DM10-033-English.webp",
+     "width": 1490,
+     "height": 2080,
+     "rights": "third-party, hosted",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "embeddable": true,
+     "printing": "dm-10-017",
+     "art_crop": {
+      "box": [
+       0.205,
+       0.195,
+       0.68,
+       0.39
+      ],
+      "focal_point": [
+       0.545,
+       0.39
+      ],
+      "status": "default",
+      "source": "Wolfvane (English proxies)",
+      "frame": "old-evolution"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/DM-10/Crystal-Spinslicer-jpg.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/DM-10/Crystal-Spinslicer-jpg.webp",
+     "width": 745,
+     "height": 1013,
+     "rights": "third-party, hosted",
+     "source": "Raz (English proxies, MakePlayingCards upscale by spectralpumpkin12)",
+     "credit": "Raz (English proxies, MakePlayingCards upscale by spectralpumpkin12)",
+     "embeddable": true,
+     "printing": "dm-10-017",
+     "path": "DM-10/Crystal Spinslicer.jpg",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Raz (English proxies, MakePlayingCards upscale by spectralpumpkin12)",
+      "frame": "old-evolution"
+     },
+     "trim": [
+      0.04653,
+      0.03718,
+      0.91097,
+      0.9286
+     ],
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm10-017.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm10-017.jpg",
+     "id": "dm10-017",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.18,
+       0.1598677,
+       0.76,
+       0.4399118
+      ],
+      "focal_point": [
+       0.56,
+       0.3798236
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "old-evolution"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dm10/dm10-017.webp",
+     "id": "dm10-017",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "old-evolution"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/7/7b/Dm10-17.jpg/revision/latest",
+     "file": "dm10-17.jpg",
+     "width": 650,
+     "height": 903,
+     "rights": "third-party, linked",
+     "printing": "dm-10-017",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "old-evolution"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "R",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dm10-017",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://duelmastersarena.com/art/0703.webp",
+     "kind": "official-en",
+     "lang": "en",
+     "source": "DM Arena",
+     "credit": "DM Arena",
+     "width": 1000,
+     "height": 1410
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm10-017.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm10-017.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "seki"
+  },
+  {
+   "id": "dmc-34-009",
+   "game": "ocg",
+   "card": "ocg:crystal-spinslicer",
+   "set": "dmc-34",
+   "lang": "ja",
+   "rarity": "Rare",
+   "artist": "Seki",
+   "flavor": {
+    "ja": {
+     "value": "クリスタルの盾よ、古の契約より汝を解放する!",
+     "status": "official"
+    },
+    "en": {
+     "value": "Crystal shield, I release you from the ancient pact!",
+     "status": "community"
+    }
+   },
+   "number": "9/55",
+   "variant": null,
+   "images": [
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmc34-009.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmc34-009.jpg",
+     "id": "dmc34-009",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.18,
+       0.1598677,
+       0.76,
+       0.4399118
+      ],
+      "focal_point": [
+       0.56,
+       0.3798236
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "old-evolution"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmc34/dmc34-009.webp",
+     "id": "dmc34-009",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "old-evolution"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/6/61/Dmc34-9.jpg/revision/latest",
+     "file": "dmc34-9.jpg",
+     "width": 650,
+     "height": 909,
+     "rights": "third-party, linked",
+     "printing": "dmc-34-009",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "old-evolution"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "R",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmc34-009",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": null,
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmc34-009.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmc34-009.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "seki"
+  },
+  {
+   "id": "dmc-61-016",
+   "game": "ocg",
+   "card": "ocg:crystal-spinslicer",
+   "set": "dmc-61",
+   "lang": "ja",
+   "rarity": "Rare",
+   "artist": "Seki",
+   "flavor": {
+    "ja": {
+     "value": "クリスタルの盾よ、古の契約より汝を解放する!",
+     "status": "official"
+    },
+    "en": {
+     "value": "Crystal shield, I release you from the ancient pact!",
+     "status": "community"
+    }
+   },
+   "number": "16/94",
+   "variant": null,
+   "images": [
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmc61-016.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmc61-016.jpg",
+     "id": "dmc61-016",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.18,
+       0.1598677,
+       0.76,
+       0.4399118
+      ],
+      "focal_point": [
+       0.56,
+       0.3798236
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "old-evolution"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmc61/dmc61-016.webp",
+     "id": "dmc61-016",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "old-evolution"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/f/fa/Dmc61-16.jpg/revision/latest",
+     "file": "dmc61-16.jpg",
+     "width": 650,
+     "height": 909,
+     "rights": "third-party, linked",
+     "printing": "dmc-61-016",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "old-evolution"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "R",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmc61-016",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": null,
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmc61-016.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmc61-016.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "seki"
+  },
+  {
+   "id": "dmx-18-033",
+   "game": "ocg",
+   "card": "ocg:crystal-spinslicer",
+   "set": "dmx-18",
+   "lang": "ja",
+   "rarity": "Rare",
+   "artist": "Seki",
+   "flavor": {
+    "ja": {
+     "value": "手元にあるものすべてで闘う。諦めないで泥臭く戦っていれば、活路は見いだせる!",
+     "status": "official"
+    },
+    "en": {
+     "value": "\"We fight with anything that is at hand! If we don't give up and fight even in an unrefined manner, we can find a way out!\" —Isorock, Aqua Captain",
+     "status": "community"
+    }
+   },
+   "number": "33/50",
+   "variant": null,
+   "images": [
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmx18-033.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmx18-033.jpg",
+     "id": "dmx18-033",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.13076923,
+       0.16960352,
+       0.8,
+       0.44052863
+      ],
+      "focal_point": [
+       0.53076923,
+       0.38986783
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "round-evolution"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmx18/dmx18-033.webp",
+     "id": "dmx18-033",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "round-evolution"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/2/2b/Dmx18-33.jpg/revision/latest",
+     "file": "dmx18-33.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dmx-18-033",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "round-evolution"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "R",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmx18-033",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": null,
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmx18-033.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmx18-033.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "seki"
+  }
+ ],
+ "related": [
+  {
+   "id": "tcg:crystal-spinslicer",
+   "relation": "same-card",
+   "differs": [],
+   "verified": true,
+   "check": {
+    "method": "stats and English text compared; Japanese vs English text compared for numbers, keywords and ability count; flagged cards and DM wiki Trivia notes read by a reviewer (data/versions.json same_card_check)",
+    "date": "2026-10-22"
+   }
+  },
+  {
+   "id": "plays:crystal-spinslicer",
+   "relation": "same-card",
+   "differs": [
+    "text",
+    "text-numbers"
+   ],
+   "verified": false
+  }
+ ],
+ "tags": [
+  "TCG",
+  "OCG",
+  "Water",
+  "Evolution Creature",
+  "Liquid People",
+  "5000 Power Creatures",
+  "Blocker"
+ ],
+ "images": [],
+ "source": {
+  "url": "https://duelmasters.fandom.com/wiki/Crystal_Spinslicer",
+  "revid": 638973,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26"
+ },
+ "aliases": [
+  {
+   "value": "Spinslicer",
+   "lang": "en",
+   "kind": "short"
+  }
+ ],
+ "frame_classification": {
+  "status": "draft",
+  "method": "card-type-and-printing-date-v1",
+  "types": [
+   "old-evolution",
+   "round-evolution"
+  ],
+  "printings": {
+   "dm-10-017": "old-evolution",
+   "dmc-34-009": "old-evolution",
+   "dmc-61-016": "old-evolution",
+   "dmx-18-033": "round-evolution"
+  }
+ },
+ "layout": "portrait",
+ "layout_basis": "default",
+ "face": {
+  "img": {
+   "kind": "official-en",
+   "lang": "en",
+   "host": "duelmastersarena.com",
+   "url": "https://duelmastersarena.com/art/0703.webp",
+   "width": 1000,
+   "height": 1410,
+   "source": "DM Arena",
+   "credit": "DM Arena",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "printing": "dm-10-017",
+   "card": "tcg:crystal-spinslicer",
+   "twin": "dm-10-033",
+   "art_crop": {
+    "box": [
+     0.16028226,
+     0.16028881,
+     0.79032258,
+     0.43971119
+    ],
+    "focal_point": [
+     0.55544355,
+     0.38014441
+    ],
+    "status": "default",
+    "source": "DM Arena",
+    "frame": "evolution"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "official-en",
+   "lang": "en",
+   "host": "duelmastersarena.com",
+   "url": "https://duelmastersarena.com/art/0703.webp",
+   "width": 1000,
+   "height": 1410,
+   "source": "DM Arena",
+   "credit": "DM Arena",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "printing": "dm-10-017",
+   "card": "tcg:crystal-spinslicer",
+   "twin": "dm-10-033",
+   "art_crop": {
+    "box": [
+     0.16028226,
+     0.16028881,
+     0.79032258,
+     0.43971119
+    ],
+    "focal_point": [
+     0.55544355,
+     0.38014441
+    ],
+    "status": "default",
+    "source": "DM Arena",
+    "frame": "evolution"
+   },
+   "orientation": "portrait"
+  },
+  "ja": {
+   "kind": "official-scan",
+   "lang": "ja",
+   "host": "dm.takaratomy.co.jp",
+   "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm10-017.jpg",
+   "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm10-017.jpg",
+   "id": "dm10-017",
+   "source": "Takara Tomy",
+   "credit": "Takara Tomy",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": [
+     0.18,
+     0.1598677,
+     0.76,
+     0.4399118
+    ],
+    "focal_point": [
+     0.56,
+     0.3798236
+    ],
+    "status": "default",
+    "source": "Takara Tomy",
+    "frame": "old-evolution"
+   }
+  },
+  "rarity": "Rare",
+  "foil": "none",
+  "lazy": false,
+  "printing": "dm-10-017",
+  "jaPrinting": "dm-10-017"
+ }
+}

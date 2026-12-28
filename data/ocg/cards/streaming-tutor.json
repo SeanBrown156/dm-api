@@ -1,0 +1,778 @@
+{
+ "id": "ocg:streaming-tutor",
+ "game": "ocg",
+ "faces": [
+  {
+   "name": {
+    "ja": {
+     "value": "ストリーミング・チューター",
+     "status": "official"
+    },
+    "en": {
+     "value": "Streaming Tutor",
+     "status": "community"
+    }
+   },
+   "reading": "Sutorīmingu Chūtā",
+   "type": "Spell",
+   "civilizations": [
+    "Water"
+   ],
+   "cost": 5,
+   "power": null,
+   "mana": 1,
+   "races": [],
+   "keywords": [],
+   "text": {
+    "ja": {
+     "value": "■ 自分の山札の上から5枚を表向きにする。その中の火と自然のカードをすべて自分の手札に加え、それ以外のカードを自分の墓地に置く。",
+     "status": "official"
+    },
+    "en": {
+     "value": "■ Reveal the top 5 cards of your deck. Put all fire and nature cards into your hand and put the rest into your graveyard.",
+     "status": "community"
+    }
+   }
+  }
+ ],
+ "printings": [
+  {
+   "id": "dmc-27-011",
+   "game": "ocg",
+   "card": "ocg:streaming-tutor",
+   "set": "dmc-27",
+   "lang": "ja",
+   "rarity": "Rare",
+   "artist": "Atsushi Kawasaki",
+   "flavor": {
+    "ja": {
+     "value": "火を噴け、花を咲かせ、世界よ、生まれろ!",
+     "status": "official"
+    },
+    "en": {
+     "value": "\"Spew fire, bloom flowers, and be born anew, world!\"",
+     "status": "community"
+    }
+   },
+   "number": "11/55",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DMC-27/DMC27-011-English.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DMC-27/DMC27-011-English.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DMC-27/DMC27-011-English.webp",
+     "width": 1490,
+     "height": 2080,
+     "rights": "third-party, hosted",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "embeddable": true,
+     "printing": "dmc-27-011",
+     "art_crop": {
+      "box": [
+       0.135,
+       0.29,
+       0.72,
+       0.3
+      ],
+      "focal_point": [
+       0.495,
+       0.44
+      ],
+      "status": "default",
+      "source": "Wolfvane (English proxies)",
+      "frame": "old-spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/raz/.Random%20DMC%20%26%20Promos/Streaming%20Tutor.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/raz/.Random%20DMC%20%26%20Promos/Streaming%20Tutor.webp",
+     "width": 744,
+     "height": 1039,
+     "rights": "third-party, hosted",
+     "source": "Raz (English proxies)",
+     "credit": "Raz (English proxies)",
+     "embeddable": true,
+     "printing": "dmc-27-011",
+     "path": ".Random DMC & Promos/Streaming Tutor.png",
+     "sha1": "b5cd6bf245a6bf5922e197573112f2bb3116edae",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Raz (English proxies)",
+      "frame": "old-spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/030-DMC-27-CoroCoro-Dream-Pack/Dmc27-11.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/030-DMC-27-CoroCoro-Dream-Pack/Dmc27-11.webp",
+     "width": 745,
+     "height": 1042,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dmc-27-011",
+     "path": "030 DMC-27 CoroCoro Dream Pack/Dmc27-11.png",
+     "alternate": true,
+     "art_crop": {
+      "box": [
+       0.135,
+       0.29,
+       0.72,
+       0.3
+      ],
+      "focal_point": [
+       0.495,
+       0.44
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "old-spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmc27-011.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmc27-011.jpg",
+     "id": "dmc27-011",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.12,
+       0.27012128,
+       0.77076923,
+       0.33958104
+      ],
+      "focal_point": [
+       0.50538461,
+       0.4399118
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "old-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmc27/dmc27-011.webp",
+     "id": "dmc27-011",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "old-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/5/5c/Dmc27-11.jpg/revision/latest",
+     "file": "dmc27-11.jpg",
+     "width": 650,
+     "height": 909,
+     "rights": "third-party, linked",
+     "printing": "dmc-27-011",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "old-spell"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "R",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmc27-011",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DMC-27/DMC27-011-English.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DMC-27/DMC27-011-English.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DMC-27/DMC27-011-English.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "width": 1490,
+     "height": 2080
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmc27-011.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmc27-011.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "atsushi-kawasaki"
+  },
+  {
+   "id": "dmx-08-007",
+   "game": "ocg",
+   "card": "ocg:streaming-tutor",
+   "set": "dmx-08",
+   "lang": "ja",
+   "rarity": "Rare",
+   "artist": "Atsushi Kawasaki",
+   "flavor": {},
+   "number": "7/37",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/104-DMX-08-Burn-up-to-the-Max-Gachinko-BEST/Dmx8-7.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/104-DMX-08-Burn-up-to-the-Max-Gachinko-BEST/Dmx8-7.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dmx-08-007",
+     "path": "104 DMX-08 Burn up to the Max! Gachinko BEST/Dmx8-7.png",
+     "art_crop": {
+      "box": [
+       0.11946309,
+       0.23969319,
+       0.8,
+       0.37008629
+      ],
+      "focal_point": [
+       0.51946309,
+       0.42473633
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "round-spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmx08-007.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmx08-007.jpg",
+     "id": "dmx08-007",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.12,
+       0.23017621,
+       0.82,
+       0.37004405
+      ],
+      "focal_point": [
+       0.53,
+       0.41519823
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "round-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmx08/dmx08-007.webp",
+     "id": "dmx08-007",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "round-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/a/a1/Dmx8-7.jpg/revision/latest",
+     "file": "dmx8-7.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dmx-08-007",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "round-spell"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "R",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmx08-007",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/104-DMX-08-Burn-up-to-the-Max-Gachinko-BEST/Dmx8-7.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/104-DMX-08-Burn-up-to-the-Max-Gachinko-BEST/Dmx8-7.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "width": 745,
+     "height": 1041
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmx08-007.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmx08-007.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "atsushi-kawasaki"
+  },
+  {
+   "id": "dmx-14-051",
+   "game": "ocg",
+   "card": "ocg:streaming-tutor",
+   "set": "dmx-14",
+   "lang": "ja",
+   "rarity": "Rare",
+   "artist": "Atsushi Kawasaki",
+   "flavor": {},
+   "number": "51/84",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/129-DMX-14-The-Greatest-Strategies-Perfect-12/Dmx14-51.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/129-DMX-14-The-Greatest-Strategies-Perfect-12/Dmx14-51.webp",
+     "width": 745,
+     "height": 1013,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dmx-14-051",
+     "path": "129 DMX-14 The Greatest Strategies Perfect 12/Dmx14-51.png",
+     "art_crop": {
+      "box": [
+       0.11946309,
+       0.23969319,
+       0.8,
+       0.37008629
+      ],
+      "focal_point": [
+       0.51946309,
+       0.42473633
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "round-spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmx14-051.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmx14-051.jpg",
+     "id": "dmx14-051",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.12,
+       0.23017621,
+       0.82,
+       0.37004405
+      ],
+      "focal_point": [
+       0.53,
+       0.41519823
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "round-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmx14/dmx14-051.webp",
+     "id": "dmx14-051",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "round-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/6/64/Dmx14-51.jpg/revision/latest",
+     "file": "dmx14-51.jpg",
+     "width": 650,
+     "height": 884,
+     "rights": "third-party, linked",
+     "printing": "dmx-14-051",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "round-spell"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "R",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmx14-051",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/129-DMX-14-The-Greatest-Strategies-Perfect-12/Dmx14-51.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/129-DMX-14-The-Greatest-Strategies-Perfect-12/Dmx14-51.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "width": 745,
+     "height": 1013
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmx14-051.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmx14-051.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "atsushi-kawasaki"
+  },
+  {
+   "id": "promotional-p98",
+   "game": "ocg",
+   "card": "ocg:streaming-tutor",
+   "set": "promotional",
+   "lang": "ja",
+   "rarity": "Rare",
+   "artist": "Atsushi Kawasaki",
+   "flavor": {
+    "ja": {
+     "value": "われら炎と大地のヒーロー、大戦隊デュエマ5! 5人そろって最強だ!",
+     "status": "official"
+    },
+    "en": {
+     "value": "\"We are the heroes of fire and earth, the Great Squadron Duel Masters 5! Together, the five of us are unbeatable!\"",
+     "status": "community"
+    }
+   },
+   "number": "P98/Y9",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/037-Japanese-Promotional-Cards-Gallery-Year-6-10/Dm-p98-y9.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/037-Japanese-Promotional-Cards-Gallery-Year-6-10/Dm-p98-y9.webp",
+     "width": 745,
+     "height": 1043,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "promotional-p98",
+     "path": "037 Japanese Promotional Cards Gallery (Year 6-10)/Dm-p98-y9.png",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "unknown"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/0/06/Dm-p98-y9.jpg/revision/latest",
+     "file": "dm-p98-y9.jpg",
+     "width": 400,
+     "height": 560,
+     "rights": "third-party, linked",
+     "printing": "promotional-p98",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "unknown"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "R",
+    "source": {
+     "url": "https://duelmasters.fandom.com/wiki/Streaming_Tutor",
+     "revid": 629657,
+     "licence": "CC-BY-SA",
+     "retrieved": "2026-12-26",
+     "credit": "Duel Masters Wiki rarity \"Rare\", read as R (4751 of 4782 printings with that rarity have R on Takara Tomy); Takara Tomy lists no code for this printing"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/037-Japanese-Promotional-Cards-Gallery-Year-6-10/Dm-p98-y9.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/037-Japanese-Promotional-Cards-Gallery-Year-6-10/Dm-p98-y9.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "width": 745,
+     "height": 1043
+    },
+    "ja": {
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/0/06/Dm-p98-y9.jpg/revision/latest",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "width": 400,
+     "height": 560
+    }
+   },
+   "illustrator": "atsushi-kawasaki"
+  }
+ ],
+ "related": [
+  {
+   "id": "plays:streaming-tutor",
+   "relation": "same-card",
+   "differs": [],
+   "verified": false
+  }
+ ],
+ "tags": [
+  "OCG",
+  "OCG Only",
+  "Water",
+  "Spell",
+  "Hand Addition",
+  "Self Mill"
+ ],
+ "images": [
+  {
+   "kind": "official-scan",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/a/a1/Dmx8-7.jpg/revision/latest",
+   "file": "dmx8-7.jpg",
+   "width": 650,
+   "height": 908,
+   "rights": "third-party, linked",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Masters Wiki",
+    "frame": "unknown"
+   },
+   "orientation": "portrait"
+  }
+ ],
+ "source": {
+  "url": "https://duelmasters.fandom.com/wiki/Streaming_Tutor",
+  "revid": 629657,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26"
+ },
+ "frame_classification": {
+  "status": "draft",
+  "method": "card-type-and-printing-date-v1",
+  "types": [
+   "old-spell",
+   "round-spell",
+   "unknown"
+  ],
+  "printings": {
+   "dmc-27-011": "old-spell",
+   "dmx-08-007": "round-spell",
+   "dmx-14-051": "round-spell",
+   "promotional-p98": "unknown"
+  }
+ },
+ "layout": "portrait",
+ "layout_basis": "image",
+ "face": {
+  "img": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DMC-27/DMC27-011-English.webp",
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DMC-27/DMC27-011-English.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DMC-27/DMC27-011-English.webp",
+   "width": 1490,
+   "height": 2080,
+   "rights": "third-party, hosted",
+   "source": "Wolfvane (English proxies)",
+   "credit": "Wolfvane",
+   "embeddable": true,
+   "printing": "dmc-27-011",
+   "art_crop": {
+    "box": [
+     0.135,
+     0.29,
+     0.72,
+     0.3
+    ],
+    "focal_point": [
+     0.495,
+     0.44
+    ],
+    "status": "default",
+    "source": "Wolfvane (English proxies)",
+    "frame": "old-spell"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DMC-27/DMC27-011-English.webp",
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DMC-27/DMC27-011-English.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DMC-27/DMC27-011-English.webp",
+   "width": 1490,
+   "height": 2080,
+   "rights": "third-party, hosted",
+   "source": "Wolfvane (English proxies)",
+   "credit": "Wolfvane",
+   "embeddable": true,
+   "printing": "dmc-27-011",
+   "art_crop": {
+    "box": [
+     0.135,
+     0.29,
+     0.72,
+     0.3
+    ],
+    "focal_point": [
+     0.495,
+     0.44
+    ],
+    "status": "default",
+    "source": "Wolfvane (English proxies)",
+    "frame": "old-spell"
+   },
+   "orientation": "portrait"
+  },
+  "ja": {
+   "kind": "official-scan",
+   "lang": "ja",
+   "host": "dm.takaratomy.co.jp",
+   "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmc27-011.jpg",
+   "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmc27-011.jpg",
+   "id": "dmc27-011",
+   "source": "Takara Tomy",
+   "credit": "Takara Tomy",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": [
+     0.12,
+     0.27012128,
+     0.77076923,
+     0.33958104
+    ],
+    "focal_point": [
+     0.50538461,
+     0.4399118
+    ],
+    "status": "default",
+    "source": "Takara Tomy",
+    "frame": "old-spell"
+   }
+  },
+  "rarity": "Rare",
+  "foil": "none",
+  "lazy": false,
+  "printing": "dmc-27-011",
+  "jaPrinting": "dmc-27-011"
+ }
+}

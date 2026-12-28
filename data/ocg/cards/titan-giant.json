@@ -1,0 +1,936 @@
+{
+ "id": "ocg:titan-giant",
+ "game": "ocg",
+ "faces": [
+  {
+   "name": {
+    "ja": {
+     "value": "二角の超人",
+     "status": "official"
+    },
+    "en": {
+     "value": "Titan Giant",
+     "status": "community"
+    }
+   },
+   "reading": null,
+   "ruby": "タイタン・ジャイアント",
+   "type": "Creature",
+   "civilizations": [
+    "Nature"
+   ],
+   "cost": 7,
+   "power": "7000",
+   "mana": 1,
+   "races": [
+    "Giant"
+   ],
+   "keywords": [
+    "Double Breaker"
+   ],
+   "text": {
+    "ja": {
+     "value": "■ W・ブレイカー\n\n■ このクリーチャーをバトルゾーンに出した時、自分の山札の上から2枚をマナゾーンに置いてもよい。その後、クリーチャーを2体まで、自分のマナゾーンから手札に戻してもよい。",
+     "status": "official"
+    },
+    "en": {
+     "value": "■ Double breaker\n\n■ When you put this creature into the battle zone, you may put the top 2 cards of your deck into your mana zone. Then return up to 2 creatures from your mana zone to your hand.",
+     "status": "community"
+    }
+   }
+  }
+ ],
+ "printings": [
+  {
+   "id": "dmr-09-009",
+   "game": "ocg",
+   "card": "ocg:titan-giant",
+   "set": "dmr-09",
+   "lang": "ja",
+   "rarity": "Very Rare",
+   "artist": "Taro Yamazaki",
+   "flavor": {},
+   "number": "9/110",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DMR-09/DMR09-009-English.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DMR-09/DMR09-009-English.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DMR-09/DMR09-009-English.webp",
+     "width": 1490,
+     "height": 2080,
+     "rights": "third-party, hosted",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "embeddable": true,
+     "printing": "dmr-09-009",
+     "art_crop": {
+      "box": [
+       0.11946309,
+       0.17021277,
+       0.80939597,
+       0.44003868
+      ],
+      "focal_point": [
+       0.52416107,
+       0.39023211
+      ],
+      "status": "default",
+      "source": "Wolfvane (English proxies)",
+      "frame": "round-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/133-DMR-09-Rage-vs-God/Dmr9-9.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/133-DMR-09-Rage-vs-God/Dmr9-9.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dmr-09-009",
+     "path": "133 DMR-09 Rage vs God/Dmr9-9.png",
+     "art_crop": {
+      "box": [
+       0.11946309,
+       0.17021277,
+       0.80939597,
+       0.44003868
+      ],
+      "focal_point": [
+       0.52416107,
+       0.39023211
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "round-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmr09-009.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmr09-009.jpg",
+     "id": "dmr09-009",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.13076923,
+       0.15969163,
+       0.81076923,
+       0.46035242
+      ],
+      "focal_point": [
+       0.53615384,
+       0.38986784
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "round-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmr09/dmr09-009.webp",
+     "id": "dmr09-009",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "round-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/1/12/Dmr9-9.jpg/revision/latest",
+     "file": "dmr9-9.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dmr-09-009",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "round-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "VR",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmr09-009",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DMR-09/DMR09-009-English.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DMR-09/DMR09-009-English.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DMR-09/DMR09-009-English.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "width": 1490,
+     "height": 2080
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmr09-009.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmr09-009.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "taro-yamazaki"
+  },
+  {
+   "id": "dmx-22-a6",
+   "game": "ocg",
+   "card": "ocg:titan-giant",
+   "set": "dmx-22",
+   "lang": "ja",
+   "rarity": "Very Rare",
+   "artist": "Taro Yamazaki",
+   "flavor": {},
+   "number": "a6/59",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/187-DMX-22-Super-Black-Box-Pack/Dmx22a-6.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/187-DMX-22-Super-Black-Box-Pack/Dmx22a-6.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dmx-22-a6",
+     "path": "187 DMX-22 Super Black Box Pack/Dmx22a-6.png",
+     "art_crop": {
+      "box": [
+       0.11946309,
+       0.17021277,
+       0.80939597,
+       0.44003868
+      ],
+      "focal_point": [
+       0.52416107,
+       0.39023211
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "round-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmx22a-006.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmx22a-006.jpg",
+     "id": "dmx22a-006",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.13076923,
+       0.15969163,
+       0.81076923,
+       0.46035242
+      ],
+      "focal_point": [
+       0.53615384,
+       0.38986784
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "round-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmx22a/dmx22a-006.webp",
+     "id": "dmx22a-006",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "round-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/b/be/Dmx22a-6.jpg/revision/latest",
+     "file": "Dmx22a-6.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dmx-22-a6",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "round-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "VR",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmx22a-006",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/187-DMX-22-Super-Black-Box-Pack/Dmx22a-6.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/187-DMX-22-Super-Black-Box-Pack/Dmx22a-6.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "width": 745,
+     "height": 1041
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmx22a-006.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmx22a-006.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "taro-yamazaki"
+  },
+  {
+   "id": "dmex-09-006",
+   "game": "ocg",
+   "card": "ocg:titan-giant",
+   "set": "dmex-09",
+   "lang": "ja",
+   "rarity": "Very Rare",
+   "artist": "Taro Yamazaki",
+   "flavor": {
+    "ja": {
+     "value": "水文明に残されたネットワークの力。チームウェイブのキングはそれを利用して、天国に繋がるスーパーネットワークシステム「Instant Wave」を生み出したのだ!",
+     "status": "official"
+    },
+    "en": {
+     "value": "The power of the network left by the water civilization. The king of Team Wave used it to create the super-network system \"Instant Wave\" that connects to heaven!",
+     "status": "community"
+    }
+   },
+   "number": "6/42",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/283-DMEX-09-W-Team-Docking-Pack-Team-Kirifuda-Team-Wave/Dmex9-6.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/283-DMEX-09-W-Team-Docking-Pack-Team-Kirifuda-Team-Wave/Dmex9-6.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dmex-09-006",
+     "path": "283 DMEX-09 W-Team Docking Pack - Team Kirifuda & Team Wave/Dmex9-6.png",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.17963497,
+       0.86040268,
+       0.39961575
+      ],
+      "focal_point": [
+       0.5,
+       0.37944285
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmex09-006.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmex09-006.jpg",
+     "id": "dmex09-006",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.07076923,
+       0.17951542,
+       0.86,
+       0.39977974
+      ],
+      "focal_point": [
+       0.50076923,
+       0.37940529
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "modern-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmex09/dmex09-006.webp",
+     "id": "dmex09-006",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "modern-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/4/4d/Dmex9-6.jpg/revision/latest",
+     "file": "Dmex9-6.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dmex-09-006",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "VR",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmex09-006",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/283-DMEX-09-W-Team-Docking-Pack-Team-Kirifuda-Team-Wave/Dmex9-6.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/283-DMEX-09-W-Team-Docking-Pack-Team-Kirifuda-Team-Wave/Dmex9-6.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "width": 745,
+     "height": 1041
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmex09-006.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmex09-006.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "taro-yamazaki"
+  },
+  {
+   "id": "dmpcd-01-天6",
+   "game": "ocg",
+   "card": "ocg:titan-giant",
+   "set": "dmpcd-01",
+   "lang": "ja",
+   "rarity": "Very Rare",
+   "artist": "Taro Yamazaki",
+   "flavor": {
+    "ja": {
+     "value": "二つの角から発されるテレパシー能力で、遠くの仲間とも連携が取れる。心優しき大地の支配者。",
+     "status": "official"
+    },
+    "en": {
+     "value": "With the telepathic ability emitted from the two horns, they can coordinate with distant allies. The kind-hearted ruler of the land.",
+     "status": "community"
+    }
+   },
+   "number": "天6/16",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/294-DMPCD-01-DueMa-Play-s-CollaboDeck-The-Rise-of-%C3%9Cberdragon-The-Rise-of-Heavenly-Gate/Dmpcd1-%E5%A4%A96.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/294-DMPCD-01-DueMa-Play-s-CollaboDeck-The-Rise-of-%C3%9Cberdragon-The-Rise-of-Heavenly-Gate/Dmpcd1-%E5%A4%A96.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dmpcd-01-天6",
+     "path": "294 DMPCD-01 DueMa Play's CollaboDeck - The Rise of Überdragon & The Rise of Heavenly Gate/Dmpcd1-天6.png",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.17963497,
+       0.86040268,
+       0.39961575
+      ],
+      "focal_point": [
+       0.5,
+       0.37944285
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmpcd01-t06.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmpcd01-t06.jpg",
+     "id": "dmpcd01-t06",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.07076923,
+       0.17951542,
+       0.86,
+       0.39977974
+      ],
+      "focal_point": [
+       0.50076923,
+       0.37940529
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "modern-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmpcd01/dmpcd01-t06.webp",
+     "id": "dmpcd01-t06",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "modern-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/2/25/Dmpcd1-%E5%A4%A96.jpg/revision/latest",
+     "file": "dmpcd1-天6.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dmpcd-01-天6",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "VR",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmpcd01-t06",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/294-DMPCD-01-DueMa-Play-s-CollaboDeck-The-Rise-of-%C3%9Cberdragon-The-Rise-of-Heavenly-Gate/Dmpcd1-%E5%A4%A96.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/294-DMPCD-01-DueMa-Play-s-CollaboDeck-The-Rise-of-%C3%9Cberdragon-The-Rise-of-Heavenly-Gate/Dmpcd1-%E5%A4%A96.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "width": 745,
+     "height": 1041
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmpcd01-t06.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmpcd01-t06.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "taro-yamazaki"
+  }
+ ],
+ "related": [
+  {
+   "id": "plays:titan-giant",
+   "relation": "same-card",
+   "differs": [
+    "text"
+   ],
+   "verified": false
+  }
+ ],
+ "tags": [
+  "OCG",
+  "OCG Only",
+  "Mana Acceleration",
+  "Mana Recovery",
+  "Come Into Play Trigger"
+ ],
+ "images": [
+  {
+   "kind": "official-scan",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/2/25/Dmpcd1-%E5%A4%A96.jpg/revision/latest",
+   "file": "dmpcd1-天6.jpg",
+   "width": 650,
+   "height": 908,
+   "rights": "third-party, linked",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Masters Wiki",
+    "frame": "unknown"
+   },
+   "orientation": "portrait"
+  },
+  {
+   "kind": "artwork",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/9/95/Titan_Giant_artwork.jpg/revision/latest",
+   "file": "Titan Giant artwork.jpg",
+   "width": 2000,
+   "height": 1648,
+   "rights": "third-party, linked",
+   "credit": "Artwork by Taro Yamazaki",
+   "art_crop": {
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "focal_point": [
+     0.5,
+     0.5
+    ],
+    "status": "artwork",
+    "source": "Duel Masters Wiki",
+    "frame": "artwork"
+   },
+   "orientation": "landscape"
+  }
+ ],
+ "source": {
+  "url": "https://duelmasters.fandom.com/wiki/Titan_Giant",
+  "revid": 636599,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26"
+ },
+ "frame_classification": {
+  "status": "draft",
+  "method": "card-type-and-printing-date-v1",
+  "types": [
+   "modern-creature",
+   "round-creature"
+  ],
+  "printings": {
+   "dmr-09-009": "round-creature",
+   "dmx-22-a6": "round-creature",
+   "dmex-09-006": "modern-creature",
+   "dmpcd-01-天6": "modern-creature"
+  }
+ },
+ "layout": "portrait",
+ "layout_basis": "image",
+ "face": {
+  "img": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DMR-09/DMR09-009-English.webp",
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DMR-09/DMR09-009-English.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DMR-09/DMR09-009-English.webp",
+   "width": 1490,
+   "height": 2080,
+   "rights": "third-party, hosted",
+   "source": "Wolfvane (English proxies)",
+   "credit": "Wolfvane",
+   "embeddable": true,
+   "printing": "dmr-09-009",
+   "art_crop": {
+    "box": [
+     0.11946309,
+     0.17021277,
+     0.80939597,
+     0.44003868
+    ],
+    "focal_point": [
+     0.52416107,
+     0.39023211
+    ],
+    "status": "default",
+    "source": "Wolfvane (English proxies)",
+    "frame": "round-creature"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DMR-09/DMR09-009-English.webp",
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DMR-09/DMR09-009-English.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DMR-09/DMR09-009-English.webp",
+   "width": 1490,
+   "height": 2080,
+   "rights": "third-party, hosted",
+   "source": "Wolfvane (English proxies)",
+   "credit": "Wolfvane",
+   "embeddable": true,
+   "printing": "dmr-09-009",
+   "art_crop": {
+    "box": [
+     0.11946309,
+     0.17021277,
+     0.80939597,
+     0.44003868
+    ],
+    "focal_point": [
+     0.52416107,
+     0.39023211
+    ],
+    "status": "default",
+    "source": "Wolfvane (English proxies)",
+    "frame": "round-creature"
+   },
+   "orientation": "portrait"
+  },
+  "ja": {
+   "kind": "official-scan",
+   "lang": "ja",
+   "host": "dm.takaratomy.co.jp",
+   "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmr09-009.jpg",
+   "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmr09-009.jpg",
+   "id": "dmr09-009",
+   "source": "Takara Tomy",
+   "credit": "Takara Tomy",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": [
+     0.13076923,
+     0.15969163,
+     0.81076923,
+     0.46035242
+    ],
+    "focal_point": [
+     0.53615384,
+     0.38986784
+    ],
+    "status": "default",
+    "source": "Takara Tomy",
+    "frame": "round-creature"
+   }
+  },
+  "rarity": "Very Rare",
+  "foil": "foil",
+  "lazy": false,
+  "printing": "dmr-09-009",
+  "jaPrinting": "dmr-09-009"
+ },
+ "rulings": [
+  {
+   "id": "38581",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/38581/",
+   "date": "2020-07-10",
+   "verdict": null,
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "Either one, at your choice, because both are triggered abilities waiting to resolve at the same time and you may resolve them in any order.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "バトルゾーンに自分の《つぶやきブルーバード》がいる状況で、《キング・マニフェスト》を「バズレンダ」の追加コストを支払わずにバトルゾーンに出しました。《キング・マニフェスト》のマーク能力を使い、《二角の超人》を召喚してバトルゾーンに出した後、《二角の超人》の「バトルゾーンに出た時」の能力と《つぶやきブルーバード》の能力は、どちらを先に解決しますか？",
+    "en": {
+     "value": "With my 《Tweeting Bluebird》 in the battle zone, I put 《King Manifest》 into the battle zone without paying the additional cost of \"Buzzrender\". After using the mark ability of 《King Manifest》 to summon 《Titan Giant》 and put it into the battle zone, which resolves first: the \"when this creature enters the battle zone\" ability of 《Titan Giant》 or the ability of 《Tweeting Bluebird》?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "好きな方を選んで先に解決します。《つぶやきブルーバード》の能力は、「バズレンダ」のマーク能力を使った時にトリガーする誘発型能力です。《キング・マニフェスト》の能力を使った後で、トリガーし待機している能力が複数あるので、それらを好きな順番で解決します。",
+    "en": {
+     "value": "You choose either one and resolve it first. The ability of 《Tweeting Bluebird》 is a triggered ability that triggers when a \"Buzzrender\" mark ability is used. After the ability of 《King Manifest》 has been used, there are multiple triggered abilities waiting, so you resolve them in any order you like.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:tweeting-bluebird",
+    "ocg:king-manifest"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《キング・マニフェスト》",
+     "url": "https://dmwiki.net/%E3%80%8A%E3%82%AD%E3%83%B3%E3%82%B0%E3%83%BB%E3%83%9E%E3%83%8B%E3%83%95%E3%82%A7%E3%82%B9%E3%83%88%E3%80%8B",
+     "by": "citation"
+    }
+   ]
+  },
+  {
+   "id": "33601",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/33601/",
+   "date": "2020-06-26",
+   "verdict": "no",
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "No. Buzzrender is one continuous process through all mark abilities, so abilities triggered during it are resolved only after all mark abilities finish resolving.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "《キング・マニフェスト》の「バズレンダ」で追加コストを1回支払い、マーク能力が2回使える状況です。1回目のマーク能力を解決して《二角の超人》が表向きになり、そのまま召喚してバトルゾーンに出しました。この時、2回目のマーク能力を解決する前に《二角の超人》の「バトルゾーンに出た時」の能力を使えますか？",
+    "en": {
+     "value": "You are using the \"Buzzrender\" of 《King Manifest》, you paid the additional cost once, and you can use the mark ability twice. You resolve the first mark ability, 《Titan Giant》 becomes face up, and you summon it as is and put it into the battle zone. In this case, can you use 《Titan Giant》's \"when this creature enters the battle zone\" ability before resolving the second mark ability?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "いいえ、使えません。「バズレンダ」はマーク能力を全て解決するところまでが一連の処理になります。マーク能力の解決が全て終わった後、それによって新たにトリガーした能力の解決を行います。",
+    "en": {
+     "value": "No, you cannot. \"Buzzrender\" is a single process that continues until all the mark abilities have been resolved. After all the mark abilities have finished resolving, you resolve the abilities newly triggered as a result.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:king-manifest"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《キング・マニフェスト》",
+     "url": "https://dmwiki.net/%E3%80%8A%E3%82%AD%E3%83%B3%E3%82%B0%E3%83%BB%E3%83%9E%E3%83%8B%E3%83%95%E3%82%A7%E3%82%B9%E3%83%88%E3%80%8B",
+     "by": "citation"
+    }
+   ]
+  }
+ ]
+}

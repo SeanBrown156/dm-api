@@ -1,0 +1,323 @@
+{
+ "id": "plays:dancing-fever",
+ "game": "plays",
+ "faces": [
+  {
+   "name": {
+    "ja": {
+     "value": "ダンシング・フィーバー",
+     "status": "official"
+    },
+    "en": {
+     "value": "Dancing Fever",
+     "status": "community"
+    }
+   },
+   "reading": "Danshingu Fībā",
+   "type": "Spell",
+   "civilizations": [
+    "Nature"
+   ],
+   "cost": 6,
+   "power": null,
+   "mana": 1,
+   "races": [],
+   "keywords": [],
+   "text": {
+    "ja": {
+     "value": "■ 自分の山札の上から6枚を見る。その中から3枚まで自分のマナゾーンに置き、その後、残りをランダムな順番で自分の山札の一番下に置く。（この効果によって使用可能マナは増えない）",
+     "status": "official"
+    },
+    "en": {
+     "value": "■ Look at the top 6 cards of your deck. Put up to 3 of them into your mana zone, then put the rest on the bottom of your deck in a random order. (This effect doesn't increase available mana.)",
+     "status": "community"
+    }
+   }
+  }
+ ],
+ "printings": [
+  {
+   "id": "dmpp-17-dancing-fever",
+   "game": "plays",
+   "card": "plays:dancing-fever",
+   "set": "dmpp-17",
+   "lang": "ja",
+   "rarity": "Rare",
+   "artist": "Yuri Shinjuro",
+   "flavor": {
+    "ja": {
+     "value": "ノリノリダンスをキメれば、大地も喜ぶ大フィーバー！",
+     "status": "official"
+    },
+    "en": {
+     "value": "Nail a groovy dance and the earth itself joins the big fever!",
+     "status": "duelsurfer",
+     "source": {
+      "url": "https://duelmastersplays.fandom.com/wiki/Dancing_Fever",
+      "licence": "Duel Surfer translation of the official Japanese",
+      "retrieved": "2026-11-18",
+      "credit": "Duel Surfer translation"
+     }
+    }
+   },
+   "number": null,
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/full/275900-45c027b5.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/thumb/275900-45c027b5.webp",
+     "width": 728,
+     "height": 1020,
+     "rights": "third-party, hosted",
+     "source": "Duel Surfer render (Play's client assets)",
+     "credit": "Takara Tomy (Play's client art and frames); English text from DM API",
+     "embeddable": true,
+     "printing": "dmpp-17-dancing-fever",
+     "id": 275900,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Surfer render (Play's client assets)",
+      "frame": "spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "digital",
+     "lang": "ja",
+     "host": "dmps.takaratomy.co.jp",
+     "url": "https://dmps.takaratomy.co.jp/card/img/card/275900.png",
+     "width": 360,
+     "height": 504,
+     "id": 275900,
+     "source": "Takara Tomy (Play's)",
+     "credit": "Takara Tomy (Play's)",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Takara Tomy (Play's)",
+      "frame": "spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "digital",
+     "lang": "ja",
+     "source": "Duel Masters Play's Wiki",
+     "host": "duelmastersplays.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmastersplays/images/2/2f/Dancing_Fever.png/revision/latest",
+     "file": "Dancing Fever.png",
+     "width": 360,
+     "height": 504,
+     "rights": "third-party, linked",
+     "printing": "dmpp-17-dancing-fever",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Play's Wiki",
+      "frame": "spell"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/full/275900-45c027b5.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/thumb/275900-45c027b5.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Duel Surfer render (Play's client assets)",
+     "credit": "Takara Tomy (Play's client art and frames); English text from DM API",
+     "width": 728,
+     "height": 1020
+    },
+    "ja": {
+     "url": "https://dmps.takaratomy.co.jp/card/img/card/275900.png",
+     "kind": "digital",
+     "lang": "ja",
+     "source": "Takara Tomy (Play's)",
+     "credit": "Takara Tomy (Play's)",
+     "width": 360,
+     "height": 504
+    }
+   },
+   "illustrator": "yuri-shinjuro",
+   "dmp": {
+    "generate": 100,
+    "dismantle": 20,
+    "source": {
+     "url": "https://dmps.takaratomy.co.jp/card/",
+     "licence": "Publisher reference; no redistribution licence asserted",
+     "retrieved": "2026-12-17",
+     "credit": "Takara Tomy; official card_id 275900"
+    }
+   }
+  }
+ ],
+ "related": [
+  {
+   "id": "ocg:dancing-fever",
+   "relation": "same-card",
+   "differs": [
+    "text"
+   ],
+   "verified": false
+  }
+ ],
+ "tags": [
+  "Mana Acceleration"
+ ],
+ "images": [
+  {
+   "kind": "digital",
+   "lang": "ja",
+   "source": "Duel Masters Play's Wiki",
+   "host": "duelmastersplays.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmastersplays/images/2/2f/Dancing_Fever.png/revision/latest",
+   "file": "Dancing Fever.png",
+   "width": 360,
+   "height": 504,
+   "rights": "third-party, linked",
+   "printing": "dmpp-17-dancing-fever",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Masters Play's Wiki",
+    "frame": "spell"
+   },
+   "orientation": "portrait"
+  },
+  {
+   "kind": "digital",
+   "lang": "ja",
+   "source": "Duel Masters Play's Wiki",
+   "host": "duelmastersplays.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmastersplays/images/2/2c/Dancing_Fever_%28Prize%29.png/revision/latest",
+   "file": "Dancing Fever (Prize).png",
+   "width": 360,
+   "height": 504,
+   "rights": "third-party, linked",
+   "credit": "Prize",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Masters Play's Wiki",
+    "frame": "spell"
+   },
+   "orientation": "portrait"
+  }
+ ],
+ "source": {
+  "url": "https://duelmastersplays.fandom.com/wiki/Dancing_Fever",
+  "revid": 74337,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26"
+ },
+ "frame_classification": {
+  "status": "draft",
+  "method": "card-type-and-printing-date-v1",
+  "types": [
+   "spell"
+  ],
+  "printings": {
+   "dmpp-17-dancing-fever": "spell"
+  }
+ },
+ "layout": "portrait",
+ "layout_basis": "default",
+ "officialId": 275900,
+ "dmp": {
+  "generate": 100,
+  "dismantle": 20,
+  "source": {
+   "url": "https://dmps.takaratomy.co.jp/card/",
+   "licence": "Publisher reference; no redistribution licence asserted",
+   "retrieved": "2026-12-17",
+   "credit": "Takara Tomy; official card_id 275900"
+  }
+ },
+ "face": {
+  "img": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/full/275900-45c027b5.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/thumb/275900-45c027b5.webp",
+   "width": 728,
+   "height": 1020,
+   "rights": "third-party, hosted",
+   "source": "Duel Surfer render (Play's client assets)",
+   "credit": "Takara Tomy (Play's client art and frames); English text from DM API",
+   "embeddable": true,
+   "printing": "dmpp-17-dancing-fever",
+   "id": 275900,
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Surfer render (Play's client assets)",
+    "frame": "spell"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/full/275900-45c027b5.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/thumb/275900-45c027b5.webp",
+   "width": 728,
+   "height": 1020,
+   "rights": "third-party, hosted",
+   "source": "Duel Surfer render (Play's client assets)",
+   "credit": "Takara Tomy (Play's client art and frames); English text from DM API",
+   "embeddable": true,
+   "printing": "dmpp-17-dancing-fever",
+   "id": 275900,
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Surfer render (Play's client assets)",
+    "frame": "spell"
+   },
+   "orientation": "portrait"
+  },
+  "ja": {
+   "kind": "digital",
+   "lang": "ja",
+   "host": "dmps.takaratomy.co.jp",
+   "url": "https://dmps.takaratomy.co.jp/card/img/card/275900.png",
+   "width": 360,
+   "height": 504,
+   "id": 275900,
+   "source": "Takara Tomy (Play's)",
+   "credit": "Takara Tomy (Play's)",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Takara Tomy (Play's)",
+    "frame": "spell"
+   },
+   "orientation": "portrait"
+  },
+  "rarity": "Rare",
+  "foil": "none",
+  "lazy": false,
+  "printing": "dmpp-17-dancing-fever",
+  "jaPrinting": "dmpp-17-dancing-fever"
+ }
+}

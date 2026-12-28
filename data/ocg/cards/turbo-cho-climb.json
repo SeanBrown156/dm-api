@@ -1,0 +1,850 @@
+{
+ "id": "ocg:turbo-cho-climb",
+ "game": "ocg",
+ "faces": [
+  {
+   "name": {
+    "ja": {
+     "value": "罪無 ターボ兆",
+     "status": "official"
+    },
+    "en": {
+     "value": "Turbo Cho, Climb",
+     "status": "community"
+    }
+   },
+   "reading": null,
+   "ruby": "クライム ターボチョウ",
+   "type": "Creature",
+   "civilizations": [
+    "Darkness"
+   ],
+   "cost": 3,
+   "power": "3000",
+   "mana": 1,
+   "races": [
+    "Mafi Gang",
+    "Team Zero"
+   ],
+   "keywords": [
+    "Mugen Climb",
+    "Blocker"
+   ],
+   "text": {
+    "ja": {
+     "value": "1 (自分のクリーチャーを1体タップし、{闇1}支払って、このクリーチャーを自分の手札または墓地から召喚してもよい)\n\nブロッカー（このクリーチャーをタップして、相手クリーチャーの攻撃先をこのクリーチャーに変更してもよい）\n\n■ このクリーチャーは攻撃できない。\n\n■ このクリーチャーがバトルに勝った時、このクリーチャーを破壊する。",
+     "status": "official"
+    },
+    "en": {
+     "value": "Mugen Climb 1 (You may summon this creature from your hand or graveyard by tapping 1 of your creatures and paying {darkness 1}.)\n\nBlocker (Whenever an opponent's creature attacks, you may tap this creature to stop the attack. Then the 2 creatures battle.)\n\n■ This creature can't attack.\n\n■ When this creature wins a battle, destroy it.",
+     "status": "community"
+    }
+   }
+  }
+ ],
+ "printings": [
+  {
+   "id": "dmex-13-060",
+   "game": "ocg",
+   "card": "ocg:turbo-cho-climb",
+   "set": "dmex-13",
+   "lang": "ja",
+   "rarity": "Common",
+   "artist": "500siki",
+   "flavor": {
+    "ja": {
+     "value": "無限の闇から乗り物型の罪無を各々ムゲンクライムし、誰が一番早いか競うという遊びが戯具の中で流行っている。",
+     "status": "official"
+    },
+    "en": {
+     "value": "There is a game ongoing among the Gigs where they compete to see who can be the first to Mugen Climb a vehicle-shaped Climb out of the infinite darkness.",
+     "status": "community"
+    }
+   },
+   "number": "60/84",
+   "variant": null,
+   "images": [
+    {
+     "kind": "generated-translation",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmex-13/full/dmex-13-060-c9e0420d.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmex-13/thumb/dmex-13-060-c9e0420d.webp",
+     "width": 1300,
+     "height": 1816,
+     "rights": "third-party, hosted",
+     "source": "Duel Surfer translation",
+     "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+     "embeddable": true,
+     "printing": "dmex-13-060",
+     "generated": {
+      "by": "duelsurfer-generated",
+      "method": "Duel Surfer: Japanese text removed, English set from DM API",
+      "date": "2026-12-26",
+      "from": null,
+      "fromNote": "Japanese card picture; no source address recorded",
+      "decision": "0066",
+      "issue": 362,
+      "text": [
+       {
+        "status": "community",
+        "sources": []
+       }
+      ],
+      "aiPlate": false,
+      "rightsNote": "Card art belongs to Takara Tomy, Wizards of the Coast and Shogakukan. English lettering by Duel Surfer. Taken down on request.",
+      "approvedBy": "Duel Surfer"
+     },
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmex-13/tile/dmex-13-060-c9e0420d.webp",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Surfer translation",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DMEX-13/DMEX-13-060-Turbo-Cho-Climb.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DMEX-13/DMEX-13-060-Turbo-Cho-Climb.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DMEX-13/DMEX-13-060-Turbo-Cho-Climb.webp",
+     "width": 1490,
+     "height": 2080,
+     "rights": "third-party, hosted",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "embeddable": true,
+     "printing": "dmex-13-060",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.17963497,
+       0.86040268,
+       0.39961575
+      ],
+      "focal_point": [
+       0.5,
+       0.37944285
+      ],
+      "status": "default",
+      "source": "Wolfvane (English proxies)",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/298-DMEX-13-The-Great-4-Rising-Powerful-Link-Pack/Dmex13-60.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/298-DMEX-13-The-Great-4-Rising-Powerful-Link-Pack/Dmex13-60.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dmex-13-060",
+     "path": "298 DMEX-13 The Great 4 Rising → Powerful Link Pack/Dmex13-60.png",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.17963497,
+       0.86040268,
+       0.39961575
+      ],
+      "focal_point": [
+       0.5,
+       0.37944285
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmex13-060.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmex13-060.jpg",
+     "id": "dmex13-060",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.07076923,
+       0.17951542,
+       0.86,
+       0.39977974
+      ],
+      "focal_point": [
+       0.50076923,
+       0.37940529
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "modern-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmex13/dmex13-060.webp",
+     "id": "dmex13-060",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "modern-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/e/e4/Dmex13-60.jpg/revision/latest",
+     "file": "dmex13-60.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dmex-13-060",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "C",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmex13-060",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmex-13/full/dmex-13-060-c9e0420d.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmex-13/tile/dmex-13-060-c9e0420d.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmex-13/thumb/dmex-13-060-c9e0420d.webp",
+     "kind": "generated-translation",
+     "lang": "en",
+     "source": "Duel Surfer translation",
+     "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+     "width": 1300,
+     "height": 1816
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmex13-060.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmex13-060.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "500siki"
+  },
+  {
+   "id": "dmex-18-062",
+   "game": "ocg",
+   "card": "ocg:turbo-cho-climb",
+   "set": "dmex-18",
+   "lang": "ja",
+   "rarity": "Common",
+   "artist": "500siki",
+   "flavor": {},
+   "number": "62/75",
+   "variant": null,
+   "images": [
+    {
+     "kind": "generated-translation",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmex-18/full/dmex-18-062-59a22a54.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmex-18/thumb/dmex-18-062-59a22a54.webp",
+     "width": 1300,
+     "height": 1816,
+     "rights": "third-party, hosted",
+     "source": "Duel Surfer translation",
+     "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+     "embeddable": true,
+     "printing": "dmex-18-062",
+     "generated": {
+      "by": "duelsurfer-generated",
+      "method": "Duel Surfer: Japanese text removed, English set from DM API",
+      "date": "2026-12-26",
+      "from": null,
+      "fromNote": "Japanese card picture; no source address recorded",
+      "decision": "0066",
+      "issue": 362,
+      "text": [
+       {
+        "status": "community",
+        "sources": []
+       }
+      ],
+      "aiPlate": false,
+      "rightsNote": "Card art belongs to Takara Tomy, Wizards of the Coast and Shogakukan. English lettering by Duel Surfer. Taken down on request.",
+      "approvedBy": "Duel Surfer"
+     },
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmex-18/tile/dmex-18-062-59a22a54.webp",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Surfer translation",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/329-DMEX-18-20th-Anniversary-Huge-Thanks-Memorial-Pack-The-Chapter-of-The-Shadow-Parallel-Masters/Dmex18-62.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/329-DMEX-18-20th-Anniversary-Huge-Thanks-Memorial-Pack-The-Chapter-of-The-Shadow-Parallel-Masters/Dmex18-62.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dmex-18-062",
+     "path": "329 DMEX-18 20th Anniversary Huge Thanks Memorial Pack - The Chapter of The Shadow Parallel Masters/Dmex18-62.png",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.17963497,
+       0.86040268,
+       0.39961575
+      ],
+      "focal_point": [
+       0.5,
+       0.37944285
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmex18-062.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmex18-062.jpg",
+     "id": "dmex18-062",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.07076923,
+       0.17951542,
+       0.86,
+       0.39977974
+      ],
+      "focal_point": [
+       0.50076923,
+       0.37940529
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "modern-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmex18/dmex18-062.webp",
+     "id": "dmex18-062",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "modern-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/7/72/Dmex18-62.jpg/revision/latest",
+     "file": "dmex18-62.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dmex-18-062",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "C",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmex18-062",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmex-18/full/dmex-18-062-59a22a54.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmex-18/tile/dmex-18-062-59a22a54.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmex-18/thumb/dmex-18-062-59a22a54.webp",
+     "kind": "generated-translation",
+     "lang": "en",
+     "source": "Duel Surfer translation",
+     "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+     "width": 1300,
+     "height": 1816
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmex18-062.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmex18-062.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "500siki"
+  },
+  {
+   "id": "dmbd-22-022",
+   "game": "ocg",
+   "card": "ocg:turbo-cho-climb",
+   "set": "dmbd-22",
+   "lang": "ja",
+   "rarity": "Common",
+   "artist": "500siki",
+   "flavor": {},
+   "number": "22/25",
+   "variant": null,
+   "images": [
+    {
+     "kind": "generated-translation",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmbd-22/full/dmbd-22-022-7fa2f7e2.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmbd-22/thumb/dmbd-22-022-7fa2f7e2.webp",
+     "width": 1300,
+     "height": 1816,
+     "rights": "third-party, hosted",
+     "source": "Duel Surfer translation",
+     "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+     "embeddable": true,
+     "printing": "dmbd-22-022",
+     "generated": {
+      "by": "duelsurfer-generated",
+      "method": "Duel Surfer: Japanese text removed, English set from DM API",
+      "date": "2026-12-26",
+      "from": null,
+      "fromNote": "Japanese card picture; no source address recorded",
+      "decision": "0066",
+      "issue": 362,
+      "text": [
+       {
+        "status": "community",
+        "sources": []
+       }
+      ],
+      "aiPlate": false,
+      "rightsNote": "Card art belongs to Takara Tomy, Wizards of the Coast and Shogakukan. English lettering by Duel Surfer. Taken down on request.",
+      "approvedBy": "Duel Surfer"
+     },
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmbd-22/tile/dmbd-22-022-7fa2f7e2.webp",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Surfer translation",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/348-DMBD-22-Chronicle-Dark-Side-Deck-Zero-Birth/Dmbd22-22.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/348-DMBD-22-Chronicle-Dark-Side-Deck-Zero-Birth/Dmbd22-22.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dmbd-22-022",
+     "path": "348 DMBD-22 Chronicle Dark Side Deck - Zero Birth/Dmbd22-22.png",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.17963497,
+       0.86040268,
+       0.39961575
+      ],
+      "focal_point": [
+       0.5,
+       0.37944285
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmbd22-022.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmbd22-022.jpg",
+     "id": "dmbd22-022",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.07076923,
+       0.17951542,
+       0.86,
+       0.39977974
+      ],
+      "focal_point": [
+       0.50076923,
+       0.37940529
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "modern-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmbd22/dmbd22-022.webp",
+     "id": "dmbd22-022",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "modern-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/c/c4/Dmbd22-22.jpg/revision/latest",
+     "file": "dmbd22-22.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dmbd-22-022",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "C",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmbd22-022",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmbd-22/full/dmbd-22-022-7fa2f7e2.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmbd-22/tile/dmbd-22-022-7fa2f7e2.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmbd-22/thumb/dmbd-22-022-7fa2f7e2.webp",
+     "kind": "generated-translation",
+     "lang": "en",
+     "source": "Duel Surfer translation",
+     "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+     "width": 1300,
+     "height": 1816
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmbd22-022.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmbd22-022.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "500siki"
+  }
+ ],
+ "related": [],
+ "tags": [
+  "OCG",
+  "OCG Only",
+  "Reverse Slayer"
+ ],
+ "images": [
+  {
+   "kind": "official-scan",
+   "lang": "ja",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/c/c4/Dmbd22-22.jpg/revision/latest",
+   "file": "dmbd22-22.jpg",
+   "width": 650,
+   "height": 908,
+   "rights": "third-party, linked",
+   "printing": "dmbd-22-022",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Masters Wiki",
+    "frame": "modern-creature"
+   },
+   "orientation": "portrait"
+  }
+ ],
+ "source": {
+  "url": "https://duelmasters.fandom.com/wiki/Turbo_Cho%2C_Climb",
+  "revid": 595074,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26"
+ },
+ "aliases": [
+  {
+   "value": "Turbo Cho",
+   "lang": "en",
+   "kind": "short"
+  }
+ ],
+ "frame_classification": {
+  "status": "draft",
+  "method": "card-type-and-printing-date-v1",
+  "types": [
+   "modern-creature"
+  ],
+  "printings": {
+   "dmex-13-060": "modern-creature",
+   "dmex-18-062": "modern-creature",
+   "dmbd-22-022": "modern-creature"
+  }
+ },
+ "layout": "portrait",
+ "layout_basis": "image",
+ "face": {
+  "img": {
+   "kind": "generated-translation",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmbd-22/full/dmbd-22-022-7fa2f7e2.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmbd-22/thumb/dmbd-22-022-7fa2f7e2.webp",
+   "width": 1300,
+   "height": 1816,
+   "rights": "third-party, hosted",
+   "source": "Duel Surfer translation",
+   "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+   "embeddable": true,
+   "printing": "dmbd-22-022",
+   "generated": {
+    "by": "duelsurfer-generated",
+    "method": "Duel Surfer: Japanese text removed, English set from DM API",
+    "date": "2026-12-26",
+    "from": null,
+    "fromNote": "Japanese card picture; no source address recorded",
+    "decision": "0066",
+    "issue": 362,
+    "text": [
+     {
+      "status": "community",
+      "sources": []
+     }
+    ],
+    "aiPlate": false,
+    "rightsNote": "Card art belongs to Takara Tomy, Wizards of the Coast and Shogakukan. English lettering by Duel Surfer. Taken down on request.",
+    "approvedBy": "Duel Surfer"
+   },
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmbd-22/tile/dmbd-22-022-7fa2f7e2.webp",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Surfer translation",
+    "frame": "modern-creature"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "generated-translation",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmbd-22/full/dmbd-22-022-7fa2f7e2.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmbd-22/thumb/dmbd-22-022-7fa2f7e2.webp",
+   "width": 1300,
+   "height": 1816,
+   "rights": "third-party, hosted",
+   "source": "Duel Surfer translation",
+   "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+   "embeddable": true,
+   "printing": "dmbd-22-022",
+   "generated": {
+    "by": "duelsurfer-generated",
+    "method": "Duel Surfer: Japanese text removed, English set from DM API",
+    "date": "2026-12-26",
+    "from": null,
+    "fromNote": "Japanese card picture; no source address recorded",
+    "decision": "0066",
+    "issue": 362,
+    "text": [
+     {
+      "status": "community",
+      "sources": []
+     }
+    ],
+    "aiPlate": false,
+    "rightsNote": "Card art belongs to Takara Tomy, Wizards of the Coast and Shogakukan. English lettering by Duel Surfer. Taken down on request.",
+    "approvedBy": "Duel Surfer"
+   },
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmbd-22/tile/dmbd-22-022-7fa2f7e2.webp",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Surfer translation",
+    "frame": "modern-creature"
+   },
+   "orientation": "portrait"
+  },
+  "ja": {
+   "kind": "official-scan",
+   "lang": "ja",
+   "host": "dm.takaratomy.co.jp",
+   "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmbd22-022.jpg",
+   "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmbd22-022.jpg",
+   "id": "dmbd22-022",
+   "source": "Takara Tomy",
+   "credit": "Takara Tomy",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": [
+     0.07076923,
+     0.17951542,
+     0.86,
+     0.39977974
+    ],
+    "focal_point": [
+     0.50076923,
+     0.37940529
+    ],
+    "status": "default",
+    "source": "Takara Tomy",
+    "frame": "modern-creature"
+   }
+  },
+  "rarity": "Common",
+  "foil": "none",
+  "lazy": false,
+  "printing": "dmbd-22-022",
+  "jaPrinting": "dmbd-22-022"
+ },
+ "rulings": [
+  {
+   "id": "41664",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/41664/",
+   "date": "2022-07-28",
+   "verdict": "yes",
+   "role": "ref",
+   "answer_short": {
+    "value": "Yes. Kirifudash and Mugen Climb are alternative costs, not cost-reduction abilities.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "相手の《煌ノ裁徒 ダイヤモン星》がバトルゾーンにいる状況です。自分は「キリフダッシュ」や「ムゲンクライム」を使えますか？",
+    "en": {
+     "value": "The opponent's 《Diamond Star, Kiramekinosabato》 is in the battle zone. Can I use \"Kirifudash\" or \"Mugen Climb\"?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "はい、使えます。「キリフダッシュ」と「ムゲンクライム」は代替コストであり、コストを少なくする能力ではありません。",
+    "en": {
+     "value": "Yes, you can. \"Kirifudash\" and \"Mugen Climb\" are alternative costs, not abilities that reduce the cost.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:diamond-star-kiramekinosabato",
+    "ocg:momodachi-monkid"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《煌ノ裁徒 ダイヤモン星》",
+     "url": "https://dmwiki.net/%E3%80%8A%E7%85%8C%E3%83%8E%E8%A3%81%E5%BE%92+%E3%83%80%E3%82%A4%E3%83%A4%E3%83%A2%E3%83%B3%E6%98%9F%E3%80%8B",
+     "by": "citation"
+    }
+   ]
+  }
+ ]
+}

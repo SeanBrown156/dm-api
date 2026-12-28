@@ -1,0 +1,933 @@
+{
+ "id": "ocg:bolmeteus-echo-imitating-flame",
+ "game": "ocg",
+ "faces": [
+  {
+   "name": {
+    "ja": {
+     "value": "模倣の炎 ボルメテウス・エコー",
+     "status": "official"
+    },
+    "en": {
+     "value": "Bolmeteus Echo, Imitating Flame",
+     "status": "community"
+    }
+   },
+   "reading": null,
+   "type": "Creature",
+   "civilizations": [
+    "Water",
+    "Darkness"
+   ],
+   "cost": 5,
+   "power": "3000",
+   "mana": 1,
+   "races": [
+    "Million Flame"
+   ],
+   "keywords": [],
+   "text": {
+    "ja": {
+     "value": "■ このクリーチャーが出た時、相手の手札を1枚見ないで選び、持ち主の超次元ゾーンに置く。その後、次のうちいずれか1つを選ぶ。\n:► それが呪文なら、自分はコストを支払わずに唱えてもよい。\n:► それがクリーチャーなら、それが超次元ゾーンを離れるまで、このクリーチャーはそのクリーチャーになる。",
+     "status": "official"
+    },
+    "en": {
+     "value": "■ When you put this creature, choose a card from your opponent's hand at random and put it into its owner's hyperspatial zone. Then choose one of the following.\n:► If it's a spell, you may cast it for no cost.\n:► If it's a creature, this creature becomes that creature until it leaves their hyperspatial zone.",
+     "status": "community"
+    }
+   }
+  }
+ ],
+ "printings": [
+  {
+   "id": "dm25-ex2-033",
+   "game": "ocg",
+   "card": "ocg:bolmeteus-echo-imitating-flame",
+   "set": "dm25-ex2",
+   "lang": "ja",
+   "rarity": "Very Rare",
+   "artist": "Soto Kuzutani",
+   "flavor": {
+    "ja": {
+     "value": "その怒りは反響し続ける。",
+     "status": "official"
+    },
+    "en": {
+     "value": "That rage continues to resonate.",
+     "status": "community"
+    }
+   },
+   "number": "33/105",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/446-DM25-EX2-DreaM-vs-Nightmare-DueKing-WDreaM-2025/Dm25ex2-33.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/446-DM25-EX2-DreaM-vs-Nightmare-DueKing-WDreaM-2025/Dm25ex2-33.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dm25-ex2-033",
+     "path": "446 DM25-EX2 DreaM vs Nightmare DueKing WDreaM 2025/Dm25ex2-33.png",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.17963497,
+       0.86040268,
+       0.39961575
+      ],
+      "focal_point": [
+       0.5,
+       0.37944285
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "duelonline.online",
+     "url": "https://duelonline.online/cards/8ac773bc-bda3-5e1c-9d54-a39a96492ec4.jpg?view=full",
+     "thumb": "https://duelonline.online/cards/8ac773bc-bda3-5e1c-9d54-a39a96492ec4.jpg?view=grid",
+     "printing": "dm25-ex2-033",
+     "id": "8ac773bc-bda3-5e1c-9d54-a39a96492ec4",
+     "rights": "third-party, linked",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.17963497,
+       0.86040268,
+       0.39961575
+      ],
+      "focal_point": [
+       0.5,
+       0.37944285
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "modern-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm25ex2-033.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm25ex2-033.jpg",
+     "id": "dm25ex2-033",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.07076923,
+       0.17951542,
+       0.86,
+       0.39977974
+      ],
+      "focal_point": [
+       0.50076923,
+       0.37940529
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "modern-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dm25ex2/dm25ex2-033.webp",
+     "id": "dm25ex2-033",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "modern-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/b/b5/Dm25ex2-33.jpg/revision/latest",
+     "file": "dm25ex2-33.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dm25-ex2-033",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "VR",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dm25ex2-033",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/446-DM25-EX2-DreaM-vs-Nightmare-DueKing-WDreaM-2025/Dm25ex2-33.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/446-DM25-EX2-DreaM-vs-Nightmare-DueKing-WDreaM-2025/Dm25ex2-33.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "width": 745,
+     "height": 1041
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm25ex2-033.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm25ex2-033.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "soto-kuzutani"
+  }
+ ],
+ "related": [],
+ "tags": [
+  "OCG",
+  "OCG Only",
+  "Come Into Play Trigger",
+  "Card Discard",
+  "For No Cost",
+  "Bolmeteus"
+ ],
+ "images": [
+  {
+   "kind": "official-scan",
+   "lang": "ja",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/b/b5/Dm25ex2-33.jpg/revision/latest",
+   "file": "dm25ex2-33.jpg",
+   "width": 650,
+   "height": 908,
+   "rights": "third-party, linked",
+   "printing": "dm25-ex2-033",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Masters Wiki",
+    "frame": "modern-creature"
+   },
+   "orientation": "portrait"
+  },
+  {
+   "kind": "artwork",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/c/c8/Bolmeteus_Echo%2C_Imitating_Flame_artwork.jpg/revision/latest",
+   "file": "Bolmeteus Echo, Imitating Flame artwork.jpg",
+   "width": 1000,
+   "height": 926,
+   "rights": "third-party, linked",
+   "credit": "Artwork by Soto Kuzutani",
+   "art_crop": {
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "focal_point": [
+     0.5,
+     0.5
+    ],
+    "status": "artwork",
+    "source": "Duel Masters Wiki",
+    "frame": "artwork"
+   },
+   "orientation": "landscape"
+  }
+ ],
+ "source": {
+  "url": "https://duelmasters.fandom.com/wiki/Bolmeteus_Echo%2C_Imitating_Flame",
+  "revid": 671320,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26"
+ },
+ "aliases": [
+  {
+   "value": "Bolmeteus Echo",
+   "lang": "en",
+   "kind": "short"
+  }
+ ],
+ "frame_classification": {
+  "status": "draft",
+  "method": "card-type-and-printing-date-v1",
+  "types": [
+   "modern-creature"
+  ],
+  "printings": {
+   "dm25-ex2-033": "modern-creature"
+  }
+ },
+ "layout": "portrait",
+ "layout_basis": "image",
+ "face": {
+  "img": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/446-DM25-EX2-DreaM-vs-Nightmare-DueKing-WDreaM-2025/Dm25ex2-33.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/446-DM25-EX2-DreaM-vs-Nightmare-DueKing-WDreaM-2025/Dm25ex2-33.webp",
+   "width": 745,
+   "height": 1041,
+   "rights": "third-party, hosted",
+   "source": "Lazy (Duel Online English scans)",
+   "credit": "Lazy (Duel Online English scans)",
+   "embeddable": true,
+   "printing": "dm25-ex2-033",
+   "path": "446 DM25-EX2 DreaM vs Nightmare DueKing WDreaM 2025/Dm25ex2-33.png",
+   "art_crop": {
+    "box": [
+     0.06979866,
+     0.17963497,
+     0.86040268,
+     0.39961575
+    ],
+    "focal_point": [
+     0.5,
+     0.37944285
+    ],
+    "status": "default",
+    "source": "Lazy (Duel Online English scans)",
+    "frame": "modern-creature"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/446-DM25-EX2-DreaM-vs-Nightmare-DueKing-WDreaM-2025/Dm25ex2-33.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/446-DM25-EX2-DreaM-vs-Nightmare-DueKing-WDreaM-2025/Dm25ex2-33.webp",
+   "width": 745,
+   "height": 1041,
+   "rights": "third-party, hosted",
+   "source": "Lazy (Duel Online English scans)",
+   "credit": "Lazy (Duel Online English scans)",
+   "embeddable": true,
+   "printing": "dm25-ex2-033",
+   "path": "446 DM25-EX2 DreaM vs Nightmare DueKing WDreaM 2025/Dm25ex2-33.png",
+   "art_crop": {
+    "box": [
+     0.06979866,
+     0.17963497,
+     0.86040268,
+     0.39961575
+    ],
+    "focal_point": [
+     0.5,
+     0.37944285
+    ],
+    "status": "default",
+    "source": "Lazy (Duel Online English scans)",
+    "frame": "modern-creature"
+   },
+   "orientation": "portrait"
+  },
+  "ja": {
+   "kind": "official-scan",
+   "lang": "ja",
+   "host": "dm.takaratomy.co.jp",
+   "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm25ex2-033.jpg",
+   "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm25ex2-033.jpg",
+   "id": "dm25ex2-033",
+   "source": "Takara Tomy",
+   "credit": "Takara Tomy",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": [
+     0.07076923,
+     0.17951542,
+     0.86,
+     0.39977974
+    ],
+    "focal_point": [
+     0.50076923,
+     0.37940529
+    ],
+    "status": "default",
+    "source": "Takara Tomy",
+    "frame": "modern-creature"
+   }
+  },
+  "rarity": "Very Rare",
+  "foil": "foil",
+  "lazy": true,
+  "printing": "dm25-ex2-033",
+  "jaPrinting": "dm25-ex2-033"
+ },
+ "rulings": [
+  {
+   "id": "40915",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/40915/",
+   "date": "2022-02-18",
+   "verdict": null,
+   "role": "similar",
+   "answer_short": {
+    "value": "The 《Gyou Kinari, The Wicked Evil》 player chooses 1 creature belonging to the 《Akashic Parallel》 player, because 《Akashic Parallel》 is still the source of the effect.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "相手の《The邪悪 寄成ギョウ》がバトルゾーンにいる状況で、自分は《アカシック・パラレル》をバトルゾーンに出しました。この「出た時」の能力はかわりに《The邪悪 寄成ギョウ》側のプレイヤーが使いますが、その効果でどちらのプレイヤーのクリーチャーを選ぶことになりますか？",
+    "en": {
+     "value": "While my opponent's 《Gyou Kinari, The Wicked Evil》 is in the battle zone, I put 《Akashic Parallel》 into the battle zone. The opponent on the 《Gyou Kinari, The Wicked Evil》 side uses this \"when put into the battle zone\" ability instead, but whose creature will be chosen by that effect?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "《The邪悪 寄成ギョウ》側のプレイヤーが《アカシック・パラレル》側のクリーチャーを１体選びます。\n効果を発揮しているのは《アカシック・パラレル》のままですので、《アカシック・パラレル》が選んだクリーチャーになります。",
+    "en": {
+     "value": "The player on the 《Gyou Kinari, The Wicked Evil》 side chooses 1 creature on the 《Akashic Parallel》 side.\nSince the one producing the effect is still 《Akashic Parallel》, the creature becomes one chosen by 《Akashic Parallel》.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:gyou-kinari-the-wicked-evil",
+    "ocg:akashic-parallel"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《アカシック・パラレル》",
+     "url": "https://dmwiki.net/%E3%80%8A%E3%82%A2%E3%82%AB%E3%82%B7%E3%83%83%E3%82%AF%E3%83%BB%E3%83%91%E3%83%A9%E3%83%AC%E3%83%AB%E3%80%8B",
+     "by": "citation"
+    }
+   ]
+  },
+  {
+   "id": "40914",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/40914/",
+   "date": "2022-02-18",
+   "verdict": "no",
+   "role": "similar",
+   "answer_short": {
+    "value": "No. Even though the ability is gained while resolving the \"when put into the battle zone\" ability, it has not triggered, so it cannot be used.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "《アカシック・パラレル》の「出た時」の能力で、相手の《天災 デドダム》を選びました。自分はその「出た時」の能力を使えますか？",
+    "en": {
+     "value": "With the \"when put into the battle zone\" ability of 《Akashic Parallel》, I chose my opponent's 《Deddam, Disaster》. Can I use that \"when put into the battle zone\" ability?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "いいえ、使えません。「出た時」の能力を解決した結果、新たに「出た時」の能力を得たとしても、それはトリガーしていないので使えません。",
+    "en": {
+     "value": "No, you cannot. Even if you newly gain a \"when put into the battle zone\" ability as a result of resolving the \"when put into the battle zone\" ability, it has not triggered, so you cannot use it.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:akashic-parallel",
+    "ocg:deddam-disaster"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《アカシック・パラレル》",
+     "url": "https://dmwiki.net/%E3%80%8A%E3%82%A2%E3%82%AB%E3%82%B7%E3%83%83%E3%82%AF%E3%83%BB%E3%83%91%E3%83%A9%E3%83%AC%E3%83%AB%E3%80%8B",
+     "by": "citation"
+    }
+   ]
+  },
+  {
+   "id": "40913",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/40913/",
+   "date": "2022-02-18",
+   "verdict": null,
+   "role": "similar",
+   "answer_short": {
+    "value": "The \"when put on\" ability of 《Dead Damned, Triple S-Rank Disaster》 does not trigger; only the \"when it enters\" ability of 《Deddam, Disaster》 does, because 《Akashic Parallel》 is still 《Deddam, Disaster》 through its carried-over continuous effect.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "《アカシック・パラレル》の「自分のターンのはじめに」の能力で、相手の《天災 デドダム》を選び、《天災 デドダム》になりました。\nその後、《天災 デドダム》になった《アカシック・パラレル》が《SSS級天災 デッドダムド》に進化した時、《SSS級天災 デッドダムド》の「重ねた時」の能力はどうなりますか？",
+    "en": {
+     "value": "With the \"at the start of your turn\" ability of 《Akashic Parallel》, you chose your opponent's 《Deddam, Disaster》, and it became 《Deddam, Disaster》.\nAfterward, when that 《Akashic Parallel》, which has become 《Deddam, Disaster》, is Evolved into 《Dead Damned, Triple S-Rank Disaster》, what happens with the \"when put on\" ability of 《Dead Damned, Triple S-Rank Disaster》?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "《SSS級天災 デッドダムド》の「重ねた時」の能力はトリガーせず、《天災 デドダム》の「出た時」の能力がトリガーします。\n《アカシック・パラレル》は、自身の継続的効果により《天災 デドダム》になっています。この効果は《アカシック・パラレル》が進化しても引き継がれます。《SSS級天災 デッドダムド》が進化しても、「出た時」の能力がトリガーするタイミングでは、すでに《天災 デドダム》になっていますので、《天災 デドダム》の「出た時」の能力のみがトリガーします。",
+    "en": {
+     "value": "The \"when put on\" ability of 《Dead Damned, Triple S-Rank Disaster》 does not trigger, and the \"when it enters\" ability of 《Deddam, Disaster》 triggers.\n《Akashic Parallel》 has become 《Deddam, Disaster》 through its own continuous effect. This effect is carried over even when 《Akashic Parallel》 is Evolved. Even if it is Evolved into 《Dead Damned, Triple S-Rank Disaster》, at the timing when the \"when it enters\" ability would trigger it is already 《Deddam, Disaster》, so only the \"when it enters\" ability of 《Deddam, Disaster》 triggers.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:akashic-parallel",
+    "ocg:deddam-disaster",
+    "ocg:dead-damned-triple-s-rank-disaster",
+    "ocg:memotta-mysterious-being"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《アカシック・パラレル》",
+     "url": "https://dmwiki.net/%E3%80%8A%E3%82%A2%E3%82%AB%E3%82%B7%E3%83%83%E3%82%AF%E3%83%BB%E3%83%91%E3%83%A9%E3%83%AC%E3%83%AB%E3%80%8B",
+     "by": "citation"
+    }
+   ]
+  },
+  {
+   "id": "40910",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/40910/",
+   "date": "2022-02-18",
+   "verdict": "no",
+   "role": "similar",
+   "answer_short": {
+    "value": "No. 《Akashic Parallel》 ends up as the creature chosen by the second use of the ability.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "《Dの機関 オール・フォー・ワン》の「Dスイッチ」で《アカシック・パラレル》の「出た時」の能力をかわりに２回使った場合、相手のクリーチャーを２体選んで、選んだ両方のクリーチャーの能力を得られますか？",
+    "en": {
+     "value": "If you use the \"when this enters\" ability of 《Akashic Parallel》 twice instead via the \"Denjara Switch\" of 《All for One, Machine of D》, can you choose two of your opponent's creatures and gain the abilities of both chosen creatures?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "いいえ、最終的に《アカシック・パラレル》は２回目の能力で選んだクリーチャーになります。",
+    "en": {
+     "value": "No, in the end 《Akashic Parallel》 becomes the creature chosen by the second use of the ability.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:all-for-one-machine-of-d",
+    "ocg:akashic-parallel"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《アカシック・パラレル》",
+     "url": "https://dmwiki.net/%E3%80%8A%E3%82%A2%E3%82%AB%E3%82%B7%E3%83%83%E3%82%AF%E3%83%BB%E3%83%91%E3%83%A9%E3%83%AC%E3%83%AB%E3%80%8B",
+     "by": "citation"
+    }
+   ]
+  },
+  {
+   "id": "40909",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/40909/",
+   "date": "2022-02-18",
+   "verdict": "no",
+   "role": "similar",
+   "answer_short": {
+    "value": "No. That ability triggers when the card is put into the graveyard, and the card put there was 《Akashic Parallel》, not 《Iwashin, One Man Army》.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "《アカシック・パラレル》の「出た時」の能力で、相手の《一なる部隊 イワシン》を選びました。\nこの《アカシック・パラレル》を破壊した時、自分はその「このクリーチャーがどこからでも墓地に置かれた時」の能力を使えますか？",
+    "en": {
+     "value": "With the \"when this creature enters the battle zone\" ability of 《Akashic Parallel》, I chose my opponent's 《Iwashin, One Man Army》.\nWhen this 《Akashic Parallel》 is destroyed, can I use its \"when this creature is put into the graveyard from anywhere\" ability?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "いいえ、使えません。「どこからでも墓地に置かれた時」の能力は「破壊された時」と異なり、墓地に置いた時にトリガーする能力です。破壊された時点では《一なる部隊 イワシン》でしたが、墓地に置いたのは《アカシック・パラレル》ですので、「どこからでも墓地に置かれた時」の能力もトリガーしません。",
+    "en": {
+     "value": "No, you cannot. Unlike \"when destroyed,\" the \"when put into the graveyard from anywhere\" ability triggers when the card is put into the graveyard. At the time it was destroyed it was 《Iwashin, One Man Army》, but the card that was put into the graveyard was 《Akashic Parallel》, so the \"when put into the graveyard from anywhere\" ability does not trigger either.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:akashic-parallel",
+    "ocg:iwashin-one-man-army",
+    "ocg:memotta-mysterious-being",
+    "ocg:memotta-peace-of-the-abyss"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《アカシック・パラレル》",
+     "url": "https://dmwiki.net/%E3%80%8A%E3%82%A2%E3%82%AB%E3%82%B7%E3%83%83%E3%82%AF%E3%83%BB%E3%83%91%E3%83%A9%E3%83%AC%E3%83%AB%E3%80%8B",
+     "by": "citation"
+    }
+   ]
+  },
+  {
+   "id": "40908",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/40908/",
+   "date": "2022-02-18",
+   "verdict": "yes",
+   "role": "similar",
+   "answer_short": {
+    "value": "Yes, because at the time it was destroyed it was 《Propeller Mutant》, so that ability triggers even though 《Akashic Parallel》 is the card put into the graveyard.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "《アカシック・パラレル》の「出た時」の能力で、相手の《飛行男》を選びました。\nこの《アカシック・パラレル》を破壊した時、自分はその「破壊された時」の能力を使えますか？",
+    "en": {
+     "value": "With the \"when this creature enters\" ability of 《Akashic Parallel》, I chose my opponent's 《Propeller Mutant》.\nWhen this 《Akashic Parallel》 is destroyed, can I use its \"when destroyed\" ability?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "はい、使えます。墓地に置いたのは《アカシック・パラレル》ですが、破壊された時点では《飛行男》でしたので、その能力がトリガーするためです。",
+    "en": {
+     "value": "Yes, you can. Although the card put into the graveyard is 《Akashic Parallel》, it was 《Propeller Mutant》 at the time it was destroyed, so that ability triggers.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:akashic-parallel",
+    "ocg:propeller-mutant",
+    "ocg:memotta-mysterious-being"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《アカシック・パラレル》",
+     "url": "https://dmwiki.net/%E3%80%8A%E3%82%A2%E3%82%AB%E3%82%B7%E3%83%83%E3%82%AF%E3%83%BB%E3%83%91%E3%83%A9%E3%83%AC%E3%83%AB%E3%80%8B",
+     "by": "citation"
+    }
+   ]
+  },
+  {
+   "id": "40907",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/40907/",
+   "date": "2022-02-18",
+   "verdict": "yes",
+   "role": "similar",
+   "answer_short": {
+    "value": "Yes. The replacement effect applies, so 《Akashic Parallel》 is put into your mana zone instead of the graveyard.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "《アカシック・パラレル》の「出た時」の能力で、相手の《無敵の咆哮》を選びました。\nこの《アカシック・パラレル》を破壊する時、自分はその「破壊される時、墓地に置くかわりに」の置換効果を適用しますか？",
+    "en": {
+     "value": "With the \"when this enters\" ability of 《Akashic Parallel》, I chose my opponent's 《Mighty Shouter》.\nWhen this 《Akashic Parallel》 is destroyed, do I apply its \"when destroyed, instead of putting it into the graveyard\" replacement effect?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "はい、適用され、《アカシック・パラレル》は自分のマナゾーンに置かれます。",
+    "en": {
+     "value": "Yes, it is applied, and 《Akashic Parallel》 is put into my mana zone.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:akashic-parallel",
+    "ocg:mighty-shouter",
+    "ocg:memotta-mysterious-being"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《アカシック・パラレル》",
+     "url": "https://dmwiki.net/%E3%80%8A%E3%82%A2%E3%82%AB%E3%82%B7%E3%83%83%E3%82%AF%E3%83%BB%E3%83%91%E3%83%A9%E3%83%AC%E3%83%AB%E3%80%8B",
+     "by": "citation"
+    }
+   ]
+  },
+  {
+   "id": "40903",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/40903/",
+   "date": "2022-02-18",
+   "verdict": "yes",
+   "role": "similar",
+   "answer_short": {
+    "value": "Yes, you can put a cost 8 Darkness creature from your graveyard into the battle zone with the \"when destroyed\" ability.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "自分の《アカシック・パラレル》の「自分のターンのはじめに」の能力で、相手の《凶鬼07号 ジャバランガ》を選びました。\nこの《アカシック・パラレル》が破壊された時、「破壊された時」の能力で墓地からコスト８の闇のクリーチャーを出せますか？",
+    "en": {
+     "value": "With my 《Akashic Parallel》's \"at the beginning of your turn\" ability, I chose my opponent's 《Jabbaranga, Misfortune Demon 07》.\nWhen this 《Akashic Parallel》 is destroyed, can I put a cost 8 Darkness creature from my graveyard into the battle zone with its \"when destroyed\" ability?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "はい、コスト８の闇のクリーチャーを出せます。\n（総合ルール　603.5c）",
+    "en": {
+     "value": "Yes, you can put a cost 8 Darkness creature into the battle zone.\n(Comprehensive Rules 603.5c)",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:akashic-parallel",
+    "ocg:jabbaranga-misfortune-demon-07",
+    "ocg:memotta-mysterious-being"
+   ]
+  },
+  {
+   "id": "40901",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/40901/",
+   "date": "2022-02-18",
+   "verdict": "yes",
+   "role": "similar",
+   "answer_short": {
+    "value": "Yes. The \"when this card is put from the battle zone into the graveyard\" ability is the same ability as \"when destroyed,\" so you can use it.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "《アカシック・パラレル》の「出た時」の能力で、相手の《ディダノス ＜デスフェニ.Star＞》を選びました。\nこの《アカシック・パラレル》が破壊された時、自分はその「このカードがバトルゾーンから墓地に置かれた時」の能力を使えますか？",
+    "en": {
+     "value": "With the \"when this creature enters the battle zone\" ability of 《Akashic Parallel》, I chose my opponent's 《Dydanos》. When this 《Akashic Parallel》 is destroyed, can I use that \"when this card is put from the battle zone into the graveyard\" ability?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "はい、使えます。「このカードがバトルゾーンから墓地に置かれた時」の能力は「破壊された時」と同じ能力です。",
+    "en": {
+     "value": "Yes, you can. The \"when this card is put from the battle zone into the graveyard\" ability is the same ability as \"when destroyed.\"",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:akashic-parallel",
+    "ocg:dydanos-deathphoeni-star",
+    "ocg:memotta-mysterious-being",
+    "ocg:memotta-peace-of-the-abyss"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《アカシック・パラレル》",
+     "url": "https://dmwiki.net/%E3%80%8A%E3%82%A2%E3%82%AB%E3%82%B7%E3%83%83%E3%82%AF%E3%83%BB%E3%83%91%E3%83%A9%E3%83%AC%E3%83%AB%E3%80%8B",
+     "by": "citation"
+    }
+   ]
+  },
+  {
+   "id": "40900",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/40900/",
+   "date": "2022-02-18",
+   "verdict": "no",
+   "role": "similar",
+   "answer_short": {
+    "value": "No. 《Akashic Parallel》 becomes 《Atari Ponnosuke》, but that creature's \"when this creature enters the battle zone\" ability was not used, so no creature name has been chosen.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "《アカシック・パラレル》の「出た時」の能力で、相手の《あたりポンの助》を選びました。\nこの《アカシック・パラレル》は、その《あたりポンの助》が出た時に選んだ名前を持つクリーチャーの能力を無視するようになりますか？",
+    "en": {
+     "value": "With the \"when this creature enters the battle zone\" ability of 《Akashic Parallel》, I chose my opponent's 《Atari Ponnosuke》.\nDoes this 《Akashic Parallel》 now ignore the abilities of creatures with the name that was chosen when that 《Atari Ponnosuke》 entered the battle zone?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "いいえ、無視できません。《アカシック・パラレル》は自身の能力で《あたりポンの助》になりますが、その「出た時」の能力は使われていません。ですので、どのクリーチャーの名前も選んでいない状態になります。",
+    "en": {
+     "value": "No, it cannot ignore them. 《Akashic Parallel》 becomes 《Atari Ponnosuke》 through its own ability, but that \"when this creature enters the battle zone\" ability was not used. Therefore, no creature name has been chosen.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:akashic-parallel",
+    "ocg:atari-ponnosuke",
+    "ocg:memotta-mysterious-being"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《アカシック・パラレル》",
+     "url": "https://dmwiki.net/%E3%80%8A%E3%82%A2%E3%82%AB%E3%82%B7%E3%83%83%E3%82%AF%E3%83%BB%E3%83%91%E3%83%A9%E3%83%AC%E3%83%AB%E3%80%8B",
+     "by": "citation"
+    }
+   ]
+  },
+  {
+   "id": "40887",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/40887/",
+   "date": "2022-02-18",
+   "verdict": "yes",
+   "role": "similar",
+   "answer_short": {
+    "value": "Yes. It becomes an Evolution creature through the ability, so it has no summoning sickness and can attack this turn.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-09"
+   },
+   "q": {
+    "ja": "《アカシック・パラレル》の「出た時」の能力で、相手の《「正義星帝」 <鬼羅.Star>》を選びました。\n《「正義星帝」 <鬼羅.Star>》は進化クリーチャーなので、《アカシック・パラレル》はこのターン攻撃できるようになりますか？",
+    "en": {
+     "value": "With the \"when this creature enters\" ability of 《Akashic Parallel》, I chose my opponent's 《Still Justice Till The End》.\nSince 《Still Justice Till The End》 is an Evolution creature, can 《Akashic Parallel》 attack this turn?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-09"
+    }
+   },
+   "a": {
+    "ja": "はい、攻撃できます。能力で進化クリーチャーになっているので、召喚酔いしません。",
+    "en": {
+     "value": "Yes, it can attack. Because it has become an Evolution creature through the ability, it is not affected by summoning sickness.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-09"
+    }
+   },
+   "cards": [
+    "ocg:akashic-parallel",
+    "ocg:still-justice-till-the-end-kira-star",
+    "ocg:memotta-mysterious-being"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《アカシック・パラレル》",
+     "url": "https://dmwiki.net/%E3%80%8A%E3%82%A2%E3%82%AB%E3%82%B7%E3%83%83%E3%82%AF%E3%83%BB%E3%83%91%E3%83%A9%E3%83%AC%E3%83%AB%E3%80%8B",
+     "by": "citation"
+    }
+   ]
+  },
+  {
+   "id": "40870",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/40870/",
+   "date": "2022-02-18",
+   "verdict": null,
+   "role": "similar",
+   "answer_short": {
+    "value": "《Akashic Parallel》 is still put on the bottom of the deck, because the ability of 《Oriotis, Control Wings》 had already triggered when it entered and is not lost when it becomes another creature.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "相手の《制御の翼 オリオティス》がバトルゾーンにいて、自分のマナゾーンにカードが２枚だけある状況です。\n自分のターン中、自分は《ヘブンズ・フォース》を唱え、手札から《アカシック・パラレル》を出しました。《アカシック・パラレル》の「出た時」の能力で《制御の翼 オリオティス》を選んだのですが、この場合、《制御の翼 オリオティス》の「相手が、自身のマナゾーンにあるカードの枚数よりコストの大きいクリーチャーを出した時」の能力はどうなりますか？",
+    "en": {
+     "value": "My opponent has 《Oriotis, Control Wings》 in the battle zone, and I have only 2 cards in my mana zone.\nDuring my turn, I cast 《Heaven's Force》 and put 《Akashic Parallel》 into the battle zone from my hand. With the \"when put into the battle zone\" ability of 《Akashic Parallel》, I chose 《Oriotis, Control Wings》. In this case, what happens to the \"when your opponent puts a creature into the battle zone whose cost is greater than the number of cards in their own mana zone\" ability of 《Oriotis, Control Wings》?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "この場合でも、《アカシック・パラレル》は山札の下に置かれます。\n《アカシック・パラレル》が出た時点で《制御の翼 オリオティス》の「相手が、自身のマナゾーンにあるカードの枚数よりコストの大きいクリーチャーを出した時」の能力はトリガーしています。その後、《アカシック・パラレル》が別のクリーチャーになったとしても、トリガーした能力は失われませんので、《アカシック・パラレル》は《制御の翼 オリオティス》になった後、山札の下に移動します。",
+    "en": {
+     "value": "Even in this case, 《Akashic Parallel》 is put on the bottom of the deck.\nThe \"when your opponent puts a creature into the battle zone whose cost is greater than the number of cards in their own mana zone\" ability of 《Oriotis, Control Wings》 triggered at the moment 《Akashic Parallel》 was put into the battle zone. Even if 《Akashic Parallel》 afterwards becomes a different creature, the ability that has triggered is not lost, so after 《Akashic Parallel》 becomes 《Oriotis, Control Wings》, it moves to the bottom of the deck.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:oriotis-control-wings",
+    "ocg:heaven-s-force",
+    "ocg:akashic-parallel"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《アカシック・パラレル》",
+     "url": "https://dmwiki.net/%E3%80%8A%E3%82%A2%E3%82%AB%E3%82%B7%E3%83%83%E3%82%AF%E3%83%BB%E3%83%91%E3%83%A9%E3%83%AC%E3%83%AB%E3%80%8B",
+     "by": "citation"
+    }
+   ]
+  }
+ ]
+}

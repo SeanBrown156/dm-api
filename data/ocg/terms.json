@@ -1,0 +1,633 @@
+{
+ "source": {
+  "url": "https://dmwiki.net/%E4%BF%97%E7%A7%B0%E4%B8%80%E8%A6%A7",
+  "revid": null,
+  "licence": "none stated; nicknames only, no text copied",
+  "retrieved": "2026-12-26",
+  "credit": "デュエル・マスターズ Wiki (dmwiki.net) contributors"
+ },
+ "civilization_names": [
+  {
+   "civilizations": [
+    "Fire",
+    "Nature"
+   ],
+   "label": "赤緑",
+   "names": [
+    "ステロイド"
+   ]
+  },
+  {
+   "civilizations": [
+    "Light",
+    "Darkness"
+   ],
+   "label": "白黒",
+   "names": [
+    "モノクロ"
+   ]
+  },
+  {
+   "civilizations": [
+    "Light",
+    "Water",
+    "Nature"
+   ],
+   "label": "白青緑",
+   "names": [
+    "トリーヴァ",
+    "バント"
+   ]
+  },
+  {
+   "civilizations": [
+    "Light",
+    "Water",
+    "Darkness"
+   ],
+   "label": "白青黒",
+   "names": [
+    "ドロマー"
+   ]
+  },
+  {
+   "civilizations": [
+    "Water",
+    "Darkness",
+    "Fire"
+   ],
+   "label": "青黒赤",
+   "names": [
+    "クローシス"
+   ]
+  },
+  {
+   "civilizations": [
+    "Darkness",
+    "Fire",
+    "Nature"
+   ],
+   "label": "黒赤緑",
+   "names": [
+    "デアリガズ"
+   ]
+  },
+  {
+   "civilizations": [
+    "Light",
+    "Fire",
+    "Nature"
+   ],
+   "label": "白赤緑",
+   "names": [
+    "リース"
+   ]
+  },
+  {
+   "civilizations": [
+    "Light",
+    "Darkness",
+    "Fire"
+   ],
+   "label": "白黒赤",
+   "names": [
+    "デイガ"
+   ]
+  },
+  {
+   "civilizations": [
+    "Water",
+    "Fire",
+    "Nature"
+   ],
+   "label": "青赤緑",
+   "names": [
+    "シータ",
+    "θ"
+   ]
+  },
+  {
+   "civilizations": [
+    "Light",
+    "Darkness",
+    "Nature"
+   ],
+   "label": "白黒緑",
+   "names": [
+    "ネクラ"
+   ]
+  },
+  {
+   "civilizations": [
+    "Light",
+    "Water",
+    "Fire"
+   ],
+   "label": "白青赤",
+   "names": [
+    "ラッカ",
+    "トリコロール"
+   ]
+  },
+  {
+   "civilizations": [
+    "Water",
+    "Darkness",
+    "Nature"
+   ],
+   "label": "青黒緑",
+   "names": [
+    "アナ"
+   ]
+  }
+ ],
+ "card_groups": [
+  {
+   "game": "ocg",
+   "kind": "group",
+   "label": "《英霊王スターマン》/《聖獣王ペガサス》/《蛇魂王ナーガ》/《暗黒王デス・フェニックス》/《太陽王ソウル・フェニックス》",
+   "cards": [
+    "ocg:wise-starnoid-avatar-of-hope",
+    "ocg:aura-pegasus-avatar-of-life",
+    "ocg:cruel-naga-avatar-of-fate",
+    "ocg:death-phoenix-avatar-of-doom",
+    "ocg:soul-phoenix-avatar-of-unity"
+   ],
+   "names": [
+    "五王",
+    "五大王"
+   ]
+  },
+  {
+   "game": "ocg",
+   "kind": "group",
+   "label": "天地命動 バラギアラ",
+   "cards": [],
+   "names": [
+    "白ギアラ",
+    "青ギアラ",
+    "黒ギアラ",
+    "赤ギアラ",
+    "緑ギアラ"
+   ]
+  },
+  {
+   "game": "ocg",
+   "kind": "group",
+   "label": "《Disノメノン》《Disゾロスター》",
+   "cards": [
+    "ocg:disnomenon",
+    "ocg:dis-zorro-star"
+   ],
+   "names": [
+    "赤いデドダム",
+    "白いデドダム"
+   ]
+  },
+  {
+   "game": "ocg",
+   "kind": "group",
+   "label": "【キャベッジ・セッションズ】使いのプレイヤー",
+   "cards": [],
+   "names": [
+    "キャベツ農家"
+   ]
+  },
+  {
+   "game": "ocg",
+   "kind": "group",
+   "label": "メカ、マジック、アビス、アーマード、ジャイアント",
+   "cards": [],
+   "names": [
+    "種族(オレ)ら",
+    "オレら種族"
+   ]
+  },
+  {
+   "game": "ocg",
+   "kind": "group",
+   "label": "《鎧工兵ケンスケ》、《ケンスケのツールボックス》",
+   "cards": [
+    "ocg:kensuke-armor-working-soldier",
+    "ocg:kensuke-s-toolbox"
+   ],
+   "names": [
+    "歩く死亡フラグ"
+   ]
+  },
+  {
+   "game": "ocg",
+   "kind": "combo",
+   "label": "《ヘリオス・ティガ・ドラゴン》&《白虎の剣皇ダーク・サラマンダス》",
+   "cards": [
+    "ocg:helios-tiga-dragon",
+    "ocg:dark-salamandaz-white-tiger-swordsman"
+   ],
+   "names": [
+    "竜虎"
+   ]
+  },
+  {
+   "game": "ocg",
+   "kind": "combo",
+   "label": "《聖鎧亜キング・アルカディアス》&《聖鎧亜クイーン・アルカディアス》",
+   "cards": [
+    "ocg:king-alcadeias-holy-gaia",
+    "ocg:queen-alcadeias-holy-gaia"
+   ],
+   "names": [
+    "アルカ夫婦",
+    "アルカ夫妻",
+    "夫婦",
+    "夫妻",
+    "夫婦ロック"
+   ]
+  },
+  {
+   "game": "ocg",
+   "kind": "combo",
+   "label": "《予言者マリエル》&《ノーブル・エンフォーサー》",
+   "cards": [
+    "ocg:nariel-the-oracle",
+    "ocg:noble-enforcer"
+   ],
+   "names": [
+    "マリエルロック",
+    "ロック",
+    "【マリエルエンフォーサー】"
+   ]
+  },
+  {
+   "game": "ocg",
+   "kind": "combo",
+   "label": "《龍仙ロマネスク》&ロマネスクの除去あるいは進化",
+   "cards": [
+    "ocg:romanesque-dragon-wizard"
+   ],
+   "names": [
+    "ロマキャン"
+   ]
+  },
+  {
+   "game": "ocg",
+   "kind": "combo",
+   "label": "《爆竜トルネードシヴァXX》&《時空の火焔ボルシャック・ドラゴン》",
+   "cards": [
+    "ocg:tornado-shiva-double-cross-blastdragon",
+    "ocg:bolshack-dragon-the-temporal-blaze"
+   ],
+   "names": [
+    "【メビウスシヴァ】"
+   ]
+  },
+  {
+   "game": "ocg",
+   "kind": "combo",
+   "label": "《黒神龍エンド・オブ・ザ・ワールド》&《偽りの王 カンタービレ》",
+   "cards": [
+    "ocg:necrodragon-end-of-the-world",
+    "ocg:codeking-cantabile"
+   ],
+   "names": [
+    "【エザワカンタービレ】"
+   ]
+  },
+  {
+   "game": "ocg",
+   "kind": "combo",
+   "label": "《単騎連射 マグナム》&《音精 ラフルル》",
+   "cards": [
+    "ocg:magnum-shortshot",
+    "ocg:rafululu-sound-faerie"
+   ],
+   "names": [
+    "単騎ラフルル"
+   ]
+  },
+  {
+   "game": "ocg",
+   "kind": "combo",
+   "label": "《龍世界 ドラゴ大王》&《「修羅」の頂 VAN・ベートーベン》&《偽りの王 ナンバーナイン》",
+   "cards": [
+    "ocg:dorago-the-great-dragon-world",
+    "ocg:van-beethoven-zenith-of-shura",
+    "ocg:codeking-number-nine"
+   ],
+   "names": [
+    "VANナイン大王",
+    "ドラゴVANデルフィン",
+    "大王VANデルフィン"
+   ]
+  },
+  {
+   "game": "plays",
+   "kind": "group",
+   "label": "《二角の超人》《光輪の精霊 ピカリエ》など世代を先取りして登場し、活躍したカード",
+   "cards": [
+    "plays:titan-giant",
+    "plays:pikarie-radiance-elemental"
+   ],
+   "names": [
+    "異世界転生"
+   ]
+  },
+  {
+   "game": "plays",
+   "kind": "group",
+   "label": "《フェアリー・ライフ》などのBASICカード",
+   "cards": [
+    "plays:faerie-life"
+   ],
+   "names": [
+    "スタン落ち"
+   ]
+  },
+  {
+   "game": "plays",
+   "kind": "group",
+   "label": "《神滅竜騎ガルザーク》＆《無双竜機ドルザーク》＆《無双竜機ボルバルザーク》",
+   "cards": [
+    "plays:galzark-divine-destruction-dragon-knight",
+    "plays:super-dragon-machine-dolzark",
+    "plays:bombazar-dragon-of-destiny"
+   ],
+   "names": [
+    "ザーク三兄弟"
+   ]
+  },
+  {
+   "game": "plays",
+   "kind": "group",
+   "label": "《腐敗電脳アクアポインター》",
+   "cards": [
+    "plays:pointa-the-aqua-shadow"
+   ],
+   "names": [
+    "歩くブレインタッチ"
+   ]
+  },
+  {
+   "game": "plays",
+   "kind": "group",
+   "label": "《悪魔聖霊バルホルス》&《血風聖霊ザーディア》&《剛撃聖霊エリクシア》",
+   "cards": [
+    "plays:balhols-demonic-elemental",
+    "plays:zardia-bloody-winds-elemental",
+    "plays:elixia-brute-elemental"
+   ],
+   "names": [
+    "天門三銃士"
+   ]
+  },
+  {
+   "game": "plays",
+   "kind": "group",
+   "label": "《黒神龍ガルバロス》",
+   "cards": [
+    "plays:necrodragon-galbalos"
+   ],
+   "names": [
+    "パルプンテ"
+   ]
+  },
+  {
+   "game": "plays",
+   "kind": "group",
+   "label": "《ダイヤモンド・ブリザード》(調整前)",
+   "cards": [
+    "plays:diamondia-the-blizzard-rider"
+   ],
+   "names": [
+    "緑のミッツァイル"
+   ]
+  },
+  {
+   "game": "plays",
+   "kind": "group",
+   "label": "《クリスタル・ツヴァイランサー》",
+   "cards": [
+    "plays:crystal-zweilancer"
+   ],
+   "names": [
+    "クリスタル・轟轟轟ランサー"
+   ]
+  },
+  {
+   "game": "plays",
+   "kind": "group",
+   "label": "《サージェント・クワガタン》",
+   "cards": [
+    "plays:sergeant-stag-beetler"
+   ],
+   "names": [
+    "赤クワガタ"
+   ]
+  },
+  {
+   "game": "plays",
+   "kind": "group",
+   "label": "《ジェネラル・クワガタン》",
+   "cards": [
+    "plays:general-kuwagatan"
+   ],
+   "names": [
+    "緑クワガタ"
+   ]
+  },
+  {
+   "game": "plays",
+   "kind": "group",
+   "label": "【グレートメカオー】 (デュエプレ)",
+   "cards": [],
+   "names": [
+    "松浦元気の最高傑作"
+   ]
+  },
+  {
+   "game": "plays",
+   "kind": "group",
+   "label": "《ガントラ・マキシバス》",
+   "cards": [
+    "plays:gantora-maxivus"
+   ],
+   "names": [
+    "カブトムシ",
+    "ドンドン運ぶぜ"
+   ]
+  },
+  {
+   "game": "plays",
+   "kind": "group",
+   "label": "《連珠の精霊アガピトス》(タマヨリヒメのイラスト)",
+   "cards": [
+    "plays:agapitos-alignment-elemental"
+   ],
+   "names": [
+    "タマピトス"
+   ]
+  },
+  {
+   "game": "plays",
+   "kind": "group",
+   "label": "《腐敗聖者ベガ》(夜見れなのイラスト)",
+   "cards": [
+    "plays:bega-vizier-of-shadow"
+   ],
+   "names": [
+    "夜見ベガ"
+   ]
+  },
+  {
+   "game": "plays",
+   "kind": "group",
+   "label": "《乱打の覚醒者ジャパニカ》",
+   "cards": [
+    "plays:japanica-aggression-awakened"
+   ],
+   "names": [
+    "学習帳"
+   ]
+  },
+  {
+   "game": "plays",
+   "kind": "group",
+   "label": "《虚構の影バトウ・ショルダー》",
+   "cards": [
+    "plays:batou-shoulder-shadow-of-fiction"
+   ],
+   "names": [
+    "メスガキ"
+   ]
+  },
+  {
+   "game": "plays",
+   "kind": "group",
+   "label": "《祝儀の堕天チャーマジュン》",
+   "cards": [
+    "plays:charmajun-fallen-angel-of-celebration"
+   ],
+   "names": [
+    "チャーシュー",
+    "チャーシューマン"
+   ]
+  },
+  {
+   "game": "plays",
+   "kind": "group",
+   "label": "《偽りの羅刹 アガサ・エルキュール》",
+   "cards": [
+    "plays:codefight-agatha-hercule"
+   ],
+   "names": [
+    "灰色の脳細胞",
+    "脳細胞bot"
+   ]
+  },
+  {
+   "game": "plays",
+   "kind": "group",
+   "label": "《龍秘陣 ジャックポット・エントリー》",
+   "cards": [
+    "plays:jackpot-entry-dragon-secret-formation"
+   ],
+   "names": [
+    "人を笑顔にするデュエマ"
+   ]
+  },
+  {
+   "game": "plays",
+   "kind": "group",
+   "label": "《龍覇龍 デッドマン＝THE END》",
+   "cards": [
+    "plays:deadman-the-end-dragon-ruler-dragon"
+   ],
+   "names": [
+    "最高傑作"
+   ]
+  },
+  {
+   "game": "plays",
+   "kind": "group",
+   "label": "【ハムカツ団】 (デュエプレ)",
+   "cards": [],
+   "names": [
+    "指定暴力団ハムカツ組"
+   ]
+  },
+  {
+   "game": "plays",
+   "kind": "group",
+   "label": "《無敵巨兵スパルタンJ》",
+   "cards": [
+    "plays:invincible-giant-mecha-spartan-j"
+   ],
+   "names": [
+    "顔"
+   ]
+  },
+  {
+   "game": "plays",
+   "kind": "group",
+   "label": "《夢の変形 デュエランド》",
+   "cards": [
+    "plays:dueland-transformation-of-dreams"
+   ],
+   "names": [
+    "クボランド"
+   ]
+  },
+  {
+   "game": "plays",
+   "kind": "group",
+   "label": "《時の法皇 ミラダンテXII》",
+   "cards": [
+    "plays:miradante-twelve-time-pope"
+   ],
+   "names": [
+    "時の法典"
+   ]
+  },
+  {
+   "game": "plays",
+   "kind": "group",
+   "label": "《S・ザーエ》",
+   "cards": [
+    "plays:s-zae"
+   ],
+   "names": [
+    "サザエさん"
+   ]
+  },
+  {
+   "game": "plays",
+   "kind": "group",
+   "label": "《「誣」の頂 ウェディング・イノセンス》",
+   "cards": [
+    "plays:wedding-innocence-zenith-of-deceit"
+   ],
+   "names": [
+    "ジョーカーズの超大型新人"
+   ]
+  },
+  {
+   "game": "plays",
+   "kind": "group",
+   "label": "《刻解人形ジェニー・ジェーン》",
+   "cards": [
+    "plays:jenny-jane-timebreak-doll"
+   ],
+   "names": [
+    "JJ"
+   ]
+  },
+  {
+   "game": "plays",
+   "kind": "group",
+   "label": "DMPX-03 「PRECIOUS IDOL FESTIVAL」",
+   "cards": [],
+   "names": [
+    "アイドルBEST"
+   ]
+  }
+ ]
+}

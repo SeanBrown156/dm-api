@@ -1,0 +1,130 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "search-entry.schema.json",
+  "title": "Derived card search entry",
+  "type": "object",
+  "required": [
+    "id",
+    "en",
+    "aliases",
+    "ja",
+    "reading",
+    "ruby",
+    "type",
+    "civilizations",
+    "cost",
+    "races",
+    "keywords",
+    "power",
+    "sets",
+    "rarities",
+    "artists",
+    "first_printed",
+    "promo_years",
+    "start_of_game"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "strings": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^(ocg|tcg|plays|kaijudo):.+$"
+    },
+    "en": {
+      "$ref": "#/$defs/strings"
+    },
+    "aliases": {
+      "$ref": "#/$defs/strings"
+    },
+    "ja": {
+      "$ref": "#/$defs/strings"
+    },
+    "reading": {
+      "$ref": "#/$defs/strings"
+    },
+    "ruby": {
+      "description": "Each ruby-name face's katakana reading.",
+      "$ref": "#/$defs/strings"
+    },
+    "type": {
+      "$ref": "#/$defs/strings"
+    },
+    "civilizations": {
+      "$ref": "#/$defs/strings"
+    },
+    "races": {
+      "$ref": "#/$defs/strings"
+    },
+    "keywords": {
+      "$ref": "#/$defs/strings"
+    },
+    "sets": {
+      "$ref": "#/$defs/strings"
+    },
+    "rarities": {
+      "$ref": "#/$defs/strings"
+    },
+    "artists": {
+      "description": "Illustrator ids of the card's printings.",
+      "$ref": "#/$defs/strings"
+    },
+    "cost": {
+      "type": "array",
+      "items": {
+        "type": [
+          "number",
+          "string",
+          "null"
+        ]
+      }
+    },
+    "power": {
+      "type": "array",
+      "items": {
+        "type": [
+          "string",
+          "number",
+          "null"
+        ]
+      }
+    },
+    "first_printed": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "promo_years": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "integer",
+        "minimum": 0
+      }
+    },
+    "promo_sets": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "integer",
+        "minimum": 0
+      },
+      "description": "Kaijudo promos: the set numbers their promo printings are numbered by (13 = 13PRM)."
+    },
+    "start_of_game": {
+      "type": "boolean"
+    },
+    "copies_unlimited": {
+      "type": "boolean",
+      "const": true,
+      "description": "Present only when the card's own text lets more than 4 copies into a deck; the format's copy limit does not apply to it."
+    }
+  }
+}

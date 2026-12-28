@@ -1,0 +1,821 @@
+{
+ "id": "ocg:magic-shot-open-brain",
+ "game": "ocg",
+ "faces": [
+  {
+   "name": {
+    "ja": {
+     "value": "魔弾オープン・ブレイン",
+     "status": "official"
+    },
+    "en": {
+     "value": "Magic Shot - Open Brain",
+     "status": "community"
+    }
+   },
+   "reading": "Madan Ōpun Burein",
+   "type": "Spell",
+   "civilizations": [
+    "Water"
+   ],
+   "cost": 5,
+   "power": null,
+   "mana": 1,
+   "races": [
+    "Knight"
+   ],
+   "keywords": [
+    "Shield Trigger",
+    "Knight Magic"
+   ],
+   "text": {
+    "ja": {
+     "value": "S・トリガー (この呪文をシールドゾーンから手札に加える時、コストを支払わずにすぐ唱えてもよい)\n\nカードを2枚まで引く。\n\n■ ナイト・マジック（バトルゾーンに自分のナイトがあれば、この呪文の能力をもう一度使ってもよい）",
+     "status": "official"
+    },
+    "en": {
+     "value": "Shield trigger (When this spell is put into your hand from your shield zone, you may cast it immediately for no cost.)\n\nDraw 2 cards.\n\n■ Knight Magic (If you have a Knight in the battle zone, you may use this spell's ability once more.)",
+     "status": "community"
+    }
+   }
+  }
+ ],
+ "printings": [
+  {
+   "id": "dm-28-085",
+   "game": "ocg",
+   "card": "ocg:magic-shot-open-brain",
+   "set": "dm-28",
+   "lang": "ja",
+   "rarity": "Common",
+   "artist": "sansyu",
+   "flavor": {
+    "ja": {
+     "value": "第5の魔弾は知識の魔弾。神秘の門を鍵にて開け。",
+     "status": "official"
+    },
+    "en": {
+     "value": "The 5th magic shot is the magic shot of knowledge. A key opens this mysterious gate.",
+     "status": "community"
+    }
+   },
+   "number": "85/110",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DM-28/DM28-085-English.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DM-28/DM28-085-English.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DM-28/DM28-085-English.webp",
+     "width": 1490,
+     "height": 2080,
+     "rights": "third-party, hosted",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "embeddable": true,
+     "printing": "dm-28-085",
+     "art_crop": {
+      "box": [
+       0.135,
+       0.29,
+       0.72,
+       0.3
+      ],
+      "focal_point": [
+       0.495,
+       0.44
+      ],
+      "status": "default",
+      "source": "Wolfvane (English proxies)",
+      "frame": "old-spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/raz/DM-28/Magic%20Shot%20-%20Open%20Brain.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/raz/DM-28/Magic%20Shot%20-%20Open%20Brain.webp",
+     "width": 744,
+     "height": 1039,
+     "rights": "third-party, hosted",
+     "source": "Raz (English proxies)",
+     "credit": "Raz (English proxies)",
+     "embeddable": true,
+     "printing": "dm-28-085",
+     "path": "DM-28/Magic Shot - Open Brain.png",
+     "sha1": "cbed494f911896a922d46720ac51965380400851",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Raz (English proxies)",
+      "frame": "old-spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/DM-28/Magic-Shot-Open-Brain-jpg.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/DM-28/Magic-Shot-Open-Brain-jpg.webp",
+     "width": 745,
+     "height": 1013,
+     "rights": "third-party, hosted",
+     "source": "Raz (English proxies, MakePlayingCards upscale by spectralpumpkin12)",
+     "credit": "Raz (English proxies, MakePlayingCards upscale by spectralpumpkin12)",
+     "embeddable": true,
+     "printing": "dm-28-085",
+     "path": "DM-28/Magic Shot - Open Brain.jpg",
+     "alternate": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Raz (English proxies, MakePlayingCards upscale by spectralpumpkin12)",
+      "frame": "old-spell"
+     },
+     "trim": [
+      0.04827,
+      0.03648,
+      0.90213,
+      0.92703
+     ],
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm28-085.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm28-085.jpg",
+     "id": "dm28-085",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.12,
+       0.27012128,
+       0.77076923,
+       0.33958104
+      ],
+      "focal_point": [
+       0.50538461,
+       0.4399118
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "old-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dm28/dm28-085.webp",
+     "id": "dm28-085",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "old-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/f/fa/Dm28-85.jpg/revision/latest",
+     "file": "dm28-85.jpg",
+     "width": 650,
+     "height": 909,
+     "rights": "third-party, linked",
+     "printing": "dm-28-085",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "old-spell"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "C",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dm28-085",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DM-28/DM28-085-English.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DM-28/DM28-085-English.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DM-28/DM28-085-English.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "width": 1490,
+     "height": 2080
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm28-085.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm28-085.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "sansyu"
+  },
+  {
+   "id": "dmc-64-039",
+   "game": "ocg",
+   "card": "ocg:magic-shot-open-brain",
+   "set": "dmc-64",
+   "lang": "ja",
+   "rarity": "Common",
+   "artist": "sansyu",
+   "flavor": {
+    "ja": {
+     "value": "第5の魔弾は知識の魔弾。神秘の門を鍵にて開け。",
+     "status": "official"
+    },
+    "en": {
+     "value": "The 5th magic shot is the magic shot of knowledge. A key opens this mysterious gate.",
+     "status": "community"
+    }
+   },
+   "number": "39/42",
+   "variant": null,
+   "images": [
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmc64-039.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmc64-039.jpg",
+     "id": "dmc64-039",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.12,
+       0.27012128,
+       0.77076923,
+       0.33958104
+      ],
+      "focal_point": [
+       0.50538461,
+       0.4399118
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "old-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmc64/dmc64-039.webp",
+     "id": "dmc64-039",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "old-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/8/8e/Dmc64-39.jpg/revision/latest",
+     "file": "dmc64-39.jpg",
+     "width": 650,
+     "height": 909,
+     "rights": "third-party, linked",
+     "printing": "dmc-64-039",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "old-spell"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "C",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmc64-039",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": null,
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmc64-039.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmc64-039.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "sansyu"
+  },
+  {
+   "id": "dmex-03-066",
+   "game": "ocg",
+   "card": "ocg:magic-shot-open-brain",
+   "set": "dmex-03",
+   "lang": "ja",
+   "rarity": "Common",
+   "artist": "sansyu",
+   "flavor": {},
+   "number": "66/69",
+   "variant": null,
+   "images": [
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmex03-066.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmex03-066.jpg",
+     "id": "dmex03-066",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.07076923,
+       0.23017621,
+       0.86,
+       0.36013216
+      ],
+      "focal_point": [
+       0.50076923,
+       0.41024229
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "modern-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmex03/dmex03-066.webp",
+     "id": "dmex03-066",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "modern-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/1/1f/Dmex3-66.jpg/revision/latest",
+     "file": "dmex3-66.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dmex-03-066",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "modern-spell"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "C",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmex03-066",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": null,
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmex03-066.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmex03-066.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "sansyu"
+  },
+  {
+   "id": "dmpcd-02-騎14",
+   "game": "ocg",
+   "card": "ocg:magic-shot-open-brain",
+   "set": "dmpcd-02",
+   "lang": "ja",
+   "rarity": "Common",
+   "artist": "sansyu",
+   "flavor": {
+    "ja": {
+     "value": "第5の魔弾は知識の魔弾。神秘の門を鍵にて開け。",
+     "status": "official"
+    },
+    "en": {
+     "value": "The 5th magic shot is the magic shot of knowledge. A key opens this mysterious gate.",
+     "status": "community"
+    }
+   },
+   "number": "騎14/18",
+   "variant": null,
+   "images": [
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmpcd02-b14.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmpcd02-b14.jpg",
+     "id": "dmpcd02-b14",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.07076923,
+       0.23017621,
+       0.86,
+       0.36013216
+      ],
+      "focal_point": [
+       0.50076923,
+       0.41024229
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "modern-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmpcd02/dmpcd02-b14.webp",
+     "id": "dmpcd02-b14",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "modern-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/8/82/Dmpcd2-%E9%A8%8E14.jpg/revision/latest",
+     "file": "dmpcd2-騎14.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dmpcd-02-騎14",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "modern-spell"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "C",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmpcd02-b14",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": null,
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmpcd02-b14.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmpcd02-b14.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "sansyu"
+  }
+ ],
+ "related": [
+  {
+   "id": "plays:magic-shot-open-brain",
+   "relation": "same-card",
+   "differs": [
+    "text"
+   ],
+   "verified": false
+  }
+ ],
+ "tags": [
+  "OCG",
+  "OCG Only",
+  "Water",
+  "Spell",
+  "Knight Magic",
+  "Card Draw",
+  "Brain"
+ ],
+ "images": [
+  {
+   "kind": "official-scan",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/1/1f/Dmex3-66.jpg/revision/latest",
+   "file": "Dmex3-66.jpg",
+   "width": 650,
+   "height": 908,
+   "rights": "third-party, linked",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Masters Wiki",
+    "frame": "unknown"
+   },
+   "orientation": "portrait"
+  }
+ ],
+ "source": {
+  "url": "https://duelmasters.fandom.com/wiki/Magic_Shot_-_Open_Brain",
+  "revid": 651108,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26"
+ },
+ "frame_classification": {
+  "status": "draft",
+  "method": "card-type-and-printing-date-v1",
+  "types": [
+   "modern-spell",
+   "old-spell"
+  ],
+  "printings": {
+   "dm-28-085": "old-spell",
+   "dmc-64-039": "old-spell",
+   "dmex-03-066": "modern-spell",
+   "dmpcd-02-騎14": "modern-spell"
+  }
+ },
+ "layout": "portrait",
+ "layout_basis": "image",
+ "face": {
+  "img": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DM-28/DM28-085-English.webp",
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DM-28/DM28-085-English.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DM-28/DM28-085-English.webp",
+   "width": 1490,
+   "height": 2080,
+   "rights": "third-party, hosted",
+   "source": "Wolfvane (English proxies)",
+   "credit": "Wolfvane",
+   "embeddable": true,
+   "printing": "dm-28-085",
+   "art_crop": {
+    "box": [
+     0.135,
+     0.29,
+     0.72,
+     0.3
+    ],
+    "focal_point": [
+     0.495,
+     0.44
+    ],
+    "status": "default",
+    "source": "Wolfvane (English proxies)",
+    "frame": "old-spell"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DM-28/DM28-085-English.webp",
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DM-28/DM28-085-English.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DM-28/DM28-085-English.webp",
+   "width": 1490,
+   "height": 2080,
+   "rights": "third-party, hosted",
+   "source": "Wolfvane (English proxies)",
+   "credit": "Wolfvane",
+   "embeddable": true,
+   "printing": "dm-28-085",
+   "art_crop": {
+    "box": [
+     0.135,
+     0.29,
+     0.72,
+     0.3
+    ],
+    "focal_point": [
+     0.495,
+     0.44
+    ],
+    "status": "default",
+    "source": "Wolfvane (English proxies)",
+    "frame": "old-spell"
+   },
+   "orientation": "portrait"
+  },
+  "ja": {
+   "kind": "official-scan",
+   "lang": "ja",
+   "host": "dm.takaratomy.co.jp",
+   "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm28-085.jpg",
+   "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm28-085.jpg",
+   "id": "dm28-085",
+   "source": "Takara Tomy",
+   "credit": "Takara Tomy",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": [
+     0.12,
+     0.27012128,
+     0.77076923,
+     0.33958104
+    ],
+    "focal_point": [
+     0.50538461,
+     0.4399118
+    ],
+    "status": "default",
+    "source": "Takara Tomy",
+    "frame": "old-spell"
+   }
+  },
+  "rarity": "Common",
+  "foil": "none",
+  "lazy": false,
+  "printing": "dm-28-085",
+  "jaPrinting": "dm-28-085"
+ },
+ "rulings": [
+  {
+   "id": "40777",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/40777/",
+   "date": "2022-01-14",
+   "verdict": "yes",
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "Yes, because 《Gordnov the 5th, Demonic Eyed Death Dragon》 adds the darkness civilization to it in the graveyard, making it a water/darkness multicolored spell.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "相手の《聖鎧亜クイーン・アルカディアス》と、自分の《邪眼死龍ゴルドノフV世》と《》がバトルゾーンにいて、自分の墓地には《魔弾オープン・ブレイン》がある状況です。《》の「攻撃する時」の能力で、自分の墓地の《魔弾オープン・ブレイン》を唱えることはできますか？",
+    "en": {
+     "value": "Your opponent has 《Queen Alcadeias, Holy Gaia》, and you have 《Gordnov the 5th, Demonic Eyed Death Dragon》 and 《》 in the battle zone, and 《Magic Shot - Open Brain》 is in your graveyard. Can you cast 《Magic Shot - Open Brain》 from your graveyard with the \"when attacking\" ability of 《》?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "はい、唱えられます。墓地にある《魔弾オープン・ブレイン》は《邪眼死龍ゴルドノフV世》の能力により闇文明が追加されていますので、水闇の多色呪文として扱われます。",
+    "en": {
+     "value": "Yes, you can cast it. The 《Magic Shot - Open Brain》 in the graveyard has the darkness civilization added by the ability of 《Gordnov the 5th, Demonic Eyed Death Dragon》, so it is treated as a water/darkness multicolored spell.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:queen-alcadeias-holy-gaia",
+    "ocg:gordnov-the-5th-demonic-eyed-death-dragon"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《邪眼死龍ゴルドノフV世》",
+     "url": "https://dmwiki.net/%E3%80%8A%E9%82%AA%E7%9C%BC%E6%AD%BB%E9%BE%8D%E3%82%B4%E3%83%AB%E3%83%89%E3%83%8E%E3%83%95V%E4%B8%96%E3%80%8B",
+     "by": "citation"
+    },
+    {
+     "source": "dmwiki",
+     "page": "《聖鎧亜クイーン・アルカディアス》",
+     "url": "https://dmwiki.net/%E3%80%8A%E8%81%96%E9%8E%A7%E4%BA%9C%E3%82%AF%E3%82%A4%E3%83%BC%E3%83%B3%E3%83%BB%E3%82%A2%E3%83%AB%E3%82%AB%E3%83%87%E3%82%A3%E3%82%A2%E3%82%B9%E3%80%8B",
+     "by": "citation"
+    }
+   ]
+  },
+  {
+   "id": "40393",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/40393/",
+   "date": "2021-10-22",
+   "verdict": null,
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": 2,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "No. Using a spell's ability again with Knight Magic does not count as casting the spell again, so the ability triggers only once.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "「ナイト・マジック」でナイト呪文の能力をもう一度使った時、呪文をもう一度唱えたことになりますか？\n例えば、ナイトである《爆獣マチュー・スチュアート / 超銀河弾 HELL》がバトルゾーンにいる状況で「ナイト・マジック」を持つ《魔弾オープン・ブレイン》を唱えた場合、≪爆獣マチュー・スチュアート≫の能力は2回トリガーしますか？",
+    "en": {
+     "value": "When the ability of a Knight spell is used again with \"Knight Magic\", does that count as casting the spell again?\nFor example, if you cast 《Magic Shot - Open Brain》, which has \"Knight Magic\", while 《Matthew Stewart, Wild Beast / Galaxy Shot - HELL》, a Knight, is in the battle zone, does the ability of ≪Matthew Stewart, Wild Beast≫ trigger twice?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "「ナイト・マジック」で呪文の能力をもう一度使っても、再度呪文を唱えたことにはなりません。\nですので、例の場合、《魔弾オープン・ブレイン》の能力を「ナイト・マジック」で２回使ったとしても、≪爆獣マチュー・スチュアート≫の能力は１回しかトリガーしません。",
+    "en": {
+     "value": "Even if you use a spell's ability again with \"Knight Magic\", you have not cast the spell again.\nTherefore, in the example, even if you use the ability of 《Magic Shot - Open Brain》 twice with \"Knight Magic\", the ability of ≪Matthew Stewart, Wild Beast≫ triggers only once.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:matthew-stewart-wild-beast-galaxy-shot-hell"
+   ]
+  }
+ ]
+}

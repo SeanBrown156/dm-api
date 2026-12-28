@@ -1,0 +1,307 @@
+{
+ "id": "plays:deal-mechanic",
+ "game": "plays",
+ "faces": [
+  {
+   "name": {
+    "ja": {
+     "value": "機術士ディール",
+     "status": "official"
+    },
+    "en": {
+     "value": "Deal, Mechanic",
+     "status": "community"
+    }
+   },
+   "reading": null,
+   "type": "Creature",
+   "civilizations": [
+    "Water"
+   ],
+   "cost": 6,
+   "power": "6000",
+   "mana": 1,
+   "races": [
+    "Magic Command"
+   ],
+   "keywords": [
+    "Double Breaker"
+   ],
+   "text": {
+    "ja": {
+     "value": "W・ブレイカー （シールドを2つブレイクする）\n\n■ バトルゾーンに出た時、数字を1つ選ぶ。その数字と同じコストを持つ相手のクリーチャーをすべて手札に戻す。",
+     "status": "official"
+    },
+    "en": {
+     "value": "Double Breaker (Breaks 2 shields.)\n\n■ When this enters the battle zone, choose a number. Return all your opponent's creatures that cost the same as that number to their owner's hand.",
+     "status": "community"
+    }
+   }
+  }
+ ],
+ "printings": [
+  {
+   "id": "dmpp-25-deal-mechanic",
+   "game": "plays",
+   "card": "plays:deal-mechanic",
+   "set": "dmpp-25",
+   "lang": "ja",
+   "rarity": "Rare",
+   "artist": "RUI MARUYAMA",
+   "flavor": {
+    "ja": {
+     "value": "キミにとってのラッキーナンバーだと、一言でも言ったかな?",
+     "status": "official"
+    },
+    "en": {
+     "value": "\"Did I ever say, even once, that it was your lucky number?\"",
+     "status": "duelsurfer",
+     "source": {
+      "url": "https://duelmastersplays.fandom.com/wiki/Deal%2C_Mechanic",
+      "licence": "Duel Surfer translation of the official Japanese",
+      "retrieved": "2026-11-18",
+      "credit": "Duel Surfer translation"
+     }
+    }
+   },
+   "number": null,
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/full/562700-d790d54a.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/thumb/562700-d790d54a.webp",
+     "width": 728,
+     "height": 1020,
+     "rights": "third-party, hosted",
+     "source": "Duel Surfer render (Play's client assets)",
+     "credit": "Takara Tomy (Play's client art and frames); English text from DM API",
+     "embeddable": true,
+     "printing": "dmpp-25-deal-mechanic",
+     "id": 562700,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Surfer render (Play's client assets)",
+      "frame": "creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "digital",
+     "lang": "ja",
+     "host": "dmps.takaratomy.co.jp",
+     "url": "https://dmps.takaratomy.co.jp/card/img/card/562700.png",
+     "width": 360,
+     "height": 504,
+     "id": 562700,
+     "source": "Takara Tomy (Play's)",
+     "credit": "Takara Tomy (Play's)",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Takara Tomy (Play's)",
+      "frame": "creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "digital",
+     "lang": "ja",
+     "source": "Duel Masters Play's Wiki",
+     "host": "duelmastersplays.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmastersplays/images/5/54/Deal%2C_Mechanic.png/revision/latest",
+     "file": "Deal, Mechanic.png",
+     "width": 360,
+     "height": 504,
+     "rights": "third-party, linked",
+     "printing": "dmpp-25-deal-mechanic",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Play's Wiki",
+      "frame": "creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/full/562700-d790d54a.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/thumb/562700-d790d54a.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Duel Surfer render (Play's client assets)",
+     "credit": "Takara Tomy (Play's client art and frames); English text from DM API",
+     "width": 728,
+     "height": 1020
+    },
+    "ja": {
+     "url": "https://dmps.takaratomy.co.jp/card/img/card/562700.png",
+     "kind": "digital",
+     "lang": "ja",
+     "source": "Takara Tomy (Play's)",
+     "credit": "Takara Tomy (Play's)",
+     "width": 360,
+     "height": 504
+    }
+   },
+   "illustrator": "rui-maruyama",
+   "dmp": {
+    "generate": 300,
+    "dismantle": 70,
+    "source": {
+     "url": "https://dmps.takaratomy.co.jp/card/",
+     "licence": "Publisher reference; no redistribution licence asserted",
+     "retrieved": "2026-12-17",
+     "credit": "Takara Tomy; official card_id 562700"
+    }
+   }
+  }
+ ],
+ "related": [],
+ "tags": [
+  "Game Original Card",
+  "Mass Removal",
+  "Cost Removal",
+  "Bounce"
+ ],
+ "images": [
+  {
+   "kind": "digital",
+   "lang": "ja",
+   "source": "Duel Masters Play's Wiki",
+   "host": "duelmastersplays.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmastersplays/images/5/54/Deal%2C_Mechanic.png/revision/latest",
+   "file": "Deal, Mechanic.png",
+   "width": 360,
+   "height": 504,
+   "rights": "third-party, linked",
+   "printing": "dmpp-25-deal-mechanic",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Masters Play's Wiki",
+    "frame": "creature"
+   },
+   "orientation": "portrait"
+  }
+ ],
+ "source": {
+  "url": "https://duelmastersplays.fandom.com/wiki/Deal%2C_Mechanic",
+  "revid": 52400,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26"
+ },
+ "voice": {
+  "ja": {
+   "value": "閻子丹",
+   "status": "official"
+  }
+ },
+ "frame_classification": {
+  "status": "draft",
+  "method": "card-type-and-printing-date-v1",
+  "types": [
+   "creature"
+  ],
+  "printings": {
+   "dmpp-25-deal-mechanic": "creature"
+  }
+ },
+ "layout": "portrait",
+ "layout_basis": "default",
+ "officialId": 562700,
+ "dmp": {
+  "generate": 300,
+  "dismantle": 70,
+  "source": {
+   "url": "https://dmps.takaratomy.co.jp/card/",
+   "licence": "Publisher reference; no redistribution licence asserted",
+   "retrieved": "2026-12-17",
+   "credit": "Takara Tomy; official card_id 562700"
+  }
+ },
+ "face": {
+  "img": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/full/562700-d790d54a.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/thumb/562700-d790d54a.webp",
+   "width": 728,
+   "height": 1020,
+   "rights": "third-party, hosted",
+   "source": "Duel Surfer render (Play's client assets)",
+   "credit": "Takara Tomy (Play's client art and frames); English text from DM API",
+   "embeddable": true,
+   "printing": "dmpp-25-deal-mechanic",
+   "id": 562700,
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Surfer render (Play's client assets)",
+    "frame": "creature"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/full/562700-d790d54a.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/thumb/562700-d790d54a.webp",
+   "width": 728,
+   "height": 1020,
+   "rights": "third-party, hosted",
+   "source": "Duel Surfer render (Play's client assets)",
+   "credit": "Takara Tomy (Play's client art and frames); English text from DM API",
+   "embeddable": true,
+   "printing": "dmpp-25-deal-mechanic",
+   "id": 562700,
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Surfer render (Play's client assets)",
+    "frame": "creature"
+   },
+   "orientation": "portrait"
+  },
+  "ja": {
+   "kind": "digital",
+   "lang": "ja",
+   "host": "dmps.takaratomy.co.jp",
+   "url": "https://dmps.takaratomy.co.jp/card/img/card/562700.png",
+   "width": 360,
+   "height": 504,
+   "id": 562700,
+   "source": "Takara Tomy (Play's)",
+   "credit": "Takara Tomy (Play's)",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Takara Tomy (Play's)",
+    "frame": "creature"
+   },
+   "orientation": "portrait"
+  },
+  "rarity": "Rare",
+  "foil": "none",
+  "lazy": false,
+  "printing": "dmpp-25-deal-mechanic",
+  "jaPrinting": "dmpp-25-deal-mechanic"
+ }
+}

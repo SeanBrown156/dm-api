@@ -1,0 +1,665 @@
+{
+ "id": "ocg:neon-cluster",
+ "game": "ocg",
+ "faces": [
+  {
+   "name": {
+    "ja": {
+     "value": "シャインシェル・クラスター",
+     "status": "official"
+    },
+    "en": {
+     "value": "Neon Cluster",
+     "status": "official"
+    }
+   },
+   "reading": "Shainsheru Kurasutā",
+   "type": "Creature",
+   "civilizations": [
+    "Water"
+   ],
+   "cost": 7,
+   "power": "4000",
+   "mana": 1,
+   "races": [
+    "Cyber Cluster"
+   ],
+   "keywords": [
+    "Tap Ability"
+   ],
+   "text": {
+    "ja": {
+     "value": "■ このクリーチャーで攻撃する代わりに、タップして次の⟳能力を使ってもよい。\n:⟳カードを2枚引く。",
+     "status": "official"
+    },
+    "en": {
+     "value": "■ Instead of having this creature attack, you may tap it to use its ⟳ ability.\n:⟳ Draw 2 cards.",
+     "status": "community"
+    }
+   }
+  }
+ ],
+ "printings": [
+  {
+   "id": "dm-06-047",
+   "game": "ocg",
+   "card": "ocg:neon-cluster",
+   "set": "dm-06",
+   "lang": "ja",
+   "rarity": "Uncommon",
+   "artist": "Sansyu",
+   "flavor": {
+    "ja": {
+     "value": "殴ればいいってもんじゃないよ。",
+     "status": "official"
+    },
+    "en": {
+     "value": "\"It's not just about hitting.\" —Aquan",
+     "status": "community"
+    }
+   },
+   "number": "47/110",
+   "variant": null,
+   "images": [
+    {
+     "kind": "official-en",
+     "lang": "en",
+     "host": "duelmastersarena.com",
+     "url": "https://duelmastersarena.com/art/0410.webp",
+     "width": 1000,
+     "height": 1410,
+     "source": "DM Arena",
+     "credit": "DM Arena",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "printing": "dm-06-047",
+     "card": "tcg:neon-cluster",
+     "twin": "dm-06-040",
+     "art_crop": {
+      "box": [
+       0.15963855,
+       0.15991471,
+       0.79016064,
+       0.43994314
+      ],
+      "focal_point": [
+       0.55471887,
+       0.37988628
+      ],
+      "status": "default",
+      "source": "DM Arena",
+      "frame": "creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DM-06/DM06-040-English.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DM-06/DM06-040-English.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DM-06/DM06-040-English.webp",
+     "width": 1490,
+     "height": 2080,
+     "rights": "third-party, hosted",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "embeddable": true,
+     "printing": "dm-06-047",
+     "art_crop": {
+      "box": [
+       0.205,
+       0.195,
+       0.68,
+       0.39
+      ],
+      "focal_point": [
+       0.545,
+       0.39
+      ],
+      "status": "default",
+      "source": "Wolfvane (English proxies)",
+      "frame": "old-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/DM-06/Neon-Cluster-jpg.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/DM-06/Neon-Cluster-jpg.webp",
+     "width": 745,
+     "height": 1013,
+     "rights": "third-party, hosted",
+     "source": "Raz (English proxies, MakePlayingCards upscale by spectralpumpkin12)",
+     "credit": "Raz (English proxies, MakePlayingCards upscale by spectralpumpkin12)",
+     "embeddable": true,
+     "printing": "dm-06-047",
+     "path": "DM-06/Neon Cluster.jpg",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Raz (English proxies, MakePlayingCards upscale by spectralpumpkin12)",
+      "frame": "old-creature"
+     },
+     "trim": [
+      0.04653,
+      0.03718,
+      0.91097,
+      0.9286
+     ],
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm06-047.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm06-047.jpg",
+     "id": "dm06-047",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.2,
+       0.16979052,
+       0.74,
+       0.42998897
+      ],
+      "focal_point": [
+       0.57,
+       0.38478501
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "old-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dm06/dm06-047.webp",
+     "id": "dm06-047",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "old-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/d/de/Dm6-47.jpg/revision/latest",
+     "file": "dm6-47.jpg",
+     "width": 650,
+     "height": 904,
+     "rights": "third-party, linked",
+     "printing": "dm-06-047",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "old-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "U",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dm06-047",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://duelmastersarena.com/art/0410.webp",
+     "kind": "official-en",
+     "lang": "en",
+     "source": "DM Arena",
+     "credit": "DM Arena",
+     "width": 1000,
+     "height": 1410
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm06-047.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm06-047.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "sansyu"
+  },
+  {
+   "id": "dmc-13-008",
+   "game": "ocg",
+   "card": "ocg:neon-cluster",
+   "set": "dmc-13",
+   "lang": "ja",
+   "rarity": "Uncommon",
+   "artist": "Sansyu",
+   "flavor": {
+    "ja": {
+     "value": "殴ればいいってもんじゃないよ。",
+     "status": "official"
+    },
+    "en": {
+     "value": "\"It's not just about hitting.\" —Aquan",
+     "status": "community"
+    }
+   },
+   "number": "8/37",
+   "variant": null,
+   "images": [
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/b/be/Dmc13-8.jpg/revision/latest",
+     "file": "dmc13-8.jpg",
+     "width": 350,
+     "height": 494,
+     "rights": "third-party, linked",
+     "printing": "dmc-13-008",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "old-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "U",
+    "source": {
+     "url": "https://duelmasters.fandom.com/wiki/Neon_Cluster",
+     "revid": 638904,
+     "licence": "CC-BY-SA",
+     "retrieved": "2026-12-26",
+     "credit": "Duel Masters Wiki rarity \"Uncommon\", read as U (4486 of 4532 printings with that rarity have U on Takara Tomy); Takara Tomy lists no code for this printing"
+    }
+   },
+   "face": {
+    "en": null,
+    "ja": {
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/b/be/Dmc13-8.jpg/revision/latest",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "width": 350,
+     "height": 494
+    }
+   },
+   "illustrator": "sansyu"
+  },
+  {
+   "id": "promotional-p4",
+   "game": "ocg",
+   "card": "ocg:neon-cluster",
+   "set": "promotional",
+   "lang": "ja",
+   "rarity": "Uncommon",
+   "artist": "Sansyu",
+   "flavor": {
+    "ja": {
+     "value": "左前方に敵影、左後方に鉱脈を感知･･･。より深く敵を知れ。",
+     "status": "official"
+    },
+    "en": {
+     "value": "Enemy presence detected to the left front, mineral vein detected to the left rear...know your enemy more deeply.",
+     "status": "community"
+    }
+   },
+   "number": "P4/Y2",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/001-Japanese-Promotional-Cards-Gallery-Year-1-5/Dm-p4-y2.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/001-Japanese-Promotional-Cards-Gallery-Year-1-5/Dm-p4-y2.webp",
+     "width": 745,
+     "height": 1044,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "promotional-p4",
+     "path": "001 Japanese Promotional Cards Gallery (Year 1-5)/Dm-p4-y2.png",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "unknown"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/101-CoroCoro-Revival-Pack/Dm-p4-y2.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/101-CoroCoro-Revival-Pack/Dm-p4-y2.webp",
+     "width": 745,
+     "height": 1044,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "promotional-p4",
+     "path": "101 CoroCoro Revival Pack/Dm-p4-y2.png",
+     "alternate": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "unknown"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/promoy2-004.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/promoy2-004.jpg",
+     "id": "promoy2-004",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Takara Tomy",
+      "frame": "unknown"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/promoy2/promoy2-004.webp",
+     "id": "promoy2-004",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "unknown"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/e/ee/Dm-p4-y2.jpg/revision/latest",
+     "file": "dm-p4-y2.jpg",
+     "width": 297,
+     "height": 416,
+     "rights": "third-party, linked",
+     "printing": "promotional-p4",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "unknown"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "U",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=promoy2-004",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/001-Japanese-Promotional-Cards-Gallery-Year-1-5/Dm-p4-y2.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/001-Japanese-Promotional-Cards-Gallery-Year-1-5/Dm-p4-y2.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "width": 745,
+     "height": 1044
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/promoy2-004.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/promoy2-004.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "sansyu"
+  }
+ ],
+ "related": [
+  {
+   "id": "tcg:neon-cluster",
+   "relation": "same-card",
+   "differs": [],
+   "verified": true,
+   "check": {
+    "method": "stats and English text compared; Japanese vs English text compared for numbers, keywords and ability count; flagged cards and DM wiki Trivia notes read by a reviewer (data/versions.json same_card_check)",
+    "date": "2026-10-22"
+   }
+  },
+  {
+   "id": "kaijudo:warped-seeray",
+   "relation": "shares-art",
+   "evidence": [
+    "art"
+   ],
+   "differs": [
+    "name",
+    "text",
+    "text-numbers",
+    "cost",
+    "power",
+    "race"
+   ],
+   "verified": false
+  },
+  {
+   "id": "plays:neon-cluster",
+   "relation": "same-card",
+   "differs": [
+    "text"
+   ],
+   "verified": false
+  }
+ ],
+ "tags": [
+  "TCG",
+  "OCG",
+  "Water",
+  "Cyber Cluster",
+  "Tap Ability",
+  "4000 Power Creatures",
+  "Card Draw"
+ ],
+ "images": [
+  {
+   "kind": "artwork",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/8/83/Neon_Cluster_artwork.jpg/revision/latest",
+   "file": "Neon Cluster artwork.jpg",
+   "width": 500,
+   "height": 441,
+   "rights": "third-party, linked",
+   "credit": "Artwork by Sansyu",
+   "art_crop": {
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "focal_point": [
+     0.5,
+     0.5
+    ],
+    "status": "artwork",
+    "source": "Duel Masters Wiki",
+    "frame": "artwork"
+   },
+   "orientation": "landscape"
+  }
+ ],
+ "source": {
+  "url": "https://duelmasters.fandom.com/wiki/Neon_Cluster",
+  "revid": 638904,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26"
+ },
+ "frame_classification": {
+  "status": "draft",
+  "method": "card-type-and-printing-date-v1",
+  "types": [
+   "old-creature",
+   "unknown"
+  ],
+  "printings": {
+   "dm-06-047": "old-creature",
+   "dmc-13-008": "old-creature",
+   "promotional-p4": "unknown"
+  }
+ },
+ "layout": "portrait",
+ "layout_basis": "default",
+ "face": {
+  "img": {
+   "kind": "official-en",
+   "lang": "en",
+   "host": "duelmastersarena.com",
+   "url": "https://duelmastersarena.com/art/0410.webp",
+   "width": 1000,
+   "height": 1410,
+   "source": "DM Arena",
+   "credit": "DM Arena",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "printing": "dm-06-047",
+   "card": "tcg:neon-cluster",
+   "twin": "dm-06-040",
+   "art_crop": {
+    "box": [
+     0.15963855,
+     0.15991471,
+     0.79016064,
+     0.43994314
+    ],
+    "focal_point": [
+     0.55471887,
+     0.37988628
+    ],
+    "status": "default",
+    "source": "DM Arena",
+    "frame": "creature"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "official-en",
+   "lang": "en",
+   "host": "duelmastersarena.com",
+   "url": "https://duelmastersarena.com/art/0410.webp",
+   "width": 1000,
+   "height": 1410,
+   "source": "DM Arena",
+   "credit": "DM Arena",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "printing": "dm-06-047",
+   "card": "tcg:neon-cluster",
+   "twin": "dm-06-040",
+   "art_crop": {
+    "box": [
+     0.15963855,
+     0.15991471,
+     0.79016064,
+     0.43994314
+    ],
+    "focal_point": [
+     0.55471887,
+     0.37988628
+    ],
+    "status": "default",
+    "source": "DM Arena",
+    "frame": "creature"
+   },
+   "orientation": "portrait"
+  },
+  "ja": {
+   "kind": "official-scan",
+   "lang": "ja",
+   "host": "dm.takaratomy.co.jp",
+   "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm06-047.jpg",
+   "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm06-047.jpg",
+   "id": "dm06-047",
+   "source": "Takara Tomy",
+   "credit": "Takara Tomy",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": [
+     0.2,
+     0.16979052,
+     0.74,
+     0.42998897
+    ],
+    "focal_point": [
+     0.57,
+     0.38478501
+    ],
+    "status": "default",
+    "source": "Takara Tomy",
+    "frame": "old-creature"
+   }
+  },
+  "rarity": "Uncommon",
+  "foil": "none",
+  "lazy": false,
+  "printing": "dm-06-047",
+  "jaPrinting": "dm-06-047"
+ }
+}

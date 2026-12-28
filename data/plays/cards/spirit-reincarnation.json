@@ -1,0 +1,304 @@
+{
+ "id": "plays:spirit-reincarnation",
+ "game": "plays",
+ "faces": [
+  {
+   "name": {
+    "ja": {
+     "value": "生魂転霊",
+     "status": "official"
+    },
+    "en": {
+     "value": "Spirit Reincarnation",
+     "status": "community"
+    }
+   },
+   "reading": "Shōkontenrei",
+   "type": "Spell",
+   "civilizations": [
+    "Nature"
+   ],
+   "cost": 4,
+   "power": null,
+   "mana": 1,
+   "races": [],
+   "keywords": [],
+   "text": {
+    "ja": {
+     "value": "■ 自分のクリーチャー1体を破壊する。その後、そのクリーチャーが持っていた文明の数だけ、自分の山札の上からカードをマナゾーンに置く。（この効果によって使用可能マナは増えない）",
+     "status": "official"
+    },
+    "en": {
+     "value": "■ Destroy one of your creatures. Then put cards from the top of your deck into your mana zone equal to the same number of civilizations of the destroyed creature. (This effect doesn't increase available mana.)",
+     "status": "community"
+    }
+   }
+  }
+ ],
+ "printings": [
+  {
+   "id": "dmpp-09ex-spirit-reincarnation",
+   "game": "plays",
+   "card": "plays:spirit-reincarnation",
+   "set": "dmpp-09ex",
+   "lang": "ja",
+   "rarity": "Common",
+   "artist": "Hideaki Takamura",
+   "flavor": {
+    "ja": {
+     "value": "絶え間なく襲い来る危機に、世界は泣いていた。",
+     "status": "official"
+    },
+    "en": {
+     "value": "The world was crying at the ever-approaching crises.",
+     "status": "community",
+     "source": {
+      "url": "https://duelmasters.fandom.com/wiki/Spirit_Reincarnation",
+      "licence": "CC-BY-SA",
+      "retrieved": "2026-12-26",
+      "credit": "Duel Masters Wiki: the same Japanese line, printed on dm-24-110"
+     }
+    }
+   },
+   "number": null,
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/full/133400-60fa841f.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/thumb/133400-60fa841f.webp",
+     "width": 728,
+     "height": 1020,
+     "rights": "third-party, hosted",
+     "source": "Duel Surfer render (Play's client assets)",
+     "credit": "Takara Tomy (Play's client art and frames); English text from DM API",
+     "embeddable": true,
+     "printing": "dmpp-09ex-spirit-reincarnation",
+     "id": 133400,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Surfer render (Play's client assets)",
+      "frame": "spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "digital",
+     "lang": "ja",
+     "host": "dmps.takaratomy.co.jp",
+     "url": "https://dmps.takaratomy.co.jp/card/img/card/133400.png",
+     "width": 360,
+     "height": 504,
+     "id": 133400,
+     "source": "Takara Tomy (Play's)",
+     "credit": "Takara Tomy (Play's)",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Takara Tomy (Play's)",
+      "frame": "spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "digital",
+     "lang": "ja",
+     "source": "Duel Masters Play's Wiki",
+     "host": "duelmastersplays.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmastersplays/images/a/ad/Spirit_Reincarnation.png/revision/latest",
+     "file": "Spirit Reincarnation.png",
+     "width": 360,
+     "height": 504,
+     "rights": "third-party, linked",
+     "printing": "dmpp-09ex-spirit-reincarnation",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Play's Wiki",
+      "frame": "spell"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/full/133400-60fa841f.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/thumb/133400-60fa841f.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Duel Surfer render (Play's client assets)",
+     "credit": "Takara Tomy (Play's client art and frames); English text from DM API",
+     "width": 728,
+     "height": 1020
+    },
+    "ja": {
+     "url": "https://dmps.takaratomy.co.jp/card/img/card/133400.png",
+     "kind": "digital",
+     "lang": "ja",
+     "source": "Takara Tomy (Play's)",
+     "credit": "Takara Tomy (Play's)",
+     "width": 360,
+     "height": 504
+    }
+   },
+   "illustrator": "hideaki-takamura",
+   "dmp": {
+    "generate": 50,
+    "dismantle": 10,
+    "source": {
+     "url": "https://dmps.takaratomy.co.jp/card/",
+     "licence": "Publisher reference; no redistribution licence asserted",
+     "retrieved": "2026-12-17",
+     "credit": "Takara Tomy; official card_id 133400"
+    }
+   }
+  }
+ ],
+ "related": [
+  {
+   "id": "ocg:spirit-reincarnation",
+   "relation": "same-card",
+   "differs": [
+    "text",
+    "cost"
+   ],
+   "verified": false
+  }
+ ],
+ "tags": [
+  "Mana Acceleration"
+ ],
+ "images": [
+  {
+   "kind": "digital",
+   "lang": "ja",
+   "source": "Duel Masters Play's Wiki",
+   "host": "duelmastersplays.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmastersplays/images/a/ad/Spirit_Reincarnation.png/revision/latest",
+   "file": "Spirit Reincarnation.png",
+   "width": 360,
+   "height": 504,
+   "rights": "third-party, linked",
+   "printing": "dmpp-09ex-spirit-reincarnation",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Masters Play's Wiki",
+    "frame": "spell"
+   },
+   "orientation": "portrait"
+  }
+ ],
+ "source": {
+  "url": "https://duelmastersplays.fandom.com/wiki/Spirit_Reincarnation",
+  "revid": 40285,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26"
+ },
+ "frame_classification": {
+  "status": "draft",
+  "method": "card-type-and-printing-date-v1",
+  "types": [
+   "spell"
+  ],
+  "printings": {
+   "dmpp-09ex-spirit-reincarnation": "spell"
+  }
+ },
+ "layout": "portrait",
+ "layout_basis": "default",
+ "officialId": 133400,
+ "dmp": {
+  "generate": 50,
+  "dismantle": 10,
+  "source": {
+   "url": "https://dmps.takaratomy.co.jp/card/",
+   "licence": "Publisher reference; no redistribution licence asserted",
+   "retrieved": "2026-12-17",
+   "credit": "Takara Tomy; official card_id 133400"
+  }
+ },
+ "face": {
+  "img": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/full/133400-60fa841f.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/thumb/133400-60fa841f.webp",
+   "width": 728,
+   "height": 1020,
+   "rights": "third-party, hosted",
+   "source": "Duel Surfer render (Play's client assets)",
+   "credit": "Takara Tomy (Play's client art and frames); English text from DM API",
+   "embeddable": true,
+   "printing": "dmpp-09ex-spirit-reincarnation",
+   "id": 133400,
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Surfer render (Play's client assets)",
+    "frame": "spell"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/full/133400-60fa841f.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/thumb/133400-60fa841f.webp",
+   "width": 728,
+   "height": 1020,
+   "rights": "third-party, hosted",
+   "source": "Duel Surfer render (Play's client assets)",
+   "credit": "Takara Tomy (Play's client art and frames); English text from DM API",
+   "embeddable": true,
+   "printing": "dmpp-09ex-spirit-reincarnation",
+   "id": 133400,
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Surfer render (Play's client assets)",
+    "frame": "spell"
+   },
+   "orientation": "portrait"
+  },
+  "ja": {
+   "kind": "digital",
+   "lang": "ja",
+   "host": "dmps.takaratomy.co.jp",
+   "url": "https://dmps.takaratomy.co.jp/card/img/card/133400.png",
+   "width": 360,
+   "height": 504,
+   "id": 133400,
+   "source": "Takara Tomy (Play's)",
+   "credit": "Takara Tomy (Play's)",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Takara Tomy (Play's)",
+    "frame": "spell"
+   },
+   "orientation": "portrait"
+  },
+  "rarity": "Common",
+  "foil": "none",
+  "lazy": false,
+  "printing": "dmpp-09ex-spirit-reincarnation",
+  "jaPrinting": "dmpp-09ex-spirit-reincarnation"
+ }
+}

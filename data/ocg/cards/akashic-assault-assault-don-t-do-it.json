@@ -1,0 +1,601 @@
+{
+ "id": "ocg:akashic-assault-assault-don-t-do-it",
+ "game": "ocg",
+ "faces": [
+  {
+   "name": {
+    "ja": {
+     "value": "アカシック・A",
+     "status": "official"
+    },
+    "en": {
+     "value": "Akashic Assault",
+     "status": "community"
+    }
+   },
+   "reading": null,
+   "type": "Creature",
+   "civilizations": [
+    "Fire"
+   ],
+   "cost": 4,
+   "power": "3000",
+   "mana": 1,
+   "races": [
+    "Armored Wyvern",
+    "Human"
+   ],
+   "keywords": [],
+   "text": {
+    "ja": {
+     "value": "■ 相手のターン中、相手のクリーチャーがマナゾーンのカードをタップせずに出た時、そのクリーチャーを破壊する。",
+     "status": "official"
+    },
+    "en": {
+     "value": "■ During your opponent's turn, whenever your opponent puts a creature without tapping cards in their mana zone, destroy that creature.",
+     "status": "community"
+    }
+   }
+  },
+  {
+   "name": {
+    "ja": {
+     "value": "「アサルト! やっちまいな!」",
+     "status": "official"
+    },
+    "en": {
+     "value": "\"Assault! Don't do it!\"",
+     "status": "community"
+    }
+   },
+   "reading": null,
+   "type": "Spell",
+   "civilizations": [
+    "Fire"
+   ],
+   "cost": 7,
+   "power": null,
+   "mana": null,
+   "races": [],
+   "keywords": [
+    "Shield Trigger"
+   ],
+   "text": {
+    "ja": {
+     "value": "S・トリガー\n\n■ 各相手のクリーチャーを、相手1人につきパワーの合計が9000以下になるよう、それぞれ2体まで選び、破壊する。",
+     "status": "official"
+    },
+    "en": {
+     "value": "Shield trigger\n\n■ Destroy up to 2 of your opponent's creatures that have total power 9000 or less for each of your opponents.",
+     "status": "community"
+    }
+   }
+  }
+ ],
+ "printings": [
+  {
+   "id": "dm23-bd6-005",
+   "game": "ocg",
+   "card": "ocg:akashic-assault-assault-don-t-do-it",
+   "set": "dm23-bd6",
+   "lang": "ja",
+   "rarity": "Rare",
+   "artist": "KISUKE",
+   "flavor": {},
+   "number": "5/60",
+   "variant": null,
+   "images": [
+    {
+     "kind": "generated-translation",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm23-bd6/full/dm23-bd6-005-8414141a.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm23-bd6/thumb/dm23-bd6-005-8414141a.webp",
+     "width": 1300,
+     "height": 1816,
+     "rights": "third-party, hosted",
+     "source": "Duel Surfer translation",
+     "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+     "embeddable": true,
+     "printing": "dm23-bd6-005",
+     "generated": {
+      "by": "duelsurfer-generated",
+      "method": "Duel Surfer: Japanese text removed, English set from DM API",
+      "date": "2026-12-28",
+      "from": null,
+      "fromNote": "Japanese card picture; no source address recorded",
+      "decision": "0066",
+      "issue": 362,
+      "text": [
+       {
+        "status": "community",
+        "sources": []
+       },
+       {
+        "status": "community",
+        "sources": []
+       }
+      ],
+      "aiPlate": false,
+      "rightsNote": "Card art belongs to Takara Tomy, Wizards of the Coast and Shogakukan. English lettering by Duel Surfer. Taken down on request.",
+      "approvedBy": "Duel Surfer"
+     },
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm23-bd6/tile/dm23-bd6-005-8414141a.webp",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Surfer translation",
+      "frame": "twinpact"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/23BD6/23BD6-005a-Akashic-Assault.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/23BD6/23BD6-005a-Akashic-Assault.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/23BD6/23BD6-005a-Akashic-Assault.webp",
+     "width": 1490,
+     "height": 2080,
+     "rights": "third-party, hosted",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "embeddable": true,
+     "printing": "dm23-bd6-005",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.14038462,
+       0.86040268,
+       0.20961538
+      ],
+      "focal_point": [
+       0.5,
+       0.24519231
+      ],
+      "status": "default",
+      "source": "Wolfvane (English proxies)",
+      "frame": "twinpact"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/shuriken/t/DM23BD6/dm23bd6%2005%20Akashic%20Assault%20Assault!%20Don_t%20do%20it%20%E2%98%86.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/shuriken/t/DM23BD6/dm23bd6%2005%20Akashic%20Assault%20Assault!%20Don_t%20do%20it%20%E2%98%86.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "shurikenking1 (English proxies)",
+     "credit": "shurikenking1 (English proxies)",
+     "embeddable": true,
+     "printing": "dm23-bd6-005",
+     "path": "DM23BD6/dm23bd6 05 Akashic Assault Assault! Don_t do it ☆.png",
+     "sha1": "3376d868f2db8b8ab3af055a35c87bc5e86c46ed",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "shurikenking1 (English proxies)",
+      "frame": "twinpact"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/392-DM23-BD6-Exciting-Duepa-Deck-Twinpact-Akashic-Z-Project/Dm23bd6-5.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/392-DM23-BD6-Exciting-Duepa-Deck-Twinpact-Akashic-Z-Project/Dm23bd6-5.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dm23-bd6-005",
+     "path": "392 DM23-BD6 Exciting Duepa Deck - Twinpact Akashic Z Project/Dm23bd6-5.png",
+     "alternate": true,
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.14038462,
+       0.86040268,
+       0.20961538
+      ],
+      "focal_point": [
+       0.5,
+       0.24519231
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "twinpact"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm23bd6-005a.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm23bd6-005a.jpg",
+     "id": "dm23bd6-005",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.08,
+       0.14994487,
+       0.84,
+       0.19955899
+      ],
+      "focal_point": [
+       0.5,
+       0.24972437
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "twinpact"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dm23bd6/dm23bd6-005.webp",
+     "id": "dm23bd6-005",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "twinpact"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/c/c7/Dm23bd6-5.jpg/revision/latest",
+     "file": "dm23bd6-5.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dm23-bd6-005",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "twinpact"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "R",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dm23bd6-005",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm23-bd6/full/dm23-bd6-005-8414141a.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm23-bd6/tile/dm23-bd6-005-8414141a.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm23-bd6/thumb/dm23-bd6-005-8414141a.webp",
+     "kind": "generated-translation",
+     "lang": "en",
+     "source": "Duel Surfer translation",
+     "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+     "width": 1300,
+     "height": 1816
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm23bd6-005a.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm23bd6-005a.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "kisuke"
+  }
+ ],
+ "related": [],
+ "tags": [
+  "OCG",
+  "OCG Only"
+ ],
+ "images": [
+  {
+   "kind": "official-scan",
+   "lang": "ja",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/c/c7/Dm23bd6-5.jpg/revision/latest",
+   "file": "dm23bd6-5.jpg",
+   "width": 650,
+   "height": 908,
+   "rights": "third-party, linked",
+   "printing": "dm23-bd6-005",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Masters Wiki",
+    "frame": "twinpact"
+   },
+   "orientation": "portrait"
+  },
+  {
+   "kind": "artwork",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/6/6e/Akashic_Assault_and_Assault%21_Don%27t_do_it%21_artwork.jpg/revision/latest",
+   "file": "Akashic Assault and Assault! Don't do it! artwork.jpg",
+   "width": 650,
+   "height": 883,
+   "rights": "third-party, linked",
+   "credit": "Artwork by KISUKE",
+   "art_crop": {
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "focal_point": [
+     0.5,
+     0.5
+    ],
+    "status": "artwork",
+    "source": "Duel Masters Wiki",
+    "frame": "artwork"
+   },
+   "orientation": "portrait"
+  }
+ ],
+ "source": {
+  "url": "https://duelmasters.fandom.com/wiki/Akashic_Assault_%2F_%22Assault!_Don't_do_it!%22",
+  "revid": 693066,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26"
+ },
+ "frame_classification": {
+  "status": "draft",
+  "method": "card-type-and-printing-date-v1",
+  "types": [
+   "twinpact"
+  ],
+  "printings": {
+   "dm23-bd6-005": "twinpact"
+  }
+ },
+ "layout": "portrait",
+ "layout_basis": "image",
+ "face": {
+  "img": {
+   "kind": "generated-translation",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm23-bd6/full/dm23-bd6-005-8414141a.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm23-bd6/thumb/dm23-bd6-005-8414141a.webp",
+   "width": 1300,
+   "height": 1816,
+   "rights": "third-party, hosted",
+   "source": "Duel Surfer translation",
+   "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+   "embeddable": true,
+   "printing": "dm23-bd6-005",
+   "generated": {
+    "by": "duelsurfer-generated",
+    "method": "Duel Surfer: Japanese text removed, English set from DM API",
+    "date": "2026-12-28",
+    "from": null,
+    "fromNote": "Japanese card picture; no source address recorded",
+    "decision": "0066",
+    "issue": 362,
+    "text": [
+     {
+      "status": "community",
+      "sources": []
+     },
+     {
+      "status": "community",
+      "sources": []
+     }
+    ],
+    "aiPlate": false,
+    "rightsNote": "Card art belongs to Takara Tomy, Wizards of the Coast and Shogakukan. English lettering by Duel Surfer. Taken down on request.",
+    "approvedBy": "Duel Surfer"
+   },
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm23-bd6/tile/dm23-bd6-005-8414141a.webp",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Surfer translation",
+    "frame": "twinpact"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "generated-translation",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm23-bd6/full/dm23-bd6-005-8414141a.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm23-bd6/thumb/dm23-bd6-005-8414141a.webp",
+   "width": 1300,
+   "height": 1816,
+   "rights": "third-party, hosted",
+   "source": "Duel Surfer translation",
+   "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+   "embeddable": true,
+   "printing": "dm23-bd6-005",
+   "generated": {
+    "by": "duelsurfer-generated",
+    "method": "Duel Surfer: Japanese text removed, English set from DM API",
+    "date": "2026-12-28",
+    "from": null,
+    "fromNote": "Japanese card picture; no source address recorded",
+    "decision": "0066",
+    "issue": 362,
+    "text": [
+     {
+      "status": "community",
+      "sources": []
+     },
+     {
+      "status": "community",
+      "sources": []
+     }
+    ],
+    "aiPlate": false,
+    "rightsNote": "Card art belongs to Takara Tomy, Wizards of the Coast and Shogakukan. English lettering by Duel Surfer. Taken down on request.",
+    "approvedBy": "Duel Surfer"
+   },
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm23-bd6/tile/dm23-bd6-005-8414141a.webp",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Surfer translation",
+    "frame": "twinpact"
+   },
+   "orientation": "portrait"
+  },
+  "ja": {
+   "kind": "official-scan",
+   "lang": "ja",
+   "host": "dm.takaratomy.co.jp",
+   "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm23bd6-005a.jpg",
+   "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm23bd6-005a.jpg",
+   "id": "dm23bd6-005",
+   "source": "Takara Tomy",
+   "credit": "Takara Tomy",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": [
+     0.08,
+     0.14994487,
+     0.84,
+     0.19955899
+    ],
+    "focal_point": [
+     0.5,
+     0.24972437
+    ],
+    "status": "default",
+    "source": "Takara Tomy",
+    "frame": "twinpact"
+   }
+  },
+  "rarity": "Rare",
+  "foil": "none",
+  "lazy": false,
+  "printing": "dm23-bd6-005",
+  "jaPrinting": "dm23-bd6-005"
+ },
+ "rulings": [
+  {
+   "id": "44383",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/44383/",
+   "date": "2024-01-19",
+   "verdict": null,
+   "role": "about",
+   "at": {
+    "face": null,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "The effect \"Choose up to 2 creatures whose total power is 9000 or less and destroy them\" is resolved once for each opponent, so with 3 opponents you can destroy up to 6 creatures in total.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "デュエパーティーで４人対戦中、《アカシック・A / 「アサルト！やっちまいな！」》の呪文側の効果は、どういう効果ですか？",
+    "en": {
+     "value": "In a 4-player Duel Party game, what is the effect of the spell side of 《Akashic Assault / \"Assault! Don't do it!\"》?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "「パワーの合計が9000以下になるよう２体まで選び、破壊する」という効果を、相手１人ずつに１回ずつ解決します。\nデュエパーティーで相手が３人いた場合、相手それぞれに１回ずつ効果を解決するので、１人につきパワーが9000以下になるよう最大２体ずつ、最大６体のクリーチャーを破壊できます。",
+    "en": {
+     "value": "The effect \"Choose up to 2 creatures whose total power is 9000 or less and destroy them\" is resolved once for each opponent, one opponent at a time.\nIf there are 3 opponents in a Duel Party, the effect is resolved once for each opponent, so for each opponent you can destroy up to 2 creatures whose total power is 9000 or less, for a maximum of 6 creatures.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": []
+  },
+  {
+   "id": "44352",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/44352/",
+   "date": "2024-01-19",
+   "verdict": null,
+   "role": "about",
+   "at": {
+    "face": null,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "The spell side makes you choose up to 2 of your opponent's creatures with total power 9000 or less and destroy them.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "《アカシック・A / 「アサルト！やっちまいな！」》の呪文側の効果は、どういう効果ですか？",
+    "en": {
+     "value": "What is the effect of the spell side of 《Akashic Assault / \"Assault! Don't do it!\"》?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "相手に対して「パワーの合計が9000以下になるよう２体まで選び、破壊する」という効果を解決します。",
+    "en": {
+     "value": "You resolve an effect against your opponent: \"Choose up to 2 creatures whose total power is 9000 or less, and destroy them.\"",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《アカシック・A／「アサルト！やっちまいな！」》",
+     "url": "https://dmwiki.net/%E3%80%8A%E3%82%A2%E3%82%AB%E3%82%B7%E3%83%83%E3%82%AF%E3%83%BBA%EF%BC%8F%E3%80%8C%E3%82%A2%E3%82%B5%E3%83%AB%E3%83%88%EF%BC%81%E3%82%84%E3%81%A3%E3%81%A1%E3%81%BE%E3%81%84%E3%81%AA%EF%BC%81%E3%80%8D%E3%80%8B",
+     "by": "citation"
+    }
+   ]
+  }
+ ]
+}

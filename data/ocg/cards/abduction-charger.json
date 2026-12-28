@@ -1,0 +1,525 @@
+{
+ "id": "ocg:abduction-charger",
+ "game": "ocg",
+ "faces": [
+  {
+   "name": {
+    "ja": {
+     "value": "アナライズ・チャージャー",
+     "status": "official"
+    },
+    "en": {
+     "value": "Abduction Charger",
+     "status": "official"
+    }
+   },
+   "reading": "Anaraizu Chājā (Analyze Charger)",
+   "type": "Spell",
+   "civilizations": [
+    "Water"
+   ],
+   "cost": 7,
+   "power": null,
+   "mana": 1,
+   "races": [],
+   "keywords": [
+    "Charger"
+   ],
+   "text": {
+    "ja": {
+     "value": "■ バトルゾーンにあるクリーチャーを2体まで選び、持ち主の手札に戻す。\n\n■ チャージャー（この呪文を唱えた後、墓地に置くかわりにマナゾーンに置く）",
+     "status": "official"
+    },
+    "en": {
+     "value": "■ Choose up to 2 creatures in the battle zone and return them to their owners' hands.\n\n■ Charger (After you cast this spell, put it into your mana zone instead of your graveyard.)",
+     "status": "community"
+    }
+   }
+  }
+ ],
+ "printings": [
+  {
+   "id": "dm-09-011",
+   "game": "ocg",
+   "card": "ocg:abduction-charger",
+   "set": "dm-09",
+   "lang": "ja",
+   "rarity": "Rare",
+   "artist": "Akifumi Yamamoto",
+   "flavor": {
+    "ja": {
+     "value": "押さば引け。引かば押せ。",
+     "status": "official"
+    },
+    "en": {
+     "value": "If they push, pull. If they pull, push.",
+     "status": "community"
+    }
+   },
+   "number": "11/55",
+   "variant": null,
+   "images": [
+    {
+     "kind": "official-en",
+     "lang": "en",
+     "host": "duelmastersarena.com",
+     "url": "https://duelmastersarena.com/art/0621.webp",
+     "width": 1000,
+     "height": 1410,
+     "source": "DM Arena",
+     "credit": "DM Arena",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "printing": "dm-09-011",
+     "card": "tcg:abduction-charger",
+     "twin": "dm-09-016",
+     "art_crop": {
+      "box": [
+       0.12,
+       0.2698987,
+       0.78,
+       0.34008683
+      ],
+      "focal_point": [
+       0.51,
+       0.43994212
+      ],
+      "status": "default",
+      "source": "DM Arena",
+      "frame": "spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DM-09/DM09-016-English.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DM-09/DM09-016-English.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DM-09/DM09-016-English.webp",
+     "width": 1490,
+     "height": 2080,
+     "rights": "third-party, hosted",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "embeddable": true,
+     "printing": "dm-09-011",
+     "art_crop": {
+      "box": [
+       0.135,
+       0.29,
+       0.72,
+       0.3
+      ],
+      "focal_point": [
+       0.495,
+       0.44
+      ],
+      "status": "default",
+      "source": "Wolfvane (English proxies)",
+      "frame": "old-spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/DM-09/Abduction-Charger-jpg.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/DM-09/Abduction-Charger-jpg.webp",
+     "width": 745,
+     "height": 1013,
+     "rights": "third-party, hosted",
+     "source": "Raz (English proxies, MakePlayingCards upscale by spectralpumpkin12)",
+     "credit": "Raz (English proxies, MakePlayingCards upscale by spectralpumpkin12)",
+     "embeddable": true,
+     "printing": "dm-09-011",
+     "path": "DM-09/Abduction Charger.jpg",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Raz (English proxies, MakePlayingCards upscale by spectralpumpkin12)",
+      "frame": "old-spell"
+     },
+     "trim": [
+      0.04653,
+      0.03521,
+      0.91097,
+      0.93156
+     ],
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm09-011.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm09-011.jpg",
+     "id": "dm09-011",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.12,
+       0.27012128,
+       0.77076923,
+       0.33958104
+      ],
+      "focal_point": [
+       0.50538461,
+       0.4399118
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "old-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dm09/dm09-011.webp",
+     "id": "dm09-011",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "old-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/2/25/Dm9-11.jpg/revision/latest",
+     "file": "dm9-11.jpg",
+     "width": 650,
+     "height": 907,
+     "rights": "third-party, linked",
+     "printing": "dm-09-011",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "old-spell"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "R",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dm09-011",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://duelmastersarena.com/art/0621.webp",
+     "kind": "official-en",
+     "lang": "en",
+     "source": "DM Arena",
+     "credit": "DM Arena",
+     "width": 1000,
+     "height": 1410
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm09-011.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm09-011.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "akifumi-yamamoto"
+  },
+  {
+   "id": "dmex-03-044",
+   "game": "ocg",
+   "card": "ocg:abduction-charger",
+   "set": "dmex-03",
+   "lang": "ja",
+   "rarity": "Rare",
+   "artist": "Akifumi Yamamoto",
+   "flavor": {
+    "ja": {
+     "value": "この「ペリッ!! スペシャルだらけのミステリーパック」を分析したところ……チャージャーも含めて約70個の能力が収録されているようだ!",
+     "status": "official"
+    },
+    "en": {
+     "value": "\"After analyzing this 'Peri!!! Specialness Overloaded Mystery Pack', it appears that it contains around 70 different abilities, including Chargers!\"",
+     "status": "community"
+    }
+   },
+   "number": "44/69",
+   "variant": null,
+   "images": [
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmex03-044.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmex03-044.jpg",
+     "id": "dmex03-044",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.07076923,
+       0.23017621,
+       0.86,
+       0.36013216
+      ],
+      "focal_point": [
+       0.50076923,
+       0.41024229
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "modern-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmex03/dmex03-044.webp",
+     "id": "dmex03-044",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "modern-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/5/50/Dmex3-44.jpg/revision/latest",
+     "file": "Dmex3-44.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dmex-03-044",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "modern-spell"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "R",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmex03-044",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": null,
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmex03-044.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmex03-044.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "akifumi-yamamoto"
+  }
+ ],
+ "related": [
+  {
+   "id": "tcg:abduction-charger",
+   "relation": "same-card",
+   "differs": [],
+   "verified": true,
+   "check": {
+    "method": "stats and English text compared; Japanese vs English text compared for numbers, keywords and ability count; flagged cards and DM wiki Trivia notes read by a reviewer (data/versions.json same_card_check)",
+    "date": "2026-10-22"
+   }
+  },
+  {
+   "id": "kaijudo:trial-and-error",
+   "relation": "shares-art",
+   "evidence": [
+    "art"
+   ],
+   "differs": [
+    "name",
+    "text",
+    "text-numbers",
+    "cost"
+   ],
+   "verified": false
+  },
+  {
+   "id": "plays:abduction-charger",
+   "relation": "same-card",
+   "differs": [
+    "text"
+   ],
+   "verified": false
+  }
+ ],
+ "tags": [
+  "TCG",
+  "OCG",
+  "Charger",
+  "Bounce",
+  "Self Bounce",
+  "Mass Removal"
+ ],
+ "images": [],
+ "source": {
+  "url": "https://duelmasters.fandom.com/wiki/Abduction_Charger",
+  "revid": 705756,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26"
+ },
+ "aliases": [
+  {
+   "value": "Abduction",
+   "lang": "en",
+   "kind": "short"
+  }
+ ],
+ "frame_classification": {
+  "status": "draft",
+  "method": "card-type-and-printing-date-v1",
+  "types": [
+   "modern-spell",
+   "old-spell"
+  ],
+  "printings": {
+   "dm-09-011": "old-spell",
+   "dmex-03-044": "modern-spell"
+  }
+ },
+ "layout": "portrait",
+ "layout_basis": "default",
+ "face": {
+  "img": {
+   "kind": "official-en",
+   "lang": "en",
+   "host": "duelmastersarena.com",
+   "url": "https://duelmastersarena.com/art/0621.webp",
+   "width": 1000,
+   "height": 1410,
+   "source": "DM Arena",
+   "credit": "DM Arena",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "printing": "dm-09-011",
+   "card": "tcg:abduction-charger",
+   "twin": "dm-09-016",
+   "art_crop": {
+    "box": [
+     0.12,
+     0.2698987,
+     0.78,
+     0.34008683
+    ],
+    "focal_point": [
+     0.51,
+     0.43994212
+    ],
+    "status": "default",
+    "source": "DM Arena",
+    "frame": "spell"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "official-en",
+   "lang": "en",
+   "host": "duelmastersarena.com",
+   "url": "https://duelmastersarena.com/art/0621.webp",
+   "width": 1000,
+   "height": 1410,
+   "source": "DM Arena",
+   "credit": "DM Arena",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "printing": "dm-09-011",
+   "card": "tcg:abduction-charger",
+   "twin": "dm-09-016",
+   "art_crop": {
+    "box": [
+     0.12,
+     0.2698987,
+     0.78,
+     0.34008683
+    ],
+    "focal_point": [
+     0.51,
+     0.43994212
+    ],
+    "status": "default",
+    "source": "DM Arena",
+    "frame": "spell"
+   },
+   "orientation": "portrait"
+  },
+  "ja": {
+   "kind": "official-scan",
+   "lang": "ja",
+   "host": "dm.takaratomy.co.jp",
+   "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm09-011.jpg",
+   "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm09-011.jpg",
+   "id": "dm09-011",
+   "source": "Takara Tomy",
+   "credit": "Takara Tomy",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": [
+     0.12,
+     0.27012128,
+     0.77076923,
+     0.33958104
+    ],
+    "focal_point": [
+     0.50538461,
+     0.4399118
+    ],
+    "status": "default",
+    "source": "Takara Tomy",
+    "frame": "old-spell"
+   }
+  },
+  "rarity": "Rare",
+  "foil": "none",
+  "lazy": false,
+  "printing": "dm-09-011",
+  "jaPrinting": "dm-09-011"
+ }
+}

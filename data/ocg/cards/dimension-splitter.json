@@ -1,0 +1,789 @@
+{
+ "id": "ocg:dimension-splitter",
+ "game": "ocg",
+ "faces": [
+  {
+   "name": {
+    "ja": {
+     "value": "ディメンジョン・チョーカー",
+     "status": "official"
+    },
+    "en": {
+     "value": "Dimension Splitter",
+     "status": "official"
+    }
+   },
+   "reading": "Dimenjon Chōkā (Dimension Choker)",
+   "type": "Creature",
+   "civilizations": [
+    "Darkness"
+   ],
+   "cost": 3,
+   "power": "1000",
+   "mana": 1,
+   "races": [
+    "Brain Jacker"
+   ],
+   "keywords": [],
+   "text": {
+    "ja": {
+     "value": "■ このクリーチャーをバトルゾーンに出した時、種族にドラゴンとあるクリーチャーをすべて、自分の墓地から手札に戻してもよい。",
+     "status": "official"
+    },
+    "en": {
+     "value": "■ When you put this creature into the battle zone, you may return all creatures that have Dragon in their race from your graveyard to your hand.",
+     "status": "community"
+    }
+   }
+  }
+ ],
+ "printings": [
+  {
+   "id": "dm-08-029",
+   "game": "ocg",
+   "card": "ocg:dimension-splitter",
+   "set": "dm-08",
+   "lang": "ja",
+   "rarity": "Uncommon",
+   "artist": "Katsuhiko Kojoh",
+   "flavor": {
+    "ja": {
+     "value": "ディメンジョン・チョーカーが光り輝く時、死のカウントダウンの始まりだ。",
+     "status": "official"
+    },
+    "en": {
+     "value": "When the Dimension Splitter shines its light, a countdown to death commences.",
+     "status": "community"
+    }
+   },
+   "number": "29/55",
+   "variant": null,
+   "images": [
+    {
+     "kind": "official-en",
+     "lang": "en",
+     "host": "duelmastersarena.com",
+     "url": "https://duelmastersarena.com/art/0573.webp",
+     "width": 1000,
+     "height": 1410,
+     "source": "DM Arena",
+     "credit": "DM Arena",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "printing": "dm-08-029",
+     "card": "tcg:dimension-splitter",
+     "twin": "dm-08-028",
+     "art_crop": {
+      "box": [
+       0.15963855,
+       0.15991471,
+       0.79016064,
+       0.43994314
+      ],
+      "focal_point": [
+       0.55471887,
+       0.37988628
+      ],
+      "status": "default",
+      "source": "DM Arena",
+      "frame": "creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DM-08/DM08-028-English.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DM-08/DM08-028-English.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DM-08/DM08-028-English.webp",
+     "width": 1490,
+     "height": 2080,
+     "rights": "third-party, hosted",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "embeddable": true,
+     "printing": "dm-08-029",
+     "art_crop": {
+      "box": [
+       0.205,
+       0.195,
+       0.68,
+       0.39
+      ],
+      "focal_point": [
+       0.545,
+       0.39
+      ],
+      "status": "default",
+      "source": "Wolfvane (English proxies)",
+      "frame": "old-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/DM-08/Dimension-Splitter-jpg.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/DM-08/Dimension-Splitter-jpg.webp",
+     "width": 745,
+     "height": 1013,
+     "rights": "third-party, hosted",
+     "source": "Raz (English proxies, MakePlayingCards upscale by spectralpumpkin12)",
+     "credit": "Raz (English proxies, MakePlayingCards upscale by spectralpumpkin12)",
+     "embeddable": true,
+     "printing": "dm-08-029",
+     "path": "DM-08/Dimension Splitter.jpg",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Raz (English proxies, MakePlayingCards upscale by spectralpumpkin12)",
+      "frame": "old-creature"
+     },
+     "trim": [
+      0.04659,
+      0.03723,
+      0.9095,
+      0.9285
+     ],
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm08-029.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm08-029.jpg",
+     "id": "dm08-029",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.2,
+       0.16979052,
+       0.74,
+       0.42998897
+      ],
+      "focal_point": [
+       0.57,
+       0.38478501
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "old-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dm08/dm08-029.webp",
+     "id": "dm08-029",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "old-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/d/d9/Dm8-29.jpg/revision/latest",
+     "file": "dm8-29.jpg",
+     "width": 650,
+     "height": 907,
+     "rights": "third-party, linked",
+     "printing": "dm-08-029",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "old-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "U",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dm08-029",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://duelmastersarena.com/art/0573.webp",
+     "kind": "official-en",
+     "lang": "en",
+     "source": "DM Arena",
+     "credit": "DM Arena",
+     "width": 1000,
+     "height": 1410
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm08-029.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm08-029.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "katsuhiko-kojoh"
+  },
+  {
+   "id": "dmc-21-030",
+   "game": "ocg",
+   "card": "ocg:dimension-splitter",
+   "set": "dmc-21",
+   "lang": "ja",
+   "rarity": "Uncommon",
+   "artist": "Katsuhiko Kojoh",
+   "flavor": {},
+   "number": "30/102",
+   "variant": null,
+   "images": [
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/0/02/Dmc21-30.jpg/revision/latest",
+     "file": "dmc21-30.jpg",
+     "width": 252,
+     "height": 353,
+     "rights": "third-party, linked",
+     "printing": "dmc-21-030",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "old-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "U",
+    "source": {
+     "url": "https://duelmasters.fandom.com/wiki/Dimension_Splitter",
+     "revid": 650475,
+     "licence": "CC-BY-SA",
+     "retrieved": "2026-12-26",
+     "credit": "Duel Masters Wiki rarity \"Uncommon\", read as U (4486 of 4532 printings with that rarity have U on Takara Tomy); Takara Tomy lists no code for this printing"
+    }
+   },
+   "face": {
+    "en": null,
+    "ja": {
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/0/02/Dmc21-30.jpg/revision/latest",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "width": 252,
+     "height": 353
+    }
+   },
+   "illustrator": "katsuhiko-kojoh"
+  },
+  {
+   "id": "dmc-27-028",
+   "game": "ocg",
+   "card": "ocg:dimension-splitter",
+   "set": "dmc-27",
+   "lang": "ja",
+   "rarity": "Uncommon",
+   "artist": "Katsuhiko Kojoh",
+   "flavor": {
+    "ja": {
+     "value": "ディメンジョン・チョーカーが光り輝く時、死のカウントダウンの始まりだ。",
+     "status": "official"
+    },
+    "en": {
+     "value": "When the Dimension Splitter shines its light, a countdown to death commences.",
+     "status": "community"
+    }
+   },
+   "number": "28/55",
+   "variant": null,
+   "images": [
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmc27-028.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmc27-028.jpg",
+     "id": "dmc27-028",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.2,
+       0.16979052,
+       0.74,
+       0.42998897
+      ],
+      "focal_point": [
+       0.57,
+       0.38478501
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "old-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmc27/dmc27-028.webp",
+     "id": "dmc27-028",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "old-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/1/1e/Dmc27-28.jpg/revision/latest",
+     "file": "dmc27-28.jpg",
+     "width": 650,
+     "height": 909,
+     "rights": "third-party, linked",
+     "printing": "dmc-27-028",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "old-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "U",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmc27-028",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": null,
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmc27-028.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmc27-028.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "katsuhiko-kojoh"
+  },
+  {
+   "id": "dmx-10-034",
+   "game": "ocg",
+   "card": "ocg:dimension-splitter",
+   "set": "dmx-10",
+   "lang": "ja",
+   "rarity": "Uncommon",
+   "artist": "Katsuhiko Kojoh",
+   "flavor": {
+    "ja": {
+     "value": "こんな僕でもドラゴンたちの力になれるんだ!!",
+     "status": "official"
+    },
+    "en": {
+     "value": "\"Even I can become the power for dragons!!\" —Dimension Choker",
+     "status": "community"
+    }
+   },
+   "number": "34/56",
+   "variant": null,
+   "images": [
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmx10-034.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmx10-034.jpg",
+     "id": "dmx10-034",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.13076923,
+       0.15969163,
+       0.81076923,
+       0.46035242
+      ],
+      "focal_point": [
+       0.53615384,
+       0.38986784
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "round-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmx10/dmx10-034.webp",
+     "id": "dmx10-034",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "round-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/c/c6/Dmx10-34.jpg/revision/latest",
+     "file": "dmx10-34.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dmx-10-034",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "round-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "U",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmx10-034",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": null,
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmx10-034.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmx10-034.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "katsuhiko-kojoh"
+  },
+  {
+   "id": "dmx-17-021",
+   "game": "ocg",
+   "card": "ocg:dimension-splitter",
+   "set": "dmx-17",
+   "lang": "ja",
+   "rarity": "Uncommon",
+   "artist": "Katsuhiko Kojoh",
+   "flavor": {
+    "ja": {
+     "value": "これだけの悪魔龍をグレンひとりで倒したとは...しかし、あいつの実力はここまでではなかったはず...力に溺れていなければよいが。",
+     "status": "official"
+    },
+    "en": {
+     "value": "\"Glen defeated this many Demon Dragons...but his abilities aren't just limited to this. It would be better if he does not drown in his power...\" -Fiddich, Explosive Master",
+     "status": "community"
+    }
+   },
+   "number": "21/37",
+   "variant": null,
+   "images": [
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmx17-021.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmx17-021.jpg",
+     "id": "dmx17-021",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.13076923,
+       0.15969163,
+       0.81076923,
+       0.46035242
+      ],
+      "focal_point": [
+       0.53615384,
+       0.38986784
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "round-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmx17/dmx17-021.webp",
+     "id": "dmx17-021",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "round-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/4/4a/Dmx17-21.jpg/revision/latest",
+     "file": "dmx17-21.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dmx-17-021",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "round-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "U",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmx17-021",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": null,
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmx17-021.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmx17-021.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "katsuhiko-kojoh"
+  }
+ ],
+ "related": [
+  {
+   "id": "tcg:dimension-splitter",
+   "relation": "same-card",
+   "differs": [],
+   "verified": true,
+   "check": {
+    "method": "stats and English text compared; Japanese vs English text compared for numbers, keywords and ability count; flagged cards and DM wiki Trivia notes read by a reviewer (data/versions.json same_card_check)",
+    "date": "2026-10-22"
+   }
+  },
+  {
+   "id": "plays:dimension-splitter",
+   "relation": "same-card",
+   "differs": [
+    "text"
+   ],
+   "verified": false
+  }
+ ],
+ "tags": [
+  "TCG",
+  "OCG",
+  "Darkness",
+  "Brain Jacker",
+  "1000 Power Creatures",
+  "Creature Recovery",
+  "Come Into Play Trigger"
+ ],
+ "images": [],
+ "source": {
+  "url": "https://duelmasters.fandom.com/wiki/Dimension_Splitter",
+  "revid": 650475,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26"
+ },
+ "aliases": [
+  {
+   "value": "Splitter",
+   "lang": "en",
+   "kind": "short"
+  }
+ ],
+ "frame_classification": {
+  "status": "draft",
+  "method": "card-type-and-printing-date-v1",
+  "types": [
+   "old-creature",
+   "round-creature"
+  ],
+  "printings": {
+   "dm-08-029": "old-creature",
+   "dmc-21-030": "old-creature",
+   "dmc-27-028": "old-creature",
+   "dmx-10-034": "round-creature",
+   "dmx-17-021": "round-creature"
+  }
+ },
+ "layout": "portrait",
+ "layout_basis": "default",
+ "face": {
+  "img": {
+   "kind": "official-en",
+   "lang": "en",
+   "host": "duelmastersarena.com",
+   "url": "https://duelmastersarena.com/art/0573.webp",
+   "width": 1000,
+   "height": 1410,
+   "source": "DM Arena",
+   "credit": "DM Arena",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "printing": "dm-08-029",
+   "card": "tcg:dimension-splitter",
+   "twin": "dm-08-028",
+   "art_crop": {
+    "box": [
+     0.15963855,
+     0.15991471,
+     0.79016064,
+     0.43994314
+    ],
+    "focal_point": [
+     0.55471887,
+     0.37988628
+    ],
+    "status": "default",
+    "source": "DM Arena",
+    "frame": "creature"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "official-en",
+   "lang": "en",
+   "host": "duelmastersarena.com",
+   "url": "https://duelmastersarena.com/art/0573.webp",
+   "width": 1000,
+   "height": 1410,
+   "source": "DM Arena",
+   "credit": "DM Arena",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "printing": "dm-08-029",
+   "card": "tcg:dimension-splitter",
+   "twin": "dm-08-028",
+   "art_crop": {
+    "box": [
+     0.15963855,
+     0.15991471,
+     0.79016064,
+     0.43994314
+    ],
+    "focal_point": [
+     0.55471887,
+     0.37988628
+    ],
+    "status": "default",
+    "source": "DM Arena",
+    "frame": "creature"
+   },
+   "orientation": "portrait"
+  },
+  "ja": {
+   "kind": "official-scan",
+   "lang": "ja",
+   "host": "dm.takaratomy.co.jp",
+   "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm08-029.jpg",
+   "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm08-029.jpg",
+   "id": "dm08-029",
+   "source": "Takara Tomy",
+   "credit": "Takara Tomy",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": [
+     0.2,
+     0.16979052,
+     0.74,
+     0.42998897
+    ],
+    "focal_point": [
+     0.57,
+     0.38478501
+    ],
+    "status": "default",
+    "source": "Takara Tomy",
+    "frame": "old-creature"
+   }
+  },
+  "rarity": "Uncommon",
+  "foil": "none",
+  "lazy": false,
+  "printing": "dm-08-029",
+  "jaPrinting": "dm-08-029"
+ }
+}

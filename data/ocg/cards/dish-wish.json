@@ -1,0 +1,952 @@
+{
+ "id": "ocg:dish-wish",
+ "game": "ocg",
+ "faces": [
+  {
+   "name": {
+    "ja": {
+     "value": "ディッシュ＝ウィッシュ",
+     "status": "official"
+    },
+    "en": {
+     "value": "Dish = Wish",
+     "status": "community"
+    }
+   },
+   "reading": "Dishhu Wisshu",
+   "type": "Creature",
+   "civilizations": [
+    "Darkness"
+   ],
+   "cost": 2,
+   "power": "5000",
+   "mana": 1,
+   "races": [
+    "Abyss Royale"
+   ],
+   "keywords": [
+    "Shield Trigger",
+    "Blocker"
+   ],
+   "text": {
+    "ja": {
+     "value": "S・トリガー（このクリーチャーをシールドゾーンから手札に加える時、コストを支払わずにすぐ召喚してもよい）\n\nブロッカー（このクリーチャーをタップして、相手クリーチャーの攻撃先をこのクリーチャーに変更してもよい）\n\n■ このクリーチャーが攻撃する時またはブロックした時、その攻撃の後、このクリーチャーを破壊する。",
+     "status": "official"
+    },
+    "en": {
+     "value": "Shield trigger (When this creature is put into your hand from your shield zone, you may summon it immediately for no cost.)\n\nBlocker (Whenever an opponent's creature attacks, you may tap this creature to stop the attack. Then the 2 creatures battle.)\n\n■ Whenever this creature attacks or blocks, destroy this creature after the attack.",
+     "status": "community"
+    }
+   }
+  }
+ ],
+ "printings": [
+  {
+   "id": "dm22-rp2-061",
+   "game": "ocg",
+   "card": "ocg:dish-wish",
+   "set": "dm22-rp2",
+   "lang": "ja",
+   "rarity": "Common",
+   "artist": "douzen",
+   "flavor": {
+    "ja": {
+     "value": "何もせずおさらばする気などさらさらなくて、さらなる皿をただ重ねる。",
+     "status": "official"
+    },
+    "en": {
+     "value": "I have no intention of leaving without doing anything, only adding more plates to the pile.",
+     "status": "community"
+    }
+   },
+   "number": "61/74",
+   "variant": "|61",
+   "images": [
+    {
+     "kind": "generated-translation",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm22-rp2/full/dm22-rp2-061-1de81470.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm22-rp2/thumb/dm22-rp2-061-1de81470.webp",
+     "width": 1300,
+     "height": 1816,
+     "rights": "third-party, hosted",
+     "source": "Duel Surfer translation",
+     "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+     "embeddable": true,
+     "printing": "dm22-rp2-061",
+     "generated": {
+      "by": "duelsurfer-generated",
+      "method": "Duel Surfer: Japanese text removed, English set from DM API",
+      "date": "2026-12-29",
+      "from": null,
+      "fromNote": "Japanese card picture; no source address recorded",
+      "decision": "0066",
+      "issue": 362,
+      "text": [
+       {
+        "status": "community",
+        "sources": []
+       }
+      ],
+      "aiPlate": false,
+      "rightsNote": "Card art belongs to Takara Tomy, Wizards of the Coast and Shogakukan. English lettering by Duel Surfer. Taken down on request.",
+      "approvedBy": "Duel Surfer"
+     },
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm22-rp2/tile/dm22-rp2-061-1de81470.webp",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Surfer translation",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/22RP2/22RP2-061-Dish-Wish.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/22RP2/22RP2-061-Dish-Wish.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/22RP2/22RP2-061-Dish-Wish.webp",
+     "width": 1490,
+     "height": 2080,
+     "rights": "third-party, hosted",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "embeddable": true,
+     "printing": "dm22-rp2-061",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.17963497,
+       0.86040268,
+       0.39961575
+      ],
+      "focal_point": [
+       0.5,
+       0.37944285
+      ],
+      "status": "default",
+      "source": "Wolfvane (English proxies)",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/355-DM22-RP2-Dragon-Emperor-of-Booming-Flame/Dm22rp2-61.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/355-DM22-RP2-Dragon-Emperor-of-Booming-Flame/Dm22rp2-61.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dm22-rp2-061",
+     "path": "355 DM22-RP2 Dragon Emperor of Booming Flame/Dm22rp2-61.png",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.17963497,
+       0.86040268,
+       0.39961575
+      ],
+      "focal_point": [
+       0.5,
+       0.37944285
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/356-DM22-RP2X-Dragon-Emperor-of-Booming-Flame-Adrenaline-Pack/Dm22rp2x-61.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/356-DM22-RP2X-Dragon-Emperor-of-Booming-Flame-Adrenaline-Pack/Dm22rp2x-61.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dm22-rp2-061",
+     "path": "356 DM22-RP2X Dragon Emperor of Booming Flame - Adrenaline Pack/Dm22rp2x-61.png",
+     "alternate": true,
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.17963497,
+       0.86040268,
+       0.39961575
+      ],
+      "focal_point": [
+       0.5,
+       0.37944285
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm22rp2-061.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm22rp2-061.jpg",
+     "id": "dm22rp2-061",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.07076923,
+       0.17951542,
+       0.86,
+       0.39977974
+      ],
+      "focal_point": [
+       0.50076923,
+       0.37940529
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "modern-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dm22rp2/dm22rp2-061.webp",
+     "id": "dm22rp2-061",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "modern-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/3/30/Dm22rp2-61.jpg/revision/latest",
+     "file": "dm22rp2-61.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dm22-rp2-061",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/8/83/Dm22rp2x-61.jpg/revision/latest",
+     "file": "dm22rp2x-61.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dm22-rp2-061",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "C",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dm22rp2-061",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm22-rp2/full/dm22-rp2-061-1de81470.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm22-rp2/tile/dm22-rp2-061-1de81470.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm22-rp2/thumb/dm22-rp2-061-1de81470.webp",
+     "kind": "generated-translation",
+     "lang": "en",
+     "source": "Duel Surfer translation",
+     "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+     "width": 1300,
+     "height": 1816
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm22rp2-061.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm22rp2-061.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "douzen"
+  },
+  {
+   "id": "dm22-rp2-20a",
+   "game": "ocg",
+   "card": "ocg:dish-wish",
+   "set": "dm22-rp2",
+   "lang": "ja",
+   "rarity": "Common",
+   "artist": "douzen",
+   "flavor": {
+    "ja": {
+     "value": "何もせずおさらばする気などさらさらなくて、さらなる皿をただ重ねる。",
+     "status": "official"
+    },
+    "en": {
+     "value": "I have no intention of leaving without doing anything, only adding more plates to the pile.",
+     "status": "community"
+    }
+   },
+   "number": "20A/20",
+   "variant": "a|20",
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/355-DM22-RP2-Dragon-Emperor-of-Booming-Flame/Dm22rp2-20a.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/355-DM22-RP2-Dragon-Emperor-of-Booming-Flame/Dm22rp2-20a.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dm22-rp2-20a",
+     "path": "355 DM22-RP2 Dragon Emperor of Booming Flame/Dm22rp2-20a.png",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.17963497,
+       0.86040268,
+       0.39961575
+      ],
+      "focal_point": [
+       0.5,
+       0.37944285
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/1/16/Dm22rp2-20a.jpg/revision/latest",
+     "file": "dm22rp2-20a.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dm22-rp2-20a",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "C",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dm22rp2-20A",
+     "licence": "Publisher reference; card names, numbers and rarity labels only",
+     "retrieved": "2026-11-06",
+     "credit": "Takara Tomy card page, matched by name, set and number"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/355-DM22-RP2-Dragon-Emperor-of-Booming-Flame/Dm22rp2-20a.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/355-DM22-RP2-Dragon-Emperor-of-Booming-Flame/Dm22rp2-20a.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "width": 745,
+     "height": 1041
+    },
+    "ja": {
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/1/16/Dm22rp2-20a.jpg/revision/latest",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "width": 650,
+     "height": 908
+    }
+   },
+   "illustrator": "douzen"
+  },
+  {
+   "id": "dm22-rp2x-061",
+   "game": "ocg",
+   "card": "ocg:dish-wish",
+   "set": "dm22-rp2x",
+   "lang": "ja",
+   "rarity": "Common",
+   "artist": "douzen",
+   "flavor": {},
+   "number": "61/74",
+   "variant": null,
+   "images": [
+    {
+     "kind": "generated-translation",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm22-rp2x/full/dm22-rp2x-061-15b0b525.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm22-rp2x/thumb/dm22-rp2x-061-15b0b525.webp",
+     "width": 1300,
+     "height": 1816,
+     "rights": "third-party, hosted",
+     "source": "Duel Surfer translation",
+     "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+     "embeddable": true,
+     "printing": "dm22-rp2x-061",
+     "generated": {
+      "by": "duelsurfer-generated",
+      "method": "Duel Surfer: Japanese text removed, English set from DM API",
+      "date": "2026-12-29",
+      "from": null,
+      "fromNote": "Japanese card picture; no source address recorded",
+      "decision": "0066",
+      "issue": 362,
+      "text": [
+       {
+        "status": "community",
+        "sources": []
+       }
+      ],
+      "aiPlate": false,
+      "rightsNote": "Card art belongs to Takara Tomy, Wizards of the Coast and Shogakukan. English lettering by Duel Surfer. Taken down on request.",
+      "approvedBy": "Duel Surfer"
+     },
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm22-rp2x/tile/dm22-rp2x-061-15b0b525.webp",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Surfer translation",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/356-DM22-RP2X-Dragon-Emperor-of-Booming-Flame-Adrenaline-Pack/Dm22rp2x-61.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/356-DM22-RP2X-Dragon-Emperor-of-Booming-Flame-Adrenaline-Pack/Dm22rp2x-61.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dm22-rp2x-061",
+     "path": "356 DM22-RP2X Dragon Emperor of Booming Flame - Adrenaline Pack/Dm22rp2x-61.png",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.17963497,
+       0.86040268,
+       0.39961575
+      ],
+      "focal_point": [
+       0.5,
+       0.37944285
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm22rp2x-061.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm22rp2x-061.jpg",
+     "id": "dm22rp2x-061",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.07076923,
+       0.17951542,
+       0.86,
+       0.39977974
+      ],
+      "focal_point": [
+       0.50076923,
+       0.37940529
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "modern-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dm22rp2x/dm22rp2x-061.webp",
+     "id": "dm22rp2x-061",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "modern-creature"
+     }
+    }
+   ],
+   "rarity_code": {
+    "value": "C",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dm22rp2x-061",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm22-rp2x/full/dm22-rp2x-061-15b0b525.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm22-rp2x/tile/dm22-rp2x-061-15b0b525.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm22-rp2x/thumb/dm22-rp2x-061-15b0b525.webp",
+     "kind": "generated-translation",
+     "lang": "en",
+     "source": "Duel Surfer translation",
+     "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+     "width": 1300,
+     "height": 1816
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm22rp2x-061.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm22rp2x-061.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "douzen"
+  },
+  {
+   "id": "promotional-p69-y21",
+   "game": "ocg",
+   "card": "ocg:dish-wish",
+   "set": "promotional",
+   "lang": "ja",
+   "rarity": "Common",
+   "artist": "douzen",
+   "flavor": {},
+   "number": "P69/Y21",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/331-Japanese-Promotional-Cards-Gallery-Year-21-25/Dm-p69-y21.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/331-Japanese-Promotional-Cards-Gallery-Year-21-25/Dm-p69-y21.webp",
+     "width": 745,
+     "height": 1040,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "promotional-p69-y21",
+     "path": "331 Japanese Promotional Cards Gallery (Year 21-25)/Dm-p69-y21.png",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "unknown"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/358-Special-Promo-Pack-2022-Volume-2/Dm-p69-y21.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/358-Special-Promo-Pack-2022-Volume-2/Dm-p69-y21.webp",
+     "width": 745,
+     "height": 1040,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "promotional-p69-y21",
+     "path": "358 Special Promo Pack 2022 - Volume 2/Dm-p69-y21.png",
+     "alternate": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "unknown"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/promoy21-069.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/promoy21-069.jpg",
+     "id": "promoy21-069",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Takara Tomy",
+      "frame": "unknown"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/promoy21/promoy21-069.webp",
+     "id": "promoy21-069",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "unknown"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/9/93/Dm-p69-y21.jpg/revision/latest",
+     "file": "dm-p69-y21.jpg",
+     "width": 650,
+     "height": 907,
+     "rights": "third-party, linked",
+     "printing": "promotional-p69-y21",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "unknown"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "C",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=promoy21-069",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/331-Japanese-Promotional-Cards-Gallery-Year-21-25/Dm-p69-y21.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/331-Japanese-Promotional-Cards-Gallery-Year-21-25/Dm-p69-y21.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "width": 745,
+     "height": 1040
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/promoy21-069.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/promoy21-069.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "douzen"
+  }
+ ],
+ "related": [],
+ "tags": [
+  "OCG",
+  "OCG Only",
+  "Reverse Slayer",
+  "Self Removal"
+ ],
+ "images": [
+  {
+   "kind": "official-scan",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/9/93/Dm-p69-y21.jpg/revision/latest",
+   "file": "dm-p69-y21.jpg",
+   "width": 650,
+   "height": 907,
+   "rights": "third-party, linked",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Masters Wiki",
+    "frame": "unknown"
+   },
+   "orientation": "portrait"
+  },
+  {
+   "kind": "artwork",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/a/af/Dish_%3D_Wish_artwork.jpg/revision/latest",
+   "file": "Dish = Wish artwork.jpg",
+   "width": 883,
+   "height": 1200,
+   "rights": "third-party, linked",
+   "credit": "Artwork by Douzen",
+   "art_crop": {
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "focal_point": [
+     0.5,
+     0.5
+    ],
+    "status": "artwork",
+    "source": "Duel Masters Wiki",
+    "frame": "artwork"
+   },
+   "orientation": "portrait"
+  },
+  {
+   "kind": "artwork",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/b/b0/Dish_%3D_Wish_secret_artwork.jpg/revision/latest",
+   "file": "Dish = Wish secret artwork.jpg",
+   "width": 883,
+   "height": 1200,
+   "rights": "third-party, linked",
+   "credit": "Artwork by Douzen",
+   "art_crop": {
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "focal_point": [
+     0.5,
+     0.5
+    ],
+    "status": "artwork",
+    "source": "Duel Masters Wiki",
+    "frame": "artwork"
+   },
+   "orientation": "portrait"
+  }
+ ],
+ "source": {
+  "url": "https://duelmasters.fandom.com/wiki/Dish_%3D_Wish",
+  "revid": 692754,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26"
+ },
+ "frame_classification": {
+  "status": "draft",
+  "method": "card-type-and-printing-date-v1",
+  "types": [
+   "modern-creature",
+   "unknown"
+  ],
+  "printings": {
+   "dm22-rp2-061": "modern-creature",
+   "dm22-rp2-20a": "modern-creature",
+   "dm22-rp2x-061": "modern-creature",
+   "promotional-p69-y21": "unknown"
+  }
+ },
+ "layout": "portrait",
+ "layout_basis": "image",
+ "face": {
+  "img": {
+   "kind": "generated-translation",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm22-rp2x/full/dm22-rp2x-061-15b0b525.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm22-rp2x/thumb/dm22-rp2x-061-15b0b525.webp",
+   "width": 1300,
+   "height": 1816,
+   "rights": "third-party, hosted",
+   "source": "Duel Surfer translation",
+   "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+   "embeddable": true,
+   "printing": "dm22-rp2x-061",
+   "generated": {
+    "by": "duelsurfer-generated",
+    "method": "Duel Surfer: Japanese text removed, English set from DM API",
+    "date": "2026-12-29",
+    "from": null,
+    "fromNote": "Japanese card picture; no source address recorded",
+    "decision": "0066",
+    "issue": 362,
+    "text": [
+     {
+      "status": "community",
+      "sources": []
+     }
+    ],
+    "aiPlate": false,
+    "rightsNote": "Card art belongs to Takara Tomy, Wizards of the Coast and Shogakukan. English lettering by Duel Surfer. Taken down on request.",
+    "approvedBy": "Duel Surfer"
+   },
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm22-rp2x/tile/dm22-rp2x-061-15b0b525.webp",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Surfer translation",
+    "frame": "modern-creature"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "generated-translation",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm22-rp2x/full/dm22-rp2x-061-15b0b525.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm22-rp2x/thumb/dm22-rp2x-061-15b0b525.webp",
+   "width": 1300,
+   "height": 1816,
+   "rights": "third-party, hosted",
+   "source": "Duel Surfer translation",
+   "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+   "embeddable": true,
+   "printing": "dm22-rp2x-061",
+   "generated": {
+    "by": "duelsurfer-generated",
+    "method": "Duel Surfer: Japanese text removed, English set from DM API",
+    "date": "2026-12-29",
+    "from": null,
+    "fromNote": "Japanese card picture; no source address recorded",
+    "decision": "0066",
+    "issue": 362,
+    "text": [
+     {
+      "status": "community",
+      "sources": []
+     }
+    ],
+    "aiPlate": false,
+    "rightsNote": "Card art belongs to Takara Tomy, Wizards of the Coast and Shogakukan. English lettering by Duel Surfer. Taken down on request.",
+    "approvedBy": "Duel Surfer"
+   },
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm22-rp2x/tile/dm22-rp2x-061-15b0b525.webp",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Surfer translation",
+    "frame": "modern-creature"
+   },
+   "orientation": "portrait"
+  },
+  "ja": {
+   "kind": "official-scan",
+   "lang": "ja",
+   "host": "dm.takaratomy.co.jp",
+   "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm22rp2x-061.jpg",
+   "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm22rp2x-061.jpg",
+   "id": "dm22rp2x-061",
+   "source": "Takara Tomy",
+   "credit": "Takara Tomy",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": [
+     0.07076923,
+     0.17951542,
+     0.86,
+     0.39977974
+    ],
+    "focal_point": [
+     0.50076923,
+     0.37940529
+    ],
+    "status": "default",
+    "source": "Takara Tomy",
+    "frame": "modern-creature"
+   }
+  },
+  "rarity": "Common",
+  "foil": "none",
+  "lazy": false,
+  "printing": "dm22-rp2x-061",
+  "jaPrinting": "dm22-rp2x-061"
+ }
+}

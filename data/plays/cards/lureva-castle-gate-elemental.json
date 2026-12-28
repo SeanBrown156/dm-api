@@ -1,0 +1,328 @@
+{
+ "id": "plays:lureva-castle-gate-elemental",
+ "game": "plays",
+ "faces": [
+  {
+   "name": {
+    "ja": {
+     "value": "城門の精霊ルレーヴァ",
+     "status": "official"
+    },
+    "en": {
+     "value": "Lureva, Castle Gate Elemental",
+     "status": "community"
+    }
+   },
+   "reading": "Jiyoumon No Seirei Rurēvu~a",
+   "type": "Creature",
+   "civilizations": [
+    "Light"
+   ],
+   "cost": 4,
+   "power": "5000",
+   "mana": 1,
+   "races": [
+    "Angel Command",
+    "Samurai"
+   ],
+   "keywords": [
+    "Blocker"
+   ],
+   "text": {
+    "ja": {
+     "value": "ブロッカー (このクリーチャーをタップして、相手クリーチャーの攻撃先をこのクリーチャーに変更してもよい)\n\n■ 自分のシールドゾーンに城がなければ、相手プレイヤーを攻撃できない。\n\n■ 自分の城を要塞化するコストを1少なくする。ただし、コストは1より少なくならず、かつその城の持つ文明の数より少なくならない。",
+     "status": "official"
+    },
+    "en": {
+     "value": "Blocker (Tap this creature to change your opponent's attacking creature to this creature.)\n\n■ This creature can't attack players unless you have a castle in your shield zone.\n\n■ Your castles cost 1 less to use. They can't cost less than the number of that castle's civilizations.",
+     "status": "community"
+    }
+   }
+  }
+ ],
+ "printings": [
+  {
+   "id": "dmpp-11-lureva-castle-gate-elemental",
+   "game": "plays",
+   "card": "plays:lureva-castle-gate-elemental",
+   "set": "dmpp-11",
+   "lang": "ja",
+   "rarity": "Rare",
+   "artist": "Hokuyu",
+   "flavor": {
+    "ja": {
+     "value": "我は砦を守る者!",
+     "status": "official"
+    },
+    "en": {
+     "value": "\"I am the guardian of the castle!\" ―Lureva, Castle Gate Elemental",
+     "status": "community"
+    }
+   },
+   "number": null,
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/full/160700-002bd93d.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/thumb/160700-002bd93d.webp",
+     "width": 728,
+     "height": 1020,
+     "rights": "third-party, hosted",
+     "source": "Duel Surfer render (Play's client assets)",
+     "credit": "Takara Tomy (Play's client art and frames); English text from DM API",
+     "embeddable": true,
+     "printing": "dmpp-11-lureva-castle-gate-elemental",
+     "id": 160700,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Surfer render (Play's client assets)",
+      "frame": "creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "digital",
+     "lang": "ja",
+     "host": "dmps.takaratomy.co.jp",
+     "url": "https://dmps.takaratomy.co.jp/card/img/card/160700.png",
+     "width": 360,
+     "height": 504,
+     "id": 160700,
+     "source": "Takara Tomy (Play's)",
+     "credit": "Takara Tomy (Play's)",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Takara Tomy (Play's)",
+      "frame": "creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "digital",
+     "lang": "ja",
+     "source": "Duel Masters Play's Wiki",
+     "host": "duelmastersplays.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmastersplays/images/c/cb/Lureva%2C_Castle_Gate_Elemental.png/revision/latest",
+     "file": "Lureva, Castle Gate Elemental.png",
+     "width": 360,
+     "height": 504,
+     "rights": "third-party, linked",
+     "printing": "dmpp-11-lureva-castle-gate-elemental",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Play's Wiki",
+      "frame": "creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/full/160700-002bd93d.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/thumb/160700-002bd93d.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Duel Surfer render (Play's client assets)",
+     "credit": "Takara Tomy (Play's client art and frames); English text from DM API",
+     "width": 728,
+     "height": 1020
+    },
+    "ja": {
+     "url": "https://dmps.takaratomy.co.jp/card/img/card/160700.png",
+     "kind": "digital",
+     "lang": "ja",
+     "source": "Takara Tomy (Play's)",
+     "credit": "Takara Tomy (Play's)",
+     "width": 360,
+     "height": 504
+    }
+   },
+   "illustrator": "hokuyu",
+   "dmp": {
+    "generate": 100,
+    "dismantle": 20,
+    "source": {
+     "url": "https://dmps.takaratomy.co.jp/card/",
+     "licence": "Publisher reference; no redistribution licence asserted",
+     "retrieved": "2026-12-17",
+     "credit": "Takara Tomy; official card_id 160700"
+    }
+   }
+  }
+ ],
+ "related": [],
+ "tags": [
+  "Game Original Card",
+  "Can't Attack Players",
+  "Cost Reduction"
+ ],
+ "images": [
+  {
+   "kind": "digital",
+   "lang": "ja",
+   "source": "Duel Masters Play's Wiki",
+   "host": "duelmastersplays.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmastersplays/images/c/cb/Lureva%2C_Castle_Gate_Elemental.png/revision/latest",
+   "file": "Lureva, Castle Gate Elemental.png",
+   "width": 360,
+   "height": 504,
+   "rights": "third-party, linked",
+   "printing": "dmpp-11-lureva-castle-gate-elemental",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Masters Play's Wiki",
+    "frame": "creature"
+   },
+   "orientation": "portrait"
+  },
+  {
+   "kind": "artwork",
+   "source": "Duel Masters Play's Wiki",
+   "host": "duelmastersplays.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmastersplays/images/8/81/Lureva%2C_Castle_Gate_Elemental_artwork.jpg/revision/latest",
+   "file": "Lureva, Castle Gate Elemental artwork.jpg",
+   "width": 600,
+   "height": 720,
+   "rights": "third-party, linked",
+   "credit": "Artwork by Hokuyu.",
+   "art_crop": {
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "focal_point": [
+     0.5,
+     0.5
+    ],
+    "status": "artwork",
+    "source": "Duel Masters Play's Wiki",
+    "frame": "artwork"
+   },
+   "orientation": "portrait"
+  }
+ ],
+ "source": {
+  "url": "https://duelmastersplays.fandom.com/wiki/Lureva%2C_Castle_Gate_Elemental",
+  "revid": 86433,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26"
+ },
+ "voice": {
+  "ja": {
+   "value": "柚木尚子",
+   "status": "official"
+  }
+ },
+ "frame_classification": {
+  "status": "draft",
+  "method": "card-type-and-printing-date-v1",
+  "types": [
+   "creature"
+  ],
+  "printings": {
+   "dmpp-11-lureva-castle-gate-elemental": "creature"
+  }
+ },
+ "layout": "portrait",
+ "layout_basis": "default",
+ "officialId": 160700,
+ "dmp": {
+  "generate": 100,
+  "dismantle": 20,
+  "source": {
+   "url": "https://dmps.takaratomy.co.jp/card/",
+   "licence": "Publisher reference; no redistribution licence asserted",
+   "retrieved": "2026-12-17",
+   "credit": "Takara Tomy; official card_id 160700"
+  }
+ },
+ "face": {
+  "img": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/full/160700-002bd93d.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/thumb/160700-002bd93d.webp",
+   "width": 728,
+   "height": 1020,
+   "rights": "third-party, hosted",
+   "source": "Duel Surfer render (Play's client assets)",
+   "credit": "Takara Tomy (Play's client art and frames); English text from DM API",
+   "embeddable": true,
+   "printing": "dmpp-11-lureva-castle-gate-elemental",
+   "id": 160700,
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Surfer render (Play's client assets)",
+    "frame": "creature"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/full/160700-002bd93d.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/thumb/160700-002bd93d.webp",
+   "width": 728,
+   "height": 1020,
+   "rights": "third-party, hosted",
+   "source": "Duel Surfer render (Play's client assets)",
+   "credit": "Takara Tomy (Play's client art and frames); English text from DM API",
+   "embeddable": true,
+   "printing": "dmpp-11-lureva-castle-gate-elemental",
+   "id": 160700,
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Surfer render (Play's client assets)",
+    "frame": "creature"
+   },
+   "orientation": "portrait"
+  },
+  "ja": {
+   "kind": "digital",
+   "lang": "ja",
+   "host": "dmps.takaratomy.co.jp",
+   "url": "https://dmps.takaratomy.co.jp/card/img/card/160700.png",
+   "width": 360,
+   "height": 504,
+   "id": 160700,
+   "source": "Takara Tomy (Play's)",
+   "credit": "Takara Tomy (Play's)",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Takara Tomy (Play's)",
+    "frame": "creature"
+   },
+   "orientation": "portrait"
+  },
+  "rarity": "Rare",
+  "foil": "none",
+  "lazy": false,
+  "printing": "dmpp-11-lureva-castle-gate-elemental",
+  "jaPrinting": "dmpp-11-lureva-castle-gate-elemental"
+ }
+}

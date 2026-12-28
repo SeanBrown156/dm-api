@@ -1,0 +1,871 @@
+{
+ "id": "ocg:weimodel-gig",
+ "game": "ocg",
+ "faces": [
+  {
+   "name": {
+    "ja": {
+     "value": "戯具 ヴァイモデル",
+     "status": "official"
+    },
+    "en": {
+     "value": "Weimodel, Gig",
+     "status": "community"
+    }
+   },
+   "reading": "Gīgu Vu~aimoderu",
+   "ruby": "ギーグ ヴァイモデル",
+   "type": "Creature",
+   "civilizations": [
+    "Darkness"
+   ],
+   "cost": 5,
+   "power": "3000",
+   "mana": 1,
+   "races": [
+    "Mafi Gang",
+    "Team Zero"
+   ],
+   "keywords": [
+    "Shield Trigger"
+   ],
+   "text": {
+    "ja": {
+     "value": "S・トリガー（このクリーチャーをシールドゾーンから手札に加える時、コストを支払わずにすぐ召喚してもよい）\n\n■ このクリーチャーが出た時、自分の山札の上から３枚を墓地に置く。その後、コスト3以下のクリーチャーを１体、自分の墓地から出す。",
+     "status": "official"
+    },
+    "en": {
+     "value": "Shield trigger (When this creature is put into your hand from your shield zone, you may summon it immediately for no cost.)\n\n■ When you put this creature, put the top 3 cards of your deck into your graveyard. Then put a creature that costs 3 or less from your graveyard into the battle zone.",
+     "status": "community"
+    }
+   }
+  }
+ ],
+ "printings": [
+  {
+   "id": "dmsd-16-006",
+   "game": "ocg",
+   "card": "ocg:weimodel-gig",
+   "set": "dmsd-16",
+   "lang": "ja",
+   "rarity": "No Rarity",
+   "artist": "Shishizaru",
+   "flavor": {
+    "ja": {
+     "value": "チーム零のキングマスターはゲンムエンペラー! 　零と無限を合わせた力で何度でも蘇り、相手の戦略を黒に沈める!",
+     "status": "official"
+    },
+    "en": {
+     "value": "The King Master of Team Zero is Genmu Emperor! With the combined power of Zero and Infinity, he resurrects countless times, sinking his opponent's strategies into darkness!",
+     "status": "community"
+    }
+   },
+   "number": "6/14",
+   "variant": null,
+   "images": [
+    {
+     "kind": "generated-translation",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmsd-16/full/dmsd-16-006-38f46982.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmsd-16/thumb/dmsd-16-006-38f46982.webp",
+     "width": 1300,
+     "height": 1816,
+     "rights": "third-party, hosted",
+     "source": "Duel Surfer translation",
+     "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+     "embeddable": true,
+     "printing": "dmsd-16-006",
+     "generated": {
+      "by": "duelsurfer-generated",
+      "method": "Duel Surfer: Japanese text removed, English set from DM API",
+      "date": "2026-12-26",
+      "from": null,
+      "fromNote": "Japanese card picture; no source address recorded",
+      "decision": "0066",
+      "issue": 362,
+      "text": [
+       {
+        "status": "community",
+        "sources": []
+       }
+      ],
+      "aiPlate": false,
+      "rightsNote": "Card art belongs to Takara Tomy, Wizards of the Coast and Shogakukan. English lettering by Duel Surfer. Taken down on request.",
+      "approvedBy": "Duel Surfer"
+     },
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmsd-16/tile/dmsd-16-006-38f46982.webp",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Surfer translation",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DMSD-16/DMSD-16-006-Weimodel-Gig.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DMSD-16/DMSD-16-006-Weimodel-Gig.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DMSD-16/DMSD-16-006-Weimodel-Gig.webp",
+     "width": 1490,
+     "height": 2080,
+     "rights": "third-party, hosted",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "embeddable": true,
+     "printing": "dmsd-16-006",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.17963497,
+       0.86040268,
+       0.39961575
+      ],
+      "focal_point": [
+       0.5,
+       0.37944285
+      ],
+      "status": "default",
+      "source": "Wolfvane (English proxies)",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/293-DMSD-16-King-Master-Start-Deck-Zero-Jr.-s-Mugen-Climb/Dmsd16-6.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/293-DMSD-16-King-Master-Start-Deck-Zero-Jr.-s-Mugen-Climb/Dmsd16-6.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dmsd-16-006",
+     "path": "293 DMSD-16 King Master Start Deck - Zero Jr.'s Mugen Climb/Dmsd16-6.png",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.17963497,
+       0.86040268,
+       0.39961575
+      ],
+      "focal_point": [
+       0.5,
+       0.37944285
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmsd16-006.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmsd16-006.jpg",
+     "id": "dmsd16-006",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.07076923,
+       0.17951542,
+       0.86,
+       0.39977974
+      ],
+      "focal_point": [
+       0.50076923,
+       0.37940529
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "modern-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmsd16/dmsd16-006.webp",
+     "id": "dmsd16-006",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "modern-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/8/82/Dmsd16-6.jpg/revision/latest",
+     "file": "Dmsd16-6.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dmsd-16-006",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": null,
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmsd16-006",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmsd-16/full/dmsd-16-006-38f46982.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmsd-16/tile/dmsd-16-006-38f46982.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmsd-16/thumb/dmsd-16-006-38f46982.webp",
+     "kind": "generated-translation",
+     "lang": "en",
+     "source": "Duel Surfer translation",
+     "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+     "width": 1300,
+     "height": 1816
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmsd16-006.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmsd16-006.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "shishizaru"
+  },
+  {
+   "id": "dmex-18-040",
+   "game": "ocg",
+   "card": "ocg:weimodel-gig",
+   "set": "dmex-18",
+   "lang": "ja",
+   "rarity": "Uncommon",
+   "artist": "Tonbi Aburaya",
+   "flavor": {
+    "ja": {
+     "value": "槍の向こう側から、聞き覚えのある笑い声が聞こえてきた。「モモキングよ、貴様もちょうど『龍の王の歴史』を経てきたようだな。『鬼の王の歴史』とどちらが真の王の歴史か、決着をつけようぞ」",
+     "status": "official"
+    },
+    "en": {
+     "value": "From beyond the spear, a familiar laugh echoed. \"Momoking, it seems you too have gone through the 'History of the Dragon Kings'. Let us settle which is the true history of a king—the History of the Demon King' or yours\".",
+     "status": "community"
+    }
+   },
+   "number": "40/75",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/329-DMEX-18-20th-Anniversary-Huge-Thanks-Memorial-Pack-The-Chapter-of-The-Shadow-Parallel-Masters/Dmex18-40.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/329-DMEX-18-20th-Anniversary-Huge-Thanks-Memorial-Pack-The-Chapter-of-The-Shadow-Parallel-Masters/Dmex18-40.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dmex-18-040",
+     "path": "329 DMEX-18 20th Anniversary Huge Thanks Memorial Pack - The Chapter of The Shadow Parallel Masters/Dmex18-40.png",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.17963497,
+       0.86040268,
+       0.39961575
+      ],
+      "focal_point": [
+       0.5,
+       0.37944285
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmex18-040.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmex18-040.jpg",
+     "id": "dmex18-040",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.07076923,
+       0.17951542,
+       0.86,
+       0.39977974
+      ],
+      "focal_point": [
+       0.50076923,
+       0.37940529
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "modern-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmex18/dmex18-040.webp",
+     "id": "dmex18-040",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "modern-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/b/bf/Dmex18-40.jpg/revision/latest",
+     "file": "dmex18-40.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dmex-18-040",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "U",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmex18-040",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/329-DMEX-18-20th-Anniversary-Huge-Thanks-Memorial-Pack-The-Chapter-of-The-Shadow-Parallel-Masters/Dmex18-40.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/329-DMEX-18-20th-Anniversary-Huge-Thanks-Memorial-Pack-The-Chapter-of-The-Shadow-Parallel-Masters/Dmex18-40.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "width": 745,
+     "height": 1041
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmex18-040.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmex18-040.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "tonbi-aburaya"
+  },
+  {
+   "id": "dm22-rp1-tf14",
+   "game": "ocg",
+   "card": "ocg:weimodel-gig",
+   "set": "dm22-rp1",
+   "lang": "ja",
+   "rarity": "Uncommon",
+   "artist": "Shishizaru",
+   "flavor": {
+    "ja": {
+     "value": "ゲンムエンペラーにどこまででも付いていく。それが彼らのあり方だ。",
+     "status": "official"
+    },
+    "en": {
+     "value": "They will follow the Genmu Emperor wherever they go. That's how they are.",
+     "status": "community"
+    }
+   },
+   "number": "TF14/TF20",
+   "variant": "ft|14",
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/350-DM22-RP1-Legendary-Jashin/Dm22rp1-tf14.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/350-DM22-RP1-Legendary-Jashin/Dm22rp1-tf14.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dm22-rp1-tf14",
+     "path": "350 DM22-RP1 Legendary Jashin/Dm22rp1-tf14.png",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.17963497,
+       0.86040268,
+       0.39961575
+      ],
+      "focal_point": [
+       0.5,
+       0.37944285
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/f/f1/Dm22rp1-tf14.jpg/revision/latest",
+     "file": "Dm22rp1-tf14.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dm22-rp1-tf14",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "U",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dm22rp1-TF14",
+     "licence": "Publisher reference; card names, numbers and rarity labels only",
+     "retrieved": "2026-11-06",
+     "credit": "Takara Tomy card page, matched by name, set and number"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/350-DM22-RP1-Legendary-Jashin/Dm22rp1-tf14.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/350-DM22-RP1-Legendary-Jashin/Dm22rp1-tf14.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "width": 745,
+     "height": 1041
+    },
+    "ja": {
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/f/f1/Dm22rp1-tf14.jpg/revision/latest",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "width": 650,
+     "height": 908
+    }
+   },
+   "illustrator": "shishizaru"
+  },
+  {
+   "id": "dm22-rp1-t14",
+   "game": "ocg",
+   "card": "ocg:weimodel-gig",
+   "set": "dm22-rp1",
+   "lang": "ja",
+   "rarity": "Uncommon",
+   "artist": "Shishizaru",
+   "flavor": {
+    "ja": {
+     "value": "ゲンムエンペラーにどこまででも付いていく。それが彼らのあり方だ。",
+     "status": "official"
+    },
+    "en": {
+     "value": "They will follow the Genmu Emperor wherever they go. That's how they are.",
+     "status": "community"
+    }
+   },
+   "number": "T14/T20",
+   "variant": "t|14",
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/350-DM22-RP1-Legendary-Jashin/Dm22rp1-t14.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/350-DM22-RP1-Legendary-Jashin/Dm22rp1-t14.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dm22-rp1-t14",
+     "path": "350 DM22-RP1 Legendary Jashin/Dm22rp1-t14.png",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.17963497,
+       0.86040268,
+       0.39961575
+      ],
+      "focal_point": [
+       0.5,
+       0.37944285
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm22rp1-T14.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm22rp1-T14.jpg",
+     "id": "dm22rp1-T14",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.07076923,
+       0.17951542,
+       0.86,
+       0.39977974
+      ],
+      "focal_point": [
+       0.50076923,
+       0.37940529
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "modern-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dm22rp1/dm22rp1-T14.webp",
+     "id": "dm22rp1-T14",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "modern-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/9/94/Dm22rp1-t14.jpg/revision/latest",
+     "file": "Dm22rp1-t14.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dm22-rp1-t14",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "U",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dm22rp1-T14",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/350-DM22-RP1-Legendary-Jashin/Dm22rp1-t14.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/350-DM22-RP1-Legendary-Jashin/Dm22rp1-t14.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "width": 745,
+     "height": 1041
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm22rp1-T14.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm22rp1-T14.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "shishizaru"
+  }
+ ],
+ "related": [],
+ "tags": [
+  "Reanimate",
+  "OCG",
+  "OCG Only",
+  "Self Mill",
+  "Come Into Play Trigger"
+ ],
+ "images": [
+  {
+   "kind": "official-scan",
+   "lang": "ja",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/9/94/Dm22rp1-t14.jpg/revision/latest",
+   "file": "Dm22rp1-t14.jpg",
+   "width": 650,
+   "height": 908,
+   "rights": "third-party, linked",
+   "printing": "dm22-rp1-t14",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Masters Wiki",
+    "frame": "modern-creature"
+   },
+   "orientation": "portrait"
+  },
+  {
+   "kind": "artwork",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/a/af/Weimodel%2C_Gig_treasure_artwork.jpg/revision/latest",
+   "file": "Weimodel, Gig treasure artwork.jpg",
+   "width": 800,
+   "height": 640,
+   "rights": "third-party, linked",
+   "credit": "Artwork by Tonbi Aburaya",
+   "art_crop": {
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "focal_point": [
+     0.5,
+     0.5
+    ],
+    "status": "artwork",
+    "source": "Duel Masters Wiki",
+    "frame": "artwork"
+   },
+   "orientation": "landscape"
+  }
+ ],
+ "source": {
+  "url": "https://duelmasters.fandom.com/wiki/Weimodel%2C_Gig",
+  "revid": 631291,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26"
+ },
+ "aliases": [
+  {
+   "value": "Weimodel",
+   "lang": "en",
+   "kind": "short"
+  }
+ ],
+ "frame_classification": {
+  "status": "draft",
+  "method": "card-type-and-printing-date-v1",
+  "types": [
+   "modern-creature"
+  ],
+  "printings": {
+   "dmsd-16-006": "modern-creature",
+   "dmex-18-040": "modern-creature",
+   "dm22-rp1-tf14": "modern-creature",
+   "dm22-rp1-t14": "modern-creature"
+  }
+ },
+ "layout": "portrait",
+ "layout_basis": "image",
+ "face": {
+  "img": {
+   "kind": "generated-translation",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmsd-16/full/dmsd-16-006-38f46982.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmsd-16/thumb/dmsd-16-006-38f46982.webp",
+   "width": 1300,
+   "height": 1816,
+   "rights": "third-party, hosted",
+   "source": "Duel Surfer translation",
+   "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+   "embeddable": true,
+   "printing": "dmsd-16-006",
+   "generated": {
+    "by": "duelsurfer-generated",
+    "method": "Duel Surfer: Japanese text removed, English set from DM API",
+    "date": "2026-12-26",
+    "from": null,
+    "fromNote": "Japanese card picture; no source address recorded",
+    "decision": "0066",
+    "issue": 362,
+    "text": [
+     {
+      "status": "community",
+      "sources": []
+     }
+    ],
+    "aiPlate": false,
+    "rightsNote": "Card art belongs to Takara Tomy, Wizards of the Coast and Shogakukan. English lettering by Duel Surfer. Taken down on request.",
+    "approvedBy": "Duel Surfer"
+   },
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmsd-16/tile/dmsd-16-006-38f46982.webp",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Surfer translation",
+    "frame": "modern-creature"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "generated-translation",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmsd-16/full/dmsd-16-006-38f46982.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmsd-16/thumb/dmsd-16-006-38f46982.webp",
+   "width": 1300,
+   "height": 1816,
+   "rights": "third-party, hosted",
+   "source": "Duel Surfer translation",
+   "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+   "embeddable": true,
+   "printing": "dmsd-16-006",
+   "generated": {
+    "by": "duelsurfer-generated",
+    "method": "Duel Surfer: Japanese text removed, English set from DM API",
+    "date": "2026-12-26",
+    "from": null,
+    "fromNote": "Japanese card picture; no source address recorded",
+    "decision": "0066",
+    "issue": 362,
+    "text": [
+     {
+      "status": "community",
+      "sources": []
+     }
+    ],
+    "aiPlate": false,
+    "rightsNote": "Card art belongs to Takara Tomy, Wizards of the Coast and Shogakukan. English lettering by Duel Surfer. Taken down on request.",
+    "approvedBy": "Duel Surfer"
+   },
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmsd-16/tile/dmsd-16-006-38f46982.webp",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Surfer translation",
+    "frame": "modern-creature"
+   },
+   "orientation": "portrait"
+  },
+  "ja": {
+   "kind": "official-scan",
+   "lang": "ja",
+   "host": "dm.takaratomy.co.jp",
+   "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmsd16-006.jpg",
+   "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmsd16-006.jpg",
+   "id": "dmsd16-006",
+   "source": "Takara Tomy",
+   "credit": "Takara Tomy",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": [
+     0.07076923,
+     0.17951542,
+     0.86,
+     0.39977974
+    ],
+    "focal_point": [
+     0.50076923,
+     0.37940529
+    ],
+    "status": "default",
+    "source": "Takara Tomy",
+    "frame": "modern-creature"
+   }
+  },
+  "rarity": "No Rarity",
+  "foil": "none",
+  "lazy": false,
+  "printing": "dmsd-16-006",
+  "jaPrinting": "dmsd-16-006"
+ }
+}

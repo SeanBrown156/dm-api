@@ -1,0 +1,268 @@
+{
+ "id": "tcg:olgate-nightmare-samurai",
+ "game": "tcg",
+ "faces": [
+  {
+   "name": {
+    "ja": {
+     "value": "魔刻の騎士オルゲイト",
+     "status": "official"
+    },
+    "en": {
+     "value": "Olgate, Nightmare Samurai",
+     "status": "official"
+    }
+   },
+   "reading": "Makoku no Kishi Orugeito",
+   "type": "Creature",
+   "civilizations": [
+    "Darkness"
+   ],
+   "cost": 7,
+   "power": "6000",
+   "mana": 1,
+   "races": [
+    "Demon Command"
+   ],
+   "keywords": [
+    "Double Breaker"
+   ],
+   "text": {
+    "ja": {
+     "value": "■ W・ブレイカー 　\n\n■ 自分のクリーチャーが破壊された時、このクリーチャーをアンタップしてもよい。",
+     "status": "official"
+    },
+    "en": {
+     "value": "■ Double breaker (This creature breaks 2 shields.)\n\n■ Whenever one of your creatures is destroyed, you may untap this creature.",
+     "status": "official"
+    }
+   }
+  }
+ ],
+ "printings": [
+  {
+   "id": "promotional-l14",
+   "game": "tcg",
+   "card": "tcg:olgate-nightmare-samurai",
+   "set": "promotional",
+   "lang": "en",
+   "rarity": "No Rarity",
+   "artist": "Masaki Hirooka",
+   "flavor": {},
+   "number": "L14/20 Y1",
+   "variant": null,
+   "images": [
+    {
+     "kind": "official-en",
+     "lang": "en",
+     "host": "duelmastersarena.com",
+     "url": "https://duelmastersarena.com/art/9014.webp",
+     "width": 1000,
+     "height": 1410,
+     "source": "DM Arena",
+     "credit": "DM Arena",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.15963855,
+       0.15991471,
+       0.79016064,
+       0.43994314
+      ],
+      "focal_point": [
+       0.55471887,
+       0.37988628
+      ],
+      "status": "default",
+      "source": "DM Arena",
+      "frame": "creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-en",
+     "lang": "en",
+     "host": "scans.shobu.io",
+     "url": "https://scans.shobu.io/ff54e307-7097-4b12-9c35-e06307f61e74.webp",
+     "width": 403,
+     "height": 560,
+     "source": "Shobu",
+     "credit": "Shobu",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.15880893,
+       0.16071429,
+       0.77915633,
+       0.43928571
+      ],
+      "focal_point": [
+       0.54838709,
+       0.38035715
+      ],
+      "status": "default",
+      "source": "Shobu",
+      "frame": "creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-en",
+     "lang": "en",
+     "host": "trackmydm.com",
+     "url": "https://trackmydm.com/img/Olgate__Nightmare_Samurai.webp",
+     "width": 400,
+     "height": 561,
+     "source": "TrackMyDM",
+     "credit": "TrackMyDM",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.16,
+       0.1598579,
+       0.78,
+       0.44049734
+      ],
+      "focal_point": [
+       0.55,
+       0.38010657
+      ],
+      "status": "default",
+      "source": "TrackMyDM",
+      "frame": "creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "face": {
+    "en": {
+     "url": "https://duelmastersarena.com/art/9014.webp",
+     "kind": "official-en",
+     "lang": "en",
+     "source": "DM Arena",
+     "credit": "DM Arena",
+     "width": 1000,
+     "height": 1410
+    },
+    "ja": null
+   },
+   "illustrator": "masaki-hirooka"
+  }
+ ],
+ "related": [
+  {
+   "id": "ocg:olgate-nightmare-samurai",
+   "relation": "same-card",
+   "differs": [],
+   "verified": true,
+   "check": {
+    "method": "stats and English text compared; Japanese vs English text compared for numbers, keywords and ability count; flagged cards and DM wiki Trivia notes read by a reviewer (data/versions.json same_card_check)",
+    "date": "2026-10-22"
+   }
+  }
+ ],
+ "tags": [
+  "TCG",
+  "OCG",
+  "Put Into Graveyard",
+  "Creature Untap"
+ ],
+ "images": [],
+ "source": {
+  "url": "https://duelmasters.fandom.com/wiki/Olgate%2C_Nightmare_Samurai",
+  "revid": 670271,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26"
+ },
+ "aliases": [
+  {
+   "value": "Olgate",
+   "lang": "en",
+   "kind": "short"
+  },
+  {
+   "value": "Samurai",
+   "lang": "en",
+   "kind": "short"
+  }
+ ],
+ "frame_classification": {
+  "status": "draft",
+  "method": "card-type-and-printing-date-v1",
+  "types": [
+   "creature"
+  ],
+  "printings": {
+   "promotional-l14": "creature"
+  }
+ },
+ "layout": "portrait",
+ "layout_basis": "default",
+ "face": {
+  "img": {
+   "kind": "official-en",
+   "lang": "en",
+   "host": "duelmastersarena.com",
+   "url": "https://duelmastersarena.com/art/9014.webp",
+   "width": 1000,
+   "height": 1410,
+   "source": "DM Arena",
+   "credit": "DM Arena",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": [
+     0.15963855,
+     0.15991471,
+     0.79016064,
+     0.43994314
+    ],
+    "focal_point": [
+     0.55471887,
+     0.37988628
+    ],
+    "status": "default",
+    "source": "DM Arena",
+    "frame": "creature"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "official-en",
+   "lang": "en",
+   "host": "duelmastersarena.com",
+   "url": "https://duelmastersarena.com/art/9014.webp",
+   "width": 1000,
+   "height": 1410,
+   "source": "DM Arena",
+   "credit": "DM Arena",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": [
+     0.15963855,
+     0.15991471,
+     0.79016064,
+     0.43994314
+    ],
+    "focal_point": [
+     0.55471887,
+     0.37988628
+    ],
+    "status": "default",
+    "source": "DM Arena",
+    "frame": "creature"
+   },
+   "orientation": "portrait"
+  },
+  "ja": null,
+  "rarity": "No Rarity",
+  "foil": "none",
+  "lazy": false,
+  "printing": "promotional-l14",
+  "jaPrinting": null
+ }
+}

@@ -1,0 +1,264 @@
+{
+ "id": "tcg:amnis-holy-elemental",
+ "game": "tcg",
+ "faces": [
+  {
+   "name": {
+    "ja": {
+     "value": "聖清の精霊アムニス",
+     "status": "official"
+    },
+    "en": {
+     "value": "Amnis, Holy Elemental",
+     "status": "official"
+    }
+   },
+   "reading": "Seisei no Seirei Amunisu",
+   "type": "Creature",
+   "civilizations": [
+    "Light"
+   ],
+   "cost": 7,
+   "power": "5000",
+   "mana": 1,
+   "races": [
+    "Angel Command"
+   ],
+   "keywords": [
+    "Darkness blocker"
+   ],
+   "text": {
+    "ja": {
+     "value": "■ 闇ブロッカー（相手の闇クリーチャーが攻撃する時、このクリーチャーをタップして、その攻撃を阻止してよい。そのあと、その相手クリーチャーとバトルする）\n\n■ このクリーチャーは、闇クリーチャーとのバトルに負けても、墓地には置かれない。",
+     "status": "official"
+    },
+    "en": {
+     "value": "■ Darkness blocker (Whenever an opponent's darkness creature attacks, you may tap this creature to stop the attack. Then the 2 creatures battle.)\n\n■ When this creature loses a battle against a darkness creature, this creature isn't destroyed.",
+     "status": "official"
+    }
+   }
+  }
+ ],
+ "printings": [
+  {
+   "id": "promotional-l3",
+   "game": "tcg",
+   "card": "tcg:amnis-holy-elemental",
+   "set": "promotional",
+   "lang": "en",
+   "rarity": "Super Rare",
+   "artist": "Kou1",
+   "flavor": {},
+   "number": "L3/6 Y1",
+   "variant": null,
+   "images": [
+    {
+     "kind": "official-en",
+     "lang": "en",
+     "host": "duelmastersarena.com",
+     "url": "https://duelmastersarena.com/art/9003.webp",
+     "width": 1000,
+     "height": 1410,
+     "source": "DM Arena",
+     "credit": "DM Arena",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.15963855,
+       0.15991471,
+       0.79016064,
+       0.43994314
+      ],
+      "focal_point": [
+       0.55471887,
+       0.37988628
+      ],
+      "status": "default",
+      "source": "DM Arena",
+      "frame": "creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-en",
+     "lang": "en",
+     "host": "scans.shobu.io",
+     "url": "https://scans.shobu.io/5f6d4906-1f2b-455a-a620-992dfa6c3673.webp",
+     "width": 403,
+     "height": 560,
+     "source": "Shobu",
+     "credit": "Shobu",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.15880893,
+       0.16071429,
+       0.77915633,
+       0.43928571
+      ],
+      "focal_point": [
+       0.54838709,
+       0.38035715
+      ],
+      "status": "default",
+      "source": "Shobu",
+      "frame": "creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-en",
+     "lang": "en",
+     "host": "trackmydm.com",
+     "url": "https://trackmydm.com/img/Amnis__Holy_Elemental.webp",
+     "width": 400,
+     "height": 561,
+     "source": "TrackMyDM",
+     "credit": "TrackMyDM",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.16,
+       0.1598579,
+       0.78,
+       0.44049734
+      ],
+      "focal_point": [
+       0.55,
+       0.38010657
+      ],
+      "status": "default",
+      "source": "TrackMyDM",
+      "frame": "creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "face": {
+    "en": {
+     "url": "https://duelmastersarena.com/art/9003.webp",
+     "kind": "official-en",
+     "lang": "en",
+     "source": "DM Arena",
+     "credit": "DM Arena",
+     "width": 1000,
+     "height": 1410
+    },
+    "ja": null
+   },
+   "illustrator": "kou1"
+  }
+ ],
+ "related": [
+  {
+   "id": "ocg:amnis-holy-elemental",
+   "relation": "same-card",
+   "differs": [],
+   "verified": true,
+   "check": {
+    "method": "stats and English text compared; Japanese vs English text compared for numbers, keywords and ability count; flagged cards and DM wiki Trivia notes read by a reviewer (data/versions.json same_card_check)",
+    "date": "2026-10-22"
+   }
+  }
+ ],
+ "tags": [
+  "TCG",
+  "OCG",
+  "Promotional Only",
+  "Darkness blocker",
+  "Prevents Destruction"
+ ],
+ "images": [],
+ "source": {
+  "url": "https://duelmasters.fandom.com/wiki/Amnis%2C_Holy_Elemental",
+  "revid": 655858,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26"
+ },
+ "aliases": [
+  {
+   "value": "Amnis",
+   "lang": "en",
+   "kind": "short"
+  }
+ ],
+ "frame_classification": {
+  "status": "draft",
+  "method": "card-type-and-printing-date-v1",
+  "types": [
+   "creature"
+  ],
+  "printings": {
+   "promotional-l3": "creature"
+  }
+ },
+ "layout": "portrait",
+ "layout_basis": "default",
+ "face": {
+  "img": {
+   "kind": "official-en",
+   "lang": "en",
+   "host": "duelmastersarena.com",
+   "url": "https://duelmastersarena.com/art/9003.webp",
+   "width": 1000,
+   "height": 1410,
+   "source": "DM Arena",
+   "credit": "DM Arena",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": [
+     0.15963855,
+     0.15991471,
+     0.79016064,
+     0.43994314
+    ],
+    "focal_point": [
+     0.55471887,
+     0.37988628
+    ],
+    "status": "default",
+    "source": "DM Arena",
+    "frame": "creature"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "official-en",
+   "lang": "en",
+   "host": "duelmastersarena.com",
+   "url": "https://duelmastersarena.com/art/9003.webp",
+   "width": 1000,
+   "height": 1410,
+   "source": "DM Arena",
+   "credit": "DM Arena",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": [
+     0.15963855,
+     0.15991471,
+     0.79016064,
+     0.43994314
+    ],
+    "focal_point": [
+     0.55471887,
+     0.37988628
+    ],
+    "status": "default",
+    "source": "DM Arena",
+    "frame": "creature"
+   },
+   "orientation": "portrait"
+  },
+  "ja": null,
+  "rarity": "Super Rare",
+  "foil": "foil",
+  "lazy": false,
+  "printing": "promotional-l3",
+  "jaPrinting": null
+ }
+}

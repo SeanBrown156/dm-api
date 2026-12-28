@@ -1,0 +1,119 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://duelsurfer.com/schema/v1/lazy-direct-images.schema.json",
+  "type": "object",
+  "required": [
+    "game",
+    "source",
+    "note",
+    "images"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "game": {
+      "const": "ocg"
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "name",
+        "url",
+        "catalogue",
+        "release",
+        "retrieved",
+        "access"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "const": "Lazy (Duel Online English scans)"
+        },
+        "url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "catalogue": {
+          "type": "string",
+          "format": "uri"
+        },
+        "release": {
+          "type": "string"
+        },
+        "retrieved": {
+          "type": "string",
+          "format": "date"
+        },
+        "access": {
+          "type": "string"
+        }
+      }
+    },
+    "note": {
+      "type": "string"
+    },
+    "images": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "array",
+        "minItems": 1,
+        "items": {
+          "allOf": [
+            {
+              "$ref": "common.schema.json#/$defs/image"
+            },
+            {
+              "type": "object",
+              "required": [
+                "printing",
+                "id",
+                "source",
+                "credit",
+                "lang",
+                "embeddable",
+                "thumb"
+              ],
+              "properties": {
+                "printing": {
+                  "type": "string"
+                },
+                "id": {
+                  "type": "string",
+                  "format": "uuid"
+                },
+                "kind": {
+                  "const": "translated-scan"
+                },
+                "lang": {
+                  "const": "en"
+                },
+                "host": {
+                  "const": "duelonline.online"
+                },
+                "url": {
+                  "type": "string",
+                  "pattern": "^https://duelonline\\.online/cards/[0-9a-f-]+\\.jpg\\?view=full$"
+                },
+                "thumb": {
+                  "type": "string",
+                  "pattern": "^https://duelonline\\.online/cards/[0-9a-f-]+\\.jpg\\?view=grid$"
+                },
+                "rights": {
+                  "const": "third-party, linked"
+                },
+                "source": {
+                  "const": "Lazy (Duel Online English scans)"
+                },
+                "credit": {
+                  "const": "Lazy (Duel Online English scans)"
+                },
+                "embeddable": {
+                  "const": true
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

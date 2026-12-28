@@ -1,0 +1,814 @@
+{
+ "id": "ocg:saint-reverse",
+ "game": "ocg",
+ "faces": [
+  {
+   "name": {
+    "ja": {
+     "value": "神聖で新生な霊樹",
+     "status": "official"
+    },
+    "en": {
+     "value": "Saint Reverse",
+     "status": "community"
+    }
+   },
+   "reading": null,
+   "ruby": "セイント・リバース",
+   "type": "Spell",
+   "civilizations": [
+    "Light",
+    "Nature"
+   ],
+   "cost": 6,
+   "power": null,
+   "mana": 1,
+   "races": [],
+   "keywords": [
+    "Shield Trigger"
+   ],
+   "text": {
+    "ja": {
+     "value": "S・トリガー(この呪文をシールドゾーンから手札に加える時、コストを支払わずにすぐ唱えてもよい)\n\n■ 自分の山札の上から１枚目を表向きにシールド化する。\n\n■ カードを2枚まで、自分のマナゾーンから手札に戻してもよい。",
+     "status": "official"
+    },
+    "en": {
+     "value": "Shield trigger (When this spell is put into your hand from your shield zone, you may cast it immediately for no cost.)\n\n■ Shieldify the top card of your deck face up.\n\n■ You may return up to 2 cards from your mana zone to your hand.",
+     "status": "community"
+    }
+   }
+  }
+ ],
+ "printings": [
+  {
+   "id": "dmr-22-042",
+   "game": "ocg",
+   "card": "ocg:saint-reverse",
+   "set": "dmr-22",
+   "lang": "ja",
+   "rarity": "Uncommon",
+   "artist": "Norikatsu Miyoshi",
+   "flavor": {},
+   "number": "42/74",
+   "variant": null,
+   "images": [
+    {
+     "kind": "generated-translation",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmr-22/full/dmr-22-042-f5410b2b.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmr-22/thumb/dmr-22-042-f5410b2b.webp",
+     "width": 1300,
+     "height": 1816,
+     "rights": "third-party, hosted",
+     "source": "Duel Surfer translation",
+     "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+     "embeddable": true,
+     "printing": "dmr-22-042",
+     "generated": {
+      "by": "duelsurfer-generated",
+      "method": "Duel Surfer: Japanese text removed, English set from DM API; edited by hand",
+      "date": "2026-12-27",
+      "from": null,
+      "fromNote": "Japanese card picture; no source address recorded",
+      "decision": "0066",
+      "issue": 362,
+      "text": [
+       {
+        "status": "community",
+        "sources": []
+       }
+      ],
+      "aiPlate": false,
+      "rightsNote": "Card art belongs to Takara Tomy, Wizards of the Coast and Shogakukan. English lettering by Duel Surfer. Taken down on request.",
+      "approvedBy": "Duel Surfer"
+     },
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmr-22/tile/dmr-22-042-f5410b2b.webp",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Surfer translation",
+      "frame": "round-spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DMR-22/DMR22-042-Saint-Reverse.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DMR-22/DMR22-042-Saint-Reverse.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DMR-22/DMR22-042-Saint-Reverse.webp",
+     "width": 1490,
+     "height": 2080,
+     "rights": "third-party, hosted",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "embeddable": true,
+     "printing": "dmr-22-042",
+     "art_crop": {
+      "box": [
+       0.11946309,
+       0.23969319,
+       0.8,
+       0.37008629
+      ],
+      "focal_point": [
+       0.51946309,
+       0.42473633
+      ],
+      "status": "default",
+      "source": "Wolfvane (English proxies)",
+      "frame": "round-spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/201-DMR-22-The-World-of-Zero-Blackout/Dmr22-42.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/201-DMR-22-The-World-of-Zero-Blackout/Dmr22-42.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dmr-22-042",
+     "path": "201 DMR-22 The World of Zero!! Blackout!!/Dmr22-42.png",
+     "art_crop": {
+      "box": [
+       0.11946309,
+       0.23969319,
+       0.8,
+       0.37008629
+      ],
+      "focal_point": [
+       0.51946309,
+       0.42473633
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "round-spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmr22-042.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmr22-042.jpg",
+     "id": "dmr22-042",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.12,
+       0.23017621,
+       0.82,
+       0.37004405
+      ],
+      "focal_point": [
+       0.53,
+       0.41519823
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "round-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmr22/dmr22-042.webp",
+     "id": "dmr22-042",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "round-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/0/06/Dmr22-42.jpg/revision/latest",
+     "file": "dmr22-42.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dmr-22-042",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "round-spell"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "U",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmr22-042",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmr-22/full/dmr-22-042-f5410b2b.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmr-22/tile/dmr-22-042-f5410b2b.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmr-22/thumb/dmr-22-042-f5410b2b.webp",
+     "kind": "generated-translation",
+     "lang": "en",
+     "source": "Duel Surfer translation",
+     "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+     "width": 1300,
+     "height": 1816
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmr22-042.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmr22-042.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "norikatsu-miyoshi"
+  },
+  {
+   "id": "dmex-13-041",
+   "game": "ocg",
+   "card": "ocg:saint-reverse",
+   "set": "dmex-13",
+   "lang": "ja",
+   "rarity": "Uncommon",
+   "artist": "Norikatsu Miyoshi",
+   "flavor": {
+    "ja": {
+     "value": "暴拳王国もチームボンバーも仲間の力を結集させて戦うという点では共通している。だが、鍛錬に鍛錬を重ねた暴拳王国に対し、チームボンバーはわざわざ鍛えたりするようなことは不要と断じて、生まれ持った男気だけで戦おうとするという違いがある。",
+     "status": "official"
+    },
+    "en": {
+     "value": "Both Bouken Kingdom and Team Bomber share a common approach to fighting by combining the power of their friends. However, there is a difference in that Team Bomber declares that they don't need to go to the trouble of training and tries to fight with only their innate manliness, while Bouken Kingdom has trained and trained.",
+     "status": "community"
+    }
+   },
+   "number": "41/84",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/298-DMEX-13-The-Great-4-Rising-Powerful-Link-Pack/Dmex13-41.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/298-DMEX-13-The-Great-4-Rising-Powerful-Link-Pack/Dmex13-41.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dmex-13-041",
+     "path": "298 DMEX-13 The Great 4 Rising → Powerful Link Pack/Dmex13-41.png",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.22958694,
+       0.86040268,
+       0.36023055
+      ],
+      "focal_point": [
+       0.5,
+       0.40970221
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "modern-spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmex13-041.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmex13-041.jpg",
+     "id": "dmex13-041",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.07076923,
+       0.23017621,
+       0.86,
+       0.36013216
+      ],
+      "focal_point": [
+       0.50076923,
+       0.41024229
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "modern-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmex13/dmex13-041.webp",
+     "id": "dmex13-041",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "modern-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/a/a8/Dmex13-41.jpg/revision/latest",
+     "file": "dmex13-41.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dmex-13-041",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "modern-spell"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "U",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmex13-041",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/298-DMEX-13-The-Great-4-Rising-Powerful-Link-Pack/Dmex13-41.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/298-DMEX-13-The-Great-4-Rising-Powerful-Link-Pack/Dmex13-41.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "width": 745,
+     "height": 1041
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmex13-041.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmex13-041.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "norikatsu-miyoshi"
+  },
+  {
+   "id": "dm23-bd5-045",
+   "game": "ocg",
+   "card": "ocg:saint-reverse",
+   "set": "dm23-bd5",
+   "lang": "ja",
+   "rarity": "Uncommon",
+   "artist": "Norikatsu Miyoshi",
+   "flavor": {
+    "ja": {
+     "value": "復活したロマノフⅡ世率いる邪天騎士団は、白騎士の残党を取り込み、天門へと進軍した。",
+     "status": "official"
+    },
+    "en": {
+     "value": "The resurrected Order of the Wicked Knights, led by Romanov the 2nd, absorbed the remnants of the White Knights and marched toward the Heavenly Gate.",
+     "status": "community"
+    }
+   },
+   "number": "45/60",
+   "variant": null,
+   "images": [
+    {
+     "kind": "generated-translation",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm23-bd5/full/dm23-bd5-045-43bca102.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm23-bd5/thumb/dm23-bd5-045-43bca102.webp",
+     "width": 1300,
+     "height": 1816,
+     "rights": "third-party, hosted",
+     "source": "Duel Surfer translation",
+     "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+     "embeddable": true,
+     "printing": "dm23-bd5-045",
+     "generated": {
+      "by": "duelsurfer-generated",
+      "method": "Duel Surfer: Japanese text removed, English set from DM API; edited by hand",
+      "date": "2026-12-26",
+      "from": null,
+      "fromNote": "Japanese card picture; no source address recorded",
+      "decision": "0066",
+      "issue": 362,
+      "text": [
+       {
+        "status": "community",
+        "sources": []
+       }
+      ],
+      "aiPlate": false,
+      "rightsNote": "Card art belongs to Takara Tomy, Wizards of the Coast and Shogakukan. English lettering by Duel Surfer. Taken down on request.",
+      "approvedBy": "Duel Surfer"
+     },
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm23-bd5/tile/dm23-bd5-045-43bca102.webp",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Surfer translation",
+      "frame": "modern-spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/391-DM23-BD5-Exciting-Duepa-Deck-Disrespectful-Knights-of-the-Evil-Eye/Dm23bd5-45.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/391-DM23-BD5-Exciting-Duepa-Deck-Disrespectful-Knights-of-the-Evil-Eye/Dm23bd5-45.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dm23-bd5-045",
+     "path": "391 DM23-BD5 Exciting Duepa Deck - Disrespectful! Knights of the Evil Eye/Dm23bd5-45.png",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.22958694,
+       0.86040268,
+       0.36023055
+      ],
+      "focal_point": [
+       0.5,
+       0.40970221
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "modern-spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm23bd5-045.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm23bd5-045.jpg",
+     "id": "dm23bd5-045",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.07076923,
+       0.23017621,
+       0.86,
+       0.36013216
+      ],
+      "focal_point": [
+       0.50076923,
+       0.41024229
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "modern-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dm23bd5/dm23bd5-045.webp",
+     "id": "dm23bd5-045",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "modern-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/d/df/Dm23bd5-45.jpg/revision/latest",
+     "file": "dm23bd5-45.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dm23-bd5-045",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "modern-spell"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "U",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dm23bd5-045",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm23-bd5/full/dm23-bd5-045-43bca102.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm23-bd5/tile/dm23-bd5-045-43bca102.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm23-bd5/thumb/dm23-bd5-045-43bca102.webp",
+     "kind": "generated-translation",
+     "lang": "en",
+     "source": "Duel Surfer translation",
+     "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+     "width": 1300,
+     "height": 1816
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm23bd5-045.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm23bd5-045.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "norikatsu-miyoshi"
+  }
+ ],
+ "related": [
+  {
+   "id": "plays:saint-reverse",
+   "relation": "same-card",
+   "differs": [
+    "text"
+   ],
+   "verified": false
+  }
+ ],
+ "tags": [
+  "Shield Addition",
+  "Mana Recovery",
+  "OCG",
+  "OCG Only"
+ ],
+ "images": [
+  {
+   "kind": "official-scan",
+   "lang": "ja",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/d/df/Dm23bd5-45.jpg/revision/latest",
+   "file": "dm23bd5-45.jpg",
+   "width": 650,
+   "height": 908,
+   "rights": "third-party, linked",
+   "printing": "dm23-bd5-045",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Masters Wiki",
+    "frame": "modern-spell"
+   },
+   "orientation": "portrait"
+  }
+ ],
+ "source": {
+  "url": "https://duelmasters.fandom.com/wiki/Saint_Reverse",
+  "revid": 641026,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26"
+ },
+ "frame_classification": {
+  "status": "draft",
+  "method": "card-type-and-printing-date-v1",
+  "types": [
+   "modern-spell",
+   "round-spell"
+  ],
+  "printings": {
+   "dmr-22-042": "round-spell",
+   "dmex-13-041": "modern-spell",
+   "dm23-bd5-045": "modern-spell"
+  }
+ },
+ "layout": "portrait",
+ "layout_basis": "image",
+ "face": {
+  "img": {
+   "kind": "generated-translation",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm23-bd5/full/dm23-bd5-045-43bca102.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm23-bd5/thumb/dm23-bd5-045-43bca102.webp",
+   "width": 1300,
+   "height": 1816,
+   "rights": "third-party, hosted",
+   "source": "Duel Surfer translation",
+   "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+   "embeddable": true,
+   "printing": "dm23-bd5-045",
+   "generated": {
+    "by": "duelsurfer-generated",
+    "method": "Duel Surfer: Japanese text removed, English set from DM API; edited by hand",
+    "date": "2026-12-26",
+    "from": null,
+    "fromNote": "Japanese card picture; no source address recorded",
+    "decision": "0066",
+    "issue": 362,
+    "text": [
+     {
+      "status": "community",
+      "sources": []
+     }
+    ],
+    "aiPlate": false,
+    "rightsNote": "Card art belongs to Takara Tomy, Wizards of the Coast and Shogakukan. English lettering by Duel Surfer. Taken down on request.",
+    "approvedBy": "Duel Surfer"
+   },
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm23-bd5/tile/dm23-bd5-045-43bca102.webp",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Surfer translation",
+    "frame": "modern-spell"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "generated-translation",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm23-bd5/full/dm23-bd5-045-43bca102.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm23-bd5/thumb/dm23-bd5-045-43bca102.webp",
+   "width": 1300,
+   "height": 1816,
+   "rights": "third-party, hosted",
+   "source": "Duel Surfer translation",
+   "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+   "embeddable": true,
+   "printing": "dm23-bd5-045",
+   "generated": {
+    "by": "duelsurfer-generated",
+    "method": "Duel Surfer: Japanese text removed, English set from DM API; edited by hand",
+    "date": "2026-12-26",
+    "from": null,
+    "fromNote": "Japanese card picture; no source address recorded",
+    "decision": "0066",
+    "issue": 362,
+    "text": [
+     {
+      "status": "community",
+      "sources": []
+     }
+    ],
+    "aiPlate": false,
+    "rightsNote": "Card art belongs to Takara Tomy, Wizards of the Coast and Shogakukan. English lettering by Duel Surfer. Taken down on request.",
+    "approvedBy": "Duel Surfer"
+   },
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm23-bd5/tile/dm23-bd5-045-43bca102.webp",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Surfer translation",
+    "frame": "modern-spell"
+   },
+   "orientation": "portrait"
+  },
+  "ja": {
+   "kind": "official-scan",
+   "lang": "ja",
+   "host": "dm.takaratomy.co.jp",
+   "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm23bd5-045.jpg",
+   "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm23bd5-045.jpg",
+   "id": "dm23bd5-045",
+   "source": "Takara Tomy",
+   "credit": "Takara Tomy",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": [
+     0.07076923,
+     0.23017621,
+     0.86,
+     0.36013216
+    ],
+    "focal_point": [
+     0.50076923,
+     0.41024229
+    ],
+    "status": "default",
+    "source": "Takara Tomy",
+    "frame": "modern-spell"
+   }
+  },
+  "rarity": "Uncommon",
+  "foil": "none",
+  "lazy": false,
+  "printing": "dm23-bd5-045",
+  "jaPrinting": "dm23-bd5-045"
+ },
+ "rulings": [
+  {
+   "id": "34339",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/34339/",
+   "date": "2020-10-23",
+   "verdict": "no",
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "No. A Castle that is not \"fortified\" has none of its text abilities active.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "《神聖で新生な霊樹》の効果で自分の山札の上から１枚目を表向きにして置いたシールドカードが《無敵城 シルヴァー・グローリー》でした。この《無敵城 シルヴァー・グローリー》は「要塞化」されておりませんが、自分のクリーチャーはすべてのバトルに勝ちますか？",
+    "en": {
+     "value": "The shield card placed face up from the top of my deck by the effect of 《Saint Reverse》 is 《Silver Glory, Invincible Fortress》. This 《Silver Glory, Invincible Fortress》 is not \"fortified\", but do my creatures win all battles?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "いいえ、城は「要塞化」されていなければ、テキストにある全ての能力が発動しません。",
+    "en": {
+     "value": "No. If a Castle is not \"fortified\", none of the abilities in its text will take effect.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:silver-glory-invincible-fortress"
+   ]
+  }
+ ]
+}

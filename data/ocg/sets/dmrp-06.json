@@ -1,0 +1,736 @@
+{
+ "id": "dmrp-06",
+ "game": "ocg",
+ "code": "DMRP-06",
+ "name": {
+  "en": {
+   "value": "Strike Back Galaxy 卍・Inferno・Annihilation!!",
+   "status": "community"
+  }
+ },
+ "kind": "expansion",
+ "source": {
+  "url": "https://duelmasters.fandom.com/wiki/DMRP-06_Strike_Back_Galaxy_%E5%8D%8D%E3%83%BBInferno%E3%83%BBAnnihilation!!",
+  "revid": 705712,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-10-19"
+ },
+ "released": "2018-06-23",
+ "printings": [
+  {
+   "id": "dmrp-06-g3",
+   "card": "ocg:deadly-fighter-braid-claw",
+   "number": "G3/G5",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-06-064",
+   "card": "ocg:quick-spark",
+   "number": "64/93",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-06-071",
+   "card": "ocg:eternal-brain",
+   "number": "71/93",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-06-g1",
+   "card": "ocg:5000gt-riot",
+   "number": "G1/G5",
+   "rarity": "Victory Rare"
+  },
+  {
+   "id": "dmrp-06-g5",
+   "card": "ocg:reload-charger",
+   "number": "G5/G5",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-06-g4",
+   "card": "ocg:arcadia-spark",
+   "number": "G4/G5",
+   "rarity": "No Rarity"
+  },
+  {
+   "id": "dmrp-06-g2",
+   "card": "ocg:dogiragon-legendary-legend",
+   "number": "G2/G5",
+   "rarity": "Legend Card"
+  },
+  {
+   "id": "dmrp-06-044",
+   "card": "ocg:haku-yon",
+   "number": "44/93",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-06-017",
+   "card": "ocg:history-reciting-brain",
+   "number": "17/93",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmrp-06-027",
+   "card": "ocg:ma-scumero-tank",
+   "number": "27/93",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmrp-06-025",
+   "card": "ocg:great-sonic",
+   "number": "25/93",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmrp-06-m1",
+   "card": "ocg:gogogo-brand",
+   "number": "M1/M1",
+   "rarity": "Master Card"
+  },
+  {
+   "id": "dmrp-06-m11",
+   "card": "ocg:gogogo-brand",
+   "number": "M1㊙1/M1, M1㊙2/M1 and M1㊙3/M1",
+   "rarity": "Secret Card"
+  },
+  {
+   "id": "dmrp-06-038",
+   "card": "ocg:laria-shell-beast",
+   "number": "38/93",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-06-018",
+   "card": "ocg:strong-gedor-卍",
+   "number": "18/93",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmrp-06-009",
+   "card": "ocg:geotajio-dragon-armored",
+   "number": "9/93",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dmrp-06-s2",
+   "card": "ocg:wisu-dragon-armored-s-investigation-holy-spark",
+   "number": "S2/S10",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dmrp-06-020",
+   "card": "ocg:denka-misfortune-demon-92-end-of-century-hand",
+   "number": "20/93",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmrp-06-028",
+   "card": "ocg:fabula-snail-gorchop-trap",
+   "number": "28/93",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmrp-06-016",
+   "card": "ocg:manomi-super-palace-soldier",
+   "number": "16/93",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmrp-06-s1",
+   "card": "ocg:king-the-slotton-7-seventh-seven",
+   "number": "S1/S10",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dmrp-06-md1",
+   "card": "ocg:bangetsu-卍-ga-ryuzark-卍-bangokusatsu",
+   "number": "MD1/MD1",
+   "rarity": "Master Dolszak Card"
+  },
+  {
+   "id": "dmrp-06-md11",
+   "card": "ocg:bangetsu-卍-ga-ryuzark-卍-bangokusatsu",
+   "number": "MD1㊙1/MD1, MD1㊙2/MD1, MD1㊙3/MD1",
+   "rarity": "Secret Card"
+  },
+  {
+   "id": "dmrp-06-023",
+   "card": "ocg:bangchu-bangbang-tank",
+   "number": "23/93",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmrp-06-029",
+   "card": "ocg:gigigi-s-guitaro",
+   "number": "29/93",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-06-055",
+   "card": "ocg:tsukutcho",
+   "number": "55/93",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-06-065",
+   "card": "ocg:furious-broken-mask-judgment",
+   "number": "65/93",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-06-086",
+   "card": "ocg:gogogo-go1-knuckle",
+   "number": "86/93",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-06-024",
+   "card": "ocg:diceclops",
+   "number": "24/93",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmrp-06-032",
+   "card": "ocg:renda-formation-of-the-five-leads",
+   "number": "32/93",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-06-030",
+   "card": "ocg:surfing-zabunple",
+   "number": "30/93",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-06-005",
+   "card": "ocg:demiblam-stalker",
+   "number": "5/93",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dmrp-06-s9",
+   "card": "ocg:na-turalgo-danger-natural-trap",
+   "number": "S9/S10",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dmrp-06-s6",
+   "card": "ocg:obuza-08-demon-dragon-armored-beginning-of-the-end",
+   "number": "S6/S10",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dmrp-06-010",
+   "card": "ocg:oblady-hornet-let-it-bee",
+   "number": "10/93",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dmrp-06-008",
+   "card": "ocg:wild-shield-climax",
+   "number": "8/93",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dmrp-06-036",
+   "card": "ocg:spark-x-spark",
+   "number": "36/93",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-06-041",
+   "card": "ocg:brain-x-brain",
+   "number": "41/93",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-06-046",
+   "card": "ocg:hand-x-hand",
+   "number": "46/93",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-06-051",
+   "card": "ocg:scrapper-x-scrapper",
+   "number": "51/93",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-06-056",
+   "card": "ocg:trap-x-trap",
+   "number": "56/93",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-06-006",
+   "card": "ocg:mad-demon-excellency-demon-hand",
+   "number": "6/93",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dmrp-06-057",
+   "card": "ocg:the-somen",
+   "number": "57/93",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-06-093",
+   "card": "ocg:dangerous-trap",
+   "number": "93/93",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-06-092",
+   "card": "ocg:rakuokura",
+   "number": "92/93",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-06-091",
+   "card": "ocg:muomu",
+   "number": "91/93",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-06-075",
+   "card": "ocg:kani-nika",
+   "number": "75/93",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-06-087",
+   "card": "ocg:bebecabbage",
+   "number": "87/93",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-06-088",
+   "card": "ocg:tapiokapi",
+   "number": "88/93",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-06-089",
+   "card": "ocg:wingeye-mac",
+   "number": "89/93",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-06-001",
+   "card": "ocg:shumanmaj-returning-elemental",
+   "number": "1/93",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dmrp-06-045",
+   "card": "ocg:matsu-katsu-magic-arrow-darkness",
+   "number": "45/93",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-06-011",
+   "card": "ocg:torasan-of-the-fusen",
+   "number": "11/93",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmrp-06-012",
+   "card": "ocg:shidas-strange-stone",
+   "number": "12/93",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmrp-06-019",
+   "card": "ocg:looks-enforcement-doctor",
+   "number": "19/93",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmrp-06-021",
+   "card": "ocg:duriken-darma",
+   "number": "21/93",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmrp-06-031",
+   "card": "ocg:joragon-reload",
+   "number": "31/93",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-06-034",
+   "card": "ocg:mabruuk-red-attack-silver",
+   "number": "34/93",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-06-035",
+   "card": "ocg:urana-strange-stone",
+   "number": "35/93",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-06-037",
+   "card": "ocg:ikariya-shell-beast",
+   "number": "37/93",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-06-040",
+   "card": "ocg:meshitakko-palace-protector",
+   "number": "40/93",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-06-042",
+   "card": "ocg:grill-darma",
+   "number": "42/93",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-06-043",
+   "card": "ocg:night-elder-shadow-of-decay",
+   "number": "43/93",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-06-047",
+   "card": "ocg:kingon-dial-tank",
+   "number": "47/93",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-06-049",
+   "card": "ocg:donpatchi-ojisan",
+   "number": "49/93",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-06-052",
+   "card": "ocg:banyanya-tank",
+   "number": "52/93",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-06-053",
+   "card": "ocg:sumonmonga",
+   "number": "53/93",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-06-002",
+   "card": "ocg:tranki-strange-stone-eye-of-the-tiger",
+   "number": "2/93",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dmrp-06-004",
+   "card": "ocg:koizamurai-master-of-earth",
+   "number": "4/93",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dmrp-06-013",
+   "card": "ocg:jokai-eternal-fight",
+   "number": "13/93",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmrp-06-014",
+   "card": "ocg:shiny-dragon-armored-edge-spark",
+   "number": "14/93",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmrp-06-015",
+   "card": "ocg:tamategame-palace-ship-brain-time",
+   "number": "15/93",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmrp-06-022",
+   "card": "ocg:mushimushinonnon-heat-enough-to-burn-to-ash",
+   "number": "22/93",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmrp-06-039",
+   "card": "ocg:kaibashila-shell-beast-covashila-pokopoko",
+   "number": "39/93",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-06-050",
+   "card": "ocg:gigant-roaring-car",
+   "number": "50/93",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-06-054",
+   "card": "ocg:akashishima-red-agraf",
+   "number": "54/93",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-06-058",
+   "card": "ocg:saw-lightning-enforcer",
+   "number": "58/93",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-06-060",
+   "card": "ocg:cavino-sabato",
+   "number": "60/93",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-06-061",
+   "card": "ocg:alfreet-judgment-gate-elemental",
+   "number": "61/93",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-06-062",
+   "card": "ocg:noches-blue-defense-silver",
+   "number": "62/93",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-06-063",
+   "card": "ocg:tache-green-knowledge-silver",
+   "number": "63/93",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-06-066",
+   "card": "ocg:cyber-l-grand",
+   "number": "66/93",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-06-067",
+   "card": "ocg:akkai-shell-beast",
+   "number": "67/93",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-06-068",
+   "card": "ocg:megiron-persistent-accumulation",
+   "number": "68/93",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-06-069",
+   "card": "ocg:spu-moni",
+   "number": "69/93",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-06-070",
+   "card": "ocg:cobanza-walking-bribe",
+   "number": "70/93",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-06-072",
+   "card": "ocg:water-clock-back-in-time",
+   "number": "72/93",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-06-073",
+   "card": "ocg:weipush-darma",
+   "number": "73/93",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-06-074",
+   "card": "ocg:vobingo-darma",
+   "number": "74/93",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-06-076",
+   "card": "ocg:glug-misfortune-demon-53",
+   "number": "76/93",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-06-077",
+   "card": "ocg:fuuma-rerajes",
+   "number": "77/93",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-06-078",
+   "card": "ocg:griknife-darma",
+   "number": "78/93",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-06-079",
+   "card": "ocg:scat-hand",
+   "number": "79/93",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-06-080",
+   "card": "ocg:poliswan",
+   "number": "80/93",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-06-081",
+   "card": "ocg:ippon-tsurikichi",
+   "number": "81/93",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-06-082",
+   "card": "ocg:yoshitsune-yoshida-swordsman",
+   "number": "82/93",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-06-083",
+   "card": "ocg:ko-raratta",
+   "number": "83/93",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-06-084",
+   "card": "ocg:eat-raratta",
+   "number": "84/93",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-06-085",
+   "card": "ocg:missile-jet",
+   "number": "85/93",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-06-007",
+   "card": "ocg:magmajigoku-dragon-armored-car-hell-s-scrapper",
+   "number": "7/93",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dmrp-06-s3",
+   "card": "ocg:zett-kiramekuseisen",
+   "number": "S3/S10",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dmrp-06-s7",
+   "card": "ocg:bikkureeno",
+   "number": "S7/S10",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dmrp-06-s4",
+   "card": "ocg:coralian-super-palace",
+   "number": "S4/S10",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dmrp-06-s5",
+   "card": "ocg:changethe-dragon-armored-ship-fourth-of-the-six-bizarre-earth-breaking-waterfall",
+   "number": "S5/S10",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dmrp-06-s8",
+   "card": "ocg:do-mannakataro",
+   "number": "S8/S10",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dmrp-06-s10",
+   "card": "ocg:dolzwei-astelio",
+   "number": "S10/S10",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dmrp-06-090",
+   "card": "ocg:night-owl-meisama",
+   "number": "90/93",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-06-059",
+   "card": "ocg:jitaku-joy-of-rest",
+   "number": "59/93",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-06-048",
+   "card": "ocg:zakuruma-runaway-emergency-takeoff",
+   "number": "48/93",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-06-033",
+   "card": "ocg:pink-hundred-preparation-momondo-col",
+   "number": "33/93",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-06-026",
+   "card": "ocg:be-raska-su",
+   "number": "26/93",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmrp-06-003",
+   "card": "ocg:neonkus-palace-missionary-neo-brain",
+   "number": "3/93",
+   "rarity": "Very Rare"
+  }
+ ],
+ "pack": {
+  "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/packs/ocg/dmrp-06.webp",
+  "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/packs/ocg/thumbs/dmrp-06.webp",
+  "width": 223,
+  "height": 434,
+  "rights": "third-party, hosted",
+  "credit": "Takara Tomy",
+  "source": {
+   "name": "Takara Tomy",
+   "page": "https://dm.takaratomy.co.jp/product/dmrp06/",
+   "image": "https://dm.takaratomy.co.jp/wp-content/themes/dm2019/img/product/dmrp06/thumb.png",
+   "title_ja": "DMRP-06 双極篇 拡張パック第２弾 逆襲のギャラクシー 卍・獄・殺!!!",
+   "type_ja": "拡張パック",
+   "retrieved": "2026-11-17"
+  },
+  "wiki": {
+   "file": "DMRP-06 pack.jpg",
+   "file_page": "https://duelmasters.fandom.com/wiki/File:DMRP-06_pack.jpg",
+   "page": "https://duelmasters.fandom.com/wiki/DMRP-06_Strike_Back_Galaxy_%E5%8D%8D%E3%83%BBInferno%E3%83%BBAnnihilation!!",
+   "revid": 705712,
+   "width": 223,
+   "height": 434,
+   "licence": null,
+   "mirrored": false
+  },
+  "cutout": "clean",
+  "shape": "pack",
+  "cutout_url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/packs/ocg/cutouts/dmrp-06-ec99ccc7.webp",
+  "cutout_thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/packs/ocg/cutouts/thumbs/dmrp-06-ec99ccc7.webp",
+  "bbox": [
+   0.0045,
+   0,
+   0.991,
+   1
+  ]
+ },
+ "format": "booster",
+ "format_source": {
+  "basis": "publisher-type",
+  "note": "拡張パック",
+  "url": "https://dm.takaratomy.co.jp/product/dmrp06/",
+  "retrieved": "2026-11-17"
+ }
+}

@@ -1,0 +1,934 @@
+{
+ "id": "ocg:counterattacking-silent-spark",
+ "game": "ocg",
+ "faces": [
+  {
+   "name": {
+    "ja": {
+     "value": "反撃のサイレント・スパーク",
+     "status": "official"
+    },
+    "en": {
+     "value": "Counterattacking Silent Spark",
+     "status": "community"
+    }
+   },
+   "reading": "Hageki no Sairento Supāku",
+   "type": "Spell",
+   "civilizations": [
+    "Light",
+    "Water"
+   ],
+   "cost": 6,
+   "power": null,
+   "mana": 1,
+   "races": [],
+   "keywords": [
+    "Shield Trigger"
+   ],
+   "text": {
+    "ja": {
+     "value": "■ マナゾーンに置く時、このカードはタップして置く。\n\nS・トリガー\n\n■ 次のうちいずれか1つを選ぶ。\n:► 相手のクリーチャーすべてをタップする。\n:► カードを2枚まで引く。",
+     "status": "official"
+    },
+    "en": {
+     "value": "■ (This spell is put into your mana zone tapped.)\n\nShield trigger\n\n■ Choose one of the following.\n:► Tap all your opponent's creatures.\n:► Draw 2 cards.",
+     "status": "community"
+    }
+   }
+  }
+ ],
+ "printings": [
+  {
+   "id": "dmd-06-006",
+   "game": "ocg",
+   "card": "ocg:counterattacking-silent-spark",
+   "set": "dmd-06",
+   "lang": "ja",
+   "rarity": "No Rarity",
+   "artist": "Katsuya",
+   "flavor": {},
+   "number": "6/14",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DMD-06/DMD06-006-English.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DMD-06/DMD06-006-English.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DMD-06/DMD06-006-English.webp",
+     "width": 1490,
+     "height": 2080,
+     "rights": "third-party, hosted",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "embeddable": true,
+     "printing": "dmd-06-006",
+     "art_crop": {
+      "box": [
+       0.11946309,
+       0.23969319,
+       0.8,
+       0.37008629
+      ],
+      "focal_point": [
+       0.51946309,
+       0.42473633
+      ],
+      "status": "default",
+      "source": "Wolfvane (English proxies)",
+      "frame": "round-spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/103-DMD-06-Rising-Dash-Deck-Counterattack-Block/Dmd6-6.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/103-DMD-06-Rising-Dash-Deck-Counterattack-Block/Dmd6-6.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dmd-06-006",
+     "path": "103 DMD-06 Rising Dash Deck - Counterattack Block!/Dmd6-6.png",
+     "art_crop": {
+      "box": [
+       0.11946309,
+       0.23969319,
+       0.8,
+       0.37008629
+      ],
+      "focal_point": [
+       0.51946309,
+       0.42473633
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "round-spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmd06-006.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmd06-006.jpg",
+     "id": "dmd06-006",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.12,
+       0.23017621,
+       0.82,
+       0.37004405
+      ],
+      "focal_point": [
+       0.53,
+       0.41519823
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "round-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmd06/dmd06-006.webp",
+     "id": "dmd06-006",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "round-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/5/56/Dmd6-6.jpg/revision/latest",
+     "file": "dmd6-6.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dmd-06-006",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "round-spell"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": null,
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmd06-006",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DMD-06/DMD06-006-English.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DMD-06/DMD06-006-English.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DMD-06/DMD06-006-English.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "width": 1490,
+     "height": 2080
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmd06-006.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmd06-006.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "katsuya"
+  },
+  {
+   "id": "dmx-14-072",
+   "game": "ocg",
+   "card": "ocg:counterattacking-silent-spark",
+   "set": "dmx-14",
+   "lang": "ja",
+   "rarity": "No Rarity",
+   "artist": "sioboy",
+   "flavor": {},
+   "number": "72/84",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/129-DMX-14-The-Greatest-Strategies-Perfect-12/Dmx14-72.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/129-DMX-14-The-Greatest-Strategies-Perfect-12/Dmx14-72.webp",
+     "width": 745,
+     "height": 1013,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dmx-14-072",
+     "path": "129 DMX-14 The Greatest Strategies Perfect 12/Dmx14-72.png",
+     "art_crop": {
+      "box": [
+       0.11946309,
+       0.23969319,
+       0.8,
+       0.37008629
+      ],
+      "focal_point": [
+       0.51946309,
+       0.42473633
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "round-spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmx14-072.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmx14-072.jpg",
+     "id": "dmx14-072",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.12,
+       0.23017621,
+       0.82,
+       0.37004405
+      ],
+      "focal_point": [
+       0.53,
+       0.41519823
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "round-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmx14/dmx14-072.webp",
+     "id": "dmx14-072",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "round-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/2/21/Dmx14-72.jpg/revision/latest",
+     "file": "dmx14-72.jpg",
+     "width": 650,
+     "height": 884,
+     "rights": "third-party, linked",
+     "printing": "dmx-14-072",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "round-spell"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": null,
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmx14-072",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/129-DMX-14-The-Greatest-Strategies-Perfect-12/Dmx14-72.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/129-DMX-14-The-Greatest-Strategies-Perfect-12/Dmx14-72.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "width": 745,
+     "height": 1013
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmx14-072.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmx14-072.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "sioboy"
+  },
+  {
+   "id": "dmd-26-011",
+   "game": "ocg",
+   "card": "ocg:counterattacking-silent-spark",
+   "set": "dmd-26",
+   "lang": "ja",
+   "rarity": "No Rarity",
+   "artist": "Katsuya",
+   "flavor": {},
+   "number": "11/17",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/177-DMD-26-Masters-Chronicle-Deck-Survivor-Evo-Theory-%CE%B1-to-%CE%A9/Dmd26-11.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/177-DMD-26-Masters-Chronicle-Deck-Survivor-Evo-Theory-%CE%B1-to-%CE%A9/Dmd26-11.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dmd-26-011",
+     "path": "177 DMD-26 Masters Chronicle Deck - Survivor Evo-Theory α to Ω/Dmd26-11.png",
+     "art_crop": {
+      "box": [
+       0.11946309,
+       0.23969319,
+       0.8,
+       0.37008629
+      ],
+      "focal_point": [
+       0.51946309,
+       0.42473633
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "round-spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmd26-011.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmd26-011.jpg",
+     "id": "dmd26-011",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.12,
+       0.23017621,
+       0.82,
+       0.37004405
+      ],
+      "focal_point": [
+       0.53,
+       0.41519823
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "round-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmd26/dmd26-011.webp",
+     "id": "dmd26-011",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "round-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/a/ac/Dmd26-11.jpg/revision/latest",
+     "file": "dmd26-11.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dmd-26-011",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "round-spell"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": null,
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmd26-011",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/177-DMD-26-Masters-Chronicle-Deck-Survivor-Evo-Theory-%CE%B1-to-%CE%A9/Dmd26-11.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/177-DMD-26-Masters-Chronicle-Deck-Survivor-Evo-Theory-%CE%B1-to-%CE%A9/Dmd26-11.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "width": 745,
+     "height": 1041
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmd26-011.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmd26-011.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "katsuya"
+  },
+  {
+   "id": "dmd-30-007",
+   "game": "ocg",
+   "card": "ocg:counterattacking-silent-spark",
+   "set": "dmd-30",
+   "lang": "ja",
+   "rarity": "No Rarity",
+   "artist": "Katsuya",
+   "flavor": {},
+   "number": "7/13",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/191-DMD-30-Revolution-Start-Deck-Lucifer-s-Time-Stop/Dmd30-7.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/191-DMD-30-Revolution-Start-Deck-Lucifer-s-Time-Stop/Dmd30-7.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dmd-30-007",
+     "path": "191 DMD-30 Revolution Start Deck - Lucifer's Time Stop/Dmd30-7.png",
+     "art_crop": {
+      "box": [
+       0.11946309,
+       0.23969319,
+       0.8,
+       0.37008629
+      ],
+      "focal_point": [
+       0.51946309,
+       0.42473633
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "round-spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmd30-007.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmd30-007.jpg",
+     "id": "dmd30-007",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.12,
+       0.23017621,
+       0.82,
+       0.37004405
+      ],
+      "focal_point": [
+       0.53,
+       0.41519823
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "round-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmd30/dmd30-007.webp",
+     "id": "dmd30-007",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "round-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/e/e9/Dmd30-7.jpg/revision/latest",
+     "file": "dmd30-7.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dmd-30-007",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "round-spell"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": null,
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmd30-007",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/191-DMD-30-Revolution-Start-Deck-Lucifer-s-Time-Stop/Dmd30-7.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/191-DMD-30-Revolution-Start-Deck-Lucifer-s-Time-Stop/Dmd30-7.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "width": 745,
+     "height": 1041
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmd30-007.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmd30-007.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "katsuya"
+  },
+  {
+   "id": "dmx-25-004",
+   "game": "ocg",
+   "card": "ocg:counterattacking-silent-spark",
+   "set": "dmx-25",
+   "lang": "ja",
+   "rarity": "No Rarity",
+   "artist": "Katsuya",
+   "flavor": {},
+   "number": "4/51",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/208-DMX-25-Final-Memorial-Pack-E1-E2-E3-edition/Dmx25-4.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/208-DMX-25-Final-Memorial-Pack-E1-E2-E3-edition/Dmx25-4.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dmx-25-004",
+     "path": "208 DMX-25 Final Memorial Pack ~E1, E2, E3 edition~/Dmx25-4.png",
+     "art_crop": {
+      "box": [
+       0.11946309,
+       0.23969319,
+       0.8,
+       0.37008629
+      ],
+      "focal_point": [
+       0.51946309,
+       0.42473633
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "round-spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmx25-004.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmx25-004.jpg",
+     "id": "dmx25-004",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.12,
+       0.23017621,
+       0.82,
+       0.37004405
+      ],
+      "focal_point": [
+       0.53,
+       0.41519823
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "round-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmx25/dmx25-004.webp",
+     "id": "dmx25-004",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "round-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/0/0b/Dmx25-4.jpg/revision/latest",
+     "file": "dmx25-4.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dmx-25-004",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "round-spell"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": null,
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmx25-004",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/208-DMX-25-Final-Memorial-Pack-E1-E2-E3-edition/Dmx25-4.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/208-DMX-25-Final-Memorial-Pack-E1-E2-E3-edition/Dmx25-4.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "width": 745,
+     "height": 1041
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmx25-004.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmx25-004.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "katsuya"
+  }
+ ],
+ "related": [
+  {
+   "id": "plays:counterattacking-silent-spark",
+   "relation": "same-card",
+   "differs": [
+    "text",
+    "text-numbers"
+   ],
+   "verified": false
+  }
+ ],
+ "tags": [
+  "OCG",
+  "OCG Only",
+  "Creature Tapper",
+  "Card Draw",
+  "Modal Ability",
+  "Spark"
+ ],
+ "images": [
+  {
+   "kind": "official-scan",
+   "lang": "ja",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/0/0b/Dmx25-4.jpg/revision/latest",
+   "file": "dmx25-4.jpg",
+   "width": 650,
+   "height": 908,
+   "rights": "third-party, linked",
+   "printing": "dmx-25-004",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Masters Wiki",
+    "frame": "round-spell"
+   },
+   "orientation": "portrait"
+  }
+ ],
+ "source": {
+  "url": "https://duelmasters.fandom.com/wiki/Counterattacking_Silent_Spark",
+  "revid": 703559,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26"
+ },
+ "frame_classification": {
+  "status": "draft",
+  "method": "card-type-and-printing-date-v1",
+  "types": [
+   "round-spell"
+  ],
+  "printings": {
+   "dmd-06-006": "round-spell",
+   "dmx-14-072": "round-spell",
+   "dmd-26-011": "round-spell",
+   "dmd-30-007": "round-spell",
+   "dmx-25-004": "round-spell"
+  }
+ },
+ "layout": "portrait",
+ "layout_basis": "image",
+ "face": {
+  "img": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DMD-06/DMD06-006-English.webp",
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DMD-06/DMD06-006-English.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DMD-06/DMD06-006-English.webp",
+   "width": 1490,
+   "height": 2080,
+   "rights": "third-party, hosted",
+   "source": "Wolfvane (English proxies)",
+   "credit": "Wolfvane",
+   "embeddable": true,
+   "printing": "dmd-06-006",
+   "art_crop": {
+    "box": [
+     0.11946309,
+     0.23969319,
+     0.8,
+     0.37008629
+    ],
+    "focal_point": [
+     0.51946309,
+     0.42473633
+    ],
+    "status": "default",
+    "source": "Wolfvane (English proxies)",
+    "frame": "round-spell"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DMD-06/DMD06-006-English.webp",
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DMD-06/DMD06-006-English.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DMD-06/DMD06-006-English.webp",
+   "width": 1490,
+   "height": 2080,
+   "rights": "third-party, hosted",
+   "source": "Wolfvane (English proxies)",
+   "credit": "Wolfvane",
+   "embeddable": true,
+   "printing": "dmd-06-006",
+   "art_crop": {
+    "box": [
+     0.11946309,
+     0.23969319,
+     0.8,
+     0.37008629
+    ],
+    "focal_point": [
+     0.51946309,
+     0.42473633
+    ],
+    "status": "default",
+    "source": "Wolfvane (English proxies)",
+    "frame": "round-spell"
+   },
+   "orientation": "portrait"
+  },
+  "ja": {
+   "kind": "official-scan",
+   "lang": "ja",
+   "host": "dm.takaratomy.co.jp",
+   "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmd06-006.jpg",
+   "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmd06-006.jpg",
+   "id": "dmd06-006",
+   "source": "Takara Tomy",
+   "credit": "Takara Tomy",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": [
+     0.12,
+     0.23017621,
+     0.82,
+     0.37004405
+    ],
+    "focal_point": [
+     0.53,
+     0.41519823
+    ],
+    "status": "default",
+    "source": "Takara Tomy",
+    "frame": "round-spell"
+   }
+  },
+  "rarity": "No Rarity",
+  "foil": "none",
+  "lazy": false,
+  "printing": "dmd-06-006",
+  "jaPrinting": "dmd-06-006"
+ }
+}

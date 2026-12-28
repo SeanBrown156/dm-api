@@ -1,0 +1,873 @@
+{
+ "id": "dmr-05",
+ "game": "ocg",
+ "code": "DMR-05",
+ "name": {
+  "en": {
+   "value": "Golden Age",
+   "status": "community"
+  }
+ },
+ "kind": "expansion",
+ "source": {
+  "url": "https://duelmasters.fandom.com/wiki/DMR-05_Golden_Age",
+  "revid": 695117,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-10-19"
+ },
+ "released": "2012-06-23",
+ "printings": [
+  {
+   "id": "dmr-05-v1",
+   "card": "ocg:lionel-zenith-of-ore",
+   "number": "V1/V3",
+   "rarity": "Victory Rare"
+  },
+  {
+   "id": "dmr-05-v3",
+   "card": "ocg:onimaru-explosion-golden-age",
+   "number": "V3/V3",
+   "rarity": "Victory Rare"
+  },
+  {
+   "id": "dmr-05-009",
+   "card": "ocg:barbeque-giant",
+   "number": "9/110",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dmr-05-022",
+   "card": "ocg:hirameki-program",
+   "number": "22/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-05-061",
+   "card": "ocg:messa-danjiri-dragon",
+   "number": "61/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-05-100",
+   "card": "ocg:ikki-and-kumasan-ogre-beasts",
+   "number": "100/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-05-100m",
+   "card": "ocg:ikki-and-kumasan-ogre-beasts",
+   "number": "100m/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-05-027",
+   "card": "ocg:vaulting-box-man",
+   "number": "27/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-05-s6",
+   "card": "ocg:codename-yabasgil-skill",
+   "number": "S6/S7",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dmr-05-v2",
+   "card": "ocg:kaiser-win-matchless-oni",
+   "number": "V2/V3",
+   "rarity": "Victory Rare"
+  },
+  {
+   "id": "dmr-05-006",
+   "card": "ocg:necrodragon-wally-go-inega",
+   "number": "6/110",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dmr-05-058",
+   "card": "ocg:yabasgil-wrap",
+   "number": "58/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-05-055",
+   "card": "ocg:necrodragon-onbashi-raon",
+   "number": "55/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-05-55m",
+   "card": "ocg:necrodragon-onbashi-raon",
+   "number": "55m/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-05-093",
+   "card": "ocg:chaser-hand",
+   "number": "93/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-05-s5",
+   "card": "ocg:aqua-intelligence-3rd-g",
+   "number": "S5/S7",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dmr-05-076",
+   "card": "ocg:rhapsody-guard-of-hope",
+   "number": "76/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-05-029",
+   "card": "ocg:aggressive-kaiser",
+   "number": "29/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-05-042",
+   "card": "ocg:codename-oraora-leone",
+   "number": "42/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-05-42m",
+   "card": "ocg:codename-oraora-leone",
+   "number": "42m/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-05-062",
+   "card": "ocg:moel-ogre-princess",
+   "number": "62/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-05-62m",
+   "card": "ocg:moel-ogre-princess",
+   "number": "62m/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-05-038",
+   "card": "ocg:miss-mei-forest-of-sleeping",
+   "number": "38/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-05-38m",
+   "card": "ocg:miss-mei-forest-of-sleeping",
+   "number": "38m/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-05-092",
+   "card": "ocg:buchikudaki-hood-shadow-of-grinding",
+   "number": "92/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-05-079",
+   "card": "ocg:cyber-d-monstration",
+   "number": "79/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-05-s1",
+   "card": "ocg:greatest-great-zenith-of-life",
+   "number": "S1/S7",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dmr-05-s2",
+   "card": "ocg:radio-roses-zenith-of-wisdom",
+   "number": "S2/S7",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dmr-05-s3",
+   "card": "ocg:codename-oreore-lionel",
+   "number": "S3/S7",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dmr-05-s4",
+   "card": "ocg:codename-aegis",
+   "number": "S4/S7",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dmr-05-s7",
+   "card": "ocg:codename-hungry-elegance",
+   "number": "S7/S7",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dmr-05-004",
+   "card": "ocg:cyber-b-back",
+   "number": "4/110",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dmr-05-001",
+   "card": "ocg:tars-kerukeruyo-holy-heaven-guardian",
+   "number": "1/110",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dmr-05-002",
+   "card": "ocg:spark-beyonce-channeler-of-suns",
+   "number": "2/110",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dmr-05-003",
+   "card": "ocg:aqua-genius-cyber-admiral",
+   "number": "3/55",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dmr-05-005",
+   "card": "ocg:snake-tailcoat-black-demon-of-torture",
+   "number": "5/110",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dmr-05-007",
+   "card": "ocg:codename-bazagaze-ragon",
+   "number": "7/110",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dmr-05-010",
+   "card": "ocg:immediate-effect-hot-springs",
+   "number": "10/110",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dmr-05-083",
+   "card": "ocg:comeback-my-parlock",
+   "number": "83/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-05-103",
+   "card": "ocg:silva-guard-of-betrayal",
+   "number": "103/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-05-110",
+   "card": "ocg:huge-blueprint",
+   "number": "110/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-05-101",
+   "card": "ocg:clap-guard-of-hope",
+   "number": "101/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-05-018",
+   "card": "ocg:irony-spiral-blue-divine-dragon",
+   "number": "18/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-05-017",
+   "card": "ocg:emperor-basiccun",
+   "number": "17/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-05-011",
+   "card": "ocg:noble-adele-channeler-of-suns",
+   "number": "11/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-05-019",
+   "card": "ocg:cyber-kuhn-super-hacker",
+   "number": "19/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-05-19m",
+   "card": "ocg:cyber-kuhn-super-hacker",
+   "number": "19m/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-05-021",
+   "card": "ocg:siege-network-of-knowledge",
+   "number": "21/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-05-082",
+   "card": "ocg:pepper-guard-of-betrayal",
+   "number": "82/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-05-054",
+   "card": "ocg:funk-guard-of-hope",
+   "number": "54/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-05-015",
+   "card": "ocg:panic-room",
+   "number": "15/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-05-088",
+   "card": "ocg:swaripper-wicked-future",
+   "number": "88/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-05-052",
+   "card": "ocg:super-hacker-training-plan",
+   "number": "52/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-05-016",
+   "card": "ocg:lionel-wind",
+   "number": "16/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-05-012",
+   "card": "ocg:muttamegas-white-lion-elemental",
+   "number": "12/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-05-034",
+   "card": "ocg:reckless-cut-scrapper",
+   "number": "34/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-05-070",
+   "card": "ocg:not-a-small-world",
+   "number": "70/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-05-109",
+   "card": "ocg:zenith-plan",
+   "number": "109/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-05-067",
+   "card": "ocg:dontaku-giant",
+   "number": "67/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-05-67m",
+   "card": "ocg:dontaku-giant",
+   "number": "67m/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-05-043",
+   "card": "ocg:yosakoi-leader-of-spirits",
+   "number": "43/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-05-43m",
+   "card": "ocg:yosakoi-leader-of-spirits",
+   "number": "43m/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-05-047",
+   "card": "ocg:aqua-librarian",
+   "number": "47/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-05-045",
+   "card": "ocg:pure-cat",
+   "number": "45/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-05-096",
+   "card": "ocg:axe-dragon",
+   "number": "96/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-05-048",
+   "card": "ocg:shibute-crawler",
+   "number": "48/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-05-049",
+   "card": "ocg:aqua-professor",
+   "number": "49/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-05-050",
+   "card": "ocg:king-acer",
+   "number": "50/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-05-095",
+   "card": "ocg:magmadragon-semuldain",
+   "number": "95/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-05-059",
+   "card": "ocg:jajarn-kaiser",
+   "number": "59/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-05-032",
+   "card": "ocg:meganth-wyvern",
+   "number": "32/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-05-024",
+   "card": "ocg:suffocation-cloak-shadow-of-atrophy",
+   "number": "24/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-05-24m",
+   "card": "ocg:suffocation-cloak-shadow-of-atrophy",
+   "number": "24m/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-05-028",
+   "card": "ocg:lost-mind-torture",
+   "number": "28/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-05-023",
+   "card": "ocg:necrodragon-ring-gang",
+   "number": "23/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-05-025",
+   "card": "ocg:go-thousand-shogun-of-gambling",
+   "number": "25/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-05-031",
+   "card": "ocg:choppaya-dragon-blink-speed",
+   "number": "31/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-05-087",
+   "card": "ocg:necrodragon-purple-rumble",
+   "number": "87/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-05-086",
+   "card": "ocg:brain-storm",
+   "number": "86/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-05-86m",
+   "card": "ocg:brain-storm",
+   "number": "86m/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-05-085",
+   "card": "ocg:aqua-intern",
+   "number": "85/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-05-85m",
+   "card": "ocg:aqua-intern",
+   "number": "85m/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-05-084",
+   "card": "ocg:aqua-hammer-price",
+   "number": "84/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-05-065",
+   "card": "ocg:eight-totem",
+   "number": "65/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-05-066",
+   "card": "ocg:anti-psychic-totem",
+   "number": "66/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-05-080",
+   "card": "ocg:mekapin",
+   "number": "80/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-05-081",
+   "card": "ocg:king-scharnhorst",
+   "number": "81/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-05-026",
+   "card": "ocg:filefish-jacket-shadow-of-torture",
+   "number": "26/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-05-26m",
+   "card": "ocg:filefish-jacket-shadow-of-torture",
+   "number": "26m/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-05-057",
+   "card": "ocg:batou-shoulder-shadow-of-fiction",
+   "number": "57/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-05-044",
+   "card": "ocg:buinbe-airspace-guardian",
+   "number": "44/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-05-037",
+   "card": "ocg:dokameshi-giant",
+   "number": "37/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-05-041",
+   "card": "ocg:samenbi-superiority-guardian",
+   "number": "41/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-05-046",
+   "card": "ocg:stained-glass-of-thunderbolt",
+   "number": "46/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-05-013",
+   "card": "ocg:menkoikoi-martyrdom-guardian",
+   "number": "13/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-05-014",
+   "card": "ocg:ignatchio-vizier-of-herculean-strength",
+   "number": "14/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-05-072",
+   "card": "ocg:san-diego-vizier-of-uprising",
+   "number": "72/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-05-073",
+   "card": "ocg:choppurun-love-love-guardian",
+   "number": "73/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-05-074",
+   "card": "ocg:san-pietro-vizier-of-butterflies",
+   "number": "74/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-05-075",
+   "card": "ocg:gachapinchi-invasion-guardian",
+   "number": "75/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-05-75m",
+   "card": "ocg:gachapinchi-invasion-guardian",
+   "number": "75m/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-05-077",
+   "card": "ocg:radical-blind",
+   "number": "77/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-05-078",
+   "card": "ocg:surprised-guard",
+   "number": "78/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-05-051",
+   "card": "ocg:horulun",
+   "number": "51/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-05-089",
+   "card": "ocg:vanishing-man",
+   "number": "89/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-05-094",
+   "card": "ocg:buchikudaki-hammer",
+   "number": "94/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-05-071",
+   "card": "ocg:whitey-lion-whiteness-elemental",
+   "number": "71/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-05-008",
+   "card": "ocg:fukisusabu-hanafubuki",
+   "number": "8/110",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dmr-05-069",
+   "card": "ocg:chotto-ippuku",
+   "number": "69/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-05-020",
+   "card": "ocg:rigutsuyuna-device-modification-machine",
+   "number": "20/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-05-033",
+   "card": "ocg:onigunso-hammer-of-anger",
+   "number": "33/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-05-035",
+   "card": "ocg:ferret-kun-of-starry-night",
+   "number": "35/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-05-036",
+   "card": "ocg:staying-up-late-bear",
+   "number": "36/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-05-039",
+   "card": "ocg:hizurashi-the-invoked",
+   "number": "39/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-05-040",
+   "card": "ocg:miss-mei-and-monkey-cymbals",
+   "number": "40/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-05-053",
+   "card": "ocg:melkomi-tamatama-shadow-of-restraint",
+   "number": "53/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-05-056",
+   "card": "ocg:busou-demon-doll",
+   "number": "56/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-05-097",
+   "card": "ocg:hanamai-crimson-lord",
+   "number": "97/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-05-098",
+   "card": "ocg:yokeppi-chonan",
+   "number": "98/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-05-102",
+   "card": "ocg:melkomi-fist",
+   "number": "102/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-05-108",
+   "card": "ocg:nagurikomi-ikuzou",
+   "number": "108/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-05-108m",
+   "card": "ocg:nagurikomi-ikuzou",
+   "number": "108m/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-05-秘1",
+   "card": "ocg:of-course-kaiser-dragon",
+   "number": "秘1/秘1",
+   "rarity": "Secret Card"
+  },
+  {
+   "id": "dmr-05-107",
+   "card": "ocg:toipu-chan-early-riser",
+   "number": "107/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-05-106",
+   "card": "ocg:lesser-kun-of-slumber",
+   "number": "106/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-05-105",
+   "card": "ocg:nukeppi-sannan",
+   "number": "105/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-05-099",
+   "card": "ocg:missile-fellow-onishige",
+   "number": "99/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-05-091",
+   "card": "ocg:kuichigiri-mask-shadow-of-snapping",
+   "number": "91/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-05-090",
+   "card": "ocg:erappi-jinan",
+   "number": "90/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-05-068",
+   "card": "ocg:risu-kun-sleepyhead",
+   "number": "68/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-05-030",
+   "card": "ocg:kamishimosabaki-earth-s-fierce-explosion",
+   "number": "30/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-05-060",
+   "card": "ocg:explodemaru-careless-ogre",
+   "number": "60/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-05-063",
+   "card": "ocg:mysterious-ogre-duel",
+   "number": "63/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-05-064",
+   "card": "ocg:zakodake-isso-mysterious-ogre",
+   "number": "64/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-05-104",
+   "card": "ocg:mr-rakkoru-the-entranced",
+   "number": "104/110",
+   "rarity": "Common"
+  }
+ ],
+ "pack": {
+  "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/packs/ocg/dmr-05.webp",
+  "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/packs/ocg/thumbs/dmr-05.webp",
+  "width": 230,
+  "height": 459,
+  "rights": "third-party, hosted",
+  "credit": "Takara Tomy",
+  "source": {
+   "name": "Takara Tomy",
+   "page": null,
+   "image": "https://dm.takaratomy.co.jp/wp-content/themes/dm2019/img/product/old/dmr05.jpg",
+   "title_ja": "DMR-05 デュエル・マスターズTCG エピソード2 拡張パック ゴールデン・エイジ",
+   "type_ja": "拡張パック",
+   "retrieved": "2026-11-17"
+  },
+  "wiki": {
+   "file": "DMR-5 pack.jpg",
+   "file_page": "https://duelmasters.fandom.com/wiki/File:DMR-5_pack.jpg",
+   "page": "https://duelmasters.fandom.com/wiki/DMR-05_Golden_Age",
+   "revid": 695117,
+   "width": 179,
+   "height": 350,
+   "licence": null,
+   "mirrored": false
+  },
+  "cutout": "none",
+  "shape": "pack",
+  "cutout_url": null,
+  "cutout_thumb": null,
+  "bbox": [
+   0,
+   0,
+   1,
+   1
+  ]
+ },
+ "format": "booster",
+ "format_source": {
+  "basis": "publisher-type",
+  "note": "拡張パック",
+  "retrieved": "2026-11-17"
+ }
+}

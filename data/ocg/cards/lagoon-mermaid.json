@@ -1,0 +1,477 @@
+{
+ "id": "ocg:lagoon-mermaid",
+ "game": "ocg",
+ "faces": [
+  {
+   "name": {
+    "ja": {
+     "value": "ラグーン・マーメイド",
+     "status": "official"
+    },
+    "en": {
+     "value": "Lagoon Mermaid",
+     "status": "community"
+    }
+   },
+   "reading": "Ragūn Māmeido",
+   "type": "Creature",
+   "civilizations": [
+    "Water"
+   ],
+   "cost": 5,
+   "power": "4000",
+   "mana": 1,
+   "races": [
+    "Splash Queen"
+   ],
+   "keywords": [
+    "Tap Ability"
+   ],
+   "text": {
+    "ja": {
+     "value": "■ 各プレイヤーは、山札の上から1枚目を表向きにしてプレイする。(山札の1番上のカードが入れ替わった場合、その新しく上になったカードを表向きにする)\n\n■ このクリーチャーで攻撃するかわりに、タップして次の⟳能力を使ってもよい。\n:⟳プレイヤーを1人選ぶ。そのプレイヤーは自分自身の山札の上から1枚目を、一番下に置く。",
+     "status": "official"
+    },
+    "en": {
+     "value": "■ Each player plays with the top card of their deck revealed. (If the top card of the deck is changed, reveal the new card face-up.)\n\n■ Instead of having this creature attack, you may tap it to use its ⟳ ability.\n:⟳ Choose a player. That player puts the top card of their deck on the bottom of their deck.",
+     "status": "community"
+    }
+   }
+  }
+ ],
+ "printings": [
+  {
+   "id": "dm-17-010",
+   "game": "ocg",
+   "card": "ocg:lagoon-mermaid",
+   "set": "dm-17",
+   "lang": "ja",
+   "rarity": "Rare",
+   "artist": "Shin \"JASON\" Nagasawa",
+   "flavor": {},
+   "number": "10/55",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DM-17/DM17-010-English.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DM-17/DM17-010-English.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DM-17/DM17-010-English.webp",
+     "width": 1490,
+     "height": 2080,
+     "rights": "third-party, hosted",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "embeddable": true,
+     "printing": "dm-17-010",
+     "art_crop": {
+      "box": [
+       0.205,
+       0.195,
+       0.68,
+       0.39
+      ],
+      "focal_point": [
+       0.545,
+       0.39
+      ],
+      "status": "default",
+      "source": "Wolfvane (English proxies)",
+      "frame": "old-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/raz/DM-17/Lagoon%20Mermaid.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/raz/DM-17/Lagoon%20Mermaid.webp",
+     "width": 744,
+     "height": 1033,
+     "rights": "third-party, hosted",
+     "source": "Raz (English proxies)",
+     "credit": "Raz (English proxies)",
+     "embeddable": true,
+     "printing": "dm-17-010",
+     "path": "DM-17/Lagoon Mermaid.png",
+     "sha1": "43fb6d1ca03c5c65981d9b03cba40e464f58f063",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Raz (English proxies)",
+      "frame": "old-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/DM-17/Lagoon-Mermaid-jpg.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/DM-17/Lagoon-Mermaid-jpg.webp",
+     "width": 745,
+     "height": 1013,
+     "rights": "third-party, hosted",
+     "source": "Raz (English proxies, MakePlayingCards upscale by spectralpumpkin12)",
+     "credit": "Raz (English proxies, MakePlayingCards upscale by spectralpumpkin12)",
+     "embeddable": true,
+     "printing": "dm-17-010",
+     "path": "DM-17/Lagoon Mermaid.jpg",
+     "alternate": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Raz (English proxies, MakePlayingCards upscale by spectralpumpkin12)",
+      "frame": "old-creature"
+     },
+     "trim": [
+      0.04519,
+      0.03619,
+      0.91097,
+      0.9286
+     ],
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm17-010.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm17-010.jpg",
+     "id": "dm17-010",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.2,
+       0.16979052,
+       0.74,
+       0.42998897
+      ],
+      "focal_point": [
+       0.57,
+       0.38478501
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "old-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dm17/dm17-010.webp",
+     "id": "dm17-010",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "old-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/f/f3/Dm17-10.jpg/revision/latest",
+     "file": "dm17-10.jpg",
+     "width": 650,
+     "height": 909,
+     "rights": "third-party, linked",
+     "printing": "dm-17-010",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "old-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "R",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dm17-010",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DM-17/DM17-010-English.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DM-17/DM17-010-English.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DM-17/DM17-010-English.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "width": 1490,
+     "height": 2080
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm17-010.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm17-010.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "shin-jason-nagasawa"
+  }
+ ],
+ "related": [],
+ "tags": [
+  "OCG",
+  "OCG Only",
+  "Water",
+  "Splash Queen",
+  "Tap Ability",
+  "4000 Power Creatures",
+  "Deck Manipulation",
+  "Lockdown"
+ ],
+ "images": [
+  {
+   "kind": "official-scan",
+   "lang": "ja",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/f/f3/Dm17-10.jpg/revision/latest",
+   "file": "dm17-10.jpg",
+   "width": 650,
+   "height": 909,
+   "rights": "third-party, linked",
+   "printing": "dm-17-010",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Masters Wiki",
+    "frame": "old-creature"
+   },
+   "orientation": "portrait"
+  },
+  {
+   "kind": "artwork",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/c/c8/Lagoon_Mermaid_artwork.jpg/revision/latest",
+   "file": "Lagoon Mermaid artwork.jpg",
+   "width": 500,
+   "height": 451,
+   "rights": "third-party, linked",
+   "credit": "Artwork by Shin \"JASON\" Nagasawa.",
+   "art_crop": {
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "focal_point": [
+     0.5,
+     0.5
+    ],
+    "status": "artwork",
+    "source": "Duel Masters Wiki",
+    "frame": "artwork"
+   },
+   "orientation": "landscape"
+  }
+ ],
+ "source": {
+  "url": "https://duelmasters.fandom.com/wiki/Lagoon_Mermaid",
+  "revid": 602290,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26"
+ },
+ "aliases": [
+  {
+   "value": "Lagoon",
+   "lang": "en",
+   "kind": "short"
+  },
+  {
+   "value": "Mermaid",
+   "lang": "en",
+   "kind": "short"
+  }
+ ],
+ "frame_classification": {
+  "status": "draft",
+  "method": "card-type-and-printing-date-v1",
+  "types": [
+   "old-creature"
+  ],
+  "printings": {
+   "dm-17-010": "old-creature"
+  }
+ },
+ "layout": "portrait",
+ "layout_basis": "image",
+ "face": {
+  "img": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DM-17/DM17-010-English.webp",
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DM-17/DM17-010-English.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DM-17/DM17-010-English.webp",
+   "width": 1490,
+   "height": 2080,
+   "rights": "third-party, hosted",
+   "source": "Wolfvane (English proxies)",
+   "credit": "Wolfvane",
+   "embeddable": true,
+   "printing": "dm-17-010",
+   "art_crop": {
+    "box": [
+     0.205,
+     0.195,
+     0.68,
+     0.39
+    ],
+    "focal_point": [
+     0.545,
+     0.39
+    ],
+    "status": "default",
+    "source": "Wolfvane (English proxies)",
+    "frame": "old-creature"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DM-17/DM17-010-English.webp",
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DM-17/DM17-010-English.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DM-17/DM17-010-English.webp",
+   "width": 1490,
+   "height": 2080,
+   "rights": "third-party, hosted",
+   "source": "Wolfvane (English proxies)",
+   "credit": "Wolfvane",
+   "embeddable": true,
+   "printing": "dm-17-010",
+   "art_crop": {
+    "box": [
+     0.205,
+     0.195,
+     0.68,
+     0.39
+    ],
+    "focal_point": [
+     0.545,
+     0.39
+    ],
+    "status": "default",
+    "source": "Wolfvane (English proxies)",
+    "frame": "old-creature"
+   },
+   "orientation": "portrait"
+  },
+  "ja": {
+   "kind": "official-scan",
+   "lang": "ja",
+   "host": "dm.takaratomy.co.jp",
+   "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm17-010.jpg",
+   "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm17-010.jpg",
+   "id": "dm17-010",
+   "source": "Takara Tomy",
+   "credit": "Takara Tomy",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": [
+     0.2,
+     0.16979052,
+     0.74,
+     0.42998897
+    ],
+    "focal_point": [
+     0.57,
+     0.38478501
+    ],
+    "status": "default",
+    "source": "Takara Tomy",
+    "frame": "old-creature"
+   }
+  },
+  "rarity": "Rare",
+  "foil": "none",
+  "lazy": false,
+  "printing": "dm-17-010",
+  "jaPrinting": "dm-17-010"
+ },
+ "rulings": [
+  {
+   "id": "40963",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/40963/",
+   "date": "2022-02-18",
+   "verdict": "yes",
+   "role": "similar",
+   "answer_short": {
+    "value": "Yes. You may look at the top card of your deck at any time during your turn, so you can name that card and use it without paying its cost.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "自分がターン中最初のカードを引いた時、《予言のイザナイ コットン》の「自分のターン中、最初のカードを引いた時」の能力でカード名を１つ言う前に、《斬龍電融 オロチリュウセイ》の常在型能力「自分のターン中、自分の山札の上から１枚目をいつでも見てもよい。」によって、山札の一番上のカードを見れますか？",
+    "en": {
+     "value": "When I draw the first card during my turn, before naming a card name with the ability of 《Cotton, Izanai's Prophecy》 \"When you draw your first card during your turn,\" can I look at the top card of my deck with the static ability of 《Orochiryusei, Electrofused Blade Dragon》 \"During your turn, you may look at the top card of your deck at any time.\"?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "はい、見れます。見ているカードの名前を指定して、言ったカードをコストを支払わずに使えます。",
+    "en": {
+     "value": "Yes, you can. You can name the card you are looking at, and use the card you named without paying its cost.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:cotton-izanai-s-prophecy",
+    "ocg:orochiryusei-electrofused-blade-dragon"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《予言のイザナイ コットン》",
+     "url": "https://dmwiki.net/%E3%80%8A%E4%BA%88%E8%A8%80%E3%81%AE%E3%82%A4%E3%82%B6%E3%83%8A%E3%82%A4+%E3%82%B3%E3%83%83%E3%83%88%E3%83%B3%E3%80%8B",
+     "by": "citation"
+    },
+    {
+     "source": "dmwiki",
+     "page": "《斬龍電融 オロチリュウセイ》",
+     "url": "https://dmwiki.net/%E3%80%8A%E6%96%AC%E9%BE%8D%E9%9B%BB%E8%9E%8D+%E3%82%AA%E3%83%AD%E3%83%81%E3%83%AA%E3%83%A5%E3%82%A6%E3%82%BB%E3%82%A4%E3%80%8B",
+     "by": "citation"
+    }
+   ]
+  }
+ ]
+}

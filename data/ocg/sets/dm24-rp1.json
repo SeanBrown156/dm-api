@@ -1,0 +1,922 @@
+{
+ "id": "dm24-rp1",
+ "game": "ocg",
+ "code": "DM24-RP1",
+ "name": {
+  "en": {
+   "value": "Demon of Hypermoon",
+   "status": "community"
+  }
+ },
+ "kind": "expansion",
+ "source": {
+  "url": "https://duelmasters.fandom.com/wiki/DM24-RP1_Demon_of_Hypermoon",
+  "revid": 708758,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-10-18"
+ },
+ "released": "2024-04-13",
+ "printings": [
+  {
+   "id": "dm24-rp1-t11",
+   "card": "ocg:mad-guitar",
+   "number": "T11/T12",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm24-rp1-t7",
+   "card": "ocg:disturbing-chuusa",
+   "number": "T7/T12",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm24-rp1-td1",
+   "card": "ocg:onimaru-head-victory-rush",
+   "number": "TD1/TD3",
+   "rarity": "Victory Rare"
+  },
+  {
+   "id": "dm24-rp1-t2",
+   "card": "ocg:bonsoir-dragon-elemental-admiral",
+   "number": "T2/T12",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm24-rp1-t4",
+   "card": "ocg:pittdel-death-devil",
+   "number": "T4/T12",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm24-rp1-tr7",
+   "card": "ocg:kabutorial-kuga-mystery-disaster",
+   "number": "TR7/TR11",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm24-rp1-tr5",
+   "card": "ocg:balga-raiser-dragonic-meteor-armored",
+   "number": "TR5/TR11",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm24-rp1-t9",
+   "card": "ocg:the-verde-rainbow-sonic",
+   "number": "T9/T12",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm24-rp1-t10",
+   "card": "ocg:retweegyo-cherry-full-bloom",
+   "number": "T10/T12",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm24-rp1-t12",
+   "card": "ocg:kiyuri-coral-faerie",
+   "number": "T12/T12",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm24-rp1-tr2",
+   "card": "ocg:emotional-hardcore-sacred-dragon",
+   "number": "TR2/TR11",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm24-rp1-td2",
+   "card": "ocg:dragon-world-the-land-where-dragons-descend",
+   "number": "TD2/TD3",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm24-rp1-t3",
+   "card": "ocg:dorokio-gai-climb",
+   "number": "T3/T12",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm24-rp1-td3",
+   "card": "ocg:call-for-dragons",
+   "number": "TD3/TD3",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm24-rp1-tr9",
+   "card": "ocg:katenkowol-theater-battleship",
+   "number": "TR9/TR11",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm24-rp1-t5",
+   "card": "ocg:disnomenon",
+   "number": "T5/T12",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm24-rp1-t8",
+   "card": "ocg:kangoku-nyudo",
+   "number": "T8/T12",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm24-rp1-tr1",
+   "card": "ocg:mikadoleo-doomsday-sutured-king",
+   "number": "TR1/TR11",
+   "rarity": "King Master Card"
+  },
+  {
+   "id": "dm24-rp1-sp5",
+   "card": "ocg:original-finale-secret-doomsday-king",
+   "number": "SP5/SP5",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm24-rp1-t6",
+   "card": "ocg:magatsukaze-toberutsubasa",
+   "number": "T6/T12",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm24-rp1-sp3",
+   "card": "ocg:perfect-jokers",
+   "number": "SP3/SP5",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm24-rp1-sp1",
+   "card": "ocg:dragonhead-nebula-man-zero-birthday",
+   "number": "SP1/SP5",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm24-rp1-tr3",
+   "card": "ocg:shakedown-domeciale",
+   "number": "TR3/TR11",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm24-rp1-sp4",
+   "card": "ocg:sonkun-blazing-fire-great-saint",
+   "number": "SP4/SP5",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm24-rp1-tr10",
+   "card": "ocg:kiyuri-s-asmradio",
+   "number": "TR10/TR11",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm24-rp1-tr4",
+   "card": "ocg:jashin-emperor-abyssal-darkness",
+   "number": "TR4/TR11",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm24-rp1-t1",
+   "card": "ocg:keshikas-kas-abyssal-stationary",
+   "number": "T1/T12",
+   "rarity": "No Rarity"
+  },
+  {
+   "id": "dm24-rp1-sp2",
+   "card": "ocg:the-killer-kinari-doomsday-sutured-king",
+   "number": "SP2/SP5",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm24-rp1-003",
+   "card": "ocg:explosive-god-bobobrock",
+   "number": "3/75",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm24-rp1-051",
+   "card": "ocg:flavnagnir-darkness-sword",
+   "number": "51/75",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm24-rp1-s10",
+   "card": "ocg:jinaburi-giant",
+   "number": "S10/S10",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm24-rp1-tr8",
+   "card": "ocg:jinaburi-giant",
+   "number": "TR8/TR11",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm24-rp1-tr8-tr11",
+   "card": "ocg:jinaburi-giant",
+   "number": "TR8/TR11",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm24-rp1-or2",
+   "card": "ocg:jashin-emperor-abyss-king",
+   "number": "OR2/OR2",
+   "rarity": "Over Rare"
+  },
+  {
+   "id": "dm24-rp1-秘2",
+   "card": "ocg:jashin-emperor-abyss-king",
+   "number": "㊙2/㊙22",
+   "rarity": "Over Rare"
+  },
+  {
+   "id": "dm24-rp1-or1",
+   "card": "ocg:elbollom-night-of-joyful-light",
+   "number": "OR1/OR2",
+   "rarity": "Over Rare"
+  },
+  {
+   "id": "dm24-rp1-秘1",
+   "card": "ocg:elbollom-night-of-joyful-light",
+   "number": "㊙1/㊙22",
+   "rarity": "Over Rare"
+  },
+  {
+   "id": "dm24-rp1-dm1",
+   "card": "ocg:dogiragon-hyper-blue-royal-road",
+   "number": "DM1/DM1",
+   "rarity": "Dream Rare"
+  },
+  {
+   "id": "dm24-rp1-dm1秘",
+   "card": "ocg:dogiragon-hyper-blue-royal-road",
+   "number": "DM1㊙/DM1",
+   "rarity": "Dream Rare"
+  },
+  {
+   "id": "dm24-rp1-035",
+   "card": "ocg:caclarico",
+   "number": "35/75",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm24-rp1-s7",
+   "card": "ocg:agebullom-night-of-flaming-anger",
+   "number": "S7/S10",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm24-rp1-秘6",
+   "card": "ocg:agebullom-night-of-flaming-anger",
+   "number": "㊙︎6/㊙︎22",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm24-rp1-038",
+   "card": "ocg:arch-garchy",
+   "number": "38/75",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm24-rp1-040",
+   "card": "ocg:karikki-rikki",
+   "number": "40/75",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm24-rp1-065",
+   "card": "ocg:sickle-sick",
+   "number": "65/75",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm24-rp1-037",
+   "card": "ocg:sugochi-totorot-soul-abyss",
+   "number": "37/75",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm24-rp1-秘20",
+   "card": "ocg:sugochi-totorot-soul-abyss",
+   "number": "㊙20/㊙22",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm24-rp1-018",
+   "card": "ocg:gotsunma-dhamma-soul-abyss",
+   "number": "18/75",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm24-rp1-秘15",
+   "card": "ocg:gotsunma-dhamma-soul-abyss",
+   "number": "㊙15/㊙22",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm24-rp1-053",
+   "card": "ocg:ma-more-the-explorer",
+   "number": "53/75",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm24-rp1-s1",
+   "card": "ocg:petrova-capturing-silver-moon",
+   "number": "S1/S10",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm24-rp1-秘3",
+   "card": "ocg:petrova-capturing-silver-moon",
+   "number": "㊙3/㊙22",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm24-rp1-021",
+   "card": "ocg:volcanodon-uplifting-crimson-moon",
+   "number": "21/75",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm24-rp1-秘16",
+   "card": "ocg:volcanodon-uplifting-crimson-moon",
+   "number": "㊙16/㊙22",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm24-rp1-070",
+   "card": "ocg:bolshack-totto-pipicchi",
+   "number": "70/75",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm24-rp1-012",
+   "card": "ocg:syphogate-enlightenment-elemental",
+   "number": "12/75",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm24-rp1-032",
+   "card": "ocg:skullhunter-elegant-blue-moon",
+   "number": "32/75",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm24-rp1-秘19",
+   "card": "ocg:skullhunter-elegant-blue-moon",
+   "number": "㊙19/㊙22",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm24-rp1-041",
+   "card": "ocg:abyss-assault-secret-hyper",
+   "number": "41/75",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm24-rp1-024",
+   "card": "ocg:mosquito-forest-green-moon",
+   "number": "24/75",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm24-rp1-秘17",
+   "card": "ocg:mosquito-forest-green-moon",
+   "number": "㊙17/㊙22",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm24-rp1-075",
+   "card": "ocg:pollikichi-adventure-faerie",
+   "number": "75/75",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm24-rp1-s8",
+   "card": "ocg:gradian-bullet-dragon",
+   "number": "S8/S10",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm24-rp1-tr6",
+   "card": "ocg:gradian-bullet-dragon",
+   "number": "TR6/TR11",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm24-rp1-s3",
+   "card": "ocg:fumibillom-night-of-enjoyable-knowledge",
+   "number": "S3/S10",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm24-rp1-秘4",
+   "card": "ocg:fumibillom-night-of-enjoyable-knowledge",
+   "number": "㊙4/㊙22",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm24-rp1-027",
+   "card": "ocg:la-ura-giga-capturing-silver-moon",
+   "number": "27/75",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm24-rp1-秘18",
+   "card": "ocg:la-ura-giga-capturing-silver-moon",
+   "number": "㊙18/㊙22",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm24-rp1-s5",
+   "card": "ocg:yabadan-low-hyper-soul-abyss",
+   "number": "S5/S10",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm24-rp1-秘5",
+   "card": "ocg:yabadan-low-hyper-soul-abyss",
+   "number": "㊙5/㊙22",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm24-rp1-019",
+   "card": "ocg:gachack-2-mechanical-doll",
+   "number": "19/75",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm24-rp1-s9",
+   "card": "ocg:shinbellom-night-of-sorrowful-tree",
+   "number": "S9/S10",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm24-rp1-秘7",
+   "card": "ocg:shinbellom-night-of-sorrowful-tree",
+   "number": "㊙7/㊙22",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm24-rp1-044",
+   "card": "ocg:brand-s-gear",
+   "number": "44/75",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm24-rp1-043",
+   "card": "ocg:exetwins-double-striker",
+   "number": "43/75",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm24-rp1-s4",
+   "card": "ocg:seiwond-ramar",
+   "number": "S4/S10",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm24-rp1-006",
+   "card": "ocg:angelos-flaming-anger-priest",
+   "number": "6/75",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm24-rp1-秘9",
+   "card": "ocg:angelos-flaming-anger-priest",
+   "number": "㊙9/㊙22",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm24-rp1-008",
+   "card": "ocg:plaisir-enjoyable-knowledge-priest",
+   "number": "8/75",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm24-rp1-秘10",
+   "card": "ocg:plaisir-enjoyable-knowledge-priest",
+   "number": "㊙10/㊙22",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm24-rp1-005",
+   "card": "ocg:jonas-joyful-light-priest",
+   "number": "5/75",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm24-rp1-秘8",
+   "card": "ocg:jonas-joyful-light-priest",
+   "number": "㊙8/㊙22",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm24-rp1-009",
+   "card": "ocg:griffa-sorrowful-tree-priest",
+   "number": "9/75",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm24-rp1-秘11",
+   "card": "ocg:griffa-sorrowful-tree-priest",
+   "number": "㊙11/㊙22",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm24-rp1-007",
+   "card": "ocg:perfect-freestyle",
+   "number": "7/75",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm24-rp1-tr11",
+   "card": "ocg:perfect-freestyle",
+   "number": "TR11/TR11",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm24-rp1-004",
+   "card": "ocg:olympia-giant",
+   "number": "4/75",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm24-rp1-010",
+   "card": "ocg:fock-nps-alife-three-musketeers",
+   "number": "10/75",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm24-rp1-秘12",
+   "card": "ocg:fock-nps-alife-three-musketeers",
+   "number": "㊙12/㊙22",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm24-rp1-002",
+   "card": "ocg:garden-garchy-abyss-true-garden",
+   "number": "2/75",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm24-rp1-001",
+   "card": "ocg:tatef-elle-regression-guardian",
+   "number": "1/75",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm24-rp1-s6",
+   "card": "ocg:foun-tain-abyssal-wrath",
+   "number": "S6/S10",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm24-rp1-s2",
+   "card": "ocg:viride-gor-gels",
+   "number": "S2/S10",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm24-rp1-011",
+   "card": "ocg:miele-capturing-silver-moon",
+   "number": "11/75",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm24-rp1-秘13",
+   "card": "ocg:miele-capturing-silver-moon",
+   "number": "㊙13/㊙22",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm24-rp1-013",
+   "card": "ocg:mao-seeker-of-void",
+   "number": "13/75",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm24-rp1-014",
+   "card": "ocg:chaosmantra-memento",
+   "number": "14/75",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm24-rp1-015",
+   "card": "ocg:sniper-elegant-blue-moon",
+   "number": "15/75",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm24-rp1-秘14",
+   "card": "ocg:sniper-elegant-blue-moon",
+   "number": "㊙14/㊙22",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm24-rp1-016",
+   "card": "ocg:daiquiri",
+   "number": "16/75",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm24-rp1-020",
+   "card": "ocg:jooro-suiro",
+   "number": "20/75",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm24-rp1-022",
+   "card": "ocg:kensuke-armor-working-soldier",
+   "number": "22/75",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm24-rp1-025",
+   "card": "ocg:colliding-screw-horn",
+   "number": "25/75",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm24-rp1-026",
+   "card": "ocg:beigoma-faerie",
+   "number": "26/75",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm24-rp1-039",
+   "card": "ocg:gaslan-ryukasurain",
+   "number": "39/75",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm24-rp1-042",
+   "card": "ocg:flameburn-uplifing-crimson-moon",
+   "number": "42/75",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm24-rp1-秘21",
+   "card": "ocg:flameburn-uplifing-crimson-moon",
+   "number": "㊙21/㊙22",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm24-rp1-045",
+   "card": "ocg:funnunofunka-secret-hyper",
+   "number": "45/75",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm24-rp1-046",
+   "card": "ocg:bronze-arm-forest-green-moon",
+   "number": "46/75",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm24-rp1-秘22",
+   "card": "ocg:bronze-arm-forest-green-moon",
+   "number": "㊙22/㊙22",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm24-rp1-047",
+   "card": "ocg:voracious-haetorigusa",
+   "number": "47/75",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm24-rp1-048",
+   "card": "ocg:bunker-antlion",
+   "number": "48/75",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm24-rp1-049",
+   "card": "ocg:banitas-devotee-faerie",
+   "number": "49/75",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm24-rp1-050",
+   "card": "ocg:morinokanashimi-secret-hyper",
+   "number": "50/75",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm24-rp1-028",
+   "card": "ocg:sun-armor-vizier-of-law",
+   "number": "28/75",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm24-rp1-029",
+   "card": "ocg:ottoma-the-spydroid",
+   "number": "29/75",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm24-rp1-030",
+   "card": "ocg:arian-spectral-knight",
+   "number": "30/75",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm24-rp1-031",
+   "card": "ocg:venerack-f5",
+   "number": "31/75",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm24-rp1-033",
+   "card": "ocg:bicorn-fish",
+   "number": "33/75",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm24-rp1-034",
+   "card": "ocg:occult-tuner",
+   "number": "34/75",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm24-rp1-036",
+   "card": "ocg:tanoshikichishiki-secret-hyper",
+   "number": "36/75",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm24-rp1-052",
+   "card": "ocg:kuunta-furious-gate-enforcer",
+   "number": "52/75",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm24-rp1-054",
+   "card": "ocg:case-the-oracle",
+   "number": "54/75",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm24-rp1-055",
+   "card": "ocg:reiga-hyper-guardian",
+   "number": "55/75",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm24-rp1-056",
+   "card": "ocg:garnet-tree",
+   "number": "56/75",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm24-rp1-057",
+   "card": "ocg:yorokobinouta-secret-hyper",
+   "number": "57/75",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm24-rp1-058",
+   "card": "ocg:bashou-shichigomaster",
+   "number": "58/75",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm24-rp1-059",
+   "card": "ocg:aqua-handgun",
+   "number": "59/75",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm24-rp1-060",
+   "card": "ocg:luna-bluebird",
+   "number": "60/75",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm24-rp1-061",
+   "card": "ocg:sotohane-tea-beautiful-music-love",
+   "number": "61/75",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm24-rp1-062",
+   "card": "ocg:biribiri-jelly",
+   "number": "62/75",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm24-rp1-063",
+   "card": "ocg:balloon-man",
+   "number": "63/75",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm24-rp1-064",
+   "card": "ocg:tub-taraupu",
+   "number": "64/75",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm24-rp1-066",
+   "card": "ocg:ichimatsu-ten-feet-doll",
+   "number": "66/75",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm24-rp1-067",
+   "card": "ocg:pupan-dismantling-thief",
+   "number": "67/75",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm24-rp1-068",
+   "card": "ocg:mett-little-blacksmith",
+   "number": "68/75",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm24-rp1-069",
+   "card": "ocg:oortsaurus",
+   "number": "69/75",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm24-rp1-071",
+   "card": "ocg:lyla-samba-latta",
+   "number": "71/75",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm24-rp1-072",
+   "card": "ocg:shell-unrack",
+   "number": "72/75",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm24-rp1-073",
+   "card": "ocg:saberkiller-axe",
+   "number": "73/75",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm24-rp1-074",
+   "card": "ocg:seishunmattadake",
+   "number": "74/75",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm24-rp1-023",
+   "card": "ocg:ignite-the-oil-of-anger",
+   "number": "23/75",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm24-rp1-017",
+   "card": "ocg:what-i-don-t-know-yet-is-what-i-enjoy",
+   "number": "17/75",
+   "rarity": "Rare"
+  }
+ ],
+ "pack": {
+  "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/packs/ocg/dm24-rp1.webp",
+  "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/packs/ocg/thumbs/dm24-rp1.webp",
+  "width": 320,
+  "height": 625,
+  "rights": "third-party, hosted",
+  "credit": "Takara Tomy",
+  "source": {
+   "name": "Takara Tomy",
+   "page": "https://dm.takaratomy.co.jp/product/dm24rp1/",
+   "image": "https://dm.takaratomy.co.jp/wp-content/themes/dm2019/img/product/dm24rp1/thumb.png",
+   "title_ja": "DM24-RP1 デュエル・マスターズTCG 王道篇第1弾 「デーモン・オブ・ハイパームーン」",
+   "type_ja": "拡張パック",
+   "retrieved": "2026-11-17"
+  },
+  "wiki": {
+   "file": "DM24-RP1 pack.png",
+   "file_page": "https://duelmasters.fandom.com/wiki/File:DM24-RP1_pack.png",
+   "page": "https://duelmasters.fandom.com/wiki/DM24-RP1_Demon_of_Hypermoon",
+   "revid": 708758,
+   "width": 541,
+   "height": 1053,
+   "licence": null,
+   "mirrored": false
+  },
+  "cutout": "clean",
+  "shape": "pack",
+  "cutout_url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/packs/ocg/cutouts/dm24-rp1-bf37b29c.webp",
+  "cutout_thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/packs/ocg/cutouts/thumbs/dm24-rp1-bf37b29c.webp",
+  "bbox": [
+   0.0125,
+   0.0064,
+   0.975,
+   0.9872
+  ]
+ },
+ "format": "booster",
+ "format_source": {
+  "basis": "publisher-type",
+  "note": "拡張パック",
+  "url": "https://dm.takaratomy.co.jp/product/dm24rp1/",
+  "retrieved": "2026-11-17"
+ }
+}

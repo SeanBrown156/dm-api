@@ -1,0 +1,816 @@
+{
+ "id": "ocg:karakureversi-geima-treacherous-fox",
+ "game": "ocg",
+ "faces": [
+  {
+   "name": {
+    "ja": {
+     "value": "芸魔隠狐 カラクリバーシ",
+     "status": "official"
+    },
+    "en": {
+     "value": "Karakureversi, Geima Treacherous Fox",
+     "status": "community"
+    }
+   },
+   "reading": null,
+   "type": "Creature",
+   "civilizations": [
+    "Water",
+    "Fire"
+   ],
+   "cost": 5,
+   "power": "4000",
+   "mana": 1,
+   "races": [
+    "Magic Monster",
+    "Game Command"
+   ],
+   "keywords": [
+    "Guard Strike",
+    "Speed Attacker"
+   ],
+   "text": {
+    "ja": {
+     "value": "G・ストライク（このクリーチャーを自分のシールドゾーンから手札に加える時、相手に見せ、相手のクリーチャーを1体選んでもよい。このターン、そのクリーチャーは攻撃できない）\n\n■ 革命チェンジ：マジック（自分の指定のクリーチャーが攻撃する時、そのクリーチャーと手札にあるこのクリーチャーを入れ替えてもよい）\n\n■ スピードアタッカー（このクリーチャーは召喚酔いしない）\n\n■ このクリーチャーが出た時、カードを1枚引いてもよい。そうしたら、コスト3以下の呪文を１枚、自分の手札からコストを支払わずに唱えてもよい。",
+     "status": "official"
+    },
+    "en": {
+     "value": "Guard Strike (When you add this creature from your shield zone to your hand, you may reveal it to your opponent and choose one of your opponent's creatures. That creature can't attack this turn.)\n\n■ Revolution Change: Magic (Whenever the specified creature attacks, you may switch that creature with this creature from your hand.)\n\n■ Speed attacker (This creature doesn't get summoning sickness.)\n\n■ When you put this creature, you may draw a card. If you do, you may cast a spell that costs 3 or less from your hand for no cost.",
+     "status": "community"
+    }
+   }
+  }
+ ],
+ "printings": [
+  {
+   "id": "dm23-rp3-006",
+   "game": "ocg",
+   "card": "ocg:karakureversi-geima-treacherous-fox",
+   "set": "dm23-rp3",
+   "lang": "ja",
+   "rarity": "Very Rare",
+   "artist": "KISUKE",
+   "flavor": {},
+   "number": "6/74",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/23RP3/23RP3-006-Karakureversi-Geima-Treacherous-Fox.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/23RP3/23RP3-006-Karakureversi-Geima-Treacherous-Fox.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/23RP3/23RP3-006-Karakureversi-Geima-Treacherous-Fox.webp",
+     "width": 1490,
+     "height": 2080,
+     "rights": "third-party, hosted",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "embeddable": true,
+     "printing": "dm23-rp3-006",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.17963497,
+       0.86040268,
+       0.39961575
+      ],
+      "focal_point": [
+       0.5,
+       0.37944285
+      ],
+      "status": "default",
+      "source": "Wolfvane (English proxies)",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/380-DM23-RP3-Magical-Revolution/Dm23rp3-6.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/380-DM23-RP3-Magical-Revolution/Dm23rp3-6.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dm23-rp3-006",
+     "path": "380 DM23-RP3 Magical Revolution/Dm23rp3-6.png",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.17963497,
+       0.86040268,
+       0.39961575
+      ],
+      "focal_point": [
+       0.5,
+       0.37944285
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm23rp3-006.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm23rp3-006.jpg",
+     "id": "dm23rp3-006",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.07076923,
+       0.17951542,
+       0.86,
+       0.39977974
+      ],
+      "focal_point": [
+       0.50076923,
+       0.37940529
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "modern-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dm23rp3/dm23rp3-006.webp",
+     "id": "dm23rp3-006",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "modern-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/9/95/Dm23rp3-6.jpg/revision/latest",
+     "file": "Dm23rp3-6.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dm23-rp3-006",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "VR",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dm23rp3-006",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/23RP3/23RP3-006-Karakureversi-Geima-Treacherous-Fox.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/23RP3/23RP3-006-Karakureversi-Geima-Treacherous-Fox.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/23RP3/23RP3-006-Karakureversi-Geima-Treacherous-Fox.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "width": 1490,
+     "height": 2080
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm23rp3-006.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm23rp3-006.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "kisuke"
+  },
+  {
+   "id": "dm24-ex1-sp6",
+   "game": "ocg",
+   "card": "ocg:karakureversi-geima-treacherous-fox",
+   "set": "dm24-ex1",
+   "lang": "ja",
+   "rarity": "Very Rare",
+   "artist": "ふーみ",
+   "flavor": {},
+   "number": "SP6/SP8",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/409-DM24-EX1-Hyper-Thanksgiving-Fantasy-BEST/Dm24ex1-sp6.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/409-DM24-EX1-Hyper-Thanksgiving-Fantasy-BEST/Dm24ex1-sp6.webp",
+     "width": 745,
+     "height": 1042,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dm24-ex1-sp6",
+     "path": "409 DM24-EX1 Hyper Thanksgiving Fantasy BEST/Dm24ex1-sp6.png",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.17963497,
+       0.86040268,
+       0.39961575
+      ],
+      "focal_point": [
+       0.5,
+       0.37944285
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm24ex1-SP6.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm24ex1-SP6.jpg",
+     "id": "dm24ex1-SP6",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.07076923,
+       0.17951542,
+       0.86,
+       0.39977974
+      ],
+      "focal_point": [
+       0.50076923,
+       0.37940529
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "modern-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dm24ex1/dm24ex1-SP6.webp",
+     "id": "dm24ex1-SP6",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "modern-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/0/0b/Dm24ex1-sp6.jpg/revision/latest",
+     "file": "Dm24ex1-sp6.jpg",
+     "width": 649,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dm24-ex1-sp6",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "VR",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dm24ex1-SP6",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/409-DM24-EX1-Hyper-Thanksgiving-Fantasy-BEST/Dm24ex1-sp6.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/409-DM24-EX1-Hyper-Thanksgiving-Fantasy-BEST/Dm24ex1-sp6.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "width": 745,
+     "height": 1042
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm24ex1-SP6.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm24ex1-SP6.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "ふーみ"
+  },
+  {
+   "id": "dm26-sd1-i5",
+   "game": "ocg",
+   "card": "ocg:karakureversi-geima-treacherous-fox",
+   "set": "dm26-sd1",
+   "lang": "ja",
+   "rarity": "Very Rare",
+   "artist": "KISUKE",
+   "flavor": {},
+   "number": "i5/13",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/457-DM26-SD1-Doki-Doki-Tsuyoi-Decks-25-of-Royal-Roads/Dm26sd1i-5.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/457-DM26-SD1-Doki-Doki-Tsuyoi-Decks-25-of-Royal-Roads/Dm26sd1i-5.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dm26-sd1-i5",
+     "path": "457 DM26-SD1 Doki Doki Tsuyoi Decks - 25 of Royal Roads/Dm26sd1i-5.png",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.17963497,
+       0.86040268,
+       0.39961575
+      ],
+      "focal_point": [
+       0.5,
+       0.37944285
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm26sd1-i005.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm26sd1-i005.jpg",
+     "id": "dm26sd1-i005",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.07076923,
+       0.17951542,
+       0.86,
+       0.39977974
+      ],
+      "focal_point": [
+       0.50076923,
+       0.37940529
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "modern-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dm26sd1/dm26sd1-i005.webp",
+     "id": "dm26sd1-i005",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "modern-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/f/fc/Dm26sd1i-5.jpg/revision/latest",
+     "file": "dm26sd1i-5.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dm26-sd1-i5",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "VR",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dm26sd1-i005",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/457-DM26-SD1-Doki-Doki-Tsuyoi-Decks-25-of-Royal-Roads/Dm26sd1i-5.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/457-DM26-SD1-Doki-Doki-Tsuyoi-Decks-25-of-Royal-Roads/Dm26sd1i-5.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "width": 745,
+     "height": 1041
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm26sd1-i005.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm26sd1-i005.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "kisuke"
+  }
+ ],
+ "related": [],
+ "tags": [
+  "OCG",
+  "OCG Only",
+  "Revolution Change",
+  "Come Into Play Trigger",
+  "Card Draw",
+  "For No Cost"
+ ],
+ "images": [
+  {
+   "kind": "official-scan",
+   "lang": "ja",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/f/fc/Dm26sd1i-5.jpg/revision/latest",
+   "file": "dm26sd1i-5.jpg",
+   "width": 650,
+   "height": 908,
+   "rights": "third-party, linked",
+   "printing": "dm26-sd1-i5",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Masters Wiki",
+    "frame": "modern-creature"
+   },
+   "orientation": "portrait"
+  },
+  {
+   "kind": "artwork",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/1/17/Karakureversi%2C_Geima_Treacherous_Fox_artwork.jpg/revision/latest",
+   "file": "Karakureversi, Geima Treacherous Fox artwork.jpg",
+   "width": 800,
+   "height": 812,
+   "rights": "third-party, linked",
+   "credit": "Artwork by KISUKE",
+   "art_crop": {
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "focal_point": [
+     0.5,
+     0.5
+    ],
+    "status": "artwork",
+    "source": "Duel Masters Wiki",
+    "frame": "artwork"
+   },
+   "orientation": "portrait"
+  }
+ ],
+ "source": {
+  "url": "https://duelmasters.fandom.com/wiki/Karakureversi%2C_Geima_Treacherous_Fox",
+  "revid": 717736,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26"
+ },
+ "aliases": [
+  {
+   "value": "Karakureversi",
+   "lang": "en",
+   "kind": "short"
+  },
+  {
+   "value": "Treacherous",
+   "lang": "en",
+   "kind": "short"
+  }
+ ],
+ "frame_classification": {
+  "status": "draft",
+  "method": "card-type-and-printing-date-v1",
+  "types": [
+   "modern-creature"
+  ],
+  "printings": {
+   "dm23-rp3-006": "modern-creature",
+   "dm24-ex1-sp6": "modern-creature",
+   "dm26-sd1-i5": "modern-creature"
+  }
+ },
+ "layout": "portrait",
+ "layout_basis": "image",
+ "face": {
+  "img": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/23RP3/23RP3-006-Karakureversi-Geima-Treacherous-Fox.webp",
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/23RP3/23RP3-006-Karakureversi-Geima-Treacherous-Fox.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/23RP3/23RP3-006-Karakureversi-Geima-Treacherous-Fox.webp",
+   "width": 1490,
+   "height": 2080,
+   "rights": "third-party, hosted",
+   "source": "Wolfvane (English proxies)",
+   "credit": "Wolfvane",
+   "embeddable": true,
+   "printing": "dm23-rp3-006",
+   "art_crop": {
+    "box": [
+     0.06979866,
+     0.17963497,
+     0.86040268,
+     0.39961575
+    ],
+    "focal_point": [
+     0.5,
+     0.37944285
+    ],
+    "status": "default",
+    "source": "Wolfvane (English proxies)",
+    "frame": "modern-creature"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/23RP3/23RP3-006-Karakureversi-Geima-Treacherous-Fox.webp",
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/23RP3/23RP3-006-Karakureversi-Geima-Treacherous-Fox.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/23RP3/23RP3-006-Karakureversi-Geima-Treacherous-Fox.webp",
+   "width": 1490,
+   "height": 2080,
+   "rights": "third-party, hosted",
+   "source": "Wolfvane (English proxies)",
+   "credit": "Wolfvane",
+   "embeddable": true,
+   "printing": "dm23-rp3-006",
+   "art_crop": {
+    "box": [
+     0.06979866,
+     0.17963497,
+     0.86040268,
+     0.39961575
+    ],
+    "focal_point": [
+     0.5,
+     0.37944285
+    ],
+    "status": "default",
+    "source": "Wolfvane (English proxies)",
+    "frame": "modern-creature"
+   },
+   "orientation": "portrait"
+  },
+  "ja": {
+   "kind": "official-scan",
+   "lang": "ja",
+   "host": "dm.takaratomy.co.jp",
+   "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm23rp3-006.jpg",
+   "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm23rp3-006.jpg",
+   "id": "dm23rp3-006",
+   "source": "Takara Tomy",
+   "credit": "Takara Tomy",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": [
+     0.07076923,
+     0.17951542,
+     0.86,
+     0.39977974
+    ],
+    "focal_point": [
+     0.50076923,
+     0.37940529
+    ],
+    "status": "default",
+    "source": "Takara Tomy",
+    "frame": "modern-creature"
+   }
+  },
+  "rarity": "Very Rare",
+  "foil": "foil",
+  "lazy": false,
+  "printing": "dm23-rp3-006",
+  "jaPrinting": "dm23-rp3-006"
+ },
+ "rulings": [
+  {
+   "id": "45221",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/45221/",
+   "date": "2024-07-19",
+   "verdict": "yes",
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": 3,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "Yes, you may choose not to draw, but then you cannot cast a spell with cost 3 or less either.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "《芸魔隠狐 カラクリバーシ》の「出た時」の能力で、カードを引かなくても良いですか？",
+    "en": {
+     "value": "Do I not have to draw a card with the \"when this creature enters the battle zone\" ability of 《Karakureversi, Geima Treacherous Fox》?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "はい、カードを引かないこともできます。ただし、引かない場合はコスト３以下の呪文も唱えられません。\nこの効果で行える処理は以下の通りです。\n・カードを引かず、コスト３以下の呪文を唱えない。\n・カードを引いて、コスト３以下の呪文を唱えない。\n・カードを引いて、コスト３以下の呪文を唱える。",
+    "en": {
+     "value": "Yes, you can choose not to draw a card. However, if you don't draw, you also can't cast a spell with cost 3 or less.\nThe ways this effect can be carried out are as follows:\n・Don't draw a card, and don't cast a spell with cost 3 or less.\n・Draw a card, and don't cast a spell with cost 3 or less.\n・Draw a card, and cast a spell with cost 3 or less.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《芸魔隠狐 カラクリバーシ》",
+     "url": "https://dmwiki.net/%E3%80%8A%E8%8A%B8%E9%AD%94%E9%9A%A0%E7%8B%90+%E3%82%AB%E3%83%A9%E3%82%AF%E3%83%AA%E3%83%90%E3%83%BC%E3%82%B7%E3%80%8B",
+     "by": "citation"
+    }
+   ]
+  },
+  {
+   "id": "45220",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/45220/",
+   "date": "2024-07-19",
+   "verdict": "no",
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": 3,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "No. Because the Revolution Change swap failed, the replacement effect of 《A:Nio:Makua》 is not considered applied, so it can still be applied once this turn.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "自分の、このターン置換効果を適用していない《ア:ニーオ:マクア》がバトルゾーンにいる状況です。\n相手の《AQvibrato》が攻撃する時、相手は《芸魔隠狐 カラクリバーシ》の「革命チェンジ」を宣言しました。この時、自分は《ア:ニーオ:マクア》の「各ターンに一度、相手の「このクリーチャーが出た時」で始まる能力を持つクリーチャーが出る時」の置換効果を適用して入れ替えを失敗させました。\n《ア:ニーオ:マクア》の置換効果には「各ターンに一度」とあるので、このターンはもう適用できなくなりますか？",
+    "en": {
+     "value": "I have 《A:Nio:Makua》 on the battle zone that has not applied its replacement effect this turn. When my opponent's 《Aqua Vibrato》 attacks, my opponent declares \"Revolution Change\" of 《Karakureversi, Geima Treacherous Fox》. At this time, I applied the replacement effect of 《A:Nio:Makua》, \"once each turn, when a creature of your opponent's that has an ability starting with \"When this creature enters\" would enter,\" and made the swap fail.\nSince the replacement effect of 《A:Nio:Makua》 says \"once each turn,\" can I no longer apply it this turn?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "いいえ、「革命チェンジ」の入れ替えが失敗したので、《ア:ニーオ:マクア》の置換効果も適用したことになりません。そのため、このターン中はまだ一度《ア:ニーオ:マクア》の置換効果を適用できる状態です。\n今回のように、置換効果などでカードの移動が正常に行われない場合、入れ替えは失敗し、カードの移動や状態の変化は一切しません。そのため、置換効果も適用されたことになりません。\n同ターン中、《ア:ニーオ:マクア》の置換効果が他で適用されていない限り、相手が再度《芸魔隠狐 カラクリバーシ》の「革命チェンジ」を使おうとしたとしても、その入れ替えを何度でも失敗させることができます。\n（総合ルール　701.26b）",
+    "en": {
+     "value": "No. Because the swap of \"Revolution Change\" failed, the replacement effect of 《A:Nio:Makua》 is also not considered to have been applied. Therefore, you can still apply the replacement effect of 《A:Nio:Makua》 once this turn.\nAs in this case, when a card movement is not performed normally due to a replacement effect or the like, the swap fails, and no card movement or change of state occurs at all. Therefore, the replacement effect is not considered to have been applied either.\nUnless the replacement effect of 《A:Nio:Makua》 has been applied elsewhere during the same turn, even if the opponent tries to use \"Revolution Change\" of 《Karakureversi, Geima Treacherous Fox》 again, you can make that swap fail any number of times.\n(Comprehensive Rules 701.26b)",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:a-nio-makua",
+    "ocg:aqua-vibrato",
+    "ocg:king-alcadeias-play-s-holy-gaia"
+   ]
+  },
+  {
+   "id": "45212",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/45212/",
+   "date": "2024-07-19",
+   "verdict": "no",
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": 3,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "No. The turn ends from 《Ragnarok, the Clock》's ability before the \"at the end of the attack\" ability can trigger.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "自分は 《瞬閃と疾駆と双撃の決断》を唱えて、「自分のクリーチャーを１体選ぶ。このターン、そのクリーチャーの最初の攻撃の終わりに、そのクリーチャーをアンタップする」の効果で《芸魔隠狐 カラクリバーシ》を選びました。\n選んだ《芸魔隠狐 カラクリバーシ》で相手を攻撃したところ、ブレイクしたシールドから相手は 《終末の時計 ザ・クロック》 を「S・トリガー」 で召喚しました。\nその「出た時」の能力でターンをとばす前に、《瞬閃と疾駆と双撃の決断》の「攻撃の終わりに」の能力で《芸魔隠狐 カラクリバーシ》はアンタップしますか？",
+    "en": {
+     "value": "I cast 《Perfect Fire》 and, with its effect \"Choose one of your creatures. At the end of that creature's first attack this turn, untap that creature,\" I chose 《Karakureversi, Geima Treacherous Fox》.\nWhen the chosen 《Karakureversi, Geima Treacherous Fox》 attacked my opponent, my opponent summoned 《Ragnarok, the Clock》 with \"Shield Trigger\" from the shield that was broken.\nBefore the turn is skipped by that \"when this creature enters the battle zone\" ability, will 《Karakureversi, Geima Treacherous Fox》 untap because of the \"at the end of the attack\" ability of 《Perfect Fire》?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "いいえ、アンタップしません。\n「S・トリガー」で《終末の時計 ザ・クロック》が出て、その能力でターンの残りが飛ばされた場合、「攻撃の終わりに」の能力がトリガーする前にそのターンが終了します。",
+    "en": {
+     "value": "No, it will not untap.\nIf 《Ragnarok, the Clock》 enters the battle zone with \"Shield Trigger\" and its ability skips the rest of the turn, the turn ends before the \"at the end of the attack\" ability triggers.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:perfect-fire",
+    "ocg:ragnarok-the-clock"
+   ]
+  }
+ ]
+}

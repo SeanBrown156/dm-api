@@ -1,0 +1,560 @@
+{
+ "id": "ocg:raku-rich-rotation",
+ "game": "ocg",
+ "faces": [
+  {
+   "name": {
+    "ja": {
+     "value": "R・R・R",
+     "status": "official"
+    },
+    "en": {
+     "value": "Raku Rich Rotation",
+     "status": "community"
+    }
+   },
+   "reading": null,
+   "type": "Spell",
+   "civilizations": [
+    "Light",
+    "Water",
+    "Nature"
+   ],
+   "cost": 6,
+   "power": null,
+   "mana": 1,
+   "races": [],
+   "keywords": [
+    "Shield Trigger"
+   ],
+   "text": {
+    "ja": {
+     "value": "S・トリガー\n\n■ 次のうちいずれか1つを選ぶ。\n:▶ 相手のアンタップしているクリーチャーをすべて、持ち主の手札に戻す。\n:▶ 自分の山札の上から1枚をシールド化する。その後、自分のシールドが2つ以下なら、自分の山札の上からもう1枚シールド化する。\n:▶ 相手のタップしているクリーチャーをすべて、持ち主のマナゾーンに置く。",
+     "status": "official"
+    },
+    "en": {
+     "value": "Shield trigger\n\n■ Choose one of the following.\n:▶ Return all your opponent's untapped creatures to their owner's hand.\n:▶ Shieldify the top card of your deck. Then if you have 2 or less shields, shieldify another card from the top of your deck.\n:▶ Put all your opponent's tapped creatures into their owner's mana zone.",
+     "status": "community"
+    }
+   }
+  }
+ ],
+ "printings": [
+  {
+   "id": "dm25-rp1-011",
+   "game": "ocg",
+   "card": "ocg:raku-rich-rotation",
+   "set": "dm25-rp1",
+   "lang": "ja",
+   "rarity": "Very Rare",
+   "artist": "MARUYAMA RUI",
+   "flavor": {
+    "ja": {
+     "value": "光と水と自然の盟主が結束し、新たな戦いのためのゴルファン財団が結成された!",
+     "status": "official"
+    },
+    "en": {
+     "value": "The rulers of Light, Water, and Nature have united, and the Golfan Foundation has been established for a new battle!",
+     "status": "community"
+    }
+   },
+   "number": "11/77",
+   "variant": "|11",
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/25RP1/25RP1-011-Raku-Rich-Rotation.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/25RP1/25RP1-011-Raku-Rich-Rotation.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/25RP1/25RP1-011-Raku-Rich-Rotation.webp",
+     "width": 1490,
+     "height": 2080,
+     "rights": "third-party, hosted",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "embeddable": true,
+     "printing": "dm25-rp1-011",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.22958694,
+       0.86040268,
+       0.36023055
+      ],
+      "focal_point": [
+       0.5,
+       0.40970221
+      ],
+      "status": "default",
+      "source": "Wolfvane (English proxies)",
+      "frame": "modern-spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/435-DM25-RP1-Jashin-Versus-Jashin-Soul-of-the-Abyss/Dm25rp1-11.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/435-DM25-RP1-Jashin-Versus-Jashin-Soul-of-the-Abyss/Dm25rp1-11.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dm25-rp1-011",
+     "path": "435 DM25-RP1 Jashin Versus Jashin - ~Soul of the Abyss~/Dm25rp1-11.png",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.22958694,
+       0.86040268,
+       0.36023055
+      ],
+      "focal_point": [
+       0.5,
+       0.40970221
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "modern-spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "duelonline.online",
+     "url": "https://duelonline.online/cards/d4976ade-1fe2-510f-8002-824f0cbdcbbe.jpg?view=full",
+     "thumb": "https://duelonline.online/cards/d4976ade-1fe2-510f-8002-824f0cbdcbbe.jpg?view=grid",
+     "printing": "dm25-rp1-011",
+     "id": "d4976ade-1fe2-510f-8002-824f0cbdcbbe",
+     "rights": "third-party, linked",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.22958694,
+       0.86040268,
+       0.36023055
+      ],
+      "focal_point": [
+       0.5,
+       0.40970221
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "modern-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm25rp1-011.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm25rp1-011.jpg",
+     "id": "dm25rp1-011",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.07076923,
+       0.23017621,
+       0.86,
+       0.36013216
+      ],
+      "focal_point": [
+       0.50076923,
+       0.41024229
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "modern-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dm25rp1/dm25rp1-011.webp",
+     "id": "dm25rp1-011",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "modern-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/b/be/Dm25rp1-11.jpg/revision/latest",
+     "file": "dm25rp1-11.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dm25-rp1-011",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "modern-spell"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "VR",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dm25rp1-011",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/25RP1/25RP1-011-Raku-Rich-Rotation.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/25RP1/25RP1-011-Raku-Rich-Rotation.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/25RP1/25RP1-011-Raku-Rich-Rotation.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "width": 1490,
+     "height": 2080
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm25rp1-011.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm25rp1-011.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "rui-maruyama"
+  },
+  {
+   "id": "dm25-rp1-秘15",
+   "game": "ocg",
+   "card": "ocg:raku-rich-rotation",
+   "set": "dm25-rp1",
+   "lang": "ja",
+   "rarity": "Very Rare",
+   "artist": "MARUYAMA RUI",
+   "flavor": {
+    "ja": {
+     "value": "3つの文明を代表する戦士たちが、力を合わせるべき時が来た。",
+     "status": "official"
+    },
+    "en": {
+     "value": "The time has come for warriors representing the three civilizations to unite their strength.",
+     "status": "community"
+    }
+   },
+   "number": "㊙15/㊙24",
+   "variant": "秘|15",
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/435-DM25-RP1-Jashin-Versus-Jashin-Soul-of-the-Abyss/Dm25rp1-%E7%A7%9815.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/435-DM25-RP1-Jashin-Versus-Jashin-Soul-of-the-Abyss/Dm25rp1-%E7%A7%9815.webp",
+     "width": 745,
+     "height": 1042,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dm25-rp1-秘15",
+     "path": "435 DM25-RP1 Jashin Versus Jashin - ~Soul of the Abyss~/Dm25rp1-㊙15.png",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.22958694,
+       0.86040268,
+       0.36023055
+      ],
+      "focal_point": [
+       0.5,
+       0.40970221
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "modern-spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/d/de/Dm25rp1-%E3%8A%9915.jpg/revision/latest",
+     "file": "dm25rp1-㊙15.jpg",
+     "width": 650,
+     "height": 909,
+     "rights": "third-party, linked",
+     "printing": "dm25-rp1-秘15",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "modern-spell"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "VR",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dm25rp1-011",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity; the code of its base printing, as Takara Tomy lists no ㊙ printings"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/435-DM25-RP1-Jashin-Versus-Jashin-Soul-of-the-Abyss/Dm25rp1-%E7%A7%9815.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/435-DM25-RP1-Jashin-Versus-Jashin-Soul-of-the-Abyss/Dm25rp1-%E7%A7%9815.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "width": 745,
+     "height": 1042
+    },
+    "ja": {
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/d/de/Dm25rp1-%E3%8A%9915.jpg/revision/latest",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "width": 650,
+     "height": 909
+    }
+   },
+   "illustrator": "rui-maruyama"
+  }
+ ],
+ "related": [],
+ "tags": [
+  "OCG",
+  "OCG Only",
+  "Modal Ability",
+  "Mass Removal",
+  "Bounce",
+  "Untapped Removal",
+  "Shield Addition",
+  "Tapped Removal",
+  "Mana Feed"
+ ],
+ "images": [
+  {
+   "kind": "official-scan",
+   "lang": "ja",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/b/be/Dm25rp1-11.jpg/revision/latest",
+   "file": "dm25rp1-11.jpg",
+   "width": 650,
+   "height": 908,
+   "rights": "third-party, linked",
+   "printing": "dm25-rp1-011",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Masters Wiki",
+    "frame": "modern-spell"
+   },
+   "orientation": "portrait"
+  },
+  {
+   "kind": "artwork",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/4/42/Raku_Rich_Rotation_artwork.jpg/revision/latest",
+   "file": "Raku Rich Rotation artwork.jpg",
+   "width": 680,
+   "height": 834,
+   "rights": "third-party, linked",
+   "credit": "Artwork by RUI MARUYAMA",
+   "art_crop": {
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "focal_point": [
+     0.5,
+     0.5
+    ],
+    "status": "artwork",
+    "source": "Duel Masters Wiki",
+    "frame": "artwork"
+   },
+   "orientation": "portrait"
+  },
+  {
+   "kind": "artwork",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/9/9e/Raku_Rich_Rotation_secret_artwork.jpg/revision/latest",
+   "file": "Raku Rich Rotation secret artwork.jpg",
+   "width": 735,
+   "height": 1000,
+   "rights": "third-party, linked",
+   "credit": "Artwork by RUI MARUYAMA",
+   "art_crop": {
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "focal_point": [
+     0.5,
+     0.5
+    ],
+    "status": "artwork",
+    "source": "Duel Masters Wiki",
+    "frame": "artwork"
+   },
+   "orientation": "portrait"
+  }
+ ],
+ "source": {
+  "url": "https://duelmasters.fandom.com/wiki/Raku_Rich_Rotation",
+  "revid": 661826,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26"
+ },
+ "frame_classification": {
+  "status": "draft",
+  "method": "card-type-and-printing-date-v1",
+  "types": [
+   "modern-spell"
+  ],
+  "printings": {
+   "dm25-rp1-011": "modern-spell",
+   "dm25-rp1-秘15": "modern-spell"
+  }
+ },
+ "layout": "portrait",
+ "layout_basis": "image",
+ "face": {
+  "img": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/25RP1/25RP1-011-Raku-Rich-Rotation.webp",
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/25RP1/25RP1-011-Raku-Rich-Rotation.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/25RP1/25RP1-011-Raku-Rich-Rotation.webp",
+   "width": 1490,
+   "height": 2080,
+   "rights": "third-party, hosted",
+   "source": "Wolfvane (English proxies)",
+   "credit": "Wolfvane",
+   "embeddable": true,
+   "printing": "dm25-rp1-011",
+   "art_crop": {
+    "box": [
+     0.06979866,
+     0.22958694,
+     0.86040268,
+     0.36023055
+    ],
+    "focal_point": [
+     0.5,
+     0.40970221
+    ],
+    "status": "default",
+    "source": "Wolfvane (English proxies)",
+    "frame": "modern-spell"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/25RP1/25RP1-011-Raku-Rich-Rotation.webp",
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/25RP1/25RP1-011-Raku-Rich-Rotation.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/25RP1/25RP1-011-Raku-Rich-Rotation.webp",
+   "width": 1490,
+   "height": 2080,
+   "rights": "third-party, hosted",
+   "source": "Wolfvane (English proxies)",
+   "credit": "Wolfvane",
+   "embeddable": true,
+   "printing": "dm25-rp1-011",
+   "art_crop": {
+    "box": [
+     0.06979866,
+     0.22958694,
+     0.86040268,
+     0.36023055
+    ],
+    "focal_point": [
+     0.5,
+     0.40970221
+    ],
+    "status": "default",
+    "source": "Wolfvane (English proxies)",
+    "frame": "modern-spell"
+   },
+   "orientation": "portrait"
+  },
+  "ja": {
+   "kind": "official-scan",
+   "lang": "ja",
+   "host": "dm.takaratomy.co.jp",
+   "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm25rp1-011.jpg",
+   "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm25rp1-011.jpg",
+   "id": "dm25rp1-011",
+   "source": "Takara Tomy",
+   "credit": "Takara Tomy",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": [
+     0.07076923,
+     0.23017621,
+     0.86,
+     0.36013216
+    ],
+    "focal_point": [
+     0.50076923,
+     0.41024229
+    ],
+    "status": "default",
+    "source": "Takara Tomy",
+    "frame": "modern-spell"
+   }
+  },
+  "rarity": "Very Rare",
+  "foil": "foil",
+  "lazy": false,
+  "printing": "dm25-rp1-011",
+  "jaPrinting": "dm25-rp1-011"
+ }
+}

@@ -1,0 +1,986 @@
+{
+ "id": "ocg:infinity-dragon",
+ "game": "ocg",
+ "faces": [
+  {
+   "name": {
+    "ja": {
+     "value": "インフィニティ・ドラゴン",
+     "status": "official"
+    },
+    "en": {
+     "value": "Infinity Dragon",
+     "status": "community"
+    }
+   },
+   "reading": null,
+   "type": "Creature",
+   "civilizations": [
+    "Fire"
+   ],
+   "cost": 7,
+   "power": "7000",
+   "mana": 1,
+   "races": [
+    "Armored Dragon"
+   ],
+   "keywords": [
+    "Double Breaker"
+   ],
+   "text": {
+    "ja": {
+     "value": "■ 自分のドラゴンがバトルゾーンを離れる時、自分の山札の1枚目を墓地に置く。そのカードがドラゴンまたはファイアー・バードであれば、自分のドラゴンはバトルゾーンを離れずにとどまる。\n\n■ W・ブレイカー(このクリーチャーはシールドを2つブレイクする)",
+     "status": "official"
+    },
+    "en": {
+     "value": "■ When one of your Dragons would leave the battle zone, put the top card of your deck into your graveyard. If it's a Dragon or a Fire Bird, it stays in the battle zone instead.\n\n■ Double breaker (This creature breaks 2 shields.)",
+     "status": "community"
+    }
+   }
+  }
+ ],
+ "printings": [
+  {
+   "id": "dm-22-015",
+   "game": "ocg",
+   "card": "ocg:infinity-dragon",
+   "set": "dm-22",
+   "lang": "ja",
+   "rarity": "Rare",
+   "artist": "gel",
+   "flavor": {
+    "ja": {
+     "value": "世界が龍の力を必要とする限り、龍は何度でも蘇る。",
+     "status": "official"
+    },
+    "en": {
+     "value": "As long as the world needs the power of the dragon, the dragon will resurrect time and time again.",
+     "status": "community"
+    }
+   },
+   "number": "15/55",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DM-22/DM22-015-English.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DM-22/DM22-015-English.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DM-22/DM22-015-English.webp",
+     "width": 1490,
+     "height": 2080,
+     "rights": "third-party, hosted",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "embeddable": true,
+     "printing": "dm-22-015",
+     "art_crop": {
+      "box": [
+       0.205,
+       0.195,
+       0.68,
+       0.39
+      ],
+      "focal_point": [
+       0.545,
+       0.39
+      ],
+      "status": "default",
+      "source": "Wolfvane (English proxies)",
+      "frame": "old-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/raz/DM-22/Infinity%20Dragon.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/raz/DM-22/Infinity%20Dragon.webp",
+     "width": 744,
+     "height": 1039,
+     "rights": "third-party, hosted",
+     "source": "Raz (English proxies)",
+     "credit": "Raz (English proxies)",
+     "embeddable": true,
+     "printing": "dm-22-015",
+     "path": "DM-22/Infinity Dragon.png",
+     "sha1": "19ab693e23c582bff0703ace2c1131904ff54596",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Raz (English proxies)",
+      "frame": "old-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/DM-22/Infinity-Dragon-jpg.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/DM-22/Infinity-Dragon-jpg.webp",
+     "width": 745,
+     "height": 1013,
+     "rights": "third-party, hosted",
+     "source": "Raz (English proxies, MakePlayingCards upscale by spectralpumpkin12)",
+     "credit": "Raz (English proxies, MakePlayingCards upscale by spectralpumpkin12)",
+     "embeddable": true,
+     "printing": "dm-22-015",
+     "path": "DM-22/Infinity Dragon.jpg",
+     "alternate": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Raz (English proxies, MakePlayingCards upscale by spectralpumpkin12)",
+      "frame": "old-creature"
+     },
+     "trim": [
+      0.04827,
+      0.03648,
+      0.90213,
+      0.92703
+     ],
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm22-015.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm22-015.jpg",
+     "id": "dm22-015",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.2,
+       0.16979052,
+       0.74,
+       0.42998897
+      ],
+      "focal_point": [
+       0.57,
+       0.38478501
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "old-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dm22/dm22-015.webp",
+     "id": "dm22-015",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "old-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/6/6f/Dm22-15.jpg/revision/latest",
+     "file": "dm22-15.jpg",
+     "width": 650,
+     "height": 909,
+     "rights": "third-party, linked",
+     "printing": "dm-22-015",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "old-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "R",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dm22-015",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DM-22/DM22-015-English.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DM-22/DM22-015-English.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DM-22/DM22-015-English.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "width": 1490,
+     "height": 2080
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm22-015.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm22-015.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "gel"
+  },
+  {
+   "id": "dmc-36-017",
+   "game": "ocg",
+   "card": "ocg:infinity-dragon",
+   "set": "dmc-36",
+   "lang": "ja",
+   "rarity": "Rare",
+   "artist": "gel",
+   "flavor": {
+    "ja": {
+     "value": "炎の翼が大空に舞い上がる時、竜はその運命を超え、無限の存在となる。",
+     "status": "official"
+    },
+    "en": {
+     "value": "When the wings of fire soar into the sky, the dragon transcends its destiny and becomes an eternal existence.",
+     "status": "community"
+    }
+   },
+   "number": "17/28",
+   "variant": null,
+   "images": [
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmc36-017.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmc36-017.jpg",
+     "id": "dmc36-017",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.2,
+       0.16979052,
+       0.74,
+       0.42998897
+      ],
+      "focal_point": [
+       0.57,
+       0.38478501
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "old-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmc36/dmc36-017.webp",
+     "id": "dmc36-017",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "old-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/1/11/Dmc36-17.jpg/revision/latest",
+     "file": "dmc36-17.jpg",
+     "width": 650,
+     "height": 909,
+     "rights": "third-party, linked",
+     "printing": "dmc-36-017",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "old-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "R",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmc36-017",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": null,
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmc36-017.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmc36-017.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "gel"
+  },
+  {
+   "id": "dmc-49-019",
+   "game": "ocg",
+   "card": "ocg:infinity-dragon",
+   "set": "dmc-49",
+   "lang": "ja",
+   "rarity": "Rare",
+   "artist": "gel",
+   "flavor": {
+    "ja": {
+     "value": "赤き翼の輝きが消えぬ限りに、竜が倒れることはない。",
+     "status": "official"
+    },
+    "en": {
+     "value": "As long as the brilliance of the red wings doesn't fade, the dragon will never fall.",
+     "status": "community"
+    }
+   },
+   "number": "19/30",
+   "variant": null,
+   "images": [
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmc49-019.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmc49-019.jpg",
+     "id": "dmc49-019",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.2,
+       0.16979052,
+       0.74,
+       0.42998897
+      ],
+      "focal_point": [
+       0.57,
+       0.38478501
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "old-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmc49/dmc49-019.webp",
+     "id": "dmc49-019",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "old-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/f/f5/Dmc49-19.jpg/revision/latest",
+     "file": "dmc49-19.jpg",
+     "width": 650,
+     "height": 909,
+     "rights": "third-party, linked",
+     "printing": "dmc-49-019",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "old-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "R",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmc49-019",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": null,
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmc49-019.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmc49-019.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "gel"
+  },
+  {
+   "id": "dmx-09-018",
+   "game": "ocg",
+   "card": "ocg:infinity-dragon",
+   "set": "dmx-09",
+   "lang": "ja",
+   "rarity": "Rare",
+   "artist": "gel",
+   "flavor": {
+    "ja": {
+     "value": "ドラゴンッ! そしてファイアー・バードッ! その友情が永遠ともいえる布陣を作り上げたのだっ!",
+     "status": "official"
+    },
+    "en": {
+     "value": "Dragon! And Fire Bird! Their friendship has forged a formation that can be called eternal!",
+     "status": "community"
+    }
+   },
+   "number": "18/56",
+   "variant": null,
+   "images": [
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmx09-018.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmx09-018.jpg",
+     "id": "dmx09-018",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.13076923,
+       0.15969163,
+       0.81076923,
+       0.46035242
+      ],
+      "focal_point": [
+       0.53615384,
+       0.38986784
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "round-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmx09/dmx09-018.webp",
+     "id": "dmx09-018",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "round-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/7/7d/Dmx9-18.jpg/revision/latest",
+     "file": "dmx9-18.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dmx-09-018",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "round-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "R",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmx09-018",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": null,
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmx09-018.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmx09-018.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "gel"
+  },
+  {
+   "id": "dmx-16-006",
+   "game": "ocg",
+   "card": "ocg:infinity-dragon",
+   "set": "dmx-16",
+   "lang": "ja",
+   "rarity": "Rare",
+   "artist": "gel",
+   "flavor": {
+    "ja": {
+     "value": "俺様をどかすことが貴様にできるかな?!",
+     "status": "official"
+    },
+    "en": {
+     "value": "\"Do you think you can push me aside?!\" —Infinity Dragon",
+     "status": "community"
+    }
+   },
+   "number": "6/84",
+   "variant": null,
+   "images": [
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmx16-006.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmx16-006.jpg",
+     "id": "dmx16-006",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.13076923,
+       0.15969163,
+       0.81076923,
+       0.46035242
+      ],
+      "focal_point": [
+       0.53615384,
+       0.38986784
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "round-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmx16/dmx16-006.webp",
+     "id": "dmx16-006",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "round-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/d/d2/Dmx16-6.jpg/revision/latest",
+     "file": "dmx16-6.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dmx-16-006",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "round-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "R",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmx16-006",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": null,
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmx16-006.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmx16-006.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "gel"
+  }
+ ],
+ "related": [
+  {
+   "id": "plays:infinity-dragon",
+   "relation": "same-card",
+   "differs": [
+    "text"
+   ],
+   "verified": false
+  }
+ ],
+ "tags": [
+  "OCG",
+  "OCG Only",
+  "Self Mill",
+  "Prevents Leaving of the Battle Zone"
+ ],
+ "images": [
+  {
+   "kind": "official-scan",
+   "lang": "ja",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/d/d2/Dmx16-6.jpg/revision/latest",
+   "file": "dmx16-6.jpg",
+   "width": 650,
+   "height": 908,
+   "rights": "third-party, linked",
+   "printing": "dmx-16-006",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Masters Wiki",
+    "frame": "round-creature"
+   },
+   "orientation": "portrait"
+  }
+ ],
+ "source": {
+  "url": "https://duelmasters.fandom.com/wiki/Infinity_Dragon",
+  "revid": 638132,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26"
+ },
+ "aliases": [
+  {
+   "value": "インフィニティ",
+   "lang": "ja",
+   "source": {
+    "url": "https://duelmasters.fandom.com/wiki/User%3AYami_Michael%2FCard_Nicknames",
+    "revid": 612970,
+    "licence": "CC-BY-SA",
+    "retrieved": "2026-12-26",
+    "credit": "Yami Michael"
+   }
+  },
+  {
+   "value": "フィニティ",
+   "lang": "ja",
+   "source": {
+    "url": "https://duelmasters.fandom.com/wiki/User%3AYami_Michael%2FCard_Nicknames",
+    "revid": 612970,
+    "licence": "CC-BY-SA",
+    "retrieved": "2026-12-26",
+    "credit": "Yami Michael"
+   }
+  },
+  {
+   "value": "無限龍",
+   "lang": "ja",
+   "source": {
+    "url": "https://duelmasters.fandom.com/wiki/User%3AYami_Michael%2FCard_Nicknames",
+    "revid": 612970,
+    "licence": "CC-BY-SA",
+    "retrieved": "2026-12-26",
+    "credit": "Yami Michael"
+   }
+  },
+  {
+   "value": "∞",
+   "lang": "ja",
+   "source": {
+    "url": "https://dmwiki.net/%E4%BF%97%E7%A7%B0%E4%B8%80%E8%A6%A7",
+    "revid": null,
+    "licence": "none stated; nicknames only, no text copied",
+    "retrieved": "2026-12-26",
+    "credit": "デュエル・マスターズ Wiki (dmwiki.net) contributors"
+   }
+  }
+ ],
+ "frame_classification": {
+  "status": "draft",
+  "method": "card-type-and-printing-date-v1",
+  "types": [
+   "old-creature",
+   "round-creature"
+  ],
+  "printings": {
+   "dm-22-015": "old-creature",
+   "dmc-36-017": "old-creature",
+   "dmc-49-019": "old-creature",
+   "dmx-09-018": "round-creature",
+   "dmx-16-006": "round-creature"
+  }
+ },
+ "layout": "portrait",
+ "layout_basis": "image",
+ "face": {
+  "img": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DM-22/DM22-015-English.webp",
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DM-22/DM22-015-English.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DM-22/DM22-015-English.webp",
+   "width": 1490,
+   "height": 2080,
+   "rights": "third-party, hosted",
+   "source": "Wolfvane (English proxies)",
+   "credit": "Wolfvane",
+   "embeddable": true,
+   "printing": "dm-22-015",
+   "art_crop": {
+    "box": [
+     0.205,
+     0.195,
+     0.68,
+     0.39
+    ],
+    "focal_point": [
+     0.545,
+     0.39
+    ],
+    "status": "default",
+    "source": "Wolfvane (English proxies)",
+    "frame": "old-creature"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DM-22/DM22-015-English.webp",
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DM-22/DM22-015-English.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DM-22/DM22-015-English.webp",
+   "width": 1490,
+   "height": 2080,
+   "rights": "third-party, hosted",
+   "source": "Wolfvane (English proxies)",
+   "credit": "Wolfvane",
+   "embeddable": true,
+   "printing": "dm-22-015",
+   "art_crop": {
+    "box": [
+     0.205,
+     0.195,
+     0.68,
+     0.39
+    ],
+    "focal_point": [
+     0.545,
+     0.39
+    ],
+    "status": "default",
+    "source": "Wolfvane (English proxies)",
+    "frame": "old-creature"
+   },
+   "orientation": "portrait"
+  },
+  "ja": {
+   "kind": "official-scan",
+   "lang": "ja",
+   "host": "dm.takaratomy.co.jp",
+   "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm22-015.jpg",
+   "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm22-015.jpg",
+   "id": "dm22-015",
+   "source": "Takara Tomy",
+   "credit": "Takara Tomy",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": [
+     0.2,
+     0.16979052,
+     0.74,
+     0.42998897
+    ],
+    "focal_point": [
+     0.57,
+     0.38478501
+    ],
+    "status": "default",
+    "source": "Takara Tomy",
+    "frame": "old-creature"
+   }
+  },
+  "rarity": "Rare",
+  "foil": "none",
+  "lazy": false,
+  "printing": "dm-22-015",
+  "jaPrinting": "dm-22-015"
+ },
+ "rulings": [
+  {
+   "id": "39036",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/39036/",
+   "date": "2020-12-03",
+   "verdict": null,
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": 0,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "Revolution Change fails and the attack continues with 《Infinity Dragon》, because the swap does not succeed even though its ability might make it leave the battle zone.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "《インフィニティ・ドラゴン》で攻撃する時、《蒼き団長 ドギラゴン剣》の「革命チェンジ」能力の宣言をしました。《インフィニティ・ドラゴン》は「離れる時」の能力を持っていますが、処理はどうなりますか？",
+    "en": {
+     "value": "When attacking with 《Infinity Dragon》, I declared the Revolution Change ability of 《Dogiragon Buster, Blue Leader》. 《Infinity Dragon》 has a \"when it leaves\" ability. How is this resolved?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "「革命チェンジ」は失敗となり、《インフィニティ・ドラゴン》の能力は解決せず、《インフィニティ・ドラゴン》で攻撃を継続します。\n《インフィニティ・ドラゴン》が持つ能力のように、効果を解決した結果、バトルゾーンを離れる可能性がある場合でも「革命チェンジ」による入れ替えは失敗となります。山札の上から1枚目を墓地に置くこともありません。",
+    "en": {
+     "value": "Revolution Change fails, the ability of 《Infinity Dragon》 does not resolve, and the attack continues with 《Infinity Dragon》.\nEven when, as a result of resolving an effect, a creature might leave the battle zone, like the ability that 《Infinity Dragon》 has, the swap by Revolution Change still fails. You also do not put the top card of your deck into your graveyard.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:dogiragon-buster-blue-leader"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《インフィニティ・ドラゴン》",
+     "url": "https://dmwiki.net/%E3%80%8A%E3%82%A4%E3%83%B3%E3%83%95%E3%82%A3%E3%83%8B%E3%83%86%E3%82%A3%E3%83%BB%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%E3%80%8B",
+     "by": "citation"
+    }
+   ]
+  },
+  {
+   "id": "34214",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/34214/",
+   "date": "2020-09-18",
+   "verdict": null,
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "Those \"when destroyed\" abilities cannot be resolved, because the Onitime ability of 《Strike of the Oni Spear》 ignores effects that prevent leaving, so replacement effects do not work.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "自分は《鬼槍の一撃》を「鬼タイム」能力が発動している状態で唱えました。相手の《超奇天烈 マスターG》や《インフィニティ・ドラゴン》の「破壊される時」の能力はどうなりますか？",
+    "en": {
+     "value": "I cast 《Strike of the Oni Spear》 while its Onitime ability was active. What happens with the \"when destroyed\" abilities of my opponent's 《Master G, Super Eureka》 and 《Infinity Dragon》?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "《鬼槍の一撃》の「鬼タイム」能力は、離れない効果を無視するので、「離れる時」「破壊される時」のような置換効果を解決できず、山札の上から1枚目のカードを見たり、墓地に置くこと自体できなくなります。",
+    "en": {
+     "value": "The Onitime ability of 《Strike of the Oni Spear》 ignores effects that prevent a creature from leaving, so replacement effects such as \"when leaving\" and \"when destroyed\" cannot be resolved, and it becomes impossible to look at the top card of the deck or to put it into the graveyard at all.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:strike-of-the-oni-spear",
+    "ocg:master-g-super-eureka"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《インフィニティ・ドラゴン》",
+     "url": "https://dmwiki.net/%E3%80%8A%E3%82%A4%E3%83%B3%E3%83%95%E3%82%A3%E3%83%8B%E3%83%86%E3%82%A3%E3%83%BB%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%E3%80%8B",
+     "by": "citation"
+    }
+   ]
+  }
+ ]
+}

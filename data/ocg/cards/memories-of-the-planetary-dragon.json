@@ -1,0 +1,985 @@
+{
+ "id": "ocg:memories-of-the-planetary-dragon",
+ "game": "ocg",
+ "faces": [
+  {
+   "name": {
+    "ja": {
+     "value": "星龍の記憶",
+     "status": "official"
+    },
+    "en": {
+     "value": "Memories of the Planetary Dragon",
+     "status": "community"
+    }
+   },
+   "reading": null,
+   "type": "Spell",
+   "civilizations": [
+    "Light"
+   ],
+   "cost": 3,
+   "power": null,
+   "mana": 1,
+   "races": [],
+   "keywords": [
+    "Shield Trigger"
+   ],
+   "text": {
+    "ja": {
+     "value": "S・トリガー (この呪文をシールドゾーンから手札に加える時、コストを支払わずにすぐ唱えてもよい)\n\n■ 次の自分のターンの終わりまで、自分の手札に加えるシールドカードすべてに「S・トリガー」を与える。",
+     "status": "official"
+    },
+    "en": {
+     "value": "Shield trigger (When this spell is put into your hand from your shield zone, you may cast it immediately for no cost.)\n\n■ Each of your shield cards put into your hand get \"shield trigger\" until the end of your turn.",
+     "status": "community"
+    }
+   }
+  }
+ ],
+ "printings": [
+  {
+   "id": "dm-29-008",
+   "game": "ocg",
+   "card": "ocg:memories-of-the-planetary-dragon",
+   "set": "dm-29",
+   "lang": "ja",
+   "rarity": "Rare",
+   "artist": "D-Suzuki",
+   "flavor": {
+    "ja": {
+     "value": "星龍は星へと還り、その後には記憶だけが残った。",
+     "status": "official"
+    },
+    "en": {
+     "value": "When the Planetary Dragon returned to the stars, all that remained were memories.",
+     "status": "community"
+    }
+   },
+   "number": "8/55",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DM-29/DM29-008-English.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DM-29/DM29-008-English.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DM-29/DM29-008-English.webp",
+     "width": 1490,
+     "height": 2080,
+     "rights": "third-party, hosted",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "embeddable": true,
+     "printing": "dm-29-008",
+     "art_crop": {
+      "box": [
+       0.135,
+       0.29,
+       0.72,
+       0.3
+      ],
+      "focal_point": [
+       0.495,
+       0.44
+      ],
+      "status": "default",
+      "source": "Wolfvane (English proxies)",
+      "frame": "old-spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/raz/DM-29/Memories%20of%20the%20Planetary%20Dragon.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/raz/DM-29/Memories%20of%20the%20Planetary%20Dragon.webp",
+     "width": 744,
+     "height": 1039,
+     "rights": "third-party, hosted",
+     "source": "Raz (English proxies)",
+     "credit": "Raz (English proxies)",
+     "embeddable": true,
+     "printing": "dm-29-008",
+     "path": "DM-29/Memories of the Planetary Dragon.png",
+     "sha1": "3f20baa48e33768f45c63e3ad6cbe04d4158b69f",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Raz (English proxies)",
+      "frame": "old-spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/DM-29/Memories-of-the-Planetary-Dragon-jpg.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/DM-29/Memories-of-the-Planetary-Dragon-jpg.webp",
+     "width": 745,
+     "height": 1013,
+     "rights": "third-party, hosted",
+     "source": "Raz (English proxies, MakePlayingCards upscale by spectralpumpkin12)",
+     "credit": "Raz (English proxies, MakePlayingCards upscale by spectralpumpkin12)",
+     "embeddable": true,
+     "printing": "dm-29-008",
+     "path": "DM-29/Memories of the Planetary Dragon.jpg",
+     "alternate": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Raz (English proxies, MakePlayingCards upscale by spectralpumpkin12)",
+      "frame": "old-spell"
+     },
+     "trim": [
+      0.04827,
+      0.03648,
+      0.90213,
+      0.92703
+     ],
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm29-008.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm29-008.jpg",
+     "id": "dm29-008",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.12,
+       0.27012128,
+       0.77076923,
+       0.33958104
+      ],
+      "focal_point": [
+       0.50538461,
+       0.4399118
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "old-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dm29/dm29-008.webp",
+     "id": "dm29-008",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "old-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/4/40/Dm29-8.jpg/revision/latest",
+     "file": "dm29-8.jpg",
+     "width": 650,
+     "height": 909,
+     "rights": "third-party, linked",
+     "printing": "dm-29-008",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "old-spell"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "R",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dm29-008",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DM-29/DM29-008-English.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DM-29/DM29-008-English.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DM-29/DM29-008-English.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "width": 1490,
+     "height": 2080
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm29-008.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm29-008.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "d-suzuki"
+  },
+  {
+   "id": "dmx-10-019",
+   "game": "ocg",
+   "card": "ocg:memories-of-the-planetary-dragon",
+   "set": "dmx-10",
+   "lang": "ja",
+   "rarity": "Rare",
+   "artist": "D-Suzuki",
+   "flavor": {
+    "ja": {
+     "value": "星龍が残していった記憶は、様々な問題を引き起こした。",
+     "status": "official"
+    },
+    "en": {
+     "value": "The memory left by the Planetary Dragon caused various problems.",
+     "status": "community"
+    }
+   },
+   "number": "19/56",
+   "variant": null,
+   "images": [
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmx10-019.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmx10-019.jpg",
+     "id": "dmx10-019",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.12,
+       0.23017621,
+       0.82,
+       0.37004405
+      ],
+      "focal_point": [
+       0.53,
+       0.41519823
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "round-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmx10/dmx10-019.webp",
+     "id": "dmx10-019",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "round-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/5/5f/Dmx10-19.jpg/revision/latest",
+     "file": "dmx10-19.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dmx-10-019",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "round-spell"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "R",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmx10-019",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": null,
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmx10-019.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmx10-019.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "d-suzuki"
+  },
+  {
+   "id": "dmx-22-b54",
+   "game": "ocg",
+   "card": "ocg:memories-of-the-planetary-dragon",
+   "set": "dmx-22",
+   "lang": "ja",
+   "rarity": "Rare",
+   "artist": "D-Suzuki",
+   "flavor": {
+    "ja": {
+     "value": "これよりタイムストップデュエルを開始する。",
+     "status": "official"
+    },
+    "en": {
+     "value": "\"Start a Time Stop Duel from here.\" —Lucifer",
+     "status": "community"
+    }
+   },
+   "number": "b54/???",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/187-DMX-22-Super-Black-Box-Pack/Dmx22b-54.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/187-DMX-22-Super-Black-Box-Pack/Dmx22b-54.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dmx-22-b54",
+     "path": "187 DMX-22 Super Black Box Pack/Dmx22b-54.png",
+     "art_crop": {
+      "box": [
+       0.11946309,
+       0.23969319,
+       0.8,
+       0.37008629
+      ],
+      "focal_point": [
+       0.51946309,
+       0.42473633
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "round-spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmx22b-054.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmx22b-054.jpg",
+     "id": "dmx22b-054",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.12,
+       0.23017621,
+       0.82,
+       0.37004405
+      ],
+      "focal_point": [
+       0.53,
+       0.41519823
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "round-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmx22b/dmx22b-054.webp",
+     "id": "dmx22b-054",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "round-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/3/3f/Dmx22b-54.jpg/revision/latest",
+     "file": "Dmx22b-54.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dmx-22-b54",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "round-spell"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "R",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmx22b-054",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/187-DMX-22-Super-Black-Box-Pack/Dmx22b-54.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/187-DMX-22-Super-Black-Box-Pack/Dmx22b-54.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "width": 745,
+     "height": 1041
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmx22b-054.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmx22b-054.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "d-suzuki"
+  },
+  {
+   "id": "dmex-12-028",
+   "game": "ocg",
+   "card": "ocg:memories-of-the-planetary-dragon",
+   "set": "dmex-12",
+   "lang": "ja",
+   "rarity": "Rare",
+   "artist": "D-Suzuki",
+   "flavor": {
+    "ja": {
+     "value": "君が望むなら、ドラゴンはいつだって降臨する。「ドラリン」は誰にだって起こせる",
+     "status": "official"
+    },
+    "en": {
+     "value": "‼︎ If you desire it, the dragon will always descend. \"Draring\" can happen to anyone!",
+     "status": "community"
+    }
+   },
+   "number": "28/110",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/289-DMEX-12-Super-Powerful-Strategies-Draring-Pack/Dmex12-28.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/289-DMEX-12-Super-Powerful-Strategies-Draring-Pack/Dmex12-28.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dmex-12-028",
+     "path": "289 DMEX-12 Super Powerful Strategies!! Draring Pack/Dmex12-28.png",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.22958694,
+       0.86040268,
+       0.36023055
+      ],
+      "focal_point": [
+       0.5,
+       0.40970221
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "modern-spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmex12-028.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmex12-028.jpg",
+     "id": "dmex12-028",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.07076923,
+       0.23017621,
+       0.86,
+       0.36013216
+      ],
+      "focal_point": [
+       0.50076923,
+       0.41024229
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "modern-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmex12/dmex12-028.webp",
+     "id": "dmex12-028",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "modern-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/5/56/Dmex12-28.jpg/revision/latest",
+     "file": "Dmex12-28.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dmex-12-028",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "modern-spell"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "R",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmex12-028",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/289-DMEX-12-Super-Powerful-Strategies-Draring-Pack/Dmex12-28.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/289-DMEX-12-Super-Powerful-Strategies-Draring-Pack/Dmex12-28.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "width": 745,
+     "height": 1041
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmex12-028.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmex12-028.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "d-suzuki"
+  }
+ ],
+ "related": [],
+ "tags": [
+  "OCG",
+  "OCG Only",
+  "Gives \"Shield Trigger\""
+ ],
+ "images": [
+  {
+   "kind": "official-scan",
+   "lang": "ja",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/5/56/Dmex12-28.jpg/revision/latest",
+   "file": "Dmex12-28.jpg",
+   "width": 650,
+   "height": 908,
+   "rights": "third-party, linked",
+   "printing": "dmex-12-028",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Masters Wiki",
+    "frame": "modern-spell"
+   },
+   "orientation": "portrait"
+  },
+  {
+   "kind": "artwork",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/7/73/Memories_of_the_Planetary_Dragon_artwork.jpg/revision/latest",
+   "file": "Memories of the Planetary Dragon artwork.jpg",
+   "width": 600,
+   "height": 440,
+   "rights": "third-party, linked",
+   "credit": "Artwork by D-Suzuki",
+   "art_crop": {
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "focal_point": [
+     0.5,
+     0.5
+    ],
+    "status": "artwork",
+    "source": "Duel Masters Wiki",
+    "frame": "artwork"
+   },
+   "orientation": "landscape"
+  }
+ ],
+ "source": {
+  "url": "https://duelmasters.fandom.com/wiki/Memories_of_the_Planetary_Dragon",
+  "revid": 651472,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26"
+ },
+ "aliases": [
+  {
+   "value": "Memories",
+   "lang": "en",
+   "kind": "short"
+  }
+ ],
+ "frame_classification": {
+  "status": "draft",
+  "method": "card-type-and-printing-date-v1",
+  "types": [
+   "modern-spell",
+   "old-spell",
+   "round-spell"
+  ],
+  "printings": {
+   "dm-29-008": "old-spell",
+   "dmx-10-019": "round-spell",
+   "dmx-22-b54": "round-spell",
+   "dmex-12-028": "modern-spell"
+  }
+ },
+ "layout": "portrait",
+ "layout_basis": "image",
+ "face": {
+  "img": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DM-29/DM29-008-English.webp",
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DM-29/DM29-008-English.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DM-29/DM29-008-English.webp",
+   "width": 1490,
+   "height": 2080,
+   "rights": "third-party, hosted",
+   "source": "Wolfvane (English proxies)",
+   "credit": "Wolfvane",
+   "embeddable": true,
+   "printing": "dm-29-008",
+   "art_crop": {
+    "box": [
+     0.135,
+     0.29,
+     0.72,
+     0.3
+    ],
+    "focal_point": [
+     0.495,
+     0.44
+    ],
+    "status": "default",
+    "source": "Wolfvane (English proxies)",
+    "frame": "old-spell"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DM-29/DM29-008-English.webp",
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DM-29/DM29-008-English.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DM-29/DM29-008-English.webp",
+   "width": 1490,
+   "height": 2080,
+   "rights": "third-party, hosted",
+   "source": "Wolfvane (English proxies)",
+   "credit": "Wolfvane",
+   "embeddable": true,
+   "printing": "dm-29-008",
+   "art_crop": {
+    "box": [
+     0.135,
+     0.29,
+     0.72,
+     0.3
+    ],
+    "focal_point": [
+     0.495,
+     0.44
+    ],
+    "status": "default",
+    "source": "Wolfvane (English proxies)",
+    "frame": "old-spell"
+   },
+   "orientation": "portrait"
+  },
+  "ja": {
+   "kind": "official-scan",
+   "lang": "ja",
+   "host": "dm.takaratomy.co.jp",
+   "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm29-008.jpg",
+   "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm29-008.jpg",
+   "id": "dm29-008",
+   "source": "Takara Tomy",
+   "credit": "Takara Tomy",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": [
+     0.12,
+     0.27012128,
+     0.77076923,
+     0.33958104
+    ],
+    "focal_point": [
+     0.50538461,
+     0.4399118
+    ],
+    "status": "default",
+    "source": "Takara Tomy",
+    "frame": "old-spell"
+   }
+  },
+  "rarity": "Rare",
+  "foil": "none",
+  "lazy": false,
+  "printing": "dm-29-008",
+  "jaPrinting": "dm-29-008"
+ },
+ "rulings": [
+  {
+   "id": "40826",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/40826/",
+   "date": "2022-02-18",
+   "verdict": null,
+   "role": "similar",
+   "answer_short": {
+    "value": "Until the end of that turn, because an \"until the end of your next turn\" effect applied during your own turn only lasts until that turn ends.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "自分のターン中に《地龍神バラフィオル》が破壊された場合、この「破壊された時」の能力はいつまで継続しますか？",
+    "en": {
+     "value": "If 《Balafiol, Earth Dragon God》 is destroyed during your turn, how long does this \"when destroyed\" ability last?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "そのターンの終わりまで継続します。「次の自分のターンの終わりまで」という効果は、自分のターン中に適用された場合、そのターンの終わりまでしか効果を発揮しません。",
+    "en": {
+     "value": "It lasts until the end of that turn. An effect that says \"until the end of your next turn\" only lasts until the end of that turn if it is applied during your own turn.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:balafiol-earth-dragon-god"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《地龍神バラフィオル》",
+     "url": "https://dmwiki.net/%E3%80%8A%E5%9C%B0%E9%BE%8D%E7%A5%9E%E3%83%90%E3%83%A9%E3%83%95%E3%82%A3%E3%82%AA%E3%83%AB%E3%80%8B",
+     "by": "citation"
+    },
+    {
+     "source": "dmwiki",
+     "page": "《星龍の記憶》",
+     "url": "https://dmwiki.net/%E3%80%8A%E6%98%9F%E9%BE%8D%E3%81%AE%E8%A8%98%E6%86%B6%E3%80%8B",
+     "by": "citation"
+    }
+   ]
+  },
+  {
+   "id": "38617",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/38617/",
+   "date": "2020-07-17",
+   "verdict": "no",
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": 0,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "No. Only the shields that were there when the spell was cast gain \"Shield Trigger\", not shields added afterward.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "《星龍の記憶》を唱えた後に追加したシールドは、「S・トリガー」を得ていますか？",
+    "en": {
+     "value": "Does a shield added after casting 《Memories of the Planetary Dragon》 have \"Shield Trigger\"?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "いいえ、得ていません。\n唱えた時にあったシールドのみが、「S・トリガー」を得ます。\n新しいシールドは、対戦相手にわかりやすい位置に置いてください。",
+    "en": {
+     "value": "No, it does not.\nOnly the shields that were there when it was cast gain \"Shield Trigger\".\nPlease place the new shield in a position that is easy for your opponent to understand.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《星龍の記憶》",
+     "url": "https://dmwiki.net/%E3%80%8A%E6%98%9F%E9%BE%8D%E3%81%AE%E8%A8%98%E6%86%B6%E3%80%8B",
+     "by": "citation"
+    }
+   ]
+  },
+  {
+   "id": "38616",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/38616/",
+   "date": "2020-07-17",
+   "verdict": "no",
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": 0,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "No. A card put into the shield zone after the effect of 《Memories of the Planetary Dragon》 has resolved does not gain \"Shield Trigger\".",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "《星龍の記憶》を唱えた後、《海姫龍 ライベルモット・ビターズ》の「攻撃した時」の能力で手札からシールドに新しく置いたカードは「S・トリガー」を得ますか？",
+    "en": {
+     "value": "After casting 《Memories of the Planetary Dragon》, does a card newly put from your hand into the shield zone by the \"when attacking\" ability of 《Ryevermouth Bitters, Sea Princess Dragon》 gain \"Shield Trigger\"?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "いいえ、《星龍の記憶》の効果解決後にシールドゾーンに置かれたカードは「S・トリガー」を得ません。",
+    "en": {
+     "value": "No, a card put into the shield zone after the effect of 《Memories of the Planetary Dragon》 has resolved does not gain \"Shield Trigger\".",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:ryevermouth-bitters-sea-princess-dragon"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《星龍の記憶》",
+     "url": "https://dmwiki.net/%E3%80%8A%E6%98%9F%E9%BE%8D%E3%81%AE%E8%A8%98%E6%86%B6%E3%80%8B",
+     "by": "citation"
+    },
+    {
+     "source": "dmwiki",
+     "page": "《海姫龍 ライベルモット・ビターズ》",
+     "url": "https://dmwiki.net/%E3%80%8A%E6%B5%B7%E5%A7%AB%E9%BE%8D+%E3%83%A9%E3%82%A4%E3%83%99%E3%83%AB%E3%83%A2%E3%83%83%E3%83%88%E3%83%BB%E3%83%93%E3%82%BF%E3%83%BC%E3%82%BA%E3%80%8B",
+     "by": "citation"
+    }
+   ]
+  }
+ ]
+}

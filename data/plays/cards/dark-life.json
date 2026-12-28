@@ -1,0 +1,862 @@
+{
+ "id": "plays:dark-life",
+ "game": "plays",
+ "faces": [
+  {
+   "name": {
+    "ja": {
+     "value": "ダーク・ライフ",
+     "status": "official"
+    },
+    "en": {
+     "value": "Dark Life",
+     "status": "community"
+    }
+   },
+   "reading": "Dāku Raifu",
+   "type": "Spell",
+   "civilizations": [
+    "Darkness",
+    "Nature"
+   ],
+   "cost": 2,
+   "power": null,
+   "mana": 1,
+   "races": [],
+   "keywords": [],
+   "text": {
+    "ja": {
+     "value": "■ 自分の山札の上から2枚を見る。その中から1枚をマナゾーンに置き、残りを墓地に置く。",
+     "status": "official"
+    },
+    "en": {
+     "value": "■ Look at the top 2 cards of your deck. Put one of them into your mana zone and put the rest into your graveyard.",
+     "status": "community"
+    }
+   }
+  }
+ ],
+ "printings": [
+  {
+   "id": "dmpp-04-dark-life",
+   "game": "plays",
+   "card": "plays:dark-life",
+   "set": "dmpp-04",
+   "lang": "ja",
+   "rarity": "Uncommon",
+   "artist": "Tanru",
+   "flavor": {
+    "ja": {
+     "value": "ほ～ら働け、さぁ動け。死んだら死んだで大地の肥やし～――とある種族に伝わるわらべ歌",
+     "status": "official"
+    },
+    "en": {
+     "value": "Come on, get to work, get moving. When you die, you're fertilizing the earth. -A nursery rhyme passed down by a certain race",
+     "status": "community"
+    }
+   },
+   "number": null,
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/full/67900-49b6e432.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/thumb/67900-49b6e432.webp",
+     "width": 728,
+     "height": 1020,
+     "rights": "third-party, hosted",
+     "source": "Duel Surfer render (Play's client assets)",
+     "credit": "Takara Tomy (Play's client art and frames); English text from DM API",
+     "embeddable": true,
+     "printing": "dmpp-04-dark-life",
+     "id": 67900,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Surfer render (Play's client assets)",
+      "frame": "spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "digital",
+     "lang": "ja",
+     "host": "dmps.takaratomy.co.jp",
+     "url": "https://dmps.takaratomy.co.jp/card/img/card/67900.png",
+     "width": 360,
+     "height": 504,
+     "id": 67900,
+     "source": "Takara Tomy (Play's)",
+     "credit": "Takara Tomy (Play's)",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Takara Tomy (Play's)",
+      "frame": "spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "digital",
+     "lang": "ja",
+     "source": "Duel Masters Play's Wiki",
+     "host": "duelmastersplays.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmastersplays/images/4/43/Dark_Life.png/revision/latest",
+     "file": "Dark Life.png",
+     "width": 360,
+     "height": 504,
+     "rights": "third-party, linked",
+     "credit": "DMPP-04 REBELLION SYMPATHY",
+     "printing": "dmpp-04-dark-life",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Play's Wiki",
+      "frame": "spell"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/full/67900-49b6e432.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/thumb/67900-49b6e432.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Duel Surfer render (Play's client assets)",
+     "credit": "Takara Tomy (Play's client art and frames); English text from DM API",
+     "width": 728,
+     "height": 1020
+    },
+    "ja": {
+     "url": "https://dmps.takaratomy.co.jp/card/img/card/67900.png",
+     "kind": "digital",
+     "lang": "ja",
+     "source": "Takara Tomy (Play's)",
+     "credit": "Takara Tomy (Play's)",
+     "width": 360,
+     "height": 504
+    }
+   },
+   "illustrator": "tanru",
+   "dmp": {
+    "generate": 100,
+    "dismantle": 20,
+    "source": {
+     "url": "https://dmps.takaratomy.co.jp/card/",
+     "licence": "Publisher reference; no redistribution licence asserted",
+     "retrieved": "2026-12-17",
+     "credit": "Takara Tomy; official card_id 67900"
+    }
+   }
+  },
+  {
+   "id": "dmpb-02-dark-life",
+   "game": "plays",
+   "card": "plays:dark-life",
+   "set": "dmpb-02",
+   "lang": "ja",
+   "rarity": "Uncommon",
+   "artist": "六面堂",
+   "flavor": {
+    "ja": {
+     "value": "邪眼一族に伝わる煉獄の儀式。その第一段階は、生と死を同時に扱う。",
+     "status": "official"
+    },
+    "en": {
+     "value": "The Ritual of Purgatory passed down in the Demonic Eye clan. The first stage is to master Life and Death at the same time.",
+     "status": "community"
+    }
+   },
+   "number": null,
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/full/174900-757c1071.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/thumb/174900-757c1071.webp",
+     "width": 728,
+     "height": 1020,
+     "rights": "third-party, hosted",
+     "source": "Duel Surfer render (Play's client assets)",
+     "credit": "Takara Tomy (Play's client art and frames); English text from DM API",
+     "embeddable": true,
+     "printing": "dmpb-02-dark-life",
+     "id": 174900,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Surfer render (Play's client assets)",
+      "frame": "spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "digital",
+     "lang": "ja",
+     "host": "dmps.takaratomy.co.jp",
+     "url": "https://dmps.takaratomy.co.jp/card/img/card/174900.png",
+     "width": 360,
+     "height": 504,
+     "id": 174900,
+     "source": "Takara Tomy (Play's)",
+     "credit": "Takara Tomy (Play's)",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Takara Tomy (Play's)",
+      "frame": "spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "digital",
+     "lang": "ja",
+     "source": "Duel Masters Play's Wiki",
+     "host": "duelmastersplays.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmastersplays/images/a/a6/Dark_Life_%28DMPB-02%29.png/revision/latest",
+     "file": "Dark Life (DMPB-02).png",
+     "width": 360,
+     "height": 504,
+     "rights": "third-party, linked",
+     "credit": "DMPB-02 LEGEND OF PLAY´S 2022",
+     "printing": "dmpb-02-dark-life",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Play's Wiki",
+      "frame": "spell"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/full/174900-757c1071.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/thumb/174900-757c1071.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Duel Surfer render (Play's client assets)",
+     "credit": "Takara Tomy (Play's client art and frames); English text from DM API",
+     "width": 728,
+     "height": 1020
+    },
+    "ja": {
+     "url": "https://dmps.takaratomy.co.jp/card/img/card/174900.png",
+     "kind": "digital",
+     "lang": "ja",
+     "source": "Takara Tomy (Play's)",
+     "credit": "Takara Tomy (Play's)",
+     "width": 360,
+     "height": 504
+    }
+   },
+   "illustrator": "六面堂",
+   "dmp": {
+    "generate": null,
+    "dismantle": 20,
+    "source": {
+     "url": "https://dmps.takaratomy.co.jp/card/",
+     "licence": "Publisher reference; no redistribution licence asserted",
+     "retrieved": "2026-12-17",
+     "credit": "Takara Tomy; official card_id 174900"
+    }
+   }
+  },
+  {
+   "id": "dmpx-01-dark-life",
+   "game": "plays",
+   "card": "plays:dark-life",
+   "set": "dmpx-01",
+   "lang": "ja",
+   "rarity": "Uncommon",
+   "artist": "kaNoi",
+   "flavor": {
+    "ja": {
+     "value": "「イタズラの時間ね」「まってましたぁ!」",
+     "status": "official"
+    },
+    "en": {
+     "value": "\"Time for some mischief.\" \"We've been waiting!\" ―Luca, Guardian of Darkness & Uroborof",
+     "status": "community"
+    }
+   },
+   "number": null,
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/full/629250-f506cf15.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/thumb/629250-f506cf15.webp",
+     "width": 728,
+     "height": 1020,
+     "rights": "third-party, hosted",
+     "source": "Duel Surfer render (Play's client assets)",
+     "credit": "Takara Tomy (Play's client art and frames); English text from DM API",
+     "embeddable": true,
+     "printing": "dmpx-01-dark-life",
+     "id": 629250,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Surfer render (Play's client assets)",
+      "frame": "spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "digital",
+     "lang": "ja",
+     "host": "dmps.takaratomy.co.jp",
+     "url": "https://dmps.takaratomy.co.jp/card/img/card/629250.png",
+     "width": 360,
+     "height": 504,
+     "id": 629250,
+     "source": "Takara Tomy (Play's)",
+     "credit": "Takara Tomy (Play's)",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Takara Tomy (Play's)",
+      "frame": "spell"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/full/629250-f506cf15.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/thumb/629250-f506cf15.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Duel Surfer render (Play's client assets)",
+     "credit": "Takara Tomy (Play's client art and frames); English text from DM API",
+     "width": 728,
+     "height": 1020
+    },
+    "ja": {
+     "url": "https://dmps.takaratomy.co.jp/card/img/card/629250.png",
+     "kind": "digital",
+     "lang": "ja",
+     "source": "Takara Tomy (Play's)",
+     "credit": "Takara Tomy (Play's)",
+     "width": 360,
+     "height": 504
+    }
+   },
+   "illustrator": "kanoi",
+   "dmp": {
+    "generate": null,
+    "dismantle": 20,
+    "source": {
+     "url": "https://dmps.takaratomy.co.jp/card/",
+     "licence": "Publisher reference; no redistribution licence asserted",
+     "retrieved": "2026-12-17",
+     "credit": "Takara Tomy; official card_id 629250"
+    }
+   }
+  },
+  {
+   "id": "dmpb-06-dark-life",
+   "game": "plays",
+   "card": "plays:dark-life",
+   "set": "dmpb-06",
+   "lang": "ja",
+   "rarity": "Uncommon",
+   "artist": "Ayane Ozawa",
+   "flavor": {
+    "ja": {
+     "value": "ひひひひ～! 何が出来るかな～?",
+     "status": "official"
+    },
+    "en": {
+     "value": "\"Hehehehe~! I wonder what I can do~?\" ―Datura, Shadow Faerie",
+     "status": "community"
+    }
+   },
+   "number": null,
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/full/685900-f5668fdf.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/thumb/685900-f5668fdf.webp",
+     "width": 728,
+     "height": 1020,
+     "rights": "third-party, hosted",
+     "source": "Duel Surfer render (Play's client assets)",
+     "credit": "Takara Tomy (Play's client art and frames); English text from DM API",
+     "embeddable": true,
+     "printing": "dmpb-06-dark-life",
+     "id": 685900,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Surfer render (Play's client assets)",
+      "frame": "spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "digital",
+     "lang": "ja",
+     "host": "dmps.takaratomy.co.jp",
+     "url": "https://dmps.takaratomy.co.jp/card/img/card/685900.png",
+     "width": 360,
+     "height": 504,
+     "id": 685900,
+     "source": "Takara Tomy (Play's)",
+     "credit": "Takara Tomy (Play's)",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Takara Tomy (Play's)",
+      "frame": "spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "digital",
+     "lang": "ja",
+     "source": "Duel Masters Play's Wiki",
+     "host": "duelmastersplays.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmastersplays/images/0/01/Dark_Life_%28DMPB-06%29.png/revision/latest",
+     "file": "Dark Life (DMPB-06).png",
+     "width": 360,
+     "height": 504,
+     "rights": "third-party, linked",
+     "credit": "DMPB-06 LEGEND OF PLAY´S 2025",
+     "printing": "dmpb-06-dark-life",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Play's Wiki",
+      "frame": "spell"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/full/685900-f5668fdf.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/thumb/685900-f5668fdf.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Duel Surfer render (Play's client assets)",
+     "credit": "Takara Tomy (Play's client art and frames); English text from DM API",
+     "width": 728,
+     "height": 1020
+    },
+    "ja": {
+     "url": "https://dmps.takaratomy.co.jp/card/img/card/685900.png",
+     "kind": "digital",
+     "lang": "ja",
+     "source": "Takara Tomy (Play's)",
+     "credit": "Takara Tomy (Play's)",
+     "width": 360,
+     "height": 504
+    }
+   },
+   "illustrator": "ayane-ozawa",
+   "dmp": {
+    "generate": null,
+    "dismantle": 20,
+    "source": {
+     "url": "https://dmps.takaratomy.co.jp/card/",
+     "licence": "Publisher reference; no redistribution licence asserted",
+     "retrieved": "2026-12-17",
+     "credit": "Takara Tomy; official card_id 685900"
+    }
+   }
+  },
+  {
+   "id": "dmpp-34-dark-life",
+   "game": "plays",
+   "card": "plays:dark-life",
+   "set": "dmpp-34",
+   "lang": "ja",
+   "rarity": "Very Rare",
+   "artist": "Tanru",
+   "flavor": {
+    "ja": {
+     "value": "行きつく先は大地の肥やしか、覇王の下僕か。",
+     "status": "official"
+    },
+    "en": {
+     "value": "Will your fate be to become fertilizer for the earth, or a servant of the Tyrant?",
+     "status": "community"
+    }
+   },
+   "number": null,
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/full/1564430-3643d4eb.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/thumb/1564430-3643d4eb.webp",
+     "width": 728,
+     "height": 1020,
+     "rights": "third-party, hosted",
+     "source": "Duel Surfer render (Play's client assets)",
+     "credit": "Takara Tomy (Play's client art and frames); English text from DM API",
+     "embeddable": true,
+     "printing": "dmpp-34-dark-life",
+     "id": 1564430,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Surfer render (Play's client assets)",
+      "frame": "spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "digital",
+     "lang": "ja",
+     "host": "dmps.takaratomy.co.jp",
+     "url": "https://dmps.takaratomy.co.jp/card/img/card/1564430.png",
+     "width": 360,
+     "height": 504,
+     "id": 1564430,
+     "source": "Takara Tomy (Play's)",
+     "credit": "Takara Tomy (Play's)",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Takara Tomy (Play's)",
+      "frame": "spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "digital",
+     "lang": "ja",
+     "source": "Duel Masters Play's Wiki",
+     "host": "duelmastersplays.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmastersplays/images/4/4b/Dark_Life_%28UGC%29.png/revision/latest",
+     "file": "Dark Life (UGC).png",
+     "width": 360,
+     "height": 504,
+     "rights": "third-party, linked",
+     "credit": "DMPP-34 TWINPACT GO FIGHT!!\n (Ultra Golden Card)",
+     "printing": "dmpp-34-dark-life",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Play's Wiki",
+      "frame": "spell"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/full/1564430-3643d4eb.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/thumb/1564430-3643d4eb.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Duel Surfer render (Play's client assets)",
+     "credit": "Takara Tomy (Play's client art and frames); English text from DM API",
+     "width": 728,
+     "height": 1020
+    },
+    "ja": {
+     "url": "https://dmps.takaratomy.co.jp/card/img/card/1564430.png",
+     "kind": "digital",
+     "lang": "ja",
+     "source": "Takara Tomy (Play's)",
+     "credit": "Takara Tomy (Play's)",
+     "width": 360,
+     "height": 504
+    }
+   },
+   "illustrator": "tanru",
+   "dmp": {
+    "generate": null,
+    "dismantle": 20,
+    "source": {
+     "url": "https://dmps.takaratomy.co.jp/card/",
+     "licence": "Publisher reference; no redistribution licence asserted",
+     "retrieved": "2026-12-17",
+     "credit": "Takara Tomy; official card_id 1564430"
+    }
+   }
+  }
+ ],
+ "related": [
+  {
+   "id": "ocg:dark-life",
+   "relation": "same-card",
+   "differs": [
+    "text",
+    "text-numbers"
+   ],
+   "verified": true,
+   "check": {
+    "method": "read against the official Japanese",
+    "date": "2026-11-12"
+   },
+   "source": {
+    "url": "https://dm.takaratomy.co.jp/card/detail/?id=dm26ex5-DP031",
+    "licence": "Publisher reference; card facts only; no redistribution licence asserted",
+    "retrieved": "2026-11-12",
+    "credit": "Takara Tomy / Wizards of the Coast"
+   }
+  }
+ ],
+ "tags": [
+  "Mana Acceleration",
+  "Self Mill"
+ ],
+ "images": [
+  {
+   "kind": "digital",
+   "lang": "ja",
+   "source": "Duel Masters Play's Wiki",
+   "host": "duelmastersplays.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmastersplays/images/1/19/Dark_Life_%28PCC%29.png/revision/latest",
+   "file": "Dark Life (PCC).png",
+   "width": 360,
+   "height": 504,
+   "rights": "third-party, linked",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Masters Play's Wiki",
+    "frame": "spell"
+   },
+   "orientation": "portrait"
+  },
+  {
+   "kind": "digital",
+   "lang": "ja",
+   "source": "Duel Masters Play's Wiki",
+   "host": "duelmastersplays.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmastersplays/images/a/ac/Dark_Life_%28Prize%29.png/revision/latest",
+   "file": "Dark Life (Prize).png",
+   "width": 309,
+   "height": 433,
+   "rights": "third-party, linked",
+   "credit": "Prize card obtainable from the SP Rule Match/Start Charge 10/770 (October, 2020).",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Masters Play's Wiki",
+    "frame": "spell"
+   },
+   "orientation": "portrait"
+  },
+  {
+   "kind": "digital",
+   "lang": "ja",
+   "source": "Duel Masters Play's Wiki",
+   "host": "duelmastersplays.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmastersplays/images/8/81/Dark_Life_%28Prize_2%29.png/revision/latest",
+   "file": "Dark Life (Prize 2).png",
+   "width": 360,
+   "height": 504,
+   "rights": "third-party, linked",
+   "credit": "Prize",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Masters Play's Wiki",
+    "frame": "spell"
+   },
+   "orientation": "portrait"
+  },
+  {
+   "kind": "digital",
+   "lang": "ja",
+   "source": "Duel Masters Play's Wiki",
+   "host": "duelmastersplays.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmastersplays/images/d/de/Dark_Life_artwork_6.jpg/revision/latest",
+   "file": "Dark Life artwork 6.jpg",
+   "width": 1205,
+   "height": 1000,
+   "rights": "third-party, linked",
+   "credit": "|Artwork by Ayane Ozawa.",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Masters Play's Wiki",
+    "frame": "spell"
+   },
+   "orientation": "landscape"
+  }
+ ],
+ "source": {
+  "url": "https://duelmastersplays.fandom.com/wiki/Dark_Life",
+  "revid": 82445,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26"
+ },
+ "voice": {
+  "ja": {
+   "value": "高橋李依",
+   "status": "official"
+  }
+ },
+ "frame_classification": {
+  "status": "draft",
+  "method": "card-type-and-printing-date-v1",
+  "types": [
+   "spell"
+  ],
+  "printings": {
+   "dmpp-04-dark-life": "spell",
+   "dmpb-02-dark-life": "spell",
+   "dmpx-01-dark-life": "spell",
+   "dmpb-06-dark-life": "spell",
+   "dmpp-34-dark-life": "spell"
+  }
+ },
+ "layout": "portrait",
+ "layout_basis": "default",
+ "changes": [
+  {
+   "date": "2021-12-16",
+   "change": "ability-change",
+   "period": "DMPP-11〜DMPP-15環境:DMPP-11期:DMPB-02, DMPS-04, DMPS-05実装後"
+  },
+  {
+   "date": "2021-12-16",
+   "change": "buff",
+   "summary": {
+    "en": {
+     "value": "Ability changed to \"Look at the top 2 cards of your deck. Put one of them into your mana zone and the rest into the Graveyard.\" Previously didn't look at top 2.",
+     "status": "community",
+     "source": {
+      "url": "https://duelmastersplays.fandom.com/wiki/Card_Adjustments%2F2021",
+      "licence": "CC-BY-SA",
+      "retrieved": "2026-11-07"
+     }
+    }
+   },
+   "news": "https://dmps.takaratomy.co.jp/news/2416"
+  }
+ ],
+ "officialId": 67900,
+ "dmp": {
+  "generate": 100,
+  "dismantle": 20,
+  "source": {
+   "url": "https://dmps.takaratomy.co.jp/card/",
+   "licence": "Publisher reference; no redistribution licence asserted",
+   "retrieved": "2026-12-17",
+   "credit": "Takara Tomy; official card_id 67900"
+  }
+ },
+ "face": {
+  "img": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/full/1564430-3643d4eb.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/thumb/1564430-3643d4eb.webp",
+   "width": 728,
+   "height": 1020,
+   "rights": "third-party, hosted",
+   "source": "Duel Surfer render (Play's client assets)",
+   "credit": "Takara Tomy (Play's client art and frames); English text from DM API",
+   "embeddable": true,
+   "printing": "dmpp-34-dark-life",
+   "id": 1564430,
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Surfer render (Play's client assets)",
+    "frame": "spell"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/full/1564430-3643d4eb.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/thumb/1564430-3643d4eb.webp",
+   "width": 728,
+   "height": 1020,
+   "rights": "third-party, hosted",
+   "source": "Duel Surfer render (Play's client assets)",
+   "credit": "Takara Tomy (Play's client art and frames); English text from DM API",
+   "embeddable": true,
+   "printing": "dmpp-34-dark-life",
+   "id": 1564430,
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Surfer render (Play's client assets)",
+    "frame": "spell"
+   },
+   "orientation": "portrait"
+  },
+  "ja": {
+   "kind": "digital",
+   "lang": "ja",
+   "host": "dmps.takaratomy.co.jp",
+   "url": "https://dmps.takaratomy.co.jp/card/img/card/1564430.png",
+   "width": 360,
+   "height": 504,
+   "id": 1564430,
+   "source": "Takara Tomy (Play's)",
+   "credit": "Takara Tomy (Play's)",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Takara Tomy (Play's)",
+    "frame": "spell"
+   },
+   "orientation": "portrait"
+  },
+  "rarity": "Very Rare",
+  "foil": "foil",
+  "lazy": false,
+  "printing": "dmpp-34-dark-life",
+  "jaPrinting": "dmpp-34-dark-life"
+ }
+}

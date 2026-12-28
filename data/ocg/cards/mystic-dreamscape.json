@@ -1,0 +1,912 @@
+{
+ "id": "ocg:mystic-dreamscape",
+ "game": "ocg",
+ "faces": [
+  {
+   "name": {
+    "ja": {
+     "value": "ミスティック・クリエーション",
+     "status": "official"
+    },
+    "en": {
+     "value": "Mystic Dreamscape",
+     "status": "official"
+    }
+   },
+   "reading": "Misutikku Kuriēshon (Mystic Creation)",
+   "type": "Spell",
+   "civilizations": [
+    "Water"
+   ],
+   "cost": 4,
+   "power": null,
+   "mana": 1,
+   "races": [],
+   "keywords": [
+    "Shield Trigger"
+   ],
+   "text": {
+    "ja": {
+     "value": "S・トリガー (この呪文をシールドゾーンから手札に加える時、コストを支払わずにすぐ唱えてもよい)\n\n■ カードを3枚まで、自分のマナゾーンから手札に戻す。",
+     "status": "official"
+    },
+    "en": {
+     "value": "Shield trigger (When this spell is put into your hand from your shield zone, you may cast it immediately for no cost.)\n\n■ Return up to 3 cards from your mana zone to your hand.",
+     "status": "community"
+    }
+   }
+  }
+ ],
+ "printings": [
+  {
+   "id": "dm-06-052",
+   "game": "ocg",
+   "card": "ocg:mystic-dreamscape",
+   "set": "dm-06",
+   "lang": "ja",
+   "rarity": "Uncommon",
+   "artist": "Miya",
+   "flavor": {
+    "ja": {
+     "value": "サイバーロードは生命の禁忌をも超越する。",
+     "status": "official"
+    },
+    "en": {
+     "value": "Cyber Lords transcend even the taboo of life.",
+     "status": "community"
+    }
+   },
+   "number": "52/110",
+   "variant": null,
+   "images": [
+    {
+     "kind": "official-en",
+     "lang": "en",
+     "host": "duelmastersarena.com",
+     "url": "https://duelmastersarena.com/art/0409.webp",
+     "width": 1000,
+     "height": 1410,
+     "source": "DM Arena",
+     "credit": "DM Arena",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "printing": "dm-06-052",
+     "card": "tcg:mystic-dreamscape",
+     "twin": "dm-06-039",
+     "art_crop": {
+      "box": [
+       0.12,
+       0.2698987,
+       0.78,
+       0.34008683
+      ],
+      "focal_point": [
+       0.51,
+       0.43994212
+      ],
+      "status": "default",
+      "source": "DM Arena",
+      "frame": "spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DM-06/DM06-039-English.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DM-06/DM06-039-English.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DM-06/DM06-039-English.webp",
+     "width": 1490,
+     "height": 2080,
+     "rights": "third-party, hosted",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "embeddable": true,
+     "printing": "dm-06-052",
+     "art_crop": {
+      "box": [
+       0.135,
+       0.29,
+       0.72,
+       0.3
+      ],
+      "focal_point": [
+       0.495,
+       0.44
+      ],
+      "status": "default",
+      "source": "Wolfvane (English proxies)",
+      "frame": "old-spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/DM-06/Mystic-Dreamscape-jpg.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/DM-06/Mystic-Dreamscape-jpg.webp",
+     "width": 745,
+     "height": 1013,
+     "rights": "third-party, hosted",
+     "source": "Raz (English proxies, MakePlayingCards upscale by spectralpumpkin12)",
+     "credit": "Raz (English proxies, MakePlayingCards upscale by spectralpumpkin12)",
+     "embeddable": true,
+     "printing": "dm-06-052",
+     "path": "DM-06/Mystic Dreamscape.jpg",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Raz (English proxies, MakePlayingCards upscale by spectralpumpkin12)",
+      "frame": "old-spell"
+     },
+     "trim": [
+      0.04653,
+      0.03521,
+      0.91097,
+      0.93156
+     ],
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm06-052.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm06-052.jpg",
+     "id": "dm06-052",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.12,
+       0.27012128,
+       0.77076923,
+       0.33958104
+      ],
+      "focal_point": [
+       0.50538461,
+       0.4399118
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "old-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dm06/dm06-052.webp",
+     "id": "dm06-052",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "old-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/a/a0/Dm6-52.jpg/revision/latest",
+     "file": "dm6-52.jpg",
+     "width": 650,
+     "height": 904,
+     "rights": "third-party, linked",
+     "printing": "dm-06-052",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "old-spell"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "U",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dm06-052",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://duelmastersarena.com/art/0409.webp",
+     "kind": "official-en",
+     "lang": "en",
+     "source": "DM Arena",
+     "credit": "DM Arena",
+     "width": 1000,
+     "height": 1410
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm06-052.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm06-052.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "miya"
+  },
+  {
+   "id": "dm-18-066",
+   "game": "ocg",
+   "card": "ocg:mystic-dreamscape",
+   "set": "dm-18",
+   "lang": "ja",
+   "rarity": "Uncommon",
+   "artist": "Imo Kajii",
+   "flavor": {
+    "ja": {
+     "value": "運命の理にまで干渉する力は、まさに恐怖。",
+     "status": "official"
+    },
+    "en": {
+     "value": "The power to even interfere with the laws of fate is truly terrifying.",
+     "status": "community"
+    }
+   },
+   "number": "66/140",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/DM-18/Mystic-Dreamscape-jpg.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/DM-18/Mystic-Dreamscape-jpg.webp",
+     "width": 745,
+     "height": 1013,
+     "rights": "third-party, hosted",
+     "source": "Raz (English proxies, MakePlayingCards upscale by spectralpumpkin12)",
+     "credit": "Raz (English proxies, MakePlayingCards upscale by spectralpumpkin12)",
+     "embeddable": true,
+     "printing": "dm-18-066",
+     "path": "DM-18/Mystic Dreamscape.jpg",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Raz (English proxies, MakePlayingCards upscale by spectralpumpkin12)",
+      "frame": "old-spell"
+     },
+     "trim": [
+      0.04653,
+      0.03521,
+      0.91097,
+      0.93156
+     ],
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm18-066.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm18-066.jpg",
+     "id": "dm18-066",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.12,
+       0.27012128,
+       0.77076923,
+       0.33958104
+      ],
+      "focal_point": [
+       0.50538461,
+       0.4399118
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "old-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dm18/dm18-066.webp",
+     "id": "dm18-066",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "old-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/0/07/Dm18-66.jpg/revision/latest",
+     "file": "dm18-66.jpg",
+     "width": 650,
+     "height": 909,
+     "rights": "third-party, linked",
+     "printing": "dm-18-066",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "old-spell"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "U",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dm18-066",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/DM-18/Mystic-Dreamscape-jpg.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/DM-18/Mystic-Dreamscape-jpg.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Raz (English proxies, MakePlayingCards upscale by spectralpumpkin12)",
+     "credit": "Raz (English proxies, MakePlayingCards upscale by spectralpumpkin12)",
+     "width": 745,
+     "height": 1013
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm18-066.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm18-066.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "imo-kajii"
+  },
+  {
+   "id": "dmx-14-069",
+   "game": "ocg",
+   "card": "ocg:mystic-dreamscape",
+   "set": "dmx-14",
+   "lang": "ja",
+   "rarity": "Uncommon",
+   "artist": "Imo Kajii",
+   "flavor": {
+    "ja": {
+     "value": "その強大な力は、時には自らを傷つける。しかし、時を誤らなければ、大いなる助けとなるだろう。",
+     "status": "official"
+    },
+    "en": {
+     "value": "\"That immense power can sometimes harm itself. However, if the timing is correct, it will become a great help.\" ─Amaterasu, Founder of the Blue Wolves",
+     "status": "community"
+    }
+   },
+   "number": "69/84",
+   "variant": null,
+   "images": [
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmx14-069.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmx14-069.jpg",
+     "id": "dmx14-069",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.12,
+       0.23017621,
+       0.82,
+       0.37004405
+      ],
+      "focal_point": [
+       0.53,
+       0.41519823
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "round-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmx14/dmx14-069.webp",
+     "id": "dmx14-069",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "round-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/9/9c/Dmx14-69.jpg/revision/latest",
+     "file": "dmx14-69.jpg",
+     "width": 650,
+     "height": 884,
+     "rights": "third-party, linked",
+     "printing": "dmx-14-069",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "round-spell"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "U",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmx14-069",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": null,
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmx14-069.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmx14-069.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "imo-kajii"
+  },
+  {
+   "id": "dm23-bd7-052",
+   "game": "ocg",
+   "card": "ocg:mystic-dreamscape",
+   "set": "dm23-bd7",
+   "lang": "ja",
+   "rarity": "Uncommon",
+   "artist": "Imo Kajii",
+   "flavor": {
+    "ja": {
+     "value": "運命の理にまで干渉する力は、まさに恐怖。",
+     "status": "official"
+    },
+    "en": {
+     "value": "The power to even interfere with the laws of fate is truly terrifying.",
+     "status": "community"
+    }
+   },
+   "number": "52/60",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/shuriken/t/DM23BD7/DM23BD7%2052%2060%20Mystic%20Dreamscape.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/shuriken/t/DM23BD7/DM23BD7%2052%2060%20Mystic%20Dreamscape.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "shurikenking1 (English proxies)",
+     "credit": "shurikenking1 (English proxies)",
+     "embeddable": true,
+     "printing": "dm23-bd7-052",
+     "path": "DM23BD7/DM23BD7 52 60 Mystic Dreamscape.png",
+     "sha1": "417cd89bc80023780d6c1e414b4909a7e5deab54",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "shurikenking1 (English proxies)",
+      "frame": "modern-spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm23bd7-052.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm23bd7-052.jpg",
+     "id": "dm23bd7-052",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.07076923,
+       0.23017621,
+       0.86,
+       0.36013216
+      ],
+      "focal_point": [
+       0.50076923,
+       0.41024229
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "modern-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dm23bd7/dm23bd7-052.webp",
+     "id": "dm23bd7-052",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "modern-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/f/f7/Dm23bd7-52.jpg/revision/latest",
+     "file": "dm23bd7-52.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dm23-bd7-052",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "modern-spell"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "U",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dm23bd7-052",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/shuriken/t/DM23BD7/DM23BD7%2052%2060%20Mystic%20Dreamscape.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/shuriken/t/DM23BD7/DM23BD7%2052%2060%20Mystic%20Dreamscape.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "shurikenking1 (English proxies)",
+     "credit": "shurikenking1 (English proxies)",
+     "width": 745,
+     "height": 1041
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm23bd7-052.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm23bd7-052.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "imo-kajii"
+  }
+ ],
+ "related": [
+  {
+   "id": "tcg:mystic-dreamscape",
+   "relation": "same-card",
+   "differs": [],
+   "verified": true,
+   "check": {
+    "method": "stats and English text compared; Japanese vs English text compared for numbers, keywords and ability count; flagged cards and DM wiki Trivia notes read by a reviewer (data/versions.json same_card_check)",
+    "date": "2026-10-22"
+   }
+  },
+  {
+   "id": "kaijudo:veil-slip",
+   "relation": "inspired-by",
+   "evidence": [
+    "art"
+   ],
+   "differs": [
+    "name",
+    "text",
+    "text-numbers",
+    "cost"
+   ],
+   "verified": false
+  },
+  {
+   "id": "plays:mystic-dreamscape",
+   "relation": "same-card",
+   "differs": [
+    "text"
+   ],
+   "verified": false
+  }
+ ],
+ "tags": [
+  "TCG",
+  "OCG",
+  "Mana Recovery"
+ ],
+ "images": [],
+ "source": {
+  "url": "https://duelmasters.fandom.com/wiki/Mystic_Dreamscape",
+  "revid": 636654,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26"
+ },
+ "aliases": [
+  {
+   "value": "Dreamscape",
+   "lang": "en",
+   "kind": "short"
+  }
+ ],
+ "frame_classification": {
+  "status": "draft",
+  "method": "card-type-and-printing-date-v1",
+  "types": [
+   "modern-spell",
+   "old-spell",
+   "round-spell"
+  ],
+  "printings": {
+   "dm-06-052": "old-spell",
+   "dm-18-066": "old-spell",
+   "dmx-14-069": "round-spell",
+   "dm23-bd7-052": "modern-spell"
+  }
+ },
+ "layout": "portrait",
+ "layout_basis": "default",
+ "face": {
+  "img": {
+   "kind": "official-en",
+   "lang": "en",
+   "host": "duelmastersarena.com",
+   "url": "https://duelmastersarena.com/art/0409.webp",
+   "width": 1000,
+   "height": 1410,
+   "source": "DM Arena",
+   "credit": "DM Arena",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "printing": "dm-06-052",
+   "card": "tcg:mystic-dreamscape",
+   "twin": "dm-06-039",
+   "art_crop": {
+    "box": [
+     0.12,
+     0.2698987,
+     0.78,
+     0.34008683
+    ],
+    "focal_point": [
+     0.51,
+     0.43994212
+    ],
+    "status": "default",
+    "source": "DM Arena",
+    "frame": "spell"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "official-en",
+   "lang": "en",
+   "host": "duelmastersarena.com",
+   "url": "https://duelmastersarena.com/art/0409.webp",
+   "width": 1000,
+   "height": 1410,
+   "source": "DM Arena",
+   "credit": "DM Arena",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "printing": "dm-06-052",
+   "card": "tcg:mystic-dreamscape",
+   "twin": "dm-06-039",
+   "art_crop": {
+    "box": [
+     0.12,
+     0.2698987,
+     0.78,
+     0.34008683
+    ],
+    "focal_point": [
+     0.51,
+     0.43994212
+    ],
+    "status": "default",
+    "source": "DM Arena",
+    "frame": "spell"
+   },
+   "orientation": "portrait"
+  },
+  "ja": {
+   "kind": "official-scan",
+   "lang": "ja",
+   "host": "dm.takaratomy.co.jp",
+   "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm06-052.jpg",
+   "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm06-052.jpg",
+   "id": "dm06-052",
+   "source": "Takara Tomy",
+   "credit": "Takara Tomy",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": [
+     0.12,
+     0.27012128,
+     0.77076923,
+     0.33958104
+    ],
+    "focal_point": [
+     0.50538461,
+     0.4399118
+    ],
+    "status": "default",
+    "source": "Takara Tomy",
+    "frame": "old-spell"
+   }
+  },
+  "rarity": "Uncommon",
+  "foil": "none",
+  "lazy": false,
+  "printing": "dm-06-052",
+  "jaPrinting": "dm-06-052"
+ },
+ "rulings": [
+  {
+   "id": "41287",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/41287/",
+   "date": "2022-05-20",
+   "verdict": "no",
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": 0,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "No. The spell to cast must be chosen from the hand before the effect resolves, so a Shield Trigger spell returned to the hand afterward can't be cast.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "自分の《聖霊王ガガ・ラスト・ミステリカ》の「このクリーチャーがアンタップされた時」の能力で自分の山札を一番下の２枚を残してすべて引き、その後、コストを支払わずに唱える効果で《ミスティック・クリエーション》を唱えました。《ミスティック・クリエーション》の効果で自分のマナゾーンから手札に戻した「S・トリガー」を持つ呪文を、《聖霊王ガガ・ラスト・ミステリカ》の効果で続けてコストを支払わずに唱えられますか？",
+    "en": {
+     "value": "When my 《Gaga Last Mysterica, Lord of Spirits》's \"when this creature is untapped\" ability makes me draw all but the bottom 2 cards of my deck, and then, with the effect of casting a spell without paying its cost, I cast 《Mystic Dreamscape》, can I then cast, without paying its cost, the spell with \"Shield Trigger\" that I returned from my mana zone to my hand with the effect of 《Mystic Dreamscape》 using the effect of 《Gaga Last Mysterica, Lord of Spirits》?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "いいえ、唱えられません。唱える呪文の効果を解決する前に、自分は手札から何を唱えるか選ぶ必要があります。選んだ後で手札に加わった「S・トリガー」を持つ呪文は唱えられません。",
+    "en": {
+     "value": "No, you can't. Before resolving the effect of the spell being cast, you must choose what to cast from your hand. A spell with \"Shield Trigger\" that was added to your hand after that choice can't be cast.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:gaga-last-mysterica-lord-of-spirits"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《聖霊王ガガ・ラスト・ミステリカ》",
+     "url": "https://dmwiki.net/%E3%80%8A%E8%81%96%E9%9C%8A%E7%8E%8B%E3%82%AC%E3%82%AC%E3%83%BB%E3%83%A9%E3%82%B9%E3%83%88%E3%83%BB%E3%83%9F%E3%82%B9%E3%83%86%E3%83%AA%E3%82%AB%E3%80%8B",
+     "by": "citation"
+    }
+   ]
+  },
+  {
+   "id": "41286",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/41286/",
+   "date": "2022-05-20",
+   "verdict": "yes",
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": 0,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "Yes. The creatures to summon are chosen after all the spells have been cast, so a creature returned to your hand by the spell can also be summoned.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "自分の《聖霊王ガガ・ラスト・ミステリカ》の「このクリーチャーがアンタップされた時」の能力で自分の山札を一番下の２枚を残してすべて引き、その後、コストを支払わずに唱える効果で《ミスティック・クリエーション》を唱えました。《ミスティック・クリエーション》の効果で自分のマナゾーンから手札に戻した「S・トリガー」を持つクリーチャーを、《聖霊王ガガ・ラスト・ミステリカ》の効果でコストを支払わずに召喚できますか？",
+    "en": {
+     "value": "Using the \"when this creature becomes untapped\" ability of my 《Gaga Last Mysterica, Lord of Spirits》, I drew all but the bottom 2 cards of my deck, and then cast 《Mystic Dreamscape》 for no cost with the effect that lets me cast spells. Can I summon, without paying its cost, a creature with \"Shield Trigger\" that I returned from my mana zone to my hand with the effect of 《Mystic Dreamscape》, using the effect of 《Gaga Last Mysterica, Lord of Spirits》?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "はい、召喚できます。呪文を唱えた後にクリーチャーを出す効果を処理します。この効果で召喚するクリーチャーは、呪文をすべて唱え終わった後に選ぶので、呪文の効果によって新たに手札に加えたクリーチャーも好きな数召喚できます。",
+    "en": {
+     "value": "Yes, you can summon it. The effect of putting creatures into the battle zone is resolved after the spells are cast. Since the creatures to be summoned by this effect are chosen after all the spells have finished being cast, you can summon any number of creatures, including creatures newly added to your hand by the effect of a spell.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:gaga-last-mysterica-lord-of-spirits"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《聖霊王ガガ・ラスト・ミステリカ》",
+     "url": "https://dmwiki.net/%E3%80%8A%E8%81%96%E9%9C%8A%E7%8E%8B%E3%82%AC%E3%82%AC%E3%83%BB%E3%83%A9%E3%82%B9%E3%83%88%E3%83%BB%E3%83%9F%E3%82%B9%E3%83%86%E3%83%AA%E3%82%AB%E3%80%8B",
+     "by": "citation"
+    }
+   ]
+  }
+ ]
+}

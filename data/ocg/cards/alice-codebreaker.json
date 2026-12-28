@@ -1,0 +1,562 @@
+{
+ "id": "ocg:alice-codebreaker",
+ "game": "ocg",
+ "faces": [
+  {
+   "name": {
+    "ja": {
+     "value": "侵入する電脳者 アリス",
+     "status": "official"
+    },
+    "en": {
+     "value": "Alice, Codebreaker",
+     "status": "community"
+    }
+   },
+   "reading": "Kōdobureikā Arisu",
+   "ruby": "コードブレイカー アリス",
+   "type": "Creature",
+   "civilizations": [
+    "Water"
+   ],
+   "cost": 5,
+   "power": "4000",
+   "mana": 1,
+   "races": [
+    "Outrage"
+   ],
+   "keywords": [],
+   "text": {
+    "ja": {
+     "value": "■ 自分のアウトレイジが攻撃する時、カードを1枚引いてもよい。\n\n■ 自分のコスト7以上のクリーチャーが攻撃する時、カードを1枚引いてもよい。そうした場合、自分の手札を1枚、山札の一番上に置く。",
+     "status": "official"
+    },
+    "en": {
+     "value": "■ Whenever your Outrage attack, you may draw a card.\n\n■ Whenever one of your creatures that costs 7 or more attacks, you may draw a card. If you do, put a card from your hand on the top of your deck.",
+     "status": "community"
+    }
+   }
+  }
+ ],
+ "printings": [
+  {
+   "id": "dmr-10-037",
+   "game": "ocg",
+   "card": "ocg:alice-codebreaker",
+   "set": "dmr-10",
+   "lang": "ja",
+   "rarity": "Common",
+   "artist": "Ayaki",
+   "flavor": {
+    "ja": {
+     "value": "水文明の誇る巨大図書館、アルケミスト・ヒルズのそばにある「記憶の眠る王墓」。そこに、全ての謎が隠されている。",
+     "status": "official"
+    },
+    "en": {
+     "value": "Near the Alchemist Hills, the enormous library boasted by the Water Civilization, lies the \"Tomb of Dormant Memories.\" There, all mysteries are hidden.",
+     "status": "community"
+    }
+   },
+   "number": "37/55",
+   "variant": "|37",
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DMR-10/DMR10-037-English.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DMR-10/DMR10-037-English.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DMR-10/DMR10-037-English.webp",
+     "width": 1490,
+     "height": 2080,
+     "rights": "third-party, hosted",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "embeddable": true,
+     "printing": "dmr-10-037",
+     "art_crop": {
+      "box": [
+       0.11946309,
+       0.17021277,
+       0.80939597,
+       0.44003868
+      ],
+      "focal_point": [
+       0.52416107,
+       0.39023211
+      ],
+      "status": "default",
+      "source": "Wolfvane (English proxies)",
+      "frame": "round-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/137-DMR-10-Dead-Beat/Dmr10-37.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/137-DMR-10-Dead-Beat/Dmr10-37.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dmr-10-037",
+     "path": "137 DMR-10 Dead & Beat/Dmr10-37.png",
+     "art_crop": {
+      "box": [
+       0.11946309,
+       0.17021277,
+       0.80939597,
+       0.44003868
+      ],
+      "focal_point": [
+       0.52416107,
+       0.39023211
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "round-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmr10-037.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmr10-037.jpg",
+     "id": "dmr10-037",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.13076923,
+       0.15969163,
+       0.81076923,
+       0.46035242
+      ],
+      "focal_point": [
+       0.53615384,
+       0.38986784
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "round-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmr10/dmr10-037.webp",
+     "id": "dmr10-037",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "round-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/7/72/Dmr10-37.jpg/revision/latest",
+     "file": "dmr10-37.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dmr-10-037",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "round-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "C",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmr10-037",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DMR-10/DMR10-037-English.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DMR-10/DMR10-037-English.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DMR-10/DMR10-037-English.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "width": 1490,
+     "height": 2080
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmr10-037.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmr10-037.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "ayaki"
+  },
+  {
+   "id": "dmr-10-37m",
+   "game": "ocg",
+   "card": "ocg:alice-codebreaker",
+   "set": "dmr-10",
+   "lang": "ja",
+   "rarity": "Common",
+   "artist": "Ayaki",
+   "flavor": {
+    "ja": {
+     "value": "水文明の誇る巨大図書館、アルケミスト・ヒルズのそばにある「記憶の眠る王墓」。そこに、全ての謎が隠されている。",
+     "status": "official"
+    },
+    "en": {
+     "value": "Near the Alchemist Hills, the enormous library boasted by the Water Civilization, lies the \"Tomb of Dormant Memories.\" There, all mysteries are hidden.",
+     "status": "community"
+    }
+   },
+   "number": "37m/55",
+   "variant": "m|37",
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/137-DMR-10-Dead-Beat/Dmr10-37m.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/137-DMR-10-Dead-Beat/Dmr10-37m.webp",
+     "width": 745,
+     "height": 1039,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dmr-10-37m",
+     "path": "137 DMR-10 Dead & Beat/Dmr10-37m.png",
+     "art_crop": {
+      "box": [
+       0.11946309,
+       0.17021277,
+       0.80939597,
+       0.44003868
+      ],
+      "focal_point": [
+       0.52416107,
+       0.39023211
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "round-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/2/20/Dmr10-37m.jpg/revision/latest",
+     "file": "dmr10-37m.jpg",
+     "width": 401,
+     "height": 559,
+     "rights": "third-party, linked",
+     "credit": "(Mode Change Card)",
+     "printing": "dmr-10-37m",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "round-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "C",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmr10-037M",
+     "licence": "Publisher reference; card names, numbers and rarity labels only",
+     "retrieved": "2026-11-06",
+     "credit": "Takara Tomy card page, matched by name, set and number"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/137-DMR-10-Dead-Beat/Dmr10-37m.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/137-DMR-10-Dead-Beat/Dmr10-37m.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "width": 745,
+     "height": 1039
+    },
+    "ja": {
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/2/20/Dmr10-37m.jpg/revision/latest",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "credit": "(Mode Change Card)",
+     "width": 401,
+     "height": 559
+    }
+   },
+   "illustrator": "ayaki"
+  }
+ ],
+ "related": [],
+ "tags": [
+  "OCG",
+  "OCG Only",
+  "Card Draw",
+  "Deck Manipulation",
+  "Attack Trigger"
+ ],
+ "images": [
+  {
+   "kind": "official-scan",
+   "lang": "ja",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/7/72/Dmr10-37.jpg/revision/latest",
+   "file": "dmr10-37.jpg",
+   "width": 650,
+   "height": 908,
+   "rights": "third-party, linked",
+   "printing": "dmr-10-037",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Masters Wiki",
+    "frame": "round-creature"
+   },
+   "orientation": "portrait"
+  }
+ ],
+ "source": {
+  "url": "https://duelmasters.fandom.com/wiki/Alice%2C_Codebreaker",
+  "revid": 717745,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26"
+ },
+ "aliases": [
+  {
+   "value": "Codebreaker",
+   "lang": "en",
+   "kind": "short"
+  }
+ ],
+ "frame_classification": {
+  "status": "draft",
+  "method": "card-type-and-printing-date-v1",
+  "types": [
+   "round-creature"
+  ],
+  "printings": {
+   "dmr-10-037": "round-creature",
+   "dmr-10-37m": "round-creature"
+  }
+ },
+ "layout": "portrait",
+ "layout_basis": "image",
+ "face": {
+  "img": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DMR-10/DMR10-037-English.webp",
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DMR-10/DMR10-037-English.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DMR-10/DMR10-037-English.webp",
+   "width": 1490,
+   "height": 2080,
+   "rights": "third-party, hosted",
+   "source": "Wolfvane (English proxies)",
+   "credit": "Wolfvane",
+   "embeddable": true,
+   "printing": "dmr-10-037",
+   "art_crop": {
+    "box": [
+     0.11946309,
+     0.17021277,
+     0.80939597,
+     0.44003868
+    ],
+    "focal_point": [
+     0.52416107,
+     0.39023211
+    ],
+    "status": "default",
+    "source": "Wolfvane (English proxies)",
+    "frame": "round-creature"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DMR-10/DMR10-037-English.webp",
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DMR-10/DMR10-037-English.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DMR-10/DMR10-037-English.webp",
+   "width": 1490,
+   "height": 2080,
+   "rights": "third-party, hosted",
+   "source": "Wolfvane (English proxies)",
+   "credit": "Wolfvane",
+   "embeddable": true,
+   "printing": "dmr-10-037",
+   "art_crop": {
+    "box": [
+     0.11946309,
+     0.17021277,
+     0.80939597,
+     0.44003868
+    ],
+    "focal_point": [
+     0.52416107,
+     0.39023211
+    ],
+    "status": "default",
+    "source": "Wolfvane (English proxies)",
+    "frame": "round-creature"
+   },
+   "orientation": "portrait"
+  },
+  "ja": {
+   "kind": "official-scan",
+   "lang": "ja",
+   "host": "dm.takaratomy.co.jp",
+   "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmr10-037.jpg",
+   "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmr10-037.jpg",
+   "id": "dmr10-037",
+   "source": "Takara Tomy",
+   "credit": "Takara Tomy",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": [
+     0.13076923,
+     0.15969163,
+     0.81076923,
+     0.46035242
+    ],
+    "focal_point": [
+     0.53615384,
+     0.38986784
+    ],
+    "status": "default",
+    "source": "Takara Tomy",
+    "frame": "round-creature"
+   }
+  },
+  "rarity": "Common",
+  "foil": "none",
+  "lazy": false,
+  "printing": "dmr-10-037",
+  "jaPrinting": "dmr-10-037"
+ },
+ "rulings": [
+  {
+   "id": "dmwiki:alice-codebreaker:n2",
+   "source": "dmwiki",
+   "url": "https://dmwiki.net/%E3%80%8A%E4%BE%B5%E5%85%A5%E3%81%99%E3%82%8B%E9%9B%BB%E8%84%B3%E8%80%85+%E3%82%A2%E3%83%AA%E3%82%B9%E3%80%8B",
+   "date": null,
+   "verdict": null,
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "You draw a card and immediately return it to the top of your deck; you may look at it but can't do anything else with it.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "《侵入する電脳者 アリス》がバトルゾーンにあり、自分のコスト7以上の、アウトレイジではないクリーチャーが攻撃する時、自分の手札が1枚もなかった場合、どうなりますか？",
+    "en": {
+     "value": "If 《Alice, Codebreaker》 is in the battle zone and one of your non-Outrage creatures with cost 7 or more attacks, what happens if you have no cards in your hand?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "その場合、カードを1枚引き、それをすぐに自分の山札の上に戻します。そのカードが何であるかを見ることはできますが、それ以外は何もできません。",
+    "en": {
+     "value": "In that case, you draw a card and immediately put it back on top of your deck. You may look at what the card is, but you can't do anything else with it.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [],
+   "cites": null
+  },
+  {
+   "id": "dmwiki:alice-codebreaker:n1",
+   "source": "dmwiki",
+   "url": "https://dmwiki.net/%E3%80%8A%E4%BE%B5%E5%85%A5%E3%81%99%E3%82%8B%E9%9B%BB%E8%84%B3%E8%80%85+%E3%82%A2%E3%83%AA%E3%82%B9%E3%80%8B",
+   "date": null,
+   "verdict": "yes",
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "Yes, both abilities of 《Alice, Codebreaker》 trigger, and you can use them in any order.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "自分のコスト7以上のアウトレイジが攻撃する時、《侵入する電脳者 アリス》の能力は両方とも発動しますか？",
+    "en": {
+     "value": "When my Outrage creature with cost 7 or more attacks, do both of 《Alice, Codebreaker》's abilities trigger?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "はい、両方とも発動し、好きな順序でその能力を使うことができます。",
+    "en": {
+     "value": "Yes, both trigger, and you can use those abilities in any order you like.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [],
+   "cites": null
+  }
+ ]
+}

@@ -1,0 +1,615 @@
+{
+ "id": "ocg:dragment-answer",
+ "game": "ocg",
+ "faces": [
+  {
+   "name": {
+    "ja": {
+     "value": "龍素解析",
+     "status": "official"
+    },
+    "en": {
+     "value": "Dragment Answer",
+     "status": "community"
+    }
+   },
+   "reading": null,
+   "ruby": "ドラグメント・アンサー",
+   "type": "Spell",
+   "civilizations": [
+    "Water"
+   ],
+   "cost": 7,
+   "power": null,
+   "mana": 1,
+   "races": [],
+   "keywords": [],
+   "text": {
+    "ja": {
+     "value": "■ 自分の手札をすべて山札に加えてシャッフルし、カードを4枚引く。その後、コスト7以下の進化ではないコマンド・ドラゴンを1体、自分の手札からバトルゾーンに出してもよい。",
+     "status": "official"
+    },
+    "en": {
+     "value": "■ Shuffle your hand into your deck and draw 4 cards. Then you may put a non-evolution Command Dragon that costs 7 or less from your hand into the battle zone.",
+     "status": "community"
+    }
+   }
+  }
+ ],
+ "printings": [
+  {
+   "id": "dmr-13-021",
+   "game": "ocg",
+   "card": "ocg:dragment-answer",
+   "set": "dmr-13",
+   "lang": "ja",
+   "rarity": "Rare",
+   "artist": "MATSUMOTO EIGHT",
+   "flavor": {
+    "ja": {
+     "value": "古くからリキッド・ピープル閃の中では、ドラゴンを構成する本質的な素材があるとは考えられていた。その研究がドラグハートの登場によって一気に進んだのだった。",
+     "status": "official"
+    },
+    "en": {
+     "value": "There has been research on the material that made up Dragons among the Liquid People Sen of old. That research has been drastically improved by the appearance of Draghearts.",
+     "status": "community"
+    }
+   },
+   "number": "21/110",
+   "variant": "|21",
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DMR-13/DMR13-021-Dragment-Answer.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DMR-13/DMR13-021-Dragment-Answer.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DMR-13/DMR13-021-Dragment-Answer.webp",
+     "width": 1490,
+     "height": 2080,
+     "rights": "third-party, hosted",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "embeddable": true,
+     "printing": "dmr-13-021",
+     "art_crop": {
+      "box": [
+       0.11946309,
+       0.23969319,
+       0.8,
+       0.37008629
+      ],
+      "focal_point": [
+       0.51946309,
+       0.42473633
+      ],
+      "status": "default",
+      "source": "Wolfvane (English proxies)",
+      "frame": "round-spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/150-DMR-13-Dragsolution-Gaiginga/Dmr13-21.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/150-DMR-13-Dragsolution-Gaiginga/Dmr13-21.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dmr-13-021",
+     "path": "150 DMR-13 Dragsolution Gaiginga/Dmr13-21.png",
+     "art_crop": {
+      "box": [
+       0.11946309,
+       0.23969319,
+       0.8,
+       0.37008629
+      ],
+      "focal_point": [
+       0.51946309,
+       0.42473633
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "round-spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmr13-021.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmr13-021.jpg",
+     "id": "dmr13-021",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.12,
+       0.23017621,
+       0.82,
+       0.37004405
+      ],
+      "focal_point": [
+       0.53,
+       0.41519823
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "round-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmr13/dmr13-021.webp",
+     "id": "dmr13-021",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "round-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/a/a1/Dmr13-21.jpg/revision/latest",
+     "file": "dmr13-21.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dmr-13-021",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "round-spell"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "R",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmr13-021",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DMR-13/DMR13-021-Dragment-Answer.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DMR-13/DMR13-021-Dragment-Answer.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DMR-13/DMR13-021-Dragment-Answer.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "width": 1490,
+     "height": 2080
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmr13-021.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmr13-021.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "matsumoto-eight"
+  },
+  {
+   "id": "dmr-13-21d",
+   "game": "ocg",
+   "card": "ocg:dragment-answer",
+   "set": "dmr-13",
+   "lang": "ja",
+   "rarity": "Rare",
+   "artist": "MATSUMOTO EIGHT",
+   "flavor": {
+    "ja": {
+     "value": "古くからリキッド・ピープル閃の中では、ドラゴンを構成する本質的な素材があるとは考えられていた。その研究がドラグハートの登場によって一気に進んだのだった。",
+     "status": "official"
+    },
+    "en": {
+     "value": "There has been research on the material that made up Dragons among the Liquid People Sen of old. That research has been drastically improved by the appearance of Draghearts.",
+     "status": "community"
+    }
+   },
+   "number": "21d/110",
+   "variant": "d|21",
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/150-DMR-13-Dragsolution-Gaiginga/Dmr13-21d.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/150-DMR-13-Dragsolution-Gaiginga/Dmr13-21d.webp",
+     "width": 745,
+     "height": 1035,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dmr-13-21d",
+     "path": "150 DMR-13 Dragsolution Gaiginga/Dmr13-21d.png",
+     "art_crop": {
+      "box": [
+       0.11946309,
+       0.23969319,
+       0.8,
+       0.37008629
+      ],
+      "focal_point": [
+       0.51946309,
+       0.42473633
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "round-spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/8/85/Dmr13-21d.jpg/revision/latest",
+     "file": "dmr13-21d.jpg",
+     "width": 390,
+     "height": 542,
+     "rights": "third-party, linked",
+     "credit": "(Dramatic Card)",
+     "printing": "dmr-13-21d",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "round-spell"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "R",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmr13-021D",
+     "licence": "Publisher reference; card names, numbers and rarity labels only",
+     "retrieved": "2026-11-06",
+     "credit": "Takara Tomy card page, matched by name, set and number"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/150-DMR-13-Dragsolution-Gaiginga/Dmr13-21d.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/150-DMR-13-Dragsolution-Gaiginga/Dmr13-21d.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "width": 745,
+     "height": 1035
+    },
+    "ja": {
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/8/85/Dmr13-21d.jpg/revision/latest",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "credit": "(Dramatic Card)",
+     "width": 390,
+     "height": 542
+    }
+   },
+   "illustrator": "matsumoto-eight"
+  },
+  {
+   "id": "promotional-p24-y13",
+   "game": "ocg",
+   "card": "ocg:dragment-answer",
+   "set": "promotional",
+   "lang": "ja",
+   "rarity": "Rare",
+   "artist": "MATSUMOTO EIGHT",
+   "flavor": {
+    "ja": {
+     "value": "これこそが勝利の方程式。そして、これを手に入れた君こそが、勝者だ!",
+     "status": "official"
+    },
+    "en": {
+     "value": "This is the Equation to Victory. And you, who have grasped it, is a Victor!",
+     "status": "community"
+    }
+   },
+   "number": "P24/Y13",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/100-Japanese-Promotional-Cards-Gallery-Year-11-15/Dm-p24-y13.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/100-Japanese-Promotional-Cards-Gallery-Year-11-15/Dm-p24-y13.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "promotional-p24-y13",
+     "path": "100 Japanese Promotional Cards Gallery (Year 11-15)/Dm-p24-y13.png",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "unknown"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/promoy13-024.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/promoy13-024.jpg",
+     "id": "promoy13-024",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Takara Tomy",
+      "frame": "unknown"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/promoy13/promoy13-024.webp",
+     "id": "promoy13-024",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "unknown"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/a/ae/Dm-p24-y13.jpg/revision/latest",
+     "file": "dm-p24-y13.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "promotional-p24-y13",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "unknown"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "R",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=promoy13-024",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/100-Japanese-Promotional-Cards-Gallery-Year-11-15/Dm-p24-y13.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/100-Japanese-Promotional-Cards-Gallery-Year-11-15/Dm-p24-y13.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "width": 745,
+     "height": 1041
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/promoy13-024.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/promoy13-024.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "matsumoto-eight"
+  }
+ ],
+ "related": [
+  {
+   "id": "plays:dragment-answer",
+   "relation": "same-card",
+   "differs": [
+    "text",
+    "text-numbers"
+   ],
+   "verified": false
+  }
+ ],
+ "tags": [
+  "OCG",
+  "OCG Only",
+  "Card Draw",
+  "For No Cost"
+ ],
+ "images": [
+  {
+   "kind": "official-scan",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/a/ae/Dm-p24-y13.jpg/revision/latest",
+   "file": "dm-p24-y13.jpg",
+   "width": 650,
+   "height": 908,
+   "rights": "third-party, linked",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Masters Wiki",
+    "frame": "unknown"
+   },
+   "orientation": "portrait"
+  }
+ ],
+ "source": {
+  "url": "https://duelmasters.fandom.com/wiki/Dragment_Answer",
+  "revid": 599326,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26"
+ },
+ "frame_classification": {
+  "status": "draft",
+  "method": "card-type-and-printing-date-v1",
+  "types": [
+   "round-spell",
+   "unknown"
+  ],
+  "printings": {
+   "dmr-13-021": "round-spell",
+   "dmr-13-21d": "round-spell",
+   "promotional-p24-y13": "unknown"
+  }
+ },
+ "layout": "portrait",
+ "layout_basis": "image",
+ "face": {
+  "img": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DMR-13/DMR13-021-Dragment-Answer.webp",
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DMR-13/DMR13-021-Dragment-Answer.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DMR-13/DMR13-021-Dragment-Answer.webp",
+   "width": 1490,
+   "height": 2080,
+   "rights": "third-party, hosted",
+   "source": "Wolfvane (English proxies)",
+   "credit": "Wolfvane",
+   "embeddable": true,
+   "printing": "dmr-13-021",
+   "art_crop": {
+    "box": [
+     0.11946309,
+     0.23969319,
+     0.8,
+     0.37008629
+    ],
+    "focal_point": [
+     0.51946309,
+     0.42473633
+    ],
+    "status": "default",
+    "source": "Wolfvane (English proxies)",
+    "frame": "round-spell"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DMR-13/DMR13-021-Dragment-Answer.webp",
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DMR-13/DMR13-021-Dragment-Answer.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DMR-13/DMR13-021-Dragment-Answer.webp",
+   "width": 1490,
+   "height": 2080,
+   "rights": "third-party, hosted",
+   "source": "Wolfvane (English proxies)",
+   "credit": "Wolfvane",
+   "embeddable": true,
+   "printing": "dmr-13-021",
+   "art_crop": {
+    "box": [
+     0.11946309,
+     0.23969319,
+     0.8,
+     0.37008629
+    ],
+    "focal_point": [
+     0.51946309,
+     0.42473633
+    ],
+    "status": "default",
+    "source": "Wolfvane (English proxies)",
+    "frame": "round-spell"
+   },
+   "orientation": "portrait"
+  },
+  "ja": {
+   "kind": "official-scan",
+   "lang": "ja",
+   "host": "dm.takaratomy.co.jp",
+   "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmr13-021.jpg",
+   "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmr13-021.jpg",
+   "id": "dmr13-021",
+   "source": "Takara Tomy",
+   "credit": "Takara Tomy",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": [
+     0.12,
+     0.23017621,
+     0.82,
+     0.37004405
+    ],
+    "focal_point": [
+     0.53,
+     0.41519823
+    ],
+    "status": "default",
+    "source": "Takara Tomy",
+    "frame": "round-spell"
+   }
+  },
+  "rarity": "Rare",
+  "foil": "none",
+  "lazy": false,
+  "printing": "dmr-13-021",
+  "jaPrinting": "dmr-13-021"
+ }
+}

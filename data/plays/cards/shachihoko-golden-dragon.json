@@ -1,0 +1,293 @@
+{
+ "id": "plays:shachihoko-golden-dragon",
+ "game": "plays",
+ "faces": [
+  {
+   "name": {
+    "ja": {
+     "value": "シャチホコ・GOLDEN・ドラゴン",
+     "status": "official"
+    },
+    "en": {
+     "value": "Shachihoko GOLDEN Dragon",
+     "status": "community"
+    }
+   },
+   "reading": null,
+   "type": "Psychic Super Creature",
+   "civilizations": [
+    "Light",
+    "Darkness",
+    "Fire"
+   ],
+   "cost": 39,
+   "power": "39000",
+   "mana": null,
+   "races": [
+    "King Command Dragon",
+    "Alien"
+   ],
+   "keywords": [
+    "World Breaker"
+   ],
+   "text": {
+    "ja": {
+     "value": "■ 相手はこのクリーチャーを選べない。\n\n■ 攻撃する時、自分の墓地から呪文を3枚まで手札に戻す。その後、そのターン、相手のクリーチャーすべてのパワーは-9000される。\n\nワールド・ブレイカー （手のシールドをすべてブレイクする）\n\n■ リンク解除：バトルゾーンを離れる時、《ホワイト・TENMTH・カイザー》、《ブラック・WILLOW・カイザー》のほうに裏返す。（《レッド・ABYTHEN・カイザー》は超次元ゾーンに戻る）",
+     "status": "official"
+    },
+    "en": {
+     "value": "■ Your opponent can't choose this creature.\n\n■ Whenever this attacks, return up to 3 spells from your graveyard to your hand. Then, each of your opponent's creatures get -9000 power until the end of the turn.\n\nWorld Breaker (Breaks all your opponent's shields.)\n\n■ Link Release: When this would leave the battle zone, flip it to White TENMTH Kaiser and Black WILLOW Kaiser instead. (Red ABYTHEN Kaiser returns to the hyperspatial zone.)",
+     "status": "community"
+    }
+   }
+  }
+ ],
+ "printings": [
+  {
+   "id": "dmpb-03-shachihoko-golden-dragon",
+   "game": "plays",
+   "card": "plays:shachihoko-golden-dragon",
+   "set": "dmpb-03",
+   "lang": "ja",
+   "rarity": "PS",
+   "artist": "Toshiaki Takayama",
+   "flavor": {
+    "ja": {
+     "value": "伝説の黄金の龍は「謀略のアンノウン」ボーンを跡形もなく消し去った。",
+     "status": "official"
+    },
+    "en": {
+     "value": "The legendary golden dragon erased Bone, the \"Unknown of Scheming\", without a trace.",
+     "status": "duelsurfer",
+     "source": {
+      "url": "https://duelmastersplays.fandom.com/wiki/Shachihoko_GOLDEN_Dragon",
+      "licence": "Duel Surfer translation of the official Japanese",
+      "retrieved": "2026-11-18",
+      "credit": "Duel Surfer translation"
+     }
+    }
+   },
+   "number": null,
+   "variant": null,
+   "images": [
+    {
+     "kind": "digital",
+     "lang": "ja",
+     "host": "dmps.takaratomy.co.jp",
+     "url": "https://dmps.takaratomy.co.jp/card/img/card/296100.png",
+     "width": 360,
+     "height": 504,
+     "id": 296100,
+     "source": "Takara Tomy (Play's)",
+     "credit": "Takara Tomy (Play's)",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Takara Tomy (Play's)",
+      "frame": "unknown"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "digital",
+     "lang": "ja",
+     "source": "Duel Masters Play's Wiki",
+     "host": "duelmastersplays.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmastersplays/images/d/d8/Shachihoko_GOLDEN_Dragon.png/revision/latest",
+     "file": "Shachihoko GOLDEN Dragon.png",
+     "width": 360,
+     "height": 720,
+     "rights": "third-party, linked",
+     "printing": "dmpb-03-shachihoko-golden-dragon",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Play's Wiki",
+      "frame": "unknown"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "face": {
+    "en": null,
+    "ja": {
+     "url": "https://dmps.takaratomy.co.jp/card/img/card/296100.png",
+     "kind": "digital",
+     "lang": "ja",
+     "source": "Takara Tomy (Play's)",
+     "credit": "Takara Tomy (Play's)",
+     "width": 360,
+     "height": 504
+    }
+   },
+   "illustrator": "toshiaki-takayama",
+   "dmp": {
+    "generate": null,
+    "dismantle": 0,
+    "source": {
+     "url": "https://dmps.takaratomy.co.jp/card/",
+     "licence": "Publisher reference; no redistribution licence asserted",
+     "retrieved": "2026-12-17",
+     "credit": "Takara Tomy; official card_id 296100"
+    }
+   }
+  }
+ ],
+ "related": [
+  {
+   "id": "ocg:shachihoko-golden-dragon",
+   "relation": "same-card",
+   "differs": [
+    "text"
+   ],
+   "verified": false
+  },
+  {
+   "id": "plays:white-tenmth-kaiser",
+   "relation": "mentions",
+   "differs": null
+  },
+  {
+   "id": "plays:black-willow-kaiser",
+   "relation": "mentions",
+   "differs": null
+  },
+  {
+   "id": "plays:red-abythen-kaiser",
+   "relation": "mentions",
+   "differs": null
+  },
+  {
+   "id": "plays:red-abythen-kaiser",
+   "relation": "mentioned-by",
+   "differs": null
+  },
+  {
+   "id": "plays:white-tenmth-kaiser",
+   "relation": "mentioned-by",
+   "differs": null
+  },
+  {
+   "id": "plays:black-willow-kaiser",
+   "relation": "mentioned-by",
+   "differs": null
+  }
+ ],
+ "tags": [
+  "Unchoosable",
+  "Spell Recovery",
+  "Graveyard Recovery",
+  "Decrease Power"
+ ],
+ "images": [
+  {
+   "kind": "digital",
+   "lang": "ja",
+   "source": "Duel Masters Play's Wiki",
+   "host": "duelmastersplays.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmastersplays/images/d/d8/Shachihoko_GOLDEN_Dragon.png/revision/latest",
+   "file": "Shachihoko GOLDEN Dragon.png",
+   "width": 360,
+   "height": 720,
+   "rights": "third-party, linked",
+   "printing": "dmpb-03-shachihoko-golden-dragon",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Masters Play's Wiki",
+    "frame": "unknown"
+   },
+   "orientation": "portrait"
+  }
+ ],
+ "source": {
+  "url": "https://duelmastersplays.fandom.com/wiki/Shachihoko_GOLDEN_Dragon",
+  "revid": 59172,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26"
+ },
+ "voice": {
+  "ja": {
+   "value": "小島史裕",
+   "status": "official"
+  }
+ },
+ "frame_classification": {
+  "status": "draft",
+  "method": "card-type-and-printing-date-v1",
+  "types": [
+   "unknown"
+  ],
+  "printings": {
+   "dmpb-03-shachihoko-golden-dragon": "unknown"
+  }
+ },
+ "layout": "portrait",
+ "layout_basis": "default",
+ "officialId": 296100,
+ "dmp": {
+  "generate": null,
+  "dismantle": 0,
+  "source": {
+   "url": "https://dmps.takaratomy.co.jp/card/",
+   "licence": "Publisher reference; no redistribution licence asserted",
+   "retrieved": "2026-12-17",
+   "credit": "Takara Tomy; official card_id 296100"
+  }
+ },
+ "face": {
+  "img": {
+   "kind": "digital",
+   "lang": "ja",
+   "host": "dmps.takaratomy.co.jp",
+   "url": "https://dmps.takaratomy.co.jp/card/img/card/296100.png",
+   "width": 360,
+   "height": 504,
+   "id": 296100,
+   "source": "Takara Tomy (Play's)",
+   "credit": "Takara Tomy (Play's)",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Takara Tomy (Play's)",
+    "frame": "unknown"
+   },
+   "orientation": "portrait"
+  },
+  "en": null,
+  "ja": {
+   "kind": "digital",
+   "lang": "ja",
+   "host": "dmps.takaratomy.co.jp",
+   "url": "https://dmps.takaratomy.co.jp/card/img/card/296100.png",
+   "width": 360,
+   "height": 504,
+   "id": 296100,
+   "source": "Takara Tomy (Play's)",
+   "credit": "Takara Tomy (Play's)",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Takara Tomy (Play's)",
+    "frame": "unknown"
+   },
+   "orientation": "portrait"
+  },
+  "rarity": "PS",
+  "foil": "none",
+  "lazy": false,
+  "printing": "dmpb-03-shachihoko-golden-dragon",
+  "jaPrinting": "dmpb-03-shachihoko-golden-dragon"
+ }
+}

@@ -1,0 +1,8959 @@
+{
+ "version": "2026-11-01",
+ "note": "One record per keyword. A definition is a short summary of the reminder text; a card's own text and its rulings always win. Japanese names come from the wikis and dmwiki.net. pattern holds regular expressions that find the keyword in rules text.",
+ "attribution": {
+  "text": "Definitions adapted from the Duel Masters Wiki, Kaijudo Wiki and Duel Masters Play's Wiki (Fandom), by their contributors. Shortened and reworded.",
+  "licence": "CC BY-SA 3.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "share_alike": "Adaptations of these definitions must carry the same licence."
+ },
+ "sources": [
+  {
+   "title": "Duel Masters Wiki (Fandom): Keyword and the individual keyword pages",
+   "url": "https://duelmasters.fandom.com/wiki/Keyword",
+   "licence": "CC BY-SA 3.0"
+  },
+  {
+   "title": "Kaijudo Wiki (Fandom): the individual keyword pages",
+   "url": "https://kaijudo.fandom.com/",
+   "licence": "CC BY-SA 3.0"
+  },
+  {
+   "title": "Duel Masters Play's Wiki (Fandom): the individual keyword pages",
+   "url": "https://duelmastersplays.fandom.com/",
+   "licence": "CC BY-SA 3.0"
+  },
+  {
+   "title": "デュエル・マスターズ Wiki (dmwiki.net): keyword names and the 無敵 name category; facts only, no text used",
+   "url": "https://dmwiki.net/",
+   "licence": "None stated; facts only"
+  },
+  {
+   "title": "Duel Masters official rules (Takara Tomy): comprehensive rules",
+   "url": "https://dm.takaratomy.co.jp/rule/",
+   "licence": "Publisher reference; facts stated in our own words"
+  }
+ ],
+ "guide": {
+  "intro": "Meanings are summaries of the reminder text. A card's own text and its rulings always win; check `get_card` before quoting exact wording. `search_cards` with a keyword finds the cards that have one. Japanese names are given as printed; the English names are the English community's (from the English TCG where it existed, otherwise the Duel Masters Wiki's).\n\n\"Ability words\" (like Gravity Zero or Mana Arms) only name a pattern; the condition is printed on each card. Numbers shown as # vary by card.",
+  "eras": [
+   "Core and evergreen",
+   "Base set to Holy Fist Saga (2002 to 2005)",
+   "Reincarnation Saga to God Apex Saga (2005 to 2008)",
+   "Sengoku Saga to Psychic Shock (2008 to 2011)",
+   "Episode 1 to Episode 3 (2011 to 2014)",
+   "Dragon Saga to Revolution Final (2014 to 2017)",
+   "New Chapter to Gacharange Series (2017 to 2020)",
+   "Ten Kings (2020 to 2021)",
+   "The Rise of Kings to Royal Road Double (2021 to 2026)",
+   "Exdream Series (2026 to now)",
+   "Terms players use that aren't keywords"
+  ],
+  "era_notes": {
+   "Ten Kings (2020 to 2021)": "Each team race has its own keyword:"
+  }
+ },
+ "unsourced": [
+  {
+   "name": "Modal Ability",
+   "games": [
+    "plays"
+   ],
+   "occurrences": 5,
+   "note": "The Play's wiki has a category but no page, and the cards print no reminder text for it. Left without a definition rather than guessed."
+  }
+ ],
+ "keywords": [
+  {
+   "id": "shield-trigger",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Shield Trigger"
+    ],
+    "ja": [
+     "S・トリガー"
+    ]
+   },
+   "definition": {
+    "en": "When this card goes from your shield zone to your hand, you may use it immediately for no cost: cast the spell or summon the creature."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "Core and evergreen",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Shield Trigger",
+    "url": "https://duelmasters.fandom.com/wiki/Shield_Trigger",
+    "licence": "CC BY-SA 3.0"
+   },
+   "notes": [
+    "Timing: shields broken by one attack go to the hand together; then their owner uses any shield triggers among them one at a time, in the order they choose, before the attack goes on. Blocks are chosen before shields break, so a creature a trigger summons can't block that attack, only later ones."
+   ],
+   "rules_ref": [
+    "112.3a",
+    "509.5a"
+   ],
+   "rulings": [
+    "49949",
+    "49851",
+    "49664",
+    "49662",
+    "49548",
+    "49547",
+    "49546",
+    "49531",
+    "49412",
+    "49411",
+    "49410",
+    "49403",
+    "49150",
+    "49147",
+    "49146",
+    "49031",
+    "48497",
+    "48495",
+    "48494",
+    "48493",
+    "48477",
+    "48474",
+    "48117",
+    "47922",
+    "47909",
+    "47902",
+    "47901",
+    "47377",
+    "47356",
+    "47076",
+    "47075",
+    "46857",
+    "46855",
+    "46854",
+    "46851",
+    "46832",
+    "46827",
+    "46811",
+    "46620",
+    "46592",
+    "46518",
+    "46391",
+    "46251",
+    "46060",
+    "45930",
+    "45925",
+    "45916",
+    "45907",
+    "45905",
+    "45903",
+    "45557",
+    "45547",
+    "45545",
+    "45450",
+    "45219",
+    "45217",
+    "45212",
+    "45148",
+    "45146",
+    "45136",
+    "45135",
+    "45079",
+    "45078",
+    "45073",
+    "44581",
+    "44394",
+    "44382",
+    "44355",
+    "44351",
+    "44344",
+    "44311",
+    "44216",
+    "44100",
+    "43871",
+    "43870",
+    "43868",
+    "43790",
+    "43770",
+    "43759",
+    "43587",
+    "43527",
+    "43488",
+    "43471",
+    "42952",
+    "42951",
+    "42948",
+    "42938",
+    "42935",
+    "42934",
+    "42933",
+    "42667",
+    "42650",
+    "42402",
+    "42398",
+    "41986",
+    "41665",
+    "41656",
+    "41457",
+    "41456",
+    "41453",
+    "41316",
+    "41294",
+    "41291",
+    "41287",
+    "41286",
+    "41277",
+    "41271",
+    "41270",
+    "40962",
+    "40961",
+    "40893",
+    "40891",
+    "40694",
+    "40693",
+    "40689",
+    "40662",
+    "40651",
+    "40640",
+    "40639",
+    "40624",
+    "40608",
+    "40529",
+    "40475",
+    "40280",
+    "40261",
+    "40167",
+    "39935",
+    "39865",
+    "39858",
+    "39855",
+    "39797",
+    "39785",
+    "39769",
+    "39766",
+    "39747",
+    "39679",
+    "39556",
+    "39555",
+    "39512",
+    "39510",
+    "39435",
+    "39427",
+    "39396",
+    "39137",
+    "39112",
+    "39105",
+    "39087",
+    "39083",
+    "39078",
+    "39065",
+    "34401",
+    "34395",
+    "34382",
+    "34349",
+    "34336",
+    "34328",
+    "34259",
+    "34251",
+    "34250",
+    "34229",
+    "34220",
+    "34219",
+    "34204",
+    "34200",
+    "34199",
+    "34198",
+    "34186",
+    "38751",
+    "38750",
+    "38748",
+    "38735",
+    "38722",
+    "38708",
+    "38672",
+    "38653",
+    "38644",
+    "38617",
+    "38616",
+    "38603",
+    "38594",
+    "33716",
+    "33629",
+    "33612",
+    "33600",
+    "33599",
+    "33590",
+    "33433",
+    "33424",
+    "33405",
+    "33338",
+    "33330",
+    "33329",
+    "33327",
+    "32349",
+    "32339",
+    "31809",
+    "31795",
+    "31757",
+    "31754",
+    "31753",
+    "31752",
+    "31717",
+    "31709",
+    "31632",
+    "31602",
+    "31601",
+    "31600",
+    "31566",
+    "32029",
+    "32026",
+    "32004",
+    "31999",
+    "31997"
+   ]
+  },
+  {
+   "id": "super-shield-trigger",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Super Shield Trigger"
+    ],
+    "ja": [
+     "スーパー・S・トリガー"
+    ]
+   },
+   "definition": {
+    "en": "A Shield Trigger with an extra bonus if you have no shields left when you use it."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "Core and evergreen",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Super Shield Trigger",
+    "url": "https://duelmasters.fandom.com/wiki/Super_Shield_Trigger",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "49422",
+    "49421",
+    "44197",
+    "42645",
+    "41752",
+    "41574",
+    "41551",
+    "41549",
+    "41164",
+    "31724",
+    "31630",
+    "31629",
+    "31618",
+    "31544",
+    "31534",
+    "31533"
+   ]
+  },
+  {
+   "id": "shield-trigger-plus",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Shield Trigger Plus"
+    ],
+    "ja": [
+     "S・トリガー・プラス"
+    ]
+   },
+   "definition": {
+    "en": "A Shield Trigger with an extra bonus if it's the opponent's turn and 2 or more of your shields have been broken that turn."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "Core and evergreen",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Shield Trigger Plus",
+    "url": "https://duelmasters.fandom.com/wiki/Shield_Trigger_Plus",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "49036",
+    "47674",
+    "44197",
+    "43787",
+    "43786",
+    "43785",
+    "43587",
+    "43355",
+    "43350",
+    "43058",
+    "43057",
+    "43056",
+    "43055",
+    "43054",
+    "43053"
+   ]
+  },
+  {
+   "id": "shield-trigger-cross",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Shield Trigger Cross"
+    ],
+    "ja": [
+     "S・トリガーX"
+    ]
+   },
+   "definition": {
+    "en": "The cross gear version: when broken, generate it and cross it onto a creature for free."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "Core and evergreen",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Shield Trigger Cross",
+    "url": "https://duelmasters.fandom.com/wiki/Shield_Trigger_Cross",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "43760",
+    "43456"
+   ]
+  },
+  {
+   "id": "guard-strike",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Guard Strike"
+    ],
+    "ja": [
+     "G・ストライク"
+    ]
+   },
+   "definition": {
+    "en": "When this comes from your shields to your hand, you may reveal it and choose an opponent's creature; that creature can't attack this turn. The card stays in your hand."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "Core and evergreen",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Guard Strike",
+    "url": "https://duelmasters.fandom.com/wiki/Guard_Strike",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rules_ref": [
+    "509.5b"
+   ],
+   "rulings": [
+    "49542",
+    "49227",
+    "49080",
+    "49079",
+    "48739",
+    "48149",
+    "47076",
+    "47067",
+    "46954",
+    "46856",
+    "46244",
+    "45571",
+    "45548",
+    "45072",
+    "45066",
+    "44195",
+    "44110",
+    "42378",
+    "42377",
+    "40944",
+    "40943",
+    "40942",
+    "40941",
+    "40695",
+    "40694",
+    "40693",
+    "40692",
+    "40690",
+    "40689",
+    "40640",
+    "40613",
+    "40598",
+    "39844",
+    "39639",
+    "39638",
+    "39637",
+    "39557",
+    "39556",
+    "39554",
+    "39516",
+    "39515",
+    "39510"
+   ]
+  },
+  {
+   "id": "strike-back",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Strike Back"
+    ],
+    "ja": [
+     "S・バック"
+    ]
+   },
+   "definition": {
+    "en": "When a card of the stated civilization goes from your shields to your hand, you may discard that card to use this one from your hand for free. \"S・バック\" is the printed short form. Not a shield trigger, so effects that stop shield triggers don't stop it."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "Core and evergreen",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Strike Back",
+    "url": "https://duelmasters.fandom.com/wiki/Strike_Back",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rules_ref": [
+    "112.3b",
+    "509.5c"
+   ],
+   "rulings": [
+    "49087",
+    "48484",
+    "46854",
+    "43952",
+    "43868",
+    "43367",
+    "43366",
+    "42523",
+    "41318",
+    "40867",
+    "40692",
+    "40689",
+    "40166",
+    "39945",
+    "39797",
+    "39650",
+    "39087",
+    "38672",
+    "38653",
+    "33472",
+    "31587"
+   ]
+  },
+  {
+   "id": "blocker",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Blocker"
+    ],
+    "ja": [
+     "ブロッカー"
+    ]
+   },
+   "definition": {
+    "en": "When an opponent's creature attacks, you may tap this to have it battle the attacker instead."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "Core and evergreen",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Blocker",
+    "url": "https://duelmasters.fandom.com/wiki/Blocker",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "49542",
+    "48741",
+    "48498",
+    "46517",
+    "46516",
+    "46490",
+    "46253",
+    "46252",
+    "45095",
+    "45073",
+    "44599",
+    "43770",
+    "43289",
+    "43243",
+    "42897",
+    "42484",
+    "42374",
+    "42045",
+    "41413",
+    "41074",
+    "41072",
+    "40945",
+    "40643",
+    "40434",
+    "40227",
+    "40165",
+    "40102",
+    "40112",
+    "40111",
+    "40110",
+    "40109",
+    "40108",
+    "39860",
+    "39560",
+    "39424",
+    "39084",
+    "34384",
+    "34337",
+    "34319",
+    "34205",
+    "38727",
+    "33515",
+    "32456",
+    "31926",
+    "31769"
+   ]
+  },
+  {
+   "id": "guardman",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Guardman"
+    ],
+    "ja": [
+     "ガードマン"
+    ]
+   },
+   "definition": {
+    "en": "A weaker blocker for Fire and Nature: only when the opponent attacks one of your other creatures, you may tap this to battle instead."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "Core and evergreen",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Guardman",
+    "url": "https://duelmasters.fandom.com/wiki/Guardman",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "46490",
+    "40102",
+    "40110"
+   ]
+  },
+  {
+   "id": "speed-attacker",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Speed Attacker"
+    ],
+    "ja": [
+     "スピードアタッカー"
+    ]
+   },
+   "definition": {
+    "en": "No summoning sickness; it can attack the turn it comes out."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "Core and evergreen",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Speed Attacker",
+    "url": "https://duelmasters.fandom.com/wiki/Speed_Attacker",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "49541",
+    "45583",
+    "45070",
+    "44188",
+    "44117",
+    "43771",
+    "43084",
+    "43062",
+    "42499",
+    "42368",
+    "42080",
+    "41151",
+    "40945",
+    "40891",
+    "40890",
+    "40608",
+    "40607",
+    "40239",
+    "39939",
+    "39838",
+    "39426",
+    "39409",
+    "39131",
+    "38613",
+    "38586",
+    "38578",
+    "38569",
+    "33528",
+    "33527",
+    "33526",
+    "32449",
+    "31829",
+    "31690",
+    "31684"
+   ]
+  },
+  {
+   "id": "mach-fighter",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Mach Fighter"
+    ],
+    "ja": [
+     "マッハファイター"
+    ]
+   },
+   "definition": {
+    "en": "On the turn it comes out, it can attack tapped or untapped creatures (not players)."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "Core and evergreen",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Mach Fighter",
+    "url": "https://duelmasters.fandom.com/wiki/Mach_Fighter",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "48133",
+    "47469",
+    "47376",
+    "46611",
+    "46500",
+    "46491",
+    "46135",
+    "46134",
+    "46132",
+    "46131",
+    "46117",
+    "46116",
+    "46114",
+    "46113",
+    "45442",
+    "45441",
+    "44612",
+    "44096",
+    "43949",
+    "43862",
+    "42499",
+    "42128",
+    "41980",
+    "41754",
+    "41470",
+    "41262",
+    "40525",
+    "40239",
+    "40108",
+    "38613",
+    "31944",
+    "31723",
+    "31702",
+    "31691",
+    "31690"
+   ]
+  },
+  {
+   "id": "master-mach-fighter",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Master Mach Fighter"
+    ],
+    "ja": [
+     "マスター・マッハファイター"
+    ]
+   },
+   "definition": {
+    "en": "Mach Fighter that also untaps and breaks a shield each time it wins a battle that turn."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "Core and evergreen",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Master Mach Fighter",
+    "url": "https://duelmasters.fandom.com/wiki/Master_Mach_Fighter",
+    "licence": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "power-attacker",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Power Attacker"
+    ],
+    "ja": [
+     "パワーアタッカー"
+    ]
+   },
+   "pattern": {
+    "en": "Power [Aa]ttacker\\s?\\+?\\s?[\\d,]+",
+    "ja": "パワー[・･]?アタッカー\\s?[+＋]?\\s?[\\d,]+"
+   },
+   "definition": {
+    "en": "+# power while attacking. Doesn't help when it is attacked."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "Core and evergreen",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Power Attacker",
+    "url": "https://duelmasters.fandom.com/wiki/Power_Attacker",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "48947",
+    "46494",
+    "46493",
+    "45896",
+    "41415",
+    "39790"
+   ]
+  },
+  {
+   "id": "double-breaker",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Double Breaker"
+    ],
+    "ja": [
+     "W・ブレイカー"
+    ]
+   },
+   "definition": {
+    "en": "Breaks 2 shields."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "Core and evergreen",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Double Breaker",
+    "url": "https://duelmasters.fandom.com/wiki/Double_Breaker",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "49036",
+    "48504",
+    "46494",
+    "44837",
+    "44825",
+    "43486",
+    "43069",
+    "40368",
+    "40367",
+    "39098",
+    "38750",
+    "33599",
+    "33415",
+    "32456",
+    "31641",
+    "31639",
+    "31638"
+   ]
+  },
+  {
+   "id": "triple-breaker",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Triple Breaker"
+    ],
+    "ja": [
+     "T・ブレイカー"
+    ]
+   },
+   "definition": {
+    "en": "Breaks 3 shields."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "Core and evergreen",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Triple Breaker",
+    "url": "https://duelmasters.fandom.com/wiki/Triple_Breaker",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "44837",
+    "44344",
+    "31924",
+    "31910",
+    "31790",
+    "31789",
+    "31788",
+    "31560",
+    "31533"
+   ]
+  },
+  {
+   "id": "quattro-breaker",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Quattro Breaker"
+    ],
+    "ja": [
+     "Q・ブレイカー"
+    ]
+   },
+   "definition": {
+    "en": "Breaks 4 shields."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "Core and evergreen",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Quattro Breaker",
+    "url": "https://duelmasters.fandom.com/wiki/Quattro_Breaker",
+    "licence": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "world-breaker",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "World Breaker"
+    ],
+    "ja": [
+     "ワールド・ブレイカー"
+    ]
+   },
+   "definition": {
+    "en": "Breaks all of the opponent's shields."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "Core and evergreen",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): World Breaker",
+    "url": "https://duelmasters.fandom.com/wiki/World_Breaker",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "38708",
+    "32392"
+   ]
+  },
+  {
+   "id": "powered-breaker",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Powered Breaker"
+    ],
+    "ja": [
+     "パワード・ブレイカー"
+    ]
+   },
+   "definition": {
+    "en": "Breaks one more shield for each 6000 power."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "Core and evergreen",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Powered Breaker",
+    "url": "https://duelmasters.fandom.com/wiki/Powered_Breaker",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "46494",
+    "43486",
+    "39436",
+    "39435",
+    "31924",
+    "31923",
+    "31910",
+    "31909"
+   ]
+  },
+  {
+   "id": "crew-breaker",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Crew Breaker",
+     "Crew breaker"
+    ],
+    "ja": [
+     "クルー・ブレイカー"
+    ]
+   },
+   "definition": {
+    "en": "Breaks one more shield for each of your other creatures of the stated type."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "Core and evergreen",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Crew Breaker",
+    "url": "https://duelmasters.fandom.com/wiki/Crew_Breaker",
+    "licence": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "slayer",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Slayer"
+    ],
+    "ja": [
+     "スレイヤー"
+    ]
+   },
+   "definition": {
+    "en": "When it battles, the other creature is destroyed whatever the result. A Darkness keyword."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "Core and evergreen",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Slayer",
+    "url": "https://duelmasters.fandom.com/wiki/Slayer",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "49953",
+    "49848",
+    "49845",
+    "49844",
+    "49150",
+    "49149",
+    "49148",
+    "47905",
+    "47353",
+    "47058",
+    "46822",
+    "46821",
+    "46624",
+    "46243",
+    "46132",
+    "46114",
+    "45585",
+    "45573",
+    "44601",
+    "44319",
+    "43948",
+    "42496",
+    "42494",
+    "42392",
+    "42369",
+    "40891",
+    "40530",
+    "40380",
+    "39683",
+    "39107",
+    "34203",
+    "38731",
+    "38727",
+    "33470"
+   ]
+  },
+  {
+   "id": "saver",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Saver"
+    ],
+    "ja": [
+     "セイバー"
+    ]
+   },
+   "definition": {
+    "en": "When one of your creatures of the stated race would be destroyed, you may destroy this one instead."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "Core and evergreen",
+   "match": "declared",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Saver",
+    "url": "https://duelmasters.fandom.com/wiki/Saver",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "47896",
+    "46239",
+    "41125",
+    "41123",
+    "39991",
+    "39642",
+    "34333",
+    "32406"
+   ]
+  },
+  {
+   "id": "shield-saver",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Shield Saver"
+    ],
+    "ja": [
+     "シールド・セイバー"
+    ]
+   },
+   "definition": {
+    "en": "When one of your shields would be broken, you may destroy this creature instead."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "Core and evergreen",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Shield Saver",
+    "url": "https://duelmasters.fandom.com/wiki/Shield_Saver",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "48490",
+    "48481",
+    "48480",
+    "48479",
+    "45557",
+    "40375",
+    "40248",
+    "39781",
+    "39682",
+    "39513"
+   ]
+  },
+  {
+   "id": "ultra-saver",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Ultra Saver"
+    ],
+    "ja": [
+     "ウルトラ・セイバー"
+    ]
+   },
+   "definition": {
+    "en": "Like Saver, but it covers your creature leaving the battle zone in any way, not only being destroyed."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "Core and evergreen",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Ultra Saver",
+    "url": "https://duelmasters.fandom.com/wiki/Ultra_Saver",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "46826",
+    "46824",
+    "38631",
+    "33414",
+    "33263"
+   ]
+  },
+  {
+   "id": "just-diver",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Just Diver",
+     "Justdiver"
+    ],
+    "ja": [
+     "ジャストダイバー"
+    ]
+   },
+   "definition": {
+    "en": "Until the start of your next turn after it comes out, the opponent can't choose it and it can't be attacked."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "Core and evergreen",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Justdiver",
+    "url": "https://duelmasters.fandom.com/wiki/Justdiver",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "47376",
+    "46492",
+    "45097",
+    "44666",
+    "43932",
+    "40848",
+    "40847",
+    "40533",
+    "40524",
+    "40523",
+    "40245",
+    "39868"
+   ]
+  },
+  {
+   "id": "unblockable",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Unblockable"
+    ],
+    "ja": [
+     "アンブロッカブル"
+    ]
+   },
+   "definition": {
+    "en": "Players' name for the common ability \"this creature can't be blocked\"; not a printed keyword."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "Core and evergreen",
+   "match": "none",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Unblockable",
+    "url": "https://duelmasters.fandom.com/wiki/Unblockable",
+    "licence": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "unattackable",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Unattackable"
+    ],
+    "ja": [
+     "攻撃されない"
+    ]
+   },
+   "definition": {
+    "en": "Common ability, not a printed keyword: this creature can't be attacked."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "Core and evergreen",
+   "match": "none",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Unattackable",
+    "url": "https://duelmasters.fandom.com/wiki/Unattackable",
+    "licence": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "untouchable",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Untouchable"
+    ],
+    "ja": [
+     "アンタッチャブル"
+    ]
+   },
+   "definition": {
+    "en": "Players' name for \"the opponent can't choose this creature\"; not a printed keyword."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "Core and evergreen",
+   "match": "none",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Keyword",
+    "url": "https://duelmasters.fandom.com/wiki/Keyword",
+    "licence": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "charger",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Charger"
+    ],
+    "ja": [
+     "チャージャー"
+    ]
+   },
+   "definition": {
+    "en": "After this spell is cast, it goes to your mana zone instead of the graveyard."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "Core and evergreen",
+   "match": "declared",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Charger",
+    "url": "https://duelmasters.fandom.com/wiki/Charger",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "46518",
+    "46248",
+    "45081",
+    "43798",
+    "43076",
+    "42947",
+    "42365",
+    "42018",
+    "41281",
+    "40468",
+    "39859",
+    "34324",
+    "32428",
+    "31935"
+   ]
+  },
+  {
+   "id": "gravity-zero",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Gravity Zero"
+    ],
+    "ja": [
+     "G・ゼロ"
+    ]
+   },
+   "definition": {
+    "en": "If the printed condition is met, you may summon or cast this for no cost."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "Core and evergreen",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Gravity Zero",
+    "url": "https://duelmasters.fandom.com/wiki/Gravity_Zero",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rules_ref": [
+    "112.3e"
+   ],
+   "rulings": [
+    "49949",
+    "49535",
+    "49031",
+    "41169",
+    "40933",
+    "40776",
+    "40409",
+    "39995",
+    "39983",
+    "39334",
+    "39323",
+    "38668",
+    "31581"
+   ]
+  },
+  {
+   "id": "sympathy",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Sympathy"
+    ],
+    "ja": [
+     "シンパシー"
+    ]
+   },
+   "definition": {
+    "en": "Costs 1 less for each of your creatures of the stated race or type; it can't go below a minimum."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "Core and evergreen",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Sympathy",
+    "url": "https://duelmasters.fandom.com/wiki/Sympathy",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "49527",
+    "49428",
+    "49427",
+    "40034",
+    "31605",
+    "31582"
+   ]
+  },
+  {
+   "id": "evolution",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Evolution"
+    ],
+    "ja": [
+     "進化"
+    ]
+   },
+   "pattern": {
+    "en": "Evolution(?=\\s?[:：—–－(（-])",
+    "ja": "進化(?=\\s?[:：—–－(（-])"
+   },
+   "definition": {
+    "en": "Put this on one of your creatures that meets the condition; it has no summoning sickness. See `card-types` for variants."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "Core and evergreen",
+   "match": "pattern",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Evolution",
+    "url": "https://duelmasters.fandom.com/wiki/Evolution",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rules_ref": [
+    "701.15",
+    "801"
+   ],
+   "rulings": [
+    "49952",
+    "49941",
+    "49926",
+    "49919",
+    "49856",
+    "49844",
+    "49843",
+    "49607",
+    "49601",
+    "49411",
+    "49091",
+    "49085",
+    "49084",
+    "48941",
+    "48937",
+    "48916",
+    "48907",
+    "48757",
+    "48740",
+    "48496",
+    "48483",
+    "48482",
+    "48287",
+    "48139",
+    "48128",
+    "48122",
+    "48039",
+    "48036",
+    "47935",
+    "47912",
+    "47911",
+    "47902",
+    "47901",
+    "47895",
+    "47894",
+    "47486",
+    "47477",
+    "47474",
+    "47471",
+    "47469",
+    "47462",
+    "47382",
+    "47381",
+    "47364",
+    "47063",
+    "47057",
+    "46944",
+    "46870",
+    "46859",
+    "46857",
+    "46851",
+    "46847",
+    "46844",
+    "46840",
+    "46839",
+    "46837",
+    "46835",
+    "46814",
+    "46613",
+    "46591",
+    "46590",
+    "46530",
+    "46528",
+    "46524",
+    "46522",
+    "46506",
+    "46505",
+    "46497",
+    "46494",
+    "46492",
+    "46491",
+    "46065",
+    "45942",
+    "45913",
+    "45908",
+    "45789",
+    "45598",
+    "45597",
+    "45263",
+    "45133",
+    "44096",
+    "43765",
+    "43745",
+    "43464",
+    "43453",
+    "43291",
+    "42984",
+    "42983",
+    "42659",
+    "42486",
+    "42485",
+    "41979",
+    "41655",
+    "41654",
+    "41649",
+    "41469",
+    "41441",
+    "41433",
+    "41432",
+    "41431",
+    "41416",
+    "41413",
+    "41412",
+    "41319",
+    "41301",
+    "41300",
+    "41299",
+    "41298",
+    "41284",
+    "41189",
+    "41182",
+    "41176",
+    "41172",
+    "41124",
+    "41123",
+    "41116",
+    "41084",
+    "41083",
+    "41072",
+    "41071",
+    "41069",
+    "41068",
+    "40969",
+    "40918",
+    "40913",
+    "40912",
+    "40911",
+    "40887",
+    "40885",
+    "40838",
+    "40623",
+    "40622",
+    "40621",
+    "40593",
+    "40471",
+    "40469",
+    "40461",
+    "40451",
+    "40364",
+    "40278",
+    "40269",
+    "40266",
+    "40262",
+    "40121",
+    "39941",
+    "39884",
+    "39865",
+    "39678",
+    "39671",
+    "39641",
+    "39543",
+    "39511",
+    "39436",
+    "39122",
+    "39097",
+    "34409",
+    "34398",
+    "34384",
+    "34346",
+    "34206",
+    "38743",
+    "38742",
+    "38715",
+    "38671",
+    "38644",
+    "38634",
+    "38603",
+    "33523",
+    "33470",
+    "33435",
+    "33412",
+    "33298",
+    "33288",
+    "33287",
+    "33285",
+    "33266",
+    "33237",
+    "32490",
+    "32475",
+    "32146",
+    "31936",
+    "31926",
+    "31922",
+    "31908",
+    "31677",
+    "31666",
+    "31661",
+    "31622",
+    "31608",
+    "31593",
+    "31579",
+    "31578",
+    "31567",
+    "31554",
+    "31532",
+    "31530"
+   ]
+  },
+  {
+   "id": "neo-evolution",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Neo Evolution"
+    ],
+    "ja": [
+     "NEO進化"
+    ]
+   },
+   "definition": {
+    "en": "You may put this creature on one of your creatures as it comes out; if you do, it is treated as an evolution creature."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "Core and evergreen",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Neo Evolution",
+    "url": "https://duelmasters.fandom.com/wiki/Neo_Evolution",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "47944",
+    "47057",
+    "46950",
+    "46945",
+    "46835",
+    "46505",
+    "46503",
+    "42533",
+    "41077",
+    "41070",
+    "40929",
+    "40928",
+    "39780",
+    "33609",
+    "33217",
+    "32482",
+    "31803",
+    "31617",
+    "31580",
+    "31571",
+    "31569",
+    "31567",
+    "31532",
+    "31531"
+   ]
+  },
+  {
+   "id": "tap-ability",
+   "kind": "ability-word",
+   "names": {
+    "en": [
+     "Tap ability",
+     "Tap Ability",
+     "Tap Skill"
+    ],
+    "ja": [
+     "タップ能力",
+     "タップスキル"
+    ]
+   },
+   "definition": {
+    "en": "Instead of attacking, tap this creature to use the marked ability. Not usable with summoning sickness."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "Core and evergreen",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Tap Ability",
+    "url": "https://duelmasters.fandom.com/wiki/Tap_Ability",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "42373",
+    "39962",
+    "39412",
+    "38762",
+    "34335",
+    "31896"
+   ]
+  },
+  {
+   "id": "stealth",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Stealth"
+    ],
+    "ja": [
+     "ステルス"
+    ]
+   },
+   "pattern": {
+    "en": "(?:Light|Water|Darkness|Fire|Nature) [Ss]tealth",
+    "ja": "(?:光|水|闇|火|自然)の?ステルス"
+   },
+   "definition": {
+    "en": "Can't be blocked while the opponent has a card of the stated civilization in mana."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "Core and evergreen",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Stealth",
+    "url": "https://duelmasters.fandom.com/wiki/Stealth",
+    "licence": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "survivor",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Survivor",
+     "Survivor Ability"
+    ],
+    "ja": [
+     "サバイバー",
+     "サバイバー能力"
+    ]
+   },
+   "definition": {
+    "en": "A race whose members share their marked abilities: each of your Survivors has the Survivor ability of every Survivor you control."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "Base set to Holy Fist Saga (2002 to 2005)",
+   "match": "declared",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Survivor (Keyword)",
+    "url": "https://duelmasters.fandom.com/wiki/Survivor_(Keyword)",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "43919"
+   ]
+  },
+  {
+   "id": "turbo-rush",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Turbo Rush"
+    ],
+    "ja": [
+     "ターボラッシュ"
+    ]
+   },
+   "definition": {
+    "en": "If another of your creatures broke a shield this turn, this creature gets its marked ability until the end of the turn."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "Base set to Holy Fist Saga (2002 to 2005)",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Turbo Rush",
+    "url": "https://duelmasters.fandom.com/wiki/Turbo_Rush",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "49918",
+    "48037"
+   ]
+  },
+  {
+   "id": "silent-skill",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Silent Skill"
+    ],
+    "ja": [
+     "サイレントスキル"
+    ]
+   },
+   "definition": {
+    "en": "At the start of your turn, if this creature is tapped, you may keep it tapped to use its marked ability."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "Base set to Holy Fist Saga (2002 to 2005)",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Silent Skill",
+    "url": "https://duelmasters.fandom.com/wiki/Silent_Skill",
+    "licence": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "wave-striker",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Wave Striker"
+    ],
+    "ja": [
+     "ウェーブストライカー"
+    ]
+   },
+   "definition": {
+    "en": "While 2 or more other creatures in the battle zone have Wave Striker, this creature gets its marked ability."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "Base set to Holy Fist Saga (2002 to 2005)",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Wave Striker",
+    "url": "https://duelmasters.fandom.com/wiki/Wave_Striker",
+    "licence": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "accel",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Accel",
+     "Accelerator"
+    ],
+    "ja": [
+     "アクセル"
+    ]
+   },
+   "definition": {
+    "en": "While this creature is crossed with a cross gear, it gets its marked ability. Super Accel (スーパー・アクセル) checks any of your creatures being crossed."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "Reincarnation Saga to God Apex Saga (2005 to 2008)",
+   "match": "declared",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Accelerator",
+    "url": "https://duelmasters.fandom.com/wiki/Accelerator",
+    "licence": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "metamorph",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Metamorph"
+    ],
+    "ja": [
+     "メタモーフ"
+    ]
+   },
+   "definition": {
+    "en": "With 7 or more cards in your mana zone, this card gets its marked ability."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "Reincarnation Saga to God Apex Saga (2005 to 2008)",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Metamorph",
+    "url": "https://duelmasters.fandom.com/wiki/Metamorph",
+    "licence": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "meteorburn",
+   "kind": "ability-word",
+   "names": {
+    "en": [
+     "Meteorburn"
+    ],
+    "ja": [
+     "メテオバーン"
+    ]
+   },
+   "definition": {
+    "en": "An evolution-creature ability word: put a card from under this creature into the graveyard to get the stated effect, usually when it attacks."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "Reincarnation Saga to God Apex Saga (2005 to 2008)",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Meteorburn",
+    "url": "https://duelmasters.fandom.com/wiki/Meteorburn",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "49603",
+    "48739",
+    "47060",
+    "46942",
+    "46873",
+    "46850",
+    "46844",
+    "46840",
+    "46833",
+    "46832",
+    "46831",
+    "46830",
+    "46829",
+    "46827",
+    "43745",
+    "43211",
+    "42937",
+    "42935",
+    "42934",
+    "42933",
+    "42666",
+    "42366",
+    "41756",
+    "41317",
+    "41263",
+    "40899",
+    "40451",
+    "40417",
+    "40372",
+    "39994",
+    "39993",
+    "39944",
+    "39790",
+    "34413",
+    "38742"
+   ]
+  },
+  {
+   "id": "fort-energy",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Fort Energy"
+    ],
+    "ja": [
+     "フォートE"
+    ]
+   },
+   "definition": {
+    "en": "If a card of the stated race in mana was tapped to summon this, it gets its marked ability."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "Reincarnation Saga to God Apex Saga (2005 to 2008)",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Fort Energy",
+    "url": "https://duelmasters.fandom.com/wiki/Fort_Energy",
+    "licence": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "god-link",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "God Link"
+    ],
+    "ja": [
+     "G・リンク"
+    ]
+   },
+   "definition": {
+    "en": "God creatures link with named partner Gods in the battle zone and act as one creature that shares their power and abilities. When a linked God would leave, only one card of the owner's choice leaves."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "Reincarnation Saga to God Apex Saga (2005 to 2008)",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): God Link",
+    "url": "https://duelmasters.fandom.com/wiki/God_Link",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "49105",
+    "49103",
+    "49102",
+    "49101",
+    "49100",
+    "40122",
+    "40033",
+    "39038",
+    "34396",
+    "38575",
+    "33269"
+   ]
+  },
+  {
+   "id": "over-drive",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Over Drive",
+     "Overdrive"
+    ],
+    "ja": [
+     "O・ドライブ"
+    ]
+   },
+   "definition": {
+    "en": "Tap mana of the stated civilizations as an extra payment while playing the card to get a bonus effect."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "Reincarnation Saga to God Apex Saga (2005 to 2008)",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Over Drive",
+    "url": "https://duelmasters.fandom.com/wiki/Over_Drive",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "49404",
+    "49227",
+    "49226",
+    "49225",
+    "49223",
+    "38700"
+   ]
+  },
+  {
+   "id": "ninja-strike",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Ninja Strike"
+    ],
+    "ja": [
+     "ニンジャ・ストライク"
+    ]
+   },
+   "definition": {
+    "en": "When an opponent's creature attacks or blocks, if you have # or more cards in mana, you may summon this Shinobi for free. Once per attack. At the end of that turn it goes to the bottom of your deck."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "Sengoku Saga to Psychic Shock (2008 to 2011)",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Ninja Strike",
+    "url": "https://duelmasters.fandom.com/wiki/Ninja_Strike",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rules_ref": [
+    "112.3c"
+   ],
+   "rulings": [
+    "49149",
+    "48756",
+    "48500",
+    "47681",
+    "46958",
+    "43527",
+    "43332",
+    "43331",
+    "43303",
+    "42934",
+    "42933",
+    "41804",
+    "41282",
+    "40867",
+    "40025",
+    "39834",
+    "39797",
+    "39662",
+    "39655",
+    "39625",
+    "34229",
+    "34188",
+    "38677",
+    "38675",
+    "38673",
+    "38638",
+    "38585",
+    "32398",
+    "31676"
+   ]
+  },
+  {
+   "id": "shield-force",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Shield Force"
+    ],
+    "ja": [
+     "シールド・フォース"
+    ]
+   },
+   "definition": {
+    "en": "As it comes out, choose one of your shields; while that shield stays, the creature has its marked ability."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "Sengoku Saga to Psychic Shock (2008 to 2011)",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Shield Force",
+    "url": "https://duelmasters.fandom.com/wiki/Shield_Force",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "48478",
+    "40375"
+   ]
+  },
+  {
+   "id": "knight-magic",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Knight Magic"
+    ],
+    "ja": [
+     "ナイト・マジック"
+    ]
+   },
+   "definition": {
+    "en": "If you have a Knight in the battle zone, use this spell's marked ability one more time."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "Sengoku Saga to Psychic Shock (2008 to 2011)",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Knight Magic",
+    "url": "https://duelmasters.fandom.com/wiki/Knight_Magic",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "40400",
+    "40393",
+    "40362",
+    "40162"
+   ]
+  },
+  {
+   "id": "samurai-generate",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Samurai Generate",
+     "Samurai Generation"
+    ],
+    "ja": [
+     "侍流ジェネレート"
+    ]
+   },
+   "definition": {
+    "en": "When this Samurai comes out, you may generate a cross gear from your hand for free."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "Sengoku Saga to Psychic Shock (2008 to 2011)",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Samurai Generation",
+    "url": "https://duelmasters.fandom.com/wiki/Samurai_Generation",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "43762",
+    "38561"
+   ]
+  },
+  {
+   "id": "soulshift",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Soulshift"
+    ],
+    "ja": [
+     "ソウルシフト"
+    ]
+   },
+   "definition": {
+    "en": "This evolution creature costs less by the cost of the creature it evolves from (minimum 1)."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "Sengoku Saga to Psychic Shock (2008 to 2011)",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Soulshift",
+    "url": "https://duelmasters.fandom.com/wiki/Soulshift",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "48938",
+    "40885"
+   ]
+  },
+  {
+   "id": "awaken",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Awaken"
+    ],
+    "ja": [
+     "覚醒"
+    ]
+   },
+   "definition": {
+    "en": "The lower side of a psychic creature flips to its stronger side when the printed condition is met."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "Sengoku Saga to Psychic Shock (2008 to 2011)",
+   "match": "declared",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Awaken",
+    "url": "https://duelmasters.fandom.com/wiki/Awaken",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rules_ref": [
+    "701.20"
+   ],
+   "rulings": [
+    "49534",
+    "48159",
+    "48158",
+    "48157",
+    "48149",
+    "48132",
+    "48127",
+    "45097",
+    "43933",
+    "43932",
+    "41424",
+    "40906",
+    "38739",
+    "38710",
+    "38704",
+    "31619"
+   ]
+  },
+  {
+   "id": "release",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Release"
+    ],
+    "ja": [
+     "解除"
+    ]
+   },
+   "definition": {
+    "en": "When an awakened psychic creature would leave, flip it back to its lower side instead."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "Sengoku Saga to Psychic Shock (2008 to 2011)",
+   "match": "declared",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Release",
+    "url": "https://duelmasters.fandom.com/wiki/Release",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "40906",
+    "38739"
+   ]
+  },
+  {
+   "id": "chain",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Chain"
+    ],
+    "ja": [
+     "連鎖"
+    ]
+   },
+   "definition": {
+    "en": "When this comes out, look at the top card of your deck; if it's a cheaper creature, you may put it into the battle zone."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "Sengoku Saga to Psychic Shock (2008 to 2011)",
+   "match": "declared",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Chain",
+    "url": "https://duelmasters.fandom.com/wiki/Chain",
+    "licence": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "holy-field",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Holy Field"
+    ],
+    "ja": [
+     "ホーリー・フィールド"
+    ]
+   },
+   "definition": {
+    "en": "If the opponent doesn't have more shields than you, this gets its marked ability."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "Sengoku Saga to Psychic Shock (2008 to 2011)",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Holy Field",
+    "url": "https://duelmasters.fandom.com/wiki/Holy_Field",
+    "licence": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "soul-recall",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Soul Recall"
+    ],
+    "ja": [
+     "返霊"
+    ]
+   },
+   "definition": {
+    "en": "When this attacks, you may put # cards from your graveyard on the bottom of your deck to use its marked ability."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "Sengoku Saga to Psychic Shock (2008 to 2011)",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Soul Recall",
+    "url": "https://duelmasters.fandom.com/wiki/Soul_Recall",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "45214"
+   ]
+  },
+  {
+   "id": "mana-reburst",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Mana Reburst"
+    ],
+    "ja": [
+     "マナ爆誕"
+    ]
+   },
+   "definition": {
+    "en": "You may summon this creature from your mana zone by paying #."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "Sengoku Saga to Psychic Shock (2008 to 2011)",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Mana Reburst",
+    "url": "https://duelmasters.fandom.com/wiki/Mana_Reburst",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "39622",
+    "33279",
+    "31804"
+   ]
+  },
+  {
+   "id": "solemn-duty",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Solemn Duty"
+    ],
+    "ja": [
+     "仁義"
+    ]
+   },
+   "definition": {
+    "en": "Whenever another of your creatures leaves the battle zone or your mana zone, you may use this creature's marked ability."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "Sengoku Saga to Psychic Shock (2008 to 2011)",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Solemn Duty",
+    "url": "https://duelmasters.fandom.com/wiki/Solemn_Duty",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "38770"
+   ]
+  },
+  {
+   "id": "no-choice",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "No Choice"
+    ],
+    "ja": [
+     "ノー・チョイス"
+    ]
+   },
+   "definition": {
+    "en": "If any player has no cards in hand, this gets its marked ability."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "Sengoku Saga to Psychic Shock (2008 to 2011)",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): No Choice",
+    "url": "https://duelmasters.fandom.com/wiki/No_Choice",
+    "licence": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "psychic-link",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Psychic Link"
+    ],
+    "ja": [
+     "覚醒リンク"
+    ]
+   },
+   "definition": {
+    "en": "At the start of your turn, if the named psychic creatures are in the battle zone, they link and flip into a psychic super creature."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "Episode 1 to Episode 3 (2011 to 2014)",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Psychic Link",
+    "url": "https://duelmasters.fandom.com/wiki/Psychic_Link",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "43933",
+    "40386",
+    "38695"
+   ]
+  },
+  {
+   "id": "hunting",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Hunting"
+    ],
+    "ja": [
+     "ハンティング"
+    ]
+   },
+   "definition": {
+    "en": "While battling, +1000 power for each of your Hunters in the battle zone."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "Episode 1 to Episode 3 (2011 to 2014)",
+   "match": "declared",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Hunting",
+    "url": "https://duelmasters.fandom.com/wiki/Hunting",
+    "licence": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "space-charge",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Space Charge"
+    ],
+    "ja": [
+     "スペース・チャージ"
+    ]
+   },
+   "definition": {
+    "en": "Whenever you put a card of the stated civilization into your mana zone, you may use the marked ability."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "Episode 1 to Episode 3 (2011 to 2014)",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Space Charge",
+    "url": "https://duelmasters.fandom.com/wiki/Space_Charge",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "49037",
+    "48943",
+    "42944",
+    "39316",
+    "38770"
+   ]
+  },
+  {
+   "id": "gachinko-judge",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Gachinko Judge"
+    ],
+    "ja": [
+     "ガチンコ・ジャッジ"
+    ]
+   },
+   "definition": {
+    "en": "Each player reveals the top card of their deck and puts it on the bottom; you win if yours costs the same or more. Winning gives the stated effect."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "Episode 1 to Episode 3 (2011 to 2014)",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Gachinko Judge",
+    "url": "https://duelmasters.fandom.com/wiki/Gachinko_Judge",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rules_ref": [
+    "701.21"
+   ],
+   "rulings": [
+    "49435",
+    "48941",
+    "48940",
+    "48931",
+    "48930",
+    "47365",
+    "46812",
+    "44669",
+    "44589",
+    "43489",
+    "43225",
+    "43223",
+    "43222",
+    "42923",
+    "42846",
+    "42894",
+    "42893",
+    "42524",
+    "40502",
+    "40471",
+    "39889",
+    "38694",
+    "38656",
+    "38625",
+    "38589",
+    "33717",
+    "33623"
+   ]
+  },
+  {
+   "id": "attack-chance",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Attack Chance"
+    ],
+    "ja": [
+     "アタック・チャンス"
+    ]
+   },
+   "definition": {
+    "en": "When one of your stated creatures attacks, you may cast this spell for free."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "Episode 1 to Episode 3 (2011 to 2014)",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Attack Chance",
+    "url": "https://duelmasters.fandom.com/wiki/Attack_Chance",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rules_ref": [
+    "112.3f"
+   ],
+   "rulings": [
+    "48945",
+    "48933",
+    "48932",
+    "43066",
+    "42644",
+    "42643",
+    "42506",
+    "40609",
+    "40470",
+    "40469",
+    "40266",
+    "40265",
+    "39867",
+    "31806"
+   ]
+  },
+  {
+   "id": "eternal-omega",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Eternal Omega",
+     "Eternal Ω"
+    ],
+    "ja": [
+     "エターナル・Ω"
+    ]
+   },
+   "definition": {
+    "en": "When this creature would leave the battle zone, return it to your hand instead."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "Episode 1 to Episode 3 (2011 to 2014)",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Eternal Omega",
+    "url": "https://duelmasters.fandom.com/wiki/Eternal_Omega",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "49069",
+    "49068",
+    "44183",
+    "43584",
+    "40288",
+    "39133",
+    "38648",
+    "31768"
+   ]
+  },
+  {
+   "id": "doron-go",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Doron Go"
+    ],
+    "ja": [
+     "ドロン・ゴー"
+    ]
+   },
+   "definition": {
+    "en": "When this exile creature is destroyed, you may put an exile creature sharing the stated name part from your hand into the battle zone."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "Episode 1 to Episode 3 (2011 to 2014)",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Doron Go",
+    "url": "https://duelmasters.fandom.com/wiki/Doron_Go",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "43762",
+    "43761",
+    "43758",
+    "43757",
+    "43756",
+    "39986",
+    "39985",
+    "39984"
+   ]
+  },
+  {
+   "id": "shield-go",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Shield Go"
+    ],
+    "ja": [
+     "シールド・ゴー"
+    ]
+   },
+   "definition": {
+    "en": "When this creature is destroyed, put it face up into your shield zone. When it leaves the shields, it goes to the graveyard."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "Episode 1 to Episode 3 (2011 to 2014)",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Shield Go",
+    "url": "https://duelmasters.fandom.com/wiki/Shield_Go",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "40894",
+    "40671",
+    "39385",
+    "38636",
+    "33517"
+   ]
+  },
+  {
+   "id": "kourin",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Kourin"
+    ],
+    "ja": [
+     "光臨"
+    ]
+   },
+   "definition": {
+    "en": "At the end of your turn, if this creature is tapped, search your deck for a stated creature and put it into the battle zone."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "Episode 1 to Episode 3 (2011 to 2014)",
+   "match": "declared",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Kourin",
+    "url": "https://duelmasters.fandom.com/wiki/Kourin",
+    "licence": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "mana-arms",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Mana Arms"
+    ],
+    "ja": [
+     "マナ武装"
+    ]
+   },
+   "pattern": {
+    "en": "Mana [Aa]rms \\d+",
+    "ja": "マナ武装\\s?\\d+"
+   },
+   "definition": {
+    "en": "If you have # or more cards of the stated civilization in your mana zone, you get the extra effect. Rewards mono- or two-colour decks."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "Dragon Saga to Revolution Final (2014 to 2017)",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Mana Arms",
+    "url": "https://duelmasters.fandom.com/wiki/Mana_Arms",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "49219",
+    "45939",
+    "42537",
+    "42536",
+    "42399",
+    "42397",
+    "41750",
+    "41290",
+    "41264",
+    "40637",
+    "40636",
+    "40375",
+    "40248",
+    "40244",
+    "39774",
+    "39682",
+    "39344",
+    "39160",
+    "38764",
+    "38700",
+    "38643",
+    "33628",
+    "31805",
+    "31588"
+   ]
+  },
+  {
+   "id": "dragsolution",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Dragsolution"
+    ],
+    "ja": [
+     "龍解"
+    ]
+   },
+   "definition": {
+    "en": "A Dragheart weapon or fortress flips into its Dragheart creature side when the printed condition is met."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "Dragon Saga to Revolution Final (2014 to 2017)",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Dragsolution",
+    "url": "https://duelmasters.fandom.com/wiki/Dragsolution",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rules_ref": [
+    "701.22"
+   ],
+   "rulings": [
+    "47676",
+    "47675",
+    "47674",
+    "46809",
+    "46620",
+    "45089",
+    "45080",
+    "44185",
+    "44181",
+    "44098",
+    "44097",
+    "42960",
+    "42484",
+    "42408",
+    "42404",
+    "42403",
+    "42397",
+    "42394",
+    "41264",
+    "40156",
+    "34399",
+    "34237",
+    "38731",
+    "38728",
+    "38725",
+    "38724",
+    "38723",
+    "38722",
+    "38721",
+    "33528",
+    "32925"
+   ]
+  },
+  {
+   "id": "escape",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Escape"
+    ],
+    "ja": [
+     "エスケープ"
+    ]
+   },
+   "definition": {
+    "en": "When this creature would be destroyed, you may put one of your shields into your hand instead. That shield's Shield Trigger can't be used."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "Dragon Saga to Revolution Final (2014 to 2017)",
+   "match": "declared",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Escape",
+    "url": "https://duelmasters.fandom.com/wiki/Escape",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "49860",
+    "49858",
+    "49400",
+    "48491",
+    "46624",
+    "46606",
+    "46567",
+    "46566",
+    "45910",
+    "45562",
+    "45548",
+    "42523",
+    "41472",
+    "40498",
+    "40497",
+    "40238",
+    "39095"
+   ]
+  },
+  {
+   "id": "recycle",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Recycle"
+    ],
+    "ja": [
+     "リサイクル"
+    ]
+   },
+   "definition": {
+    "en": "You may cast this spell from your graveyard by paying the stated cost; afterwards it goes to the bottom of your deck."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "Dragon Saga to Revolution Final (2014 to 2017)",
+   "match": "declared",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Recycle",
+    "url": "https://duelmasters.fandom.com/wiki/Recycle",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "48945"
+   ]
+  },
+  {
+   "id": "revolution",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Revolution"
+    ],
+    "ja": [
+     "革命"
+    ]
+   },
+   "pattern": {
+    "en": "Revolution \\d+(?! Trigger)",
+    "ja": "革命\\d+(?!トリガー)"
+   },
+   "definition": {
+    "en": "If you have # shields or fewer, you get the extra effect. Revolution 0 is the extreme version."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "Dragon Saga to Revolution Final (2014 to 2017)",
+   "match": "pattern",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Revolution",
+    "url": "https://duelmasters.fandom.com/wiki/Revolution",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "47463",
+    "45448",
+    "45148",
+    "45147",
+    "45146",
+    "45073",
+    "44344",
+    "41162",
+    "40500",
+    "40365",
+    "40170",
+    "39785",
+    "39741",
+    "39312",
+    "38661"
+   ]
+  },
+  {
+   "id": "revolution-0-trigger",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Revolution 0 Trigger"
+    ],
+    "ja": [
+     "革命0トリガー"
+    ]
+   },
+   "definition": {
+    "en": "When an opponent's creature attacks you while you have no shields, you may use this from your hand for free."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "Dragon Saga to Revolution Final (2014 to 2017)",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Revolution 0 Trigger",
+    "url": "https://duelmasters.fandom.com/wiki/Revolution_0_Trigger",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "46967",
+    "46956",
+    "46830",
+    "45790",
+    "45270",
+    "45269",
+    "44391",
+    "44364",
+    "42934",
+    "42933",
+    "42661",
+    "42060",
+    "40249",
+    "40169",
+    "39799",
+    "39798",
+    "39796",
+    "39662",
+    "39324",
+    "34382",
+    "33435",
+    "33298"
+   ]
+  },
+  {
+   "id": "invasion",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Invasion"
+    ],
+    "ja": [
+     "侵略"
+    ]
+   },
+   "pattern": {
+    "en": "[Ii]nvasion",
+    "ja": "侵略(?!者)"
+   },
+   "definition": {
+    "en": "When one of your creatures of the stated type attacks, you may put this evolution creature from your hand on top of it. It continues the attack."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "Dragon Saga to Revolution Final (2014 to 2017)",
+   "match": "pattern",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Invasion",
+    "url": "https://duelmasters.fandom.com/wiki/Invasion",
+    "licence": "CC BY-SA 3.0"
+   },
+   "notes": [
+    "Invasion against Revolution Change: Invasion stacks an evolution creature on the attacker (the attacker stays under it, and the stack keeps any tapped state and the attack); Revolution Change swaps, returning the attacker to the hand, and the new creature need not be an evolution."
+   ],
+   "rulings": [
+    "49030",
+    "48937",
+    "48739",
+    "48151",
+    "47374",
+    "46398",
+    "46397",
+    "46394",
+    "46244",
+    "46242",
+    "46238",
+    "46237",
+    "46236",
+    "46137",
+    "46119",
+    "45896",
+    "45798",
+    "44829",
+    "44828",
+    "44670",
+    "44669",
+    "43945",
+    "43745",
+    "42940",
+    "42923",
+    "42499",
+    "42498",
+    "42363",
+    "41447",
+    "41284",
+    "40899",
+    "40837",
+    "40660",
+    "40646",
+    "40624",
+    "40623",
+    "40469",
+    "40451",
+    "40437",
+    "40436",
+    "40435",
+    "40414",
+    "40372",
+    "40266",
+    "40263",
+    "40262",
+    "40241",
+    "40234",
+    "40194",
+    "40156",
+    "40286",
+    "40285",
+    "40284",
+    "39850",
+    "39436",
+    "39434",
+    "39414",
+    "39356",
+    "39354",
+    "39351",
+    "39338",
+    "39127",
+    "39126",
+    "39097",
+    "39072",
+    "38776",
+    "34321",
+    "34244",
+    "38715",
+    "38660",
+    "38659",
+    "38633",
+    "38607",
+    "38559",
+    "32145",
+    "32144"
+   ]
+  },
+  {
+   "id": "s-rank-invasion",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "S-Rank Invasion"
+    ],
+    "ja": [
+     "S級侵略"
+    ]
+   },
+   "definition": {
+    "en": "Invasion that can also come from another zone, such as the graveyard."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "Dragon Saga to Revolution Final (2014 to 2017)",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): S-Rank Invasion",
+    "url": "https://duelmasters.fandom.com/wiki/S-Rank_Invasion",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "48937",
+    "48751",
+    "47918",
+    "47909",
+    "47351",
+    "46860",
+    "45087",
+    "45075",
+    "43860",
+    "43067",
+    "42644",
+    "42643",
+    "42638",
+    "40847",
+    "40532",
+    "40531",
+    "40285",
+    "39974",
+    "39841",
+    "39327",
+    "39326",
+    "33290",
+    "33265"
+   ]
+  },
+  {
+   "id": "revolution-change",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Revolution Change"
+    ],
+    "ja": [
+     "革命チェンジ"
+    ]
+   },
+   "definition": {
+    "en": "When one of your creatures of the stated type attacks, you may swap it with this creature from your hand. The attacker returns to your hand; this one takes over the attack."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "Dragon Saga to Revolution Final (2014 to 2017)",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Revolution Change",
+    "url": "https://duelmasters.fandom.com/wiki/Revolution_Change",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "49934",
+    "49841",
+    "49839",
+    "49834",
+    "49214",
+    "49148",
+    "49076",
+    "49074",
+    "49073",
+    "49072",
+    "49069",
+    "49033",
+    "49030",
+    "48947",
+    "48946",
+    "48937",
+    "48936",
+    "48908",
+    "48952",
+    "48746",
+    "48743",
+    "48150",
+    "48140",
+    "47950",
+    "47683",
+    "47498",
+    "47079",
+    "46816",
+    "46815",
+    "46511",
+    "46235",
+    "45932",
+    "45895",
+    "45600",
+    "45561",
+    "45547",
+    "45513",
+    "45225",
+    "45220",
+    "45215",
+    "45214",
+    "45090",
+    "44827",
+    "44749",
+    "44748",
+    "44747",
+    "44746",
+    "44369",
+    "44367",
+    "44214",
+    "44208",
+    "44207",
+    "44183",
+    "44121",
+    "44114",
+    "43944",
+    "43463",
+    "43067",
+    "42846",
+    "42499",
+    "42498",
+    "42489",
+    "42407",
+    "42052",
+    "41430",
+    "41268",
+    "40968",
+    "40856",
+    "40837",
+    "40835",
+    "40680",
+    "40364",
+    "40250",
+    "40243",
+    "40242",
+    "40194",
+    "40165",
+    "40164",
+    "40156",
+    "40284",
+    "40142",
+    "39958",
+    "39957",
+    "39685",
+    "39567",
+    "39414",
+    "39356",
+    "39355",
+    "39353",
+    "39352",
+    "39120",
+    "39119",
+    "39071",
+    "39067",
+    "39038",
+    "39037",
+    "39036",
+    "34381",
+    "34321",
+    "34245",
+    "38729",
+    "38715",
+    "38700",
+    "38639",
+    "38602",
+    "31939",
+    "31777",
+    "31676",
+    "31548"
+   ]
+  },
+  {
+   "id": "seal-and-forbidden-liberate",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Seal and Forbidden Liberate",
+     "Forbidden Liberate"
+    ],
+    "ja": [
+     "封印",
+     "禁断解放"
+    ]
+   },
+   "definition": {
+    "en": "A forbidden card enters with face-down seal cards on it; when all seals are removed, it flips into a forbidden creature. See `card-types`."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "Dragon Saga to Revolution Final (2014 to 2017)",
+   "match": "declared",
+   "label": "Seal and Forbidden Liberate (封印 / 禁断解放)",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Forbidden Creature",
+    "url": "https://duelmasters.fandom.com/wiki/Forbidden_Creature",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rules_ref": [
+    "116",
+    "701.25"
+   ],
+   "rulings": [
+    "48902",
+    "46066",
+    "44668",
+    "43080",
+    "42952",
+    "42951",
+    "39338"
+   ]
+  },
+  {
+   "id": "bad-action-dynamite",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Bad Action Dynamite",
+     "B.A.D."
+    ],
+    "ja": [
+     "B・A・D",
+     "バッドアクションダイナマイト"
+    ]
+   },
+   "definition": {
+    "en": "You may reduce this creature's summon cost by #; if you do, destroy it at the end of the turn."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "New Chapter to Gacharange Series (2017 to 2020)",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Bad Action Dynamite",
+    "url": "https://duelmasters.fandom.com/wiki/Bad_Action_Dynamite",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "49023",
+    "42503",
+    "41564",
+    "41302",
+    "40893",
+    "33297",
+    "31615",
+    "31557",
+    "31556",
+    "31555",
+    "31554",
+    "31553"
+   ]
+  },
+  {
+   "id": "gate-of-moonless-night",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Gate of Moonless Night",
+     "and Magic Tools"
+    ],
+    "ja": [
+     "無月の門",
+     "魔導具"
+    ]
+   },
+   "definition": {
+    "en": "Magic Tools (Darma creatures and Daspell spells) are a Water/Darkness race. Gate of Moonless Night: when you put a Magic Tool into play, you may choose Magic Tools in your battle zone and graveyard (four cards in all) and summon this creature from your hand or graveyard on top of them for free. Check each card for the exact wording. Variants (無月の門・絶 and others) exist."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "New Chapter to Gacharange Series (2017 to 2020)",
+   "label": "Gate of Moonless Night (無月の門) and Magic Tools (魔導具)",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Gate of Moonless Night",
+    "url": "https://duelmasters.fandom.com/wiki/Gate_of_Moonless_Night",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "49537",
+    "49536",
+    "49535",
+    "49234",
+    "49215",
+    "49089",
+    "48909",
+    "48753",
+    "46612",
+    "45556",
+    "45143",
+    "45076",
+    "45074",
+    "44667",
+    "44346",
+    "44320",
+    "44094",
+    "44093",
+    "44092",
+    "43936",
+    "42954",
+    "42953",
+    "42943",
+    "42941",
+    "42530",
+    "42504",
+    "41806",
+    "41805",
+    "41293",
+    "41292",
+    "41118",
+    "41117",
+    "40655",
+    "40433",
+    "40432",
+    "40431",
+    "40430",
+    "40428",
+    "40426",
+    "39947",
+    "39892",
+    "39677",
+    "39648",
+    "39310",
+    "39117",
+    "39066",
+    "34392",
+    "34387",
+    "38642",
+    "38571",
+    "38562",
+    "33226",
+    "32857",
+    "32567",
+    "32505",
+    "32446",
+    "32426",
+    "32397",
+    "31883",
+    "31823",
+    "31822",
+    "31821",
+    "31820",
+    "31818",
+    "31760",
+    "31735",
+    "31734",
+    "31731",
+    "31730",
+    "31729",
+    "31718",
+    "31713",
+    "31707",
+    "31687",
+    "31670",
+    "31669",
+    "31666",
+    "31665",
+    "31660"
+   ]
+  },
+  {
+   "id": "kizuna",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Kizuna"
+    ],
+    "ja": [
+     "キズナ"
+    ]
+   },
+   "definition": {
+    "en": "When this creature comes out, you may use one of your creatures' marked Kizuna abilities."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "New Chapter to Gacharange Series (2017 to 2020)",
+   "match": "declared",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Kizuna",
+    "url": "https://duelmasters.fandom.com/wiki/Kizuna",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "31635"
+   ]
+  },
+  {
+   "id": "last-burst",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Last Burst"
+    ],
+    "ja": [
+     "ラスト・バースト"
+    ]
+   },
+   "definition": {
+    "en": "When this twinpact's creature side is destroyed, you may cast its spell side for free."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "New Chapter to Gacharange Series (2017 to 2020)",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Last Burst",
+    "url": "https://duelmasters.fandom.com/wiki/Last_Burst",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "47058",
+    "43214",
+    "31778",
+    "31771"
+   ]
+  },
+  {
+   "id": "mega-last-burst",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Mega Last Burst"
+    ],
+    "ja": [
+     "メガ・ラスト・バースト"
+    ]
+   },
+   "definition": {
+    "en": "Like Last Burst, but it triggers when the creature leaves the battle zone to your hand, mana zone or graveyard."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "New Chapter to Gacharange Series (2017 to 2020)",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Mega Last Burst",
+    "url": "https://duelmasters.fandom.com/wiki/Mega_Last_Burst",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "48502",
+    "48132",
+    "46144",
+    "46126",
+    "46070",
+    "44205",
+    "44204",
+    "44203",
+    "44202",
+    "43867",
+    "43794",
+    "43769",
+    "43768",
+    "43767"
+   ]
+  },
+  {
+   "id": "sabaki-z",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Sabaki Z",
+     "Sabaki Zone"
+    ],
+    "ja": [
+     "サバキZ"
+    ]
+   },
+   "definition": {
+    "en": "When a Judgment Emblem card is added to your hand from your shields, you may discard it to use this card for free."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "New Chapter to Gacharange Series (2017 to 2020)",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Sabaki Z",
+    "url": "https://duelmasters.fandom.com/wiki/Sabaki_Z",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rules_ref": [
+    "112.3d"
+   ],
+   "rulings": [
+    "45078",
+    "44311",
+    "41644",
+    "41318",
+    "40468",
+    "40166",
+    "39111",
+    "31745"
+   ]
+  },
+  {
+   "id": "jokers-change",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Jokers Change"
+    ],
+    "ja": [
+     "Jチェンジ",
+     "J チェンジ"
+    ]
+   },
+   "definition": {
+    "en": "When this creature attacks, you may switch it with a Jokers creature of cost # or less from your mana zone."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "New Chapter to Gacharange Series (2017 to 2020)",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Jokers Change",
+    "url": "https://duelmasters.fandom.com/wiki/Jokers_Change",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "49401",
+    "47497",
+    "47461",
+    "40200",
+    "40164",
+    "39640",
+    "38580",
+    "33264",
+    "32482",
+    "31798",
+    "31777",
+    "31772"
+   ]
+  },
+  {
+   "id": "gr-summon",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "GR summon",
+     "Gacharange Summon",
+     "GR Summon"
+    ],
+    "ja": [
+     "GR召喚"
+    ]
+   },
+   "definition": {
+    "en": "Put the top card of your super GR zone into the battle zone. Many cards from this era do it as an effect."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "New Chapter to Gacharange Series (2017 to 2020)",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Gacharange Summon",
+    "url": "https://duelmasters.fandom.com/wiki/Gacharange_Summon",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rules_ref": [
+    "701.30"
+   ],
+   "rulings": [
+    "46626",
+    "46625",
+    "46622",
+    "45900",
+    "45604",
+    "45581",
+    "45580",
+    "42946",
+    "41550",
+    "41442",
+    "41278",
+    "41272",
+    "41262",
+    "40874",
+    "40828",
+    "40608",
+    "40607",
+    "40497",
+    "40465",
+    "40191",
+    "40185",
+    "39772",
+    "39665",
+    "39631",
+    "39350",
+    "39330",
+    "39318",
+    "39303",
+    "38774",
+    "38759",
+    "34253",
+    "38655",
+    "38622",
+    "38577",
+    "33233",
+    "33072",
+    "33068",
+    "33062",
+    "33059",
+    "33058",
+    "32486",
+    "32453",
+    "32444",
+    "32350",
+    "31941",
+    "31940",
+    "31996"
+   ]
+  },
+  {
+   "id": "kirifudash",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Kirifudash",
+     "Kirifuda ReVo"
+    ],
+    "ja": [
+     "キリフダッシュ",
+     "キリフダReVo"
+    ]
+   },
+   "definition": {
+    "en": "At the end of one of your creatures' attacks, if it broke a shield, you may pay the stated cost to summon or cast this card. Kirifuda ReVo (キリフダReVo) gives a bonus when it arrived that way."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "Ten Kings (2020 to 2021)",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Kirifudash",
+    "url": "https://duelmasters.fandom.com/wiki/Kirifudash",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "47352",
+    "43955",
+    "41664",
+    "40931",
+    "40165",
+    "39963",
+    "39840",
+    "39745",
+    "39660",
+    "39655",
+    "39627",
+    "39141",
+    "39108",
+    "39066",
+    "39065",
+    "39064",
+    "34242",
+    "34240",
+    "34238",
+    "33471",
+    "33466",
+    "33462",
+    "33443",
+    "33433",
+    "33432",
+    "33428",
+    "33427",
+    "33423",
+    "33420",
+    "33337",
+    "33336",
+    "33335",
+    "33333",
+    "33332",
+    "33331",
+    "33327",
+    "33326",
+    "33325",
+    "33324",
+    "33323",
+    "33322"
+   ]
+  },
+  {
+   "id": "dedede-danger-dash",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Dedede Danger Dash"
+    ],
+    "ja": [
+     "D・D・D"
+    ]
+   },
+   "definition": {
+    "en": "When one of your creatures attacks, you may pay the stated cost to play this card from your hand. Like Kirifudash, but it happens as the attack starts, with no shield needing to break."
+   },
+   "games": [
+    "ocg"
+   ],
+   "era": "The Rise of Kings to Royal Road Double (2021 to 2026)",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Dedede Danger Dash",
+    "url": "https://duelmasters.fandom.com/wiki/Dedede_Danger_Dash",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "49839",
+    "49834",
+    "49033",
+    "49031",
+    "48902",
+    "48751",
+    "47950",
+    "47949",
+    "47948",
+    "47947",
+    "47938",
+    "47928",
+    "47927",
+    "47926",
+    "47925",
+    "47924",
+    "47923",
+    "47919",
+    "47918",
+    "47374",
+    "47373",
+    "47372",
+    "47355"
+   ]
+  },
+  {
+   "id": "mugen-climb",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Mugen Climb",
+     "Mugenclimb"
+    ],
+    "ja": [
+     "ムゲンクライム"
+    ]
+   },
+   "definition": {
+    "en": "Summon or cast this from your hand or graveyard by tapping # of your creatures and paying the stated cost."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "Ten Kings (2020 to 2021)",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Mugen Climb",
+    "url": "https://duelmasters.fandom.com/wiki/Mugen_Climb",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "49549",
+    "49022",
+    "44322",
+    "43219",
+    "41664",
+    "41557",
+    "41548",
+    "40657",
+    "40656",
+    "40442",
+    "39644",
+    "39137",
+    "39136",
+    "39106",
+    "39081",
+    "34351",
+    "34243",
+    "38752",
+    "38747",
+    "38746",
+    "38745"
+   ]
+  },
+  {
+   "id": "magibomber",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Magibomber",
+     "Magi Bomber"
+    ],
+    "ja": [
+     "マジボンバー"
+    ]
+   },
+   "definition": {
+    "en": "When this creature attacks, look at the top card of your deck; you may put a creature of cost # or less from there or from your hand into the battle zone."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "Ten Kings (2020 to 2021)",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Magibomber",
+    "url": "https://duelmasters.fandom.com/wiki/Magibomber",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "42408",
+    "41150",
+    "33598",
+    "33395",
+    "33394",
+    "33393"
+   ]
+  },
+  {
+   "id": "buzzrender",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Buzzrender",
+     "Buzz Render"
+    ],
+    "ja": [
+     "バズレンダ"
+    ]
+   },
+   "definition": {
+    "en": "Pay the stated extra cost any number of times as you play it; use the marked ability once plus once per extra payment."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "Ten Kings (2020 to 2021)",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Buzzrender",
+    "url": "https://duelmasters.fandom.com/wiki/Buzzrender",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "46130",
+    "43954",
+    "43363",
+    "42516",
+    "42134",
+    "40938",
+    "40625",
+    "40597",
+    "40441",
+    "39386",
+    "38582",
+    "38581",
+    "33629",
+    "33601",
+    "33593",
+    "33590",
+    "33587",
+    "33586",
+    "33464",
+    "33422",
+    "33416",
+    "33408",
+    "33407",
+    "33406",
+    "33405",
+    "33404"
+   ]
+  },
+  {
+   "id": "galaxyshield",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Galaxyshield",
+     "Galaxy Shield"
+    ],
+    "ja": [
+     "ギャラクシールド"
+    ]
+   },
+   "definition": {
+    "en": "Pay the stated cost to put this face up into your shield zone instead of playing it; at the start of your next turn it is played from there for free."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "Ten Kings (2020 to 2021)",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Galaxyshield",
+    "url": "https://duelmasters.fandom.com/wiki/Galaxyshield",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "49837",
+    "45439",
+    "44372",
+    "43921",
+    "43920",
+    "43919",
+    "40954",
+    "40867",
+    "40606",
+    "40467",
+    "39615",
+    "39431",
+    "33403",
+    "33402",
+    "33400",
+    "33399",
+    "33396"
+   ]
+  },
+  {
+   "id": "onitime",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Onitime",
+     "Oni Time"
+    ],
+    "ja": [
+     "鬼タイム"
+    ]
+   },
+   "definition": {
+    "en": "If you and the opponent have 6 or fewer shields in total, you get the stated effect."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "Ten Kings (2020 to 2021)",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Onitime",
+    "url": "https://duelmasters.fandom.com/wiki/Onitime",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "40672",
+    "40641",
+    "40275",
+    "40251",
+    "39545",
+    "39139",
+    "39100",
+    "39099",
+    "39098",
+    "39095",
+    "34259",
+    "34256",
+    "34254",
+    "34236",
+    "34215",
+    "34214",
+    "34213",
+    "34212",
+    "34211",
+    "33625",
+    "33610",
+    "33609",
+    "33607",
+    "33470",
+    "33437",
+    "33436",
+    "33430",
+    "33429",
+    "33338",
+    "33334"
+   ]
+  },
+  {
+   "id": "star-evolution",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Star Evolution"
+    ],
+    "ja": [
+     "スター進化"
+    ]
+   },
+   "definition": {
+    "en": "Evolution where only the top card leaves when the creature would leave."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "The Rise of Kings to Royal Road Double (2021 to 2026)",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Star Evolution",
+    "url": "https://duelmasters.fandom.com/wiki/Star_Evolution",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rules_ref": [
+    "813"
+   ],
+   "rulings": [
+    "49608",
+    "48748",
+    "47470",
+    "47462",
+    "46507",
+    "45132",
+    "44117",
+    "43874",
+    "43452",
+    "43450",
+    "43350",
+    "43345",
+    "42074",
+    "41657",
+    "41466",
+    "41447",
+    "41445",
+    "41423",
+    "41080",
+    "40920",
+    "40652",
+    "40381",
+    "40273",
+    "40272",
+    "40258",
+    "40255",
+    "40229",
+    "40202",
+    "40197",
+    "40168",
+    "40288",
+    "40287",
+    "40035",
+    "39935",
+    "39833",
+    "39682",
+    "39680",
+    "39572",
+    "39571",
+    "39568",
+    "39567",
+    "39562",
+    "39561",
+    "39559"
+   ]
+  },
+  {
+   "id": "ex-life",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "EX Life"
+    ],
+    "ja": [
+     "EXライフ"
+    ]
+   },
+   "definition": {
+    "en": "As this creature comes out, put the top card of your deck into your shields. When it would leave, put that shield into the graveyard instead."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "The Rise of Kings to Royal Road Double (2021 to 2026)",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): EX Life",
+    "url": "https://duelmasters.fandom.com/wiki/EX_Life",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "49920",
+    "49860",
+    "49607",
+    "49536",
+    "49534",
+    "49531",
+    "49528",
+    "49429",
+    "49412",
+    "49411",
+    "49410",
+    "49405",
+    "48926",
+    "48158",
+    "47926",
+    "46622",
+    "46596",
+    "46592",
+    "46568",
+    "46567",
+    "46566",
+    "45899",
+    "45467",
+    "45270",
+    "45146",
+    "45052",
+    "44750",
+    "44659",
+    "44311",
+    "43594",
+    "43593",
+    "43338",
+    "42663",
+    "42662",
+    "42649",
+    "42647",
+    "42645",
+    "42635",
+    "42529",
+    "42491",
+    "42075",
+    "42017",
+    "41635",
+    "41568",
+    "41161",
+    "41150",
+    "40897",
+    "40839",
+    "40681",
+    "40679",
+    "40673",
+    "40672",
+    "40665",
+    "40544",
+    "40536",
+    "40526",
+    "40500",
+    "40495",
+    "40494",
+    "40493",
+    "40462",
+    "40457",
+    "40401",
+    "40396",
+    "40258",
+    "40196",
+    "40035",
+    "39862",
+    "39764",
+    "39687",
+    "39685",
+    "39656",
+    "39553",
+    "39552",
+    "39551",
+    "39550",
+    "39549",
+    "39548",
+    "39547",
+    "39546",
+    "39544",
+    "39543",
+    "39537"
+   ]
+  },
+  {
+   "id": "shinkarise",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Shinkarise",
+     "Shinka Rise"
+    ],
+    "ja": [
+     "シンカライズ"
+    ]
+   },
+   "definition": {
+    "en": "You may evolve onto this Tamaseed as if it were a creature."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "The Rise of Kings to Royal Road Double (2021 to 2026)",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Shinkarise",
+    "url": "https://duelmasters.fandom.com/wiki/Shinkarise",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "45789",
+    "41081",
+    "41077",
+    "41075"
+   ]
+  },
+  {
+   "id": "abyss-rush",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Abyss Rush"
+    ],
+    "ja": [
+     "アビスラッシュ"
+    ]
+   },
+   "definition": {
+    "en": "You may summon this creature from your graveyard; if you do, it can attack players this turn and goes to the bottom of your deck at the end of the turn."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "The Rise of Kings to Royal Road Double (2021 to 2026)",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Abyss Rush",
+    "url": "https://duelmasters.fandom.com/wiki/Abyss_Rush",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "48911",
+    "47484",
+    "46393",
+    "46073",
+    "45082",
+    "44826",
+    "43340",
+    "43339",
+    "43245",
+    "42084",
+    "42083",
+    "42055",
+    "42054",
+    "41987",
+    "41986",
+    "41984"
+   ]
+  },
+  {
+   "id": "ninja-change",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Ninja Change"
+    ],
+    "ja": [
+     "ニンジャ・チェンジ"
+    ]
+   },
+   "definition": {
+    "en": "When an opponent's creature attacks or blocks, you may swap one of your creatures of cost # or more for this Shinobi from your hand."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "The Rise of Kings to Royal Road Double (2021 to 2026)",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Ninja Change",
+    "url": "https://duelmasters.fandom.com/wiki/Ninja_Change",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "48752",
+    "43304",
+    "43303",
+    "43302",
+    "43301",
+    "43300",
+    "43299",
+    "43298"
+   ]
+  },
+  {
+   "id": "crystal-charger",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Crystal Charger"
+    ],
+    "ja": [
+     "水晶チャージャー"
+    ]
+   },
+   "definition": {
+    "en": "Charger, but the spell goes into your mana zone face down."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "The Rise of Kings to Royal Road Double (2021 to 2026)",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Crystal Charger",
+    "url": "https://duelmasters.fandom.com/wiki/Crystal_Charger",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "46812",
+    "46233",
+    "46231"
+   ]
+  },
+  {
+   "id": "friend-burst",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Friend Burst"
+    ],
+    "ja": [
+     "フレンド・バースト"
+    ]
+   },
+   "pattern": {
+    "en": "(?:[A-Z][\\w-]*\\s){1,2}Friend Burst",
+    "ja": "(?:[ァ-ヶー]+[・･]?)+フレンド[・･]?バースト"
+   },
+   "definition": {
+    "en": "When this twinpact's creature comes out, you may tap another of your creatures of the stated race to cast its spell side for free."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "The Rise of Kings to Royal Road Double (2021 to 2026)",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Friend Burst",
+    "url": "https://duelmasters.fandom.com/wiki/Friend_Burst",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "45088",
+    "44323",
+    "44115"
+   ]
+  },
+  {
+   "id": "hyperify",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Hyperify",
+     "and Hyper Mode",
+     "Hyper Mode",
+     "Hyper-Mode"
+    ],
+    "ja": [
+     "ハイパー化",
+     "ハイパーモード"
+    ]
+   },
+   "definition": {
+    "en": "A Hyper Beast taps one of your other creatures during your main step to enter Hyper Mode until the start of your next turn, gaining the extra power and the abilities in the lower half of the card."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "The Rise of Kings to Royal Road Double (2021 to 2026)",
+   "label": "Hyperify (ハイパー化) and Hyper Mode (ハイパーモード)",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Hyperify",
+    "url": "https://duelmasters.fandom.com/wiki/Hyperify",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rules_ref": [
+    "816"
+   ],
+   "rulings": [
+    "49858",
+    "49850",
+    "49088",
+    "49087",
+    "49085",
+    "49084",
+    "49080",
+    "49079",
+    "48761",
+    "48760",
+    "48759",
+    "48489",
+    "48480",
+    "48477",
+    "48475",
+    "48474",
+    "48473",
+    "48471",
+    "48470",
+    "48469",
+    "48468",
+    "48467",
+    "47078",
+    "47076",
+    "47056",
+    "47054",
+    "46618",
+    "46597",
+    "46571",
+    "46570",
+    "46061",
+    "46058",
+    "45579",
+    "45548",
+    "45145",
+    "45140",
+    "45139",
+    "45138",
+    "45137",
+    "45136",
+    "45130",
+    "45120",
+    "45091",
+    "44841",
+    "44840",
+    "44839",
+    "44837",
+    "44836",
+    "44835",
+    "44834",
+    "44833",
+    "44832",
+    "44830",
+    "44829",
+    "44828",
+    "44827",
+    "44825",
+    "44823",
+    "44820"
+   ]
+  },
+  {
+   "id": "hyper-energy",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Hyper Energy"
+    ],
+    "ja": [
+     "ハイパーエナジー"
+    ]
+   },
+   "definition": {
+    "en": "As you play this, you may tap any number of your creatures with different costs; it costs 2 less for each (minimum 1)."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "The Rise of Kings to Royal Road Double (2021 to 2026)",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Hyper Energy",
+    "url": "https://duelmasters.fandom.com/wiki/Hyper_Energy",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "45936",
+    "45473",
+    "45472",
+    "45437"
+   ]
+  },
+  {
+   "id": "counterattack",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Counterattack"
+    ],
+    "ja": [
+     "逆転撃"
+    ]
+   },
+   "definition": {
+    "en": "When a creature attacks you, you may cast this spell from your hand for free, then pay the stated cost at the start of your next turn. If you can't pay, you lose the game."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "The Rise of Kings to Royal Road Double (2021 to 2026)",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Counterattack",
+    "url": "https://duelmasters.fandom.com/wiki/Counterattack",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "49230",
+    "49149",
+    "48289",
+    "47682",
+    "46617",
+    "46616",
+    "45459",
+    "45458",
+    "45457",
+    "45456",
+    "45455",
+    "45454",
+    "45453",
+    "45450",
+    "45448"
+   ]
+  },
+  {
+   "id": "teleport-summon",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Teleport Summon"
+    ],
+    "ja": [
+     "跳次元召喚"
+    ]
+   },
+   "definition": {
+    "en": "Summon a creature of cost # or less from your hyperspatial zone, with its cost paid, if your mana has all its civilizations."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "The Rise of Kings to Royal Road Double (2021 to 2026)",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Teleport Summon",
+    "url": "https://duelmasters.fandom.com/wiki/Teleport_Summon",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "49433",
+    "48154",
+    "48153"
+   ]
+  },
+  {
+   "id": "duelist",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Duelist"
+    ],
+    "ja": [
+     "デュエリスト"
+    ]
+   },
+   "definition": {
+    "en": "Once per turn, play a Duelmate card of the stated race from your hyperspatial zone for free if its cost is no more than the number of cards in your mana zone."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "The Rise of Kings to Royal Road Double (2021 to 2026)",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Duelist",
+    "url": "https://duelmasters.fandom.com/wiki/Duelist",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rules_ref": [
+    "317"
+   ],
+   "rulings": [
+    "48148",
+    "48144",
+    "48143",
+    "48138",
+    "48137",
+    "48136",
+    "40858"
+   ]
+  },
+  {
+   "id": "zet-rush",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Zet Rush"
+    ],
+    "ja": [
+     "Zラッシュ"
+    ]
+   },
+   "definition": {
+    "en": "Whenever any shield leaves a shield zone (either player's), this Hyper Beast enters Hyper Mode until the start of your next turn."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "Exdream Series (2026 to now)",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Zet Rush",
+    "url": "https://duelmasters.fandom.com/wiki/Zet_Rush",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "49918",
+    "49858",
+    "49851",
+    "49085",
+    "49079",
+    "49074",
+    "48760",
+    "48753",
+    "48741",
+    "48477",
+    "48472",
+    "48467",
+    "48466"
+   ]
+  },
+  {
+   "id": "muteki",
+   "kind": "term",
+   "names": {
+    "en": [
+     "無敵 (muteki, \"invincible\")"
+    ],
+    "ja": [
+     "無敵"
+    ]
+   },
+   "definition": {
+    "en": "A name category on some Outrage exile cards (《無敵 ドン・カツドン》 and others), not a rules keyword."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "Terms players use that aren't keywords",
+   "match": "none",
+   "label": "無敵 (muteki, \"invincible\")",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Keyword",
+    "url": "https://duelmasters.fandom.com/wiki/Keyword",
+    "licence": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "kirifuda",
+   "kind": "term",
+   "names": {
+    "en": [
+     "Kirifuda (切札)"
+    ],
+    "ja": [
+     "Kirifuda"
+    ]
+   },
+   "definition": {
+    "en": "\"Trump card\": a deck's main finisher, and the family name of the series' protagonists. As a rules word it appears only inside keyword names such as Kirifudash."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "Terms players use that aren't keywords",
+   "match": "none",
+   "label": "Kirifuda (切札)",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Keyword",
+    "url": "https://duelmasters.fandom.com/wiki/Keyword",
+    "licence": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "basic-actions",
+   "kind": "term",
+   "names": {
+    "en": [
+     "Direct attack, break, tap, untap, destroy, discard, mana boost"
+    ],
+    "ja": []
+   },
+   "definition": {
+    "en": "Basic game actions; see `basics`."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": "Terms players use that aren't keywords",
+   "match": "none",
+   "label": "Direct attack, break, tap, untap, destroy, discard, mana boost",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Keyword",
+    "url": "https://duelmasters.fandom.com/wiki/Keyword",
+    "licence": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "sasagale",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Sasagale"
+    ],
+    "ja": [
+     "ササゲール"
+    ]
+   },
+   "definition": {
+    "en": "While summoning a Dispector, you may reduce its cost by #; if you do, destroy this creature. That Dispector can't cost 0 or less."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Sasagale",
+    "url": "https://duelmasters.fandom.com/wiki/Sasagale",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "49549",
+    "49527",
+    "49526",
+    "49432",
+    "49431",
+    "46628",
+    "46627",
+    "45605",
+    "44192",
+    "43763",
+    "43596",
+    "43585",
+    "42649",
+    "42648",
+    "42647",
+    "42636",
+    "40586",
+    "40239",
+    "39542",
+    "39541",
+    "39540",
+    "39539",
+    "39538"
+   ]
+  },
+  {
+   "id": "galaxy-go",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Galaxy Go"
+    ],
+    "ja": [
+     "ギャラクシーGO"
+    ]
+   },
+   "definition": {
+    "en": "At the start of your turn, if this card is face up in your shields, it is summoned or cast with its cost paid. The second half of Galaxyshield; not printed on cards as a keyword."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Galaxy Go",
+    "url": "https://duelmasters.fandom.com/wiki/Galaxy_Go",
+    "licence": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "smash-burst",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Smash Burst"
+    ],
+    "ja": [
+     "スマッシュ・バースト"
+    ]
+   },
+   "definition": {
+    "en": "Whenever this creature attacks, you may cast its spell side for no cost, keeping the creature in the battle zone."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Smash Burst",
+    "url": "https://duelmasters.fandom.com/wiki/Smash_Burst",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "48746",
+    "46947",
+    "45549",
+    "44369",
+    "44368",
+    "44367",
+    "43861",
+    "38776",
+    "31950",
+    "31826"
+   ]
+  },
+  {
+   "id": "super-soul-cross",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Super Soul Cross"
+    ],
+    "ja": [
+     "超魂X",
+     "超魂クロス"
+    ]
+   },
+   "definition": {
+    "en": "If this is under a creature, that creature also gets the stated ability."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Super Soul Cross",
+    "url": "https://duelmasters.fandom.com/wiki/Super_Soul_Cross",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rules_ref": [
+    "818"
+   ],
+   "rulings": [
+    "49926",
+    "47904",
+    "47053",
+    "46533",
+    "46531",
+    "46530",
+    "46529",
+    "46528"
+   ]
+  },
+  {
+   "id": "vividdraw",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Vividdraw"
+    ],
+    "ja": [
+     "ビビッドロー"
+    ]
+   },
+   "definition": {
+    "en": "During your turn, when you draw this before you attack, you may reveal it face up. If you do, you may pay the stated cost to use it this turn."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Vividdraw",
+    "url": "https://duelmasters.fandom.com/wiki/Vividdraw",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "40964",
+    "40940",
+    "40504",
+    "40447",
+    "39425",
+    "39387",
+    "39104",
+    "39101",
+    "34242",
+    "34197",
+    "38754",
+    "38753"
+   ]
+  },
+  {
+   "id": "fushigiverse",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Fushigiverse"
+    ],
+    "ja": [
+     "フシギバース"
+    ]
+   },
+   "definition": {
+    "en": "You may put one of your creatures into your mana zone tapped to summon this creature from your graveyard for the stated cost minus that creature's cost. It can't cost less than 1."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Fushigiverse",
+    "url": "https://duelmasters.fandom.com/wiki/Fushigiverse",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "44322",
+    "44108",
+    "43219",
+    "41666",
+    "40932",
+    "40442",
+    "40233",
+    "40183",
+    "40182",
+    "40180",
+    "40178",
+    "40176",
+    "40175",
+    "40174",
+    "40173",
+    "40172",
+    "39795",
+    "39384",
+    "39089",
+    "33462",
+    "33414",
+    "33413",
+    "33412",
+    "33411",
+    "33410",
+    "33409"
+   ]
+  },
+  {
+   "id": "yobinion",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Yobinion"
+    ],
+    "ja": [
+     "ヨビニオン"
+    ]
+   },
+   "definition": {
+    "en": "When you summon this creature, you may reveal cards from the top of your deck until you reveal a creature that costs less than this one and put that creature into the battle zone. The rest go on the bottom of your deck, shuffled."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Yobinion",
+    "url": "https://duelmasters.fandom.com/wiki/Yobinion",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "49538",
+    "47465",
+    "45942",
+    "45941",
+    "45940",
+    "45938",
+    "45937",
+    "45265",
+    "45264",
+    "45263"
+   ]
+  },
+  {
+   "id": "abarechain",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Abarechain"
+    ],
+    "ja": [
+     "アバレチェーン"
+    ]
+   },
+   "definition": {
+    "en": "Whenever any of your creatures attacks, if it's the first attack this turn, you get the stated effect."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Abarechain",
+    "url": "https://duelmasters.fandom.com/wiki/Abarechain",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "41152",
+    "39420",
+    "39134",
+    "39128",
+    "39113",
+    "39073",
+    "39072",
+    "39071",
+    "34336",
+    "34323",
+    "34228",
+    "38757"
+   ]
+  },
+  {
+   "id": "dynamo",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Dynamo"
+    ],
+    "ja": [
+     "ダイナモ"
+    ]
+   },
+   "definition": {
+    "en": "At the beginning of a battle, or whenever this creature can attack, you may tap it to add its power and abilities to one of your other Dynamos until the end of the turn."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": null,
+   "match": "declared",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Dynamo (Keyword)",
+    "url": "https://duelmasters.fandom.com/wiki/Dynamo_(Keyword)",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "43929",
+    "43928",
+    "43927",
+    "43926",
+    "43925",
+    "33291",
+    "32429"
+   ]
+  },
+  {
+   "id": "oshiokimoon",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Oshiokimoon"
+    ],
+    "ja": [
+     "オシオキムーン"
+    ]
+   },
+   "definition": {
+    "en": "Whenever a card leaves your shield zone, you get the stated effect."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Oshiokimoon",
+    "url": "https://duelmasters.fandom.com/wiki/Oshiokimoon",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "46624",
+    "46566",
+    "39428",
+    "39105",
+    "39074",
+    "34328",
+    "34246",
+    "34209",
+    "34205",
+    "34201",
+    "34200",
+    "38756",
+    "38755"
+   ]
+  },
+  {
+   "id": "jokers-over-explode",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Jokers Over Explode"
+    ],
+    "ja": [
+     "J・O・E",
+     "ジョーカーズ・オーバー・エクスプロード"
+    ]
+   },
+   "definition": {
+    "en": "You may reduce this creature's summon cost by #. If you do, at the end of the turn put it on the bottom of your deck and draw a card."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Jokers Over Explode",
+    "url": "https://duelmasters.fandom.com/wiki/Jokers_Over_Explode",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "49543",
+    "49425",
+    "49424",
+    "49423",
+    "33326",
+    "31765",
+    "31597",
+    "31593",
+    "31592",
+    "31591",
+    "31590"
+   ]
+  },
+  {
+   "id": "great-sin-of-moonless-night",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Great Sin of Moonless Night"
+    ],
+    "ja": [
+     "無月の大罪"
+    ]
+   },
+   "definition": {
+    "en": "You may reduce the cost of using this card by #. If you do, destroy one of your creatures at the end of your turn."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Great Sin of Moonless Night",
+    "url": "https://duelmasters.fandom.com/wiki/Great_Sin_of_Moonless_Night",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "41173",
+    "32453",
+    "32006",
+    "31997",
+    "31972"
+   ]
+  },
+  {
+   "id": "crystal-soul",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Crystal Soul"
+    ],
+    "ja": [
+     "水晶ソウル"
+    ]
+   },
+   "definition": {
+    "en": "While you are using this card, the mana number of the face-down cards in your mana zone becomes #."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Crystal Soul",
+    "url": "https://duelmasters.fandom.com/wiki/Crystal_Soul",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "45912",
+    "44611"
+   ]
+  },
+  {
+   "id": "kizuna-plus",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Kizuna Plus"
+    ],
+    "ja": [
+     "キズナプラス"
+    ]
+   },
+   "definition": {
+    "en": "Whenever this creature attacks, you may put a card under it into your graveyard. If you do, use this creature's and one of your other creature's Kizuna abilities."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Kizuna Plus",
+    "url": "https://duelmasters.fandom.com/wiki/Kizuna_Plus",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "31635",
+    "31608",
+    "31596",
+    "31595",
+    "31594"
+   ]
+  },
+  {
+   "id": "kizuna-comp",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Kizuna Comp"
+    ],
+    "ja": [
+     "キズナコンプ"
+    ]
+   },
+   "definition": {
+    "en": "Whenever this creature attacks, you may use any number of your creatures' Kizuna abilities."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Kizuna Comp",
+    "url": "https://duelmasters.fandom.com/wiki/Kizuna_Comp",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "31637"
+   ]
+  },
+  {
+   "id": "left-god-link",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Left God Link"
+    ],
+    "ja": [
+     "左G・リンク",
+     "左Gリンク"
+    ]
+   },
+   "definition": {
+    "en": "As you put this creature into the battle zone, you may link it to a God with Center God Link or Right God Link. The linked God has each God's power and abilities and is one creature; when it would leave, choose one side instead."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Left God Link",
+    "url": "https://duelmasters.fandom.com/wiki/Left_God_Link",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "49099",
+    "43750",
+    "43475",
+    "41632"
+   ]
+  },
+  {
+   "id": "right-god-link",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Right God Link"
+    ],
+    "ja": [
+     "右G・リンク",
+     "右Gリンク"
+    ]
+   },
+   "definition": {
+    "en": "As you put this creature into the battle zone, you may link it to a God with Center God Link or Left God Link. The linked God has each God's power and abilities and is one creature; when it would leave, choose one side instead."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Right God Link",
+    "url": "https://duelmasters.fandom.com/wiki/Right_God_Link",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "49099",
+    "43752",
+    "43751",
+    "43475",
+    "41632"
+   ]
+  },
+  {
+   "id": "center-god-link",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Center God Link"
+    ],
+    "ja": [
+     "中央G・リンク",
+     "中央Gリンク"
+    ]
+   },
+   "pattern": {
+    "en": "Center God Link \\d+",
+    "ja": "中央G[・･]?リンク\\d+"
+   },
+   "definition": {
+    "en": "As you put a God into the battle zone, you may unlink any number of your Gods, then link this creature to Gods with Right God Link and/or Left God Link."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Center God Link",
+    "url": "https://duelmasters.fandom.com/wiki/Center_God_Link",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "49852",
+    "49099",
+    "43754",
+    "43753",
+    "43752",
+    "43751",
+    "43750",
+    "43483",
+    "43475",
+    "43473",
+    "41639",
+    "41632",
+    "31680"
+   ]
+  },
+  {
+   "id": "link-release",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Link Release"
+    ],
+    "ja": [
+     "リンク解除"
+    ]
+   },
+   "definition": {
+    "en": "When this creature leaves the battle zone, choose one of its psychic cells, return it to your hyperspatial zone and flip the rest of the cards."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Link Release",
+    "url": "https://duelmasters.fandom.com/wiki/Link_Release",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "39037"
+   ]
+  },
+  {
+   "id": "eternal-kappa",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Eternal Kappa"
+    ],
+    "ja": [
+     "エターナル・K"
+    ]
+   },
+   "definition": {
+    "en": "When this creature would leave, you may turn 3 face-down cards in your mana zone face up instead."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Eternal Kappa",
+    "url": "https://duelmasters.fandom.com/wiki/Eternal_Kappa",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "45513"
+   ]
+  },
+  {
+   "id": "life-gate",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Life Gate"
+    ],
+    "ja": [
+     "L・ゲート",
+     "ライフ・ゲート"
+    ]
+   },
+   "definition": {
+    "en": "When this creature would be destroyed, you may return a creature of the stated race from your graveyard to your hand. If you do, put this creature on the bottom of your deck instead."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Life Gate",
+    "url": "https://duelmasters.fandom.com/wiki/Life_Gate",
+    "licence": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "marshall-touch",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Marshall Touch"
+    ],
+    "ja": [
+     "マーシャル・タッチ"
+    ]
+   },
+   "definition": {
+    "en": "When you put this creature into the battle zone, you may return one of your other creatures in the battle zone to your hand. If you do, use this creature's marked ability."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Marshall Touch",
+    "url": "https://duelmasters.fandom.com/wiki/Marshall_Touch",
+    "licence": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "lost-prism",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Lost Prism"
+    ],
+    "ja": [
+     "ロスト・プリズム"
+    ]
+   },
+   "definition": {
+    "en": "When you put this creature into the battle zone, reveal the top card of your deck. If it's a multicoloured card, put it into your hand."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Lost Prism",
+    "url": "https://duelmasters.fandom.com/wiki/Lost_Prism",
+    "licence": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "cyclone",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Cyclone"
+    ],
+    "ja": [
+     "サイクロン"
+    ]
+   },
+   "definition": {
+    "en": "This turn, if you summoned a creature immediately before casting this spell, it goes into your hand instead of your graveyard."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": null,
+   "match": "declared",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Cyclone",
+    "url": "https://duelmasters.fandom.com/wiki/Cyclone",
+    "licence": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "mana-evolution",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Mana Evolution"
+    ],
+    "ja": [
+     "マナ進化"
+    ]
+   },
+   "definition": {
+    "en": "Choose a creature of the stated kind in your mana zone and put this creature into the battle zone on top of it."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Mana Evolution",
+    "url": "https://duelmasters.fandom.com/wiki/Mana_Evolution",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "49530",
+    "46848",
+    "42630",
+    "41081",
+    "40845",
+    "39564",
+    "31674"
+   ]
+  },
+  {
+   "id": "hand-evolution",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Hand Evolution"
+    ],
+    "ja": [
+     "手札進化"
+    ]
+   },
+   "definition": {
+    "en": "Choose a creature of the stated kind in your hand and put this creature into the battle zone on top of it."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Hand Evolution",
+    "url": "https://duelmasters.fandom.com/wiki/Hand_Evolution",
+    "licence": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "graveyard-evolution",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Graveyard Evolution"
+    ],
+    "ja": [
+     "墓地進化"
+    ]
+   },
+   "definition": {
+    "en": "Choose a creature of the stated kind in your graveyard and put this creature into the battle zone on top of it."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Graveyard Evolution",
+    "url": "https://duelmasters.fandom.com/wiki/Graveyard_Evolution",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "46848",
+    "45141",
+    "41081",
+    "40179",
+    "39675",
+    "39672",
+    "39564",
+    "39123",
+    "38562",
+    "32147"
+   ]
+  },
+  {
+   "id": "deck-evolution",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Deck Evolution"
+    ],
+    "ja": [
+     "デッキ進化"
+    ]
+   },
+   "definition": {
+    "en": "Reveal the top card of your deck. If it's a creature, put this creature into the battle zone on top of it; if it isn't, return this creature to your hand."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Deck Evolution",
+    "url": "https://duelmasters.fandom.com/wiki/Deck_Evolution",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "47078",
+    "47056",
+    "47054",
+    "46943",
+    "43342",
+    "40418",
+    "39646"
+   ]
+  },
+  {
+   "id": "ultimate-evolution",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Ultimate Evolution"
+    ],
+    "ja": [
+     "究極進化"
+    ]
+   },
+   "definition": {
+    "en": "Put this on one of your evolution creatures."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Ultimate Evolution",
+    "url": "https://duelmasters.fandom.com/wiki/Ultimate_Evolution",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "41562",
+    "32495",
+    "31803"
+   ]
+  },
+  {
+   "id": "lunatic-evolution",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Lunatic Evolution"
+    ],
+    "ja": [
+     "ルナティック進化"
+    ]
+   },
+   "definition": {
+    "en": "During play, a Lunatic creature evolves into its stated Lunatic Emperor form when you have the mana."
+   },
+   "games": [
+    "plays"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Play's Wiki (Fandom): Lunatic Evolution",
+    "url": "https://duelmastersplays.fandom.com/wiki/Lunatic_Evolution",
+    "licence": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "vortex-evolution",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Vortex Evolution",
+     "Vortex evolution"
+    ],
+    "ja": [
+     "進化V"
+    ]
+   },
+   "definition": {
+    "en": "Put this on 2 of your creatures of the stated kinds."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Vortex Evolution",
+    "url": "https://duelmasters.fandom.com/wiki/Vortex_Evolution",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "34386"
+   ]
+  },
+  {
+   "id": "galaxy-vortex-evolution",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Galaxy Vortex Evolution"
+    ],
+    "ja": [
+     "進化GV"
+    ]
+   },
+   "definition": {
+    "en": "Put this on 3 of your creatures of the stated kinds."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Galaxy Vortex Evolution",
+    "url": "https://duelmasters.fandom.com/wiki/Galaxy_Vortex_Evolution",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "43451",
+    "43336"
+   ]
+  },
+  {
+   "id": "mana-galaxy-vortex-evolution",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Mana Galaxy Vortex Evolution"
+    ],
+    "ja": [
+     "マナ進化GV"
+    ]
+   },
+   "definition": {
+    "en": "Choose 3 creatures of the stated kind in your mana zone and put this creature into the battle zone on top of them."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Mana Galaxy Vortex Evolution",
+    "url": "https://duelmasters.fandom.com/wiki/Mana_Galaxy_Vortex_Evolution",
+    "licence": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "graveyard-galaxy-vortex-evolution",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Graveyard Galaxy Vortex Evolution"
+    ],
+    "ja": [
+     "墓地進化GV"
+    ]
+   },
+   "definition": {
+    "en": "Choose 3 stated creatures in your graveyard and put this creature into the battle zone on top of them."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Graveyard Galaxy Vortex Evolution",
+    "url": "https://duelmasters.fandom.com/wiki/Graveyard_Galaxy_Vortex_Evolution",
+    "licence": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "star-max-evolution",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Star Max Evolution"
+    ],
+    "ja": [
+     "S-MAX進化"
+    ]
+   },
+   "definition": {
+    "en": "When you would lose the game, destroy this creature instead, or discard the stated card from your hand. It needs no evolution source. If you have 2 or more Star Max Evolution Creatures, one stays and the rest return to your hand."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Star Max Evolution",
+    "url": "https://duelmasters.fandom.com/wiki/Star_Max_Evolution",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rules_ref": [
+    "815"
+   ],
+   "rulings": [
+    "49608",
+    "49439",
+    "49229",
+    "47923",
+    "42142",
+    "41646",
+    "41554",
+    "41094",
+    "41091",
+    "41090"
+   ]
+  },
+  {
+   "id": "oni-star-max-evolution",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Oni Star Max Evolution"
+    ],
+    "ja": [
+     "鬼S-MAX進化"
+    ]
+   },
+   "definition": {
+    "en": "When you would lose the game or this creature would leave, you may destroy 3 of your face-up cards instead. It needs no evolution source. If you have 2 or more Star Max Evolution Creatures, one stays and the rest return to your hand."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Oni Star Max Evolution",
+    "url": "https://duelmasters.fandom.com/wiki/Oni_Star_Max_Evolution",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "47923",
+    "45900",
+    "44662",
+    "42142",
+    "42141",
+    "41575",
+    "41461",
+    "41459",
+    "41458"
+   ]
+  },
+  {
+   "id": "shield-plus",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Shield Plus"
+    ],
+    "ja": [
+     "シールド・プラス"
+    ]
+   },
+   "definition": {
+    "en": "When the stated thing happens, you may add the top card of your deck face down under one of your shields. Each stack is still one shield."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Shield Plus",
+    "url": "https://duelmasters.fandom.com/wiki/Shield_Plus",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "40389",
+    "39550",
+    "39549",
+    "39076",
+    "38637"
+   ]
+  },
+  {
+   "id": "zero",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "ZERO"
+    ],
+    "ja": [
+     "侵略ZERO"
+    ]
+   },
+   "definition": {
+    "en": "At the end of your opponent's turn, if they put a creature into the battle zone for no cost, you may use this from your hand for no cost."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": null,
+   "match": "declared",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): ZERO",
+    "url": "https://duelmasters.fandom.com/wiki/ZERO",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "39893",
+    "39891",
+    "39796",
+    "39741",
+    "33304"
+   ]
+  },
+  {
+   "id": "break-bonus",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Break Bonus"
+    ],
+    "ja": [
+     "ブレイク・ボーナス"
+    ]
+   },
+   "definition": {
+    "en": "After this creature's attack, if it is still in the battle zone, you may use the marked ability once for each shield it broke."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Break Bonus",
+    "url": "https://duelmasters.fandom.com/wiki/Break_Bonus",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "31809"
+   ]
+  },
+  {
+   "id": "bio-tackle",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Bio Tackle"
+    ],
+    "ja": [
+     "バイオ・T",
+     "バイオ・タックル"
+    ]
+   },
+   "definition": {
+    "en": "Whenever one of your creatures of the stated race attacks, you may discard this card from your hand at the start of the battle to get the stated effect."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Bio Tackle",
+    "url": "https://duelmasters.fandom.com/wiki/Bio_Tackle",
+    "licence": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "bio-kick",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Bio Kick"
+    ],
+    "ja": [
+     "バイオ・K",
+     "バイオ・キック"
+    ]
+   },
+   "definition": {
+    "en": "Whenever one of your creatures of the stated race attacks your opponent and isn't blocked, you may discard this card from your hand to get the stated effect."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Bio Kick",
+    "url": "https://duelmasters.fandom.com/wiki/Bio_Kick",
+    "licence": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "revenge-chance",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Revenge Chance"
+    ],
+    "ja": [
+     "リベンジ・チャンス"
+    ]
+   },
+   "definition": {
+    "en": "At the end of each player's turn, if your opponent met the stated condition, you may summon this creature for no cost."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Revenge Chance",
+    "url": "https://duelmasters.fandom.com/wiki/Revenge_Chance",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "41260",
+    "39655"
+   ]
+  },
+  {
+   "id": "double-evolution-burst",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Double Evolution Burst"
+    ],
+    "ja": [
+     "爆進ダブル"
+    ]
+   },
+   "definition": {
+    "en": "If you have an evolution creature in the battle zone, you may choose both modes of this spell."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Double Evolution Burst",
+    "url": "https://duelmasters.fandom.com/wiki/Double_Evolution_Burst",
+    "licence": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "launcher-energy",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Launcher Energy"
+    ],
+    "ja": [
+     "ランチャーE",
+     "ランチャー・エナジー"
+    ]
+   },
+   "definition": {
+    "en": "When you cast this spell, you may tap any number of your creatures of the stated race."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Launcher Energy",
+    "url": "https://duelmasters.fandom.com/wiki/Launcher_Energy",
+    "licence": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "mechraid",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Mechraid"
+    ],
+    "ja": [
+     "メクレイド"
+    ]
+   },
+   "pattern": {
+    "en": "(?:[A-Z][\\w-]* )?Mechraid\\s?(?:\\d+|∞)?",
+    "ja": "(?:[ァ-ヶー]+[・･]?)?メクレイド\\s?(?:\\d+|∞)?"
+   },
+   "definition": {
+    "en": "Look at the top 3 cards of your deck. From among them, you may use a card of the stated race that costs # or less for no cost. Put the rest on the bottom of your deck in any order."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Mechraid",
+    "url": "https://duelmasters.fandom.com/wiki/Mechraid",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "49941",
+    "49940",
+    "43348",
+    "47498",
+    "47360",
+    "47078",
+    "47056",
+    "47055",
+    "47054",
+    "46945",
+    "46823",
+    "45572",
+    "45222",
+    "45218",
+    "43588",
+    "43487",
+    "43371",
+    "43354",
+    "43349",
+    "43297",
+    "43246",
+    "43085",
+    "43077",
+    "43074",
+    "43071",
+    "43047",
+    "43046",
+    "42993",
+    "42992",
+    "42991",
+    "42976",
+    "42975"
+   ]
+  },
+  {
+   "id": "null-breaker",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Null Breaker"
+    ],
+    "ja": [
+     "ヌル・ブレイカー"
+    ]
+   },
+   "definition": {
+    "en": "This creature breaks 0 shields."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Null Breaker",
+    "url": "https://duelmasters.fandom.com/wiki/Null_Breaker",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "47352"
+   ]
+  },
+  {
+   "id": "powered-blocker",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Powered Blocker",
+     "Powerful Blocker"
+    ],
+    "ja": [
+     "パワード・ブロッカー"
+    ]
+   },
+   "pattern": {
+    "en": "Power(?:ed|ful) [Bb]locker\\s?\\+?\\s?[\\d,]+",
+    "ja": "パワード[・･]?ブロッカー\\s?[+＋]?\\s?[\\d,]+"
+   },
+   "definition": {
+    "en": "While blocking, this creature gets +# power."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Powered Blocker",
+    "url": "https://duelmasters.fandom.com/wiki/Powered_Blocker",
+    "licence": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "infinity-breaker",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Infinity Breaker"
+    ],
+    "ja": [
+     "∞ブレイカー",
+     "∞・ブレイカー"
+    ]
+   },
+   "definition": {
+    "en": "This creature can break any number of your opponent's shields."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Infinity Breaker",
+    "url": "https://duelmasters.fandom.com/wiki/Infinity_Breaker",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "41147",
+    "34186"
+   ]
+  },
+  {
+   "id": "freeze",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Freeze"
+    ],
+    "ja": [
+     "フリーズ"
+    ]
+   },
+   "definition": {
+    "en": "Whenever this creature attacks your opponent and isn't blocked, you may tap one of your opponent's creatures. It doesn't untap at the start of your opponent's next turn."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": null,
+   "match": "declared",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Freeze",
+    "url": "https://duelmasters.fandom.com/wiki/Freeze",
+    "licence": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "holy-soul",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Holy Soul"
+    ],
+    "ja": [
+     "H・ソウル"
+    ]
+   },
+   "definition": {
+    "en": "A mark on the card's right side, found mainly on Light creatures. A Soul isn't an ability and means nothing on its own; other cards can refer to it."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Holy Soul",
+    "url": "https://duelmasters.fandom.com/wiki/Holy_Soul",
+    "licence": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "magic-soul",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Magic Soul"
+    ],
+    "ja": [
+     "M・ソウル"
+    ]
+   },
+   "definition": {
+    "en": "A mark on the card's right side, found mainly on Water creatures. A Soul isn't an ability and means nothing on its own; other cards can refer to it."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Magic Soul",
+    "url": "https://duelmasters.fandom.com/wiki/Magic_Soul",
+    "licence": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "evil-soul",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Evil Soul"
+    ],
+    "ja": [
+     "E・ソウル"
+    ]
+   },
+   "definition": {
+    "en": "A mark on the card's right side, found mainly on Darkness creatures. A Soul isn't an ability and means nothing on its own; other cards can refer to it."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Evil Soul",
+    "url": "https://duelmasters.fandom.com/wiki/Evil_Soul",
+    "licence": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "kung-fu-soul",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Kung Fu Soul"
+    ],
+    "ja": [
+     "K・ソウル"
+    ]
+   },
+   "definition": {
+    "en": "A mark on the card's right side, found mainly on Fire creatures. A Soul isn't an ability and means nothing on its own; other cards can refer to it."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Kung Fu Soul",
+    "url": "https://duelmasters.fandom.com/wiki/Kung_Fu_Soul",
+    "licence": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "wild-soul",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Wild Soul"
+    ],
+    "ja": [
+     "W・ソウル"
+    ]
+   },
+   "definition": {
+    "en": "A mark on the card's right side, found mainly on Nature creatures. A Soul isn't an ability and means nothing on its own; other cards can refer to it."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Wild Soul",
+    "url": "https://duelmasters.fandom.com/wiki/Wild_Soul",
+    "licence": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "bloody-soul",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Bloody Soul"
+    ],
+    "ja": [
+     "B・ソウル"
+    ]
+   },
+   "definition": {
+    "en": "A mark on the card's right side, found mainly on Darkness creatures and often paired with No Choice. A Soul isn't an ability and means nothing on its own; other cards can refer to it."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Bloody Soul",
+    "url": "https://duelmasters.fandom.com/wiki/Bloody_Soul",
+    "licence": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "super-survivor",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Super Survivor"
+    ],
+    "ja": [
+     "超サバイバー"
+    ]
+   },
+   "definition": {
+    "en": "Each of your Survivors in all zones has this creature's Survivor ability."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Super Survivor",
+    "url": "https://duelmasters.fandom.com/wiki/Super_Survivor",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "43919"
+   ]
+  },
+  {
+   "id": "master-breaker",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Master Breaker"
+    ],
+    "ja": [
+     "マスター・ブレイカー"
+    ]
+   },
+   "definition": {
+    "en": "During the turn this creature is put into the battle zone, before each break, destroy one of your opponent's creatures."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Master Breaker",
+    "url": "https://duelmasters.fandom.com/wiki/Master_Breaker",
+    "licence": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "master-double-breaker",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Master Double Breaker"
+    ],
+    "ja": [
+     "マスター・W・ブレイカー"
+    ]
+   },
+   "definition": {
+    "en": "This creature breaks 2 shields. During the turn it is put into the battle zone, before each break, destroy one of your opponent's creatures."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Master Double Breaker",
+    "url": "https://duelmasters.fandom.com/wiki/Master_Double_Breaker",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "41470",
+    "40369",
+    "40368",
+    "40367",
+    "31535"
+   ]
+  },
+  {
+   "id": "master-triple-breaker",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Master Triple Breaker"
+    ],
+    "ja": [
+     "マスター・T・ブレイカー"
+    ]
+   },
+   "definition": {
+    "en": "This creature breaks 3 shields. During the turn it is put into the battle zone, before each break, destroy one of your opponent's creatures."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Master Triple Breaker",
+    "url": "https://duelmasters.fandom.com/wiki/Master_Triple_Breaker",
+    "licence": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "over-hyperify",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "OVER Hyperify"
+    ],
+    "ja": [
+     "OVERハイパー化"
+    ]
+   },
+   "definition": {
+    "en": "Tap 2 of your other creatures: during your main step, you may unleash Hyper Mode, which stays until the start of your next turn."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): OVER Hyperify",
+    "url": "https://duelmasters.fandom.com/wiki/OVER_Hyperify",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "44824"
+   ]
+  },
+  {
+   "id": "oniend",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Oniend"
+    ],
+    "ja": [
+     "鬼エンド"
+    ]
+   },
+   "definition": {
+    "en": "Whenever a creature attacks, if a player has no shields, you get the stated effect (a spell is cast for no cost). Some cards also need a darkness and a fire card in your mana zone."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Oniend",
+    "url": "https://duelmasters.fandom.com/wiki/Oniend",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "49232",
+    "49088",
+    "46238",
+    "44121",
+    "43289",
+    "42949",
+    "42934",
+    "42933",
+    "42506",
+    "41650",
+    "40396",
+    "39070",
+    "39069",
+    "39063",
+    "39062",
+    "39061",
+    "39060",
+    "34226",
+    "34225"
+   ]
+  },
+  {
+   "id": "recital",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Recital"
+    ],
+    "ja": [
+     "リサイタル"
+    ]
+   },
+   "definition": {
+    "en": "You may pay # mana to cast this spell from your graveyard. After you cast it, put it on the bottom of your deck instead of your graveyard. The same as Recycle."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": null,
+   "match": "declared",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Recital",
+    "url": "https://duelmasters.fandom.com/wiki/Recital",
+    "licence": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "onedouble",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Onedouble"
+    ],
+    "ja": [
+     "ワンダブル"
+    ]
+   },
+   "definition": {
+    "en": "You may pay both of this card's costs and use both spells."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Onedouble",
+    "url": "https://duelmasters.fandom.com/wiki/Onedouble",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "40939",
+    "40852",
+    "40851",
+    "40850"
+   ]
+  },
+  {
+   "id": "hexa-breaker",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Hexa Breaker"
+    ],
+    "ja": [
+     "H・ブレイカー"
+    ]
+   },
+   "definition": {
+    "en": "This creature breaks 6 shields."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Hexa Breaker",
+    "url": "https://duelmasters.fandom.com/wiki/Hexa_Breaker",
+    "licence": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "thrilling-three",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Thrilling Three"
+    ],
+    "ja": [
+     "スリリング・スリー"
+    ]
+   },
+   "definition": {
+    "en": "When you put this creature into the battle zone, reveal the top 3 cards of your deck. For each card of the stated race, use the marked ability once. Then put the revealed cards on the bottom of your deck in any order."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Thrilling Three",
+    "url": "https://duelmasters.fandom.com/wiki/Thrilling_Three",
+    "licence": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "super-accelerator",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Super Accelerator",
+     "Super Accel"
+    ],
+    "ja": [
+     "スーパー・アクセル"
+    ]
+   },
+   "definition": {
+    "en": "While one of your creatures in the battle zone is crossed with a cross gear, this creature gets the marked ability."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Super Accelerator",
+    "url": "https://duelmasters.fandom.com/wiki/Super_Accelerator",
+    "licence": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "chain-cascade",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Chain Cascade"
+    ],
+    "ja": [
+     "激流連鎖"
+    ]
+   },
+   "definition": {
+    "en": "When you put this creature, look at the top 2 cards of your deck. You may put any number of creatures from among them that cost less than this creature into the battle zone; the rest go back in any order."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Chain Cascade",
+    "url": "https://duelmasters.fandom.com/wiki/Chain_Cascade",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "46950",
+    "46945",
+    "46944"
+   ]
+  },
+  {
+   "id": "annihilating-soul-recall",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Annihilating Soul Recall"
+    ],
+    "ja": [
+     "殲滅返霊"
+    ]
+   },
+   "definition": {
+    "en": "Whenever this creature attacks, you may put # chosen cards from either or both graveyards on the bottom of their owners' decks. For each # cards, use the marked ability."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Annihilating Soul Recall",
+    "url": "https://duelmasters.fandom.com/wiki/Annihilating_Soul_Recall",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "40371"
+   ]
+  },
+  {
+   "id": "hell-s-soul-recall",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Hell's Soul Recall"
+    ],
+    "ja": [
+     "地獄返霊"
+    ]
+   },
+   "definition": {
+    "en": "Whenever this creature attacks or uses this ability, you may put # cards from your graveyard on the bottom of your deck. If you do, use the marked ability."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Hell's Soul Recall",
+    "url": "https://duelmasters.fandom.com/wiki/Hell's_Soul_Recall",
+    "licence": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "loop-awaken",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Loop Awaken"
+    ],
+    "ja": [
+     "ループ覚醒"
+    ]
+   },
+   "definition": {
+    "en": "When you meet the stated condition, flip this creature."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Loop Awaken",
+    "url": "https://duelmasters.fandom.com/wiki/Loop_Awaken",
+    "licence": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "god-slayer",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "God Slayer"
+    ],
+    "ja": [
+     "ゴッドスレイヤー"
+    ]
+   },
+   "definition": {
+    "en": "Whenever this creature battles a God, destroy the God after the battle."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): God Slayer",
+    "url": "https://duelmasters.fandom.com/wiki/God_Slayer",
+    "licence": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "infinity-power-attacker",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Infinity Power Attacker"
+    ],
+    "ja": [
+     "∞パワーアタッカー"
+    ]
+   },
+   "definition": {
+    "en": "While attacking, this creature has infinite power."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Infinity Power Attacker",
+    "url": "https://duelmasters.fandom.com/wiki/Infinity_Power_Attacker",
+    "licence": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "castle",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Castle"
+    ],
+    "ja": [
+     "城"
+    ]
+   },
+   "definition": {
+    "en": "A card type. Fortify one of your shields with it after paying its cost; its ability works while that shield stays. When the shield leaves the shield zone, the castle goes to your graveyard."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": null,
+   "match": "declared",
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Castle",
+    "url": "https://duelmasters.fandom.com/wiki/Castle",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rules_ref": [
+    "304"
+   ],
+   "rulings": [
+    "49036",
+    "31642",
+    "31640"
+   ]
+  },
+  {
+   "id": "civilization-blocker",
+   "kind": "keyword",
+   "names": {
+    "en": [],
+    "ja": []
+   },
+   "pattern": {
+    "en": "(?:Light|Water|Darkness|Fire|Nature) [Bb]locker",
+    "ja": "(?:光|水|闇|火|自然)ブロッカー"
+   },
+   "definition": {
+    "en": "Whenever an opponent's creature of the stated civilization attacks, you may tap this creature to stop the attack. Then the 2 creatures battle."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": null,
+   "label": "Civilization blocker",
+   "source": {
+    "title": "Reminder text printed on the cards, as given by the Duel Masters Wiki (Fandom): Giliam, the Tormentor",
+    "url": "https://duelmasters.fandom.com/wiki/Giliam,_the_Tormentor",
+    "licence": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "dragon-blocker",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Dragon blocker"
+    ],
+    "ja": [
+     "ドラゴン・ブロッカー"
+    ]
+   },
+   "definition": {
+    "en": "Whenever an opponent's creature that has Dragon in its race attacks, you may tap this creature to stop the attack. Then the 2 creatures battle."
+   },
+   "games": [
+    "ocg",
+    "tcg",
+    "plays"
+   ],
+   "era": null,
+   "source": {
+    "title": "Reminder text printed on the cards, as given by the Duel Masters Wiki (Fandom): Sasha, Channeler of Suns",
+    "url": "https://duelmasters.fandom.com/wiki/Sasha,_Channeler_of_Suns",
+    "licence": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "kaijudo-shield-blast",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Shield Blast"
+    ],
+    "ja": []
+   },
+   "definition": {
+    "en": "Instead of putting this card into your hand from a broken shield, you may cast or summon it for free."
+   },
+   "games": [
+    "kaijudo"
+   ],
+   "era": null,
+   "source": {
+    "title": "Kaijudo Wiki (Fandom): Shield Blast",
+    "url": "https://kaijudo.fandom.com/wiki/Shield_Blast",
+    "licence": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "kaijudo-skirmisher",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Skirmisher"
+    ],
+    "ja": []
+   },
+   "definition": {
+    "en": "This creature can attack only creatures."
+   },
+   "games": [
+    "kaijudo"
+   ],
+   "era": null,
+   "source": {
+    "title": "Kaijudo Wiki (Fandom): Skirmisher",
+    "url": "https://kaijudo.fandom.com/wiki/Skirmisher",
+    "licence": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "kaijudo-guard",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Guard"
+    ],
+    "ja": []
+   },
+   "definition": {
+    "en": "This creature can't attack."
+   },
+   "games": [
+    "kaijudo"
+   ],
+   "era": null,
+   "source": {
+    "title": "Kaijudo Wiki (Fandom): Guard",
+    "url": "https://kaijudo.fandom.com/wiki/Guard",
+    "licence": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "kaijudo-protector",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Protector"
+    ],
+    "ja": []
+   },
+   "definition": {
+    "en": "You may tap this creature to change an attack on one of your other creatures to this creature."
+   },
+   "games": [
+    "kaijudo"
+   ],
+   "era": null,
+   "source": {
+    "title": "Kaijudo Wiki (Fandom): Protector",
+    "url": "https://kaijudo.fandom.com/wiki/Protector",
+    "licence": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "kaijudo-unleash",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Unleash"
+    ],
+    "ja": []
+   },
+   "definition": {
+    "en": "To use this ability, put a card from under this creature into your discard pile when it attacks."
+   },
+   "games": [
+    "kaijudo"
+   ],
+   "era": null,
+   "source": {
+    "title": "Kaijudo Wiki (Fandom): Unleash",
+    "url": "https://kaijudo.fandom.com/wiki/Unleash",
+    "licence": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "kaijudo-clash",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Clash"
+    ],
+    "ja": []
+   },
+   "definition": {
+    "en": "Each player reveals the top card of their deck, then puts it on the bottom. You win if your card had the same or higher level."
+   },
+   "games": [
+    "kaijudo"
+   ],
+   "era": null,
+   "source": {
+    "title": "Kaijudo Wiki (Fandom): Clash",
+    "url": "https://kaijudo.fandom.com/wiki/Clash",
+    "licence": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "kaijudo-fast-attack",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Fast Attack"
+    ],
+    "ja": []
+   },
+   "definition": {
+    "en": "This creature can attack on the turn it enters the battle zone."
+   },
+   "games": [
+    "kaijudo"
+   ],
+   "era": null,
+   "source": {
+    "title": "Kaijudo Wiki (Fandom): Fast Attack",
+    "url": "https://kaijudo.fandom.com/wiki/Fast_Attack",
+    "licence": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "kaijudo-powerful-attack",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Powerful Attack"
+    ],
+    "ja": []
+   },
+   "pattern": {
+    "en": "Powerful [Aa]ttack\\s?\\+?[\\d,]+"
+   },
+   "definition": {
+    "en": "While attacking, this creature gets +# power."
+   },
+   "games": [
+    "kaijudo"
+   ],
+   "era": null,
+   "source": {
+    "title": "Kaijudo Wiki (Fandom): Powerful Attack",
+    "url": "https://kaijudo.fandom.com/wiki/Powerful_Attack",
+    "licence": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "kaijudo-powerful-block",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Powerful Block"
+    ],
+    "ja": []
+   },
+   "pattern": {
+    "en": "Powerful [Bb]lock\\s?\\+?[\\d,]+"
+   },
+   "definition": {
+    "en": "While blocking, this creature gets +# power."
+   },
+   "games": [
+    "kaijudo"
+   ],
+   "era": null,
+   "source": {
+    "title": "Kaijudo Wiki (Fandom): Powerful Block",
+    "url": "https://kaijudo.fandom.com/wiki/Powerful_Block",
+    "licence": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "kaijudo-trapper",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Trapper"
+    ],
+    "ja": []
+   },
+   "definition": {
+    "en": "When a creature wins a battle against this creature, put that creature into your opponent's mana zone."
+   },
+   "games": [
+    "kaijudo"
+   ],
+   "era": null,
+   "source": {
+    "title": "Kaijudo Wiki (Fandom): Trapper",
+    "url": "https://kaijudo.fandom.com/wiki/Trapper",
+    "licence": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "kaijudo-slayer",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Slayer"
+    ],
+    "ja": []
+   },
+   "definition": {
+    "en": "When this creature loses a battle, banish the other creature."
+   },
+   "games": [
+    "kaijudo"
+   ],
+   "era": null,
+   "source": {
+    "title": "Kaijudo Wiki (Fandom): Slayer",
+    "url": "https://kaijudo.fandom.com/wiki/Slayer",
+    "licence": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "kaijudo-blocker",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Blocker"
+    ],
+    "ja": []
+   },
+   "definition": {
+    "en": "You may tap this creature to change an enemy creature's attack to this creature."
+   },
+   "games": [
+    "kaijudo"
+   ],
+   "era": null,
+   "source": {
+    "title": "Kaijudo Wiki (Fandom): Blocker",
+    "url": "https://kaijudo.fandom.com/wiki/Blocker",
+    "licence": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "kaijudo-double-breaker",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Double Breaker"
+    ],
+    "ja": []
+   },
+   "definition": {
+    "en": "This creature breaks 2 shields."
+   },
+   "games": [
+    "kaijudo"
+   ],
+   "era": null,
+   "source": {
+    "title": "Kaijudo Wiki (Fandom): Double Breaker",
+    "url": "https://kaijudo.fandom.com/wiki/Double_Breaker",
+    "licence": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "kaijudo-triple-breaker",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Triple Breaker"
+    ],
+    "ja": []
+   },
+   "definition": {
+    "en": "This creature breaks 3 shields."
+   },
+   "games": [
+    "kaijudo"
+   ],
+   "era": null,
+   "source": {
+    "title": "Kaijudo Wiki (Fandom): Triple Breaker",
+    "url": "https://kaijudo.fandom.com/wiki/Triple_Breaker",
+    "licence": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "mana-drive",
+   "kind": "ability-word",
+   "names": {
+    "en": [
+     "Mana Drive"
+    ],
+    "ja": [
+     "マナドライブ"
+    ]
+   },
+   "definition": {
+    "en": "If your mana zone has at least the printed number of cards and includes the stated civilization, use the printed effect."
+   },
+   "games": [
+    "ocg"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Captain Kait",
+    "url": "https://duelmasters.fandom.com/wiki/Captain_Kait",
+    "licence": "CC BY-SA 3.0"
+   },
+   "pattern": {
+    "en": "Mana Drive\\s*\\d+",
+    "ja": "マナドライブ\\s*[0-9０-９]+"
+   },
+   "rulings": [
+    "40874",
+    "39330",
+    "33070",
+    "33068",
+    "33062",
+    "31971",
+    "31970"
+   ]
+  },
+  {
+   "id": "g-neo-evolution",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "G-Neo Evolution"
+    ],
+    "ja": [
+     "G－NEO進化",
+     "G-NEO進化"
+    ]
+   },
+   "definition": {
+    "en": "You may put this on a creature meeting its evolution condition. With a card underneath, it is a Neo evolution creature; when it would leave, all cards under it leave instead."
+   },
+   "games": [
+    "ocg"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Abyssbell = Jashin Emperor, Primitive Soul",
+    "url": "https://duelmasters.fandom.com/wiki/Abyssbell_%3D_Jashin_Emperor%2C_Primitive_Soul",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "49919",
+    "49914",
+    "49838",
+    "49078",
+    "47903",
+    "46869",
+    "46523",
+    "46507"
+   ]
+  },
+  {
+   "id": "rainbownus",
+   "kind": "ability-word",
+   "names": {
+    "en": [
+     "Rainbownus"
+    ],
+    "ja": [
+     "レインボーナス"
+    ]
+   },
+   "definition": {
+    "en": "You get the printed extra effect if you have a multicolored creature in the battle zone."
+   },
+   "games": [
+    "ocg"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Dark History and Light Story",
+    "url": "https://duelmasters.fandom.com/wiki/Dark_History_and_Light_Story",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "39442",
+    "39440",
+    "39439",
+    "39438",
+    "39436",
+    "39435",
+    "39434",
+    "39407",
+    "39406",
+    "39405"
+   ]
+  },
+  {
+   "id": "crystal-arms",
+   "kind": "ability-word",
+   "names": {
+    "en": [
+     "Crystal Arms"
+    ],
+    "ja": [
+     "水晶武装"
+    ]
+   },
+   "definition": {
+    "en": "You get the printed extra effect if your mana zone contains at least the stated number of face-down cards."
+   },
+   "games": [
+    "ocg"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Shangri-La Crystal",
+    "url": "https://duelmasters.fandom.com/wiki/Shangri-La_Crystal",
+    "licence": "CC BY-SA 3.0"
+   },
+   "pattern": {
+    "en": "Crystal Arms\\s*\\d+",
+    "ja": "水晶武装\\s*[0-9０-９]+"
+   },
+   "rulings": [
+    "45055",
+    "44659",
+    "44657",
+    "44606",
+    "44603",
+    "44598",
+    "44595",
+    "44594"
+   ]
+  },
+  {
+   "id": "gogogo-gangan-galaxy",
+   "kind": "ability-word",
+   "names": {
+    "en": [
+     "Gogogo Gangan Galaxy",
+     "G.G.G."
+    ],
+    "ja": [
+     "G・G・G"
+    ]
+   },
+   "definition": {
+    "en": "You get the printed extra ability while you have one or fewer cards in hand."
+   },
+   "games": [
+    "ocg"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Great Sonic",
+    "url": "https://duelmasters.fandom.com/wiki/Great_Sonic",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "39939",
+    "32487",
+    "31806",
+    "31799",
+    "31738"
+   ]
+  },
+  {
+   "id": "varavariety",
+   "kind": "ability-word",
+   "names": {
+    "en": [
+     "Varavariety"
+    ],
+    "ja": [
+     "バラバラエティ"
+    ]
+   },
+   "definition": {
+    "en": "This gains the printed ability if you have at least the stated number of elements with different costs."
+   },
+   "games": [
+    "ocg"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Pacific Hero",
+    "url": "https://duelmasters.fandom.com/wiki/Pacific_Hero",
+    "licence": "CC BY-SA 3.0"
+   },
+   "pattern": {
+    "en": "Varavariety\\s*\\d+",
+    "ja": "バラバラエティ\\s*[0-9０-９]+"
+   },
+   "rulings": [
+    "45934",
+    "45923",
+    "45922",
+    "45916",
+    "45563",
+    "45445",
+    "45444",
+    "45442"
+   ]
+  },
+  {
+   "id": "super-soul-raid",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Super Soul Raid"
+    ],
+    "ja": [
+     "超魂レイド"
+    ]
+   },
+   "definition": {
+    "en": "When this enters, reveal your top three deck cards. You may put one that can be its evolution source under it; put the rest on the bottom in any order."
+   },
+   "games": [
+    "ocg"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Zaum Poseidam",
+    "url": "https://duelmasters.fandom.com/wiki/Zaum_Poseidam",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "46946",
+    "46863",
+    "46862",
+    "46861",
+    "46847"
+   ]
+  },
+  {
+   "id": "ura-ninja-strike",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Ura Ninja Strike"
+    ],
+    "ja": [
+     "ウラ・ニンジャ・ストライク"
+    ]
+   },
+   "definition": {
+    "en": "When an opposing creature attacks or blocks, you may summon this Shinobi for free if your mana meets the printed number and civilization and you have not used Ninja Strike during that attack. Put it on the bottom of your deck at turn end."
+   },
+   "games": [
+    "ocg"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Bajir, God Release of Destruction",
+    "url": "https://duelmasters.fandom.com/wiki/Bajir%2C_God_Release_of_Destruction",
+    "licence": "CC BY-SA 3.0"
+   },
+   "pattern": {
+    "en": "Ura Ninja Strike\\s*\\d+",
+    "ja": "ウラ・ニンジャ・ストライク\\s*[0-9０-９]+"
+   },
+   "rulings": [
+    "49532",
+    "48905",
+    "48756",
+    "47062",
+    "46953"
+   ]
+  },
+  {
+   "id": "final-revolution",
+   "kind": "ability-word",
+   "names": {
+    "en": [
+     "Final Revolution"
+    ],
+    "ja": [
+     "ファイナル革命"
+    ]
+   },
+   "definition": {
+    "en": "When this enters through Revolution Change, use its printed effect if you have not used another Final Revolution this turn."
+   },
+   "games": [
+    "ocg"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Puchohenza, Mia Moja",
+    "url": "https://duelmasters.fandom.com/wiki/Puchohenza%2C_Mia_Moja",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "49953",
+    "49841",
+    "49839",
+    "49033",
+    "49032",
+    "49031",
+    "49030",
+    "49029",
+    "49028",
+    "49027",
+    "48935",
+    "48934",
+    "48952",
+    "47494",
+    "46816",
+    "46815",
+    "45601",
+    "45600",
+    "45090",
+    "44386",
+    "44353",
+    "43922",
+    "41278",
+    "40495",
+    "39958",
+    "39957",
+    "39797",
+    "39796",
+    "39795",
+    "34381"
+   ]
+  },
+  {
+   "id": "labyrinth",
+   "kind": "ability-word",
+   "names": {
+    "en": [
+     "Labyrinth"
+    ],
+    "ja": [
+     "ラビリンス"
+    ]
+   },
+   "definition": {
+    "en": "You get the printed extra effect if you have more shields than your opponent."
+   },
+   "games": [
+    "ocg"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): White Night, Edge of Yin Yang",
+    "url": "https://duelmasters.fandom.com/wiki/White_Night%2C_Edge_of_Yin_Yang",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "31609",
+    "31558",
+    "31538"
+   ]
+  },
+  {
+   "id": "dragon-mana-arms",
+   "kind": "ability-word",
+   "names": {
+    "en": [
+     "Dragon Mana Arms"
+    ],
+    "ja": [
+     "龍マナ武装"
+    ]
+   },
+   "definition": {
+    "en": "You get the printed extra effect if your mana zone has at least the stated number of Dragon creatures of the required civilization."
+   },
+   "games": [
+    "ocg"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): MaltNEXT, Super Battle Dragon Ruler",
+    "url": "https://duelmasters.fandom.com/wiki/MaltNEXT%2C_Super_Battle_Dragon_Ruler",
+    "licence": "CC BY-SA 3.0"
+   },
+   "pattern": {
+    "en": "Dragon Mana Arms\\s*\\d+",
+    "ja": "龍マナ武装\\s*[0-9０-９]+"
+   },
+   "rulings": [
+    "41277",
+    "34246"
+   ]
+  },
+  {
+   "id": "super-guardman",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Super Guardman"
+    ],
+    "ja": [
+     "スーパーガードマン"
+    ]
+   },
+   "definition": {
+    "en": "When another of your creatures would battle, you may tap this creature to have it battle instead."
+   },
+   "games": [
+    "ocg"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Marinyanmaru, Snow Faerie",
+    "url": "https://duelmasters.fandom.com/wiki/Marinyanmaru%2C_Snow_Faerie",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "48919",
+    "48918",
+    "48917"
+   ]
+  },
+  {
+   "id": "double-sympathy",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Double Sympathy"
+    ],
+    "ja": [
+     "ダブル・シンパシー"
+    ]
+   },
+   "definition": {
+    "en": "This costs two less to summon for each of your creatures meeting the printed condition, but cannot cost zero or less."
+   },
+   "games": [
+    "ocg"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Kakanroku, Dragon Armored",
+    "url": "https://duelmasters.fandom.com/wiki/Kakanroku%2C_Dragon_Armored",
+    "licence": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "jokers-crime",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Jokers Crime"
+    ],
+    "ja": [
+     "Jクライム"
+    ]
+   },
+   "definition": {
+    "en": "When this attacks, you may switch it with a Jokers creature in your graveyard costing at most the printed number."
+   },
+   "games": [
+    "ocg"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Executive Gelacho / \"Me's Best Recommendation Gela!\"",
+    "url": "https://duelmasters.fandom.com/wiki/Executive_Gelacho_%2F_%22Me's_Best_Recommendation_Gela!%22",
+    "licence": "CC BY-SA 3.0"
+   },
+   "pattern": {
+    "en": "Jokers Crime\\s*\\d+",
+    "ja": "Jクライム\\s*[0-9０-９]+"
+   },
+   "rulings": [
+    "49409",
+    "49401"
+   ]
+  },
+  {
+   "id": "ultra-doron-go",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Ultra Doron Go"
+    ],
+    "ja": [
+     "ウルトラ・ドロン・ゴー"
+    ]
+   },
+   "definition": {
+    "en": "When this leaves the battle zone, you may put an Exile creature with the specified name from your hand into the battle zone."
+   },
+   "games": [
+    "ocg"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Bhutan Jackson, Thriller Dance",
+    "url": "https://duelmasters.fandom.com/wiki/Bhutan_Jackson%2C_Thriller_Dance",
+    "licence": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "final-end",
+   "kind": "ability-word",
+   "names": {
+    "en": [
+     "Final End"
+    ],
+    "ja": [
+     "終極宣言"
+    ]
+   },
+   "definition": {
+    "en": "At the start of your turn, you may use the printed effect. You can use Final End only once per game."
+   },
+   "games": [
+    "ocg"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Gorghini En Gels, Wealth Roar Emperor",
+    "url": "https://duelmasters.fandom.com/wiki/Gorghini_En_Gels%2C_Wealth_Roar_Emperor",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "46604",
+    "46598",
+    "46254",
+    "46253",
+    "46252",
+    "44612",
+    "44220",
+    "44218",
+    "44217",
+    "44215",
+    "44213",
+    "44211",
+    "44210",
+    "44209",
+    "44206"
+   ]
+  },
+  {
+   "id": "ringfinity",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Ringfinity"
+    ],
+    "ja": [
+     "輪廻∞"
+    ]
+   },
+   "definition": {
+    "en": "You may pay to cast this card's spell side while leaving it in the battle zone. Then use the printed follow-up effect."
+   },
+   "games": [
+    "ocg"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Baraghiara, Heavenly Earth Momentum / Tenjoutenge Ringfinity Dokuson",
+    "url": "https://duelmasters.fandom.com/wiki/Baraghiara%2C_Heavenly_Earth_Momentum_%2F_Tenjoutenge_Ringfinity_Dokuson",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "43584",
+    "43459",
+    "40934",
+    "39304",
+    "31830",
+    "31828",
+    "31827"
+   ]
+  },
+  {
+   "id": "super-heaven-fever",
+   "kind": "ability-word",
+   "names": {
+    "en": [
+     "Super Heaven Fever"
+    ],
+    "ja": [
+     "超天フィーバー"
+    ]
+   },
+   "definition": {
+    "en": "You get the printed extra abilities if you have a total of ten or more Jokers in the battle zone and mana zone."
+   },
+   "games": [
+    "ocg"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): The Joragon Gunmaster",
+    "url": "https://duelmasters.fandom.com/wiki/The_Joragon_Gunmaster",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "39348",
+    "32435",
+    "32342",
+    "32341",
+    "32005"
+   ]
+  },
+  {
+   "id": "evo-charger",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Evo Charger"
+    ],
+    "ja": [
+     "Evo チャージャー"
+    ]
+   },
+   "definition": {
+    "en": "After casting this spell, put it into your mana zone instead of the graveyard. Then you may put a creature from your mana zone under one of your evolution creatures."
+   },
+   "games": [
+    "ocg"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Bind EVO Charger",
+    "url": "https://duelmasters.fandom.com/wiki/Bind_EVO_Charger",
+    "licence": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "true-escape",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "True Escape"
+    ],
+    "ja": [
+     "真・エスケープ"
+    ]
+   },
+   "definition": {
+    "en": "When this would leave the battle zone, you may add two of your shields to your hand instead. You cannot use their Shield Trigger abilities."
+   },
+   "games": [
+    "ocg"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Neverend, True Destiny King",
+    "url": "https://duelmasters.fandom.com/wiki/Neverend%2C_True_Destiny_King",
+    "licence": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "extra-ex-life",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Extra EX Life"
+    ],
+    "ja": [
+     "エクストラEXライフ"
+    ]
+   },
+   "definition": {
+    "en": "As this enters, shieldify the top two cards of your deck. When it would leave, put one of its EX Life shields into the graveyard instead."
+   },
+   "games": [
+    "ocg"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Volzeos Balamord",
+    "url": "https://duelmasters.fandom.com/wiki/Volzeos_Balamord",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "40617",
+    "40612"
+   ]
+  },
+  {
+   "id": "duelist-link",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Duelist Link"
+    ],
+    "ja": [
+     "デュエリスト・リンク"
+    ]
+   },
+   "definition": {
+    "en": "If you have three Duelmate cards with different names and the specified race in the battle zone, flip and link one of each."
+   },
+   "games": [
+    "ocg"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Vanquish, Artist of Strategy",
+    "url": "https://duelmasters.fandom.com/wiki/Vanquish%2C_Artist_of_Strategy",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "48288",
+    "48147",
+    "48144",
+    "48143"
+   ]
+  },
+  {
+   "id": "final-doron",
+   "kind": "ability-word",
+   "names": {
+    "en": [
+     "Final Doron"
+    ],
+    "ja": [
+     "ファイナル・ドロン"
+    ]
+   },
+   "definition": {
+    "en": "When this awakens, you may use its printed effect if you have not used Final Doron earlier in the game."
+   },
+   "games": [
+    "ocg"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Avantgarde, Final Golmic",
+    "url": "https://duelmasters.fandom.com/wiki/Avantgarde%2C_Final_Golmic",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "48156"
+   ]
+  },
+  {
+   "id": "pandora-shift",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Pandora Shift"
+    ],
+    "ja": [
+     "パンドラ・シフト"
+    ]
+   },
+   "definition": {
+    "en": "Instead of paying to play this card, you may pay its printed Pandora Shift cost to put it into your hyperspatial zone."
+   },
+   "games": [
+    "ocg"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Pandora Royals",
+    "url": "https://duelmasters.fandom.com/wiki/Pandora_Royals",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "43922",
+    "40824",
+    "40823"
+   ]
+  },
+  {
+   "id": "civil-count",
+   "kind": "ability-word",
+   "names": {
+    "en": [
+     "Civil Count"
+    ],
+    "ja": [
+     "シビルカウント"
+    ]
+   },
+   "definition": {
+    "en": "You get the printed extra ability if you have at least the stated total of creatures and tamaseeds of the required civilization."
+   },
+   "games": [
+    "ocg"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Aqua Network",
+    "url": "https://duelmasters.fandom.com/wiki/Aqua_Network",
+    "licence": "CC BY-SA 3.0"
+   },
+   "pattern": {
+    "en": "Civil Count\\s*\\d+",
+    "ja": "シビルカウント\\s*[0-9０-９]+"
+   },
+   "rulings": [
+    "49842",
+    "48952",
+    "44116",
+    "42513",
+    "47484",
+    "46614",
+    "45575",
+    "45542",
+    "45059",
+    "45058",
+    "45057",
+    "44115",
+    "43331",
+    "43249",
+    "42949",
+    "42519",
+    "42512",
+    "42511",
+    "42510",
+    "42509",
+    "42497",
+    "42494",
+    "42045",
+    "41983"
+   ]
+  },
+  {
+   "id": "shinkapower",
+   "kind": "ability-word",
+   "names": {
+    "en": [
+     "Shinkapower"
+    ],
+    "ja": [
+     "シンカパワー"
+    ]
+   },
+   "definition": {
+    "en": "When this becomes an evolution source, the evolved creature gets the printed effect."
+   },
+   "games": [
+    "ocg"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Aroma's Vision",
+    "url": "https://duelmasters.fandom.com/wiki/Aroma's_Vision",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "48122",
+    "48036",
+    "45800",
+    "45799",
+    "43746",
+    "41654",
+    "41469",
+    "41456",
+    "41433",
+    "41432",
+    "41416",
+    "41413",
+    "40928",
+    "40646",
+    "40624",
+    "40623",
+    "40622",
+    "40621",
+    "40364",
+    "40275",
+    "40274",
+    "40273",
+    "40272",
+    "40270",
+    "40269",
+    "40199",
+    "39941",
+    "39689",
+    "39565",
+    "39564",
+    "39563",
+    "39562"
+   ]
+  },
+  {
+   "id": "denjara-switch",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Denjara Switch",
+     "D Switch"
+    ],
+    "ja": [
+     "Dスイッチ"
+    ]
+   },
+   "definition": {
+    "en": "At the printed timing, you may turn this D2 Field upside down once during the game to use its effect."
+   },
+   "games": [
+    "ocg"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Alchemist Hills, Archive Room of D",
+    "url": "https://duelmasters.fandom.com/wiki/Alchemist_Hills%2C_Archive_Room_of_D",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "47508",
+    "47464",
+    "45090",
+    "44599",
+    "44095",
+    "43356",
+    "42935",
+    "41991",
+    "41560",
+    "41283",
+    "40910",
+    "40597",
+    "40177",
+    "38677",
+    "38587",
+    "38586",
+    "38585"
+   ]
+  },
+  {
+   "id": "dragon-evade",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Dragon Evade"
+    ],
+    "ja": [
+     "龍回避"
+    ]
+   },
+   "definition": {
+    "en": "When this would leave the battle zone and its printed condition is met, flip it to its Dragheart fortress side instead."
+   },
+   "games": [
+    "ocg"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Hellsekai, Great Massacre",
+    "url": "https://duelmasters.fandom.com/wiki/Hellsekai%2C_Great_Massacre",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "48118",
+    "40906",
+    "38733",
+    "38726",
+    "38725",
+    "38713"
+   ]
+  },
+  {
+   "id": "parallel-invasion",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Parallel Invasion"
+    ],
+    "ja": [
+     "P侵略"
+    ]
+   },
+   "definition": {
+    "en": "When your non-psychic creature meeting the printed condition attacks, you may put this from your hyperspatial zone on top of it."
+   },
+   "games": [
+    "ocg"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Redzone Buster, Roaring Awakened",
+    "url": "https://duelmasters.fandom.com/wiki/Redzone_Buster%2C_Roaring_Awakened",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "46867",
+    "46814",
+    "45913",
+    "44663",
+    "44661",
+    "44181",
+    "40838",
+    "40837",
+    "40836"
+   ]
+  },
+  {
+   "id": "parallel-release",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Parallel Release"
+    ],
+    "ja": [
+     "パラレル解除"
+    ]
+   },
+   "definition": {
+    "en": "When this would leave the battle zone, flip it to one of its three creature sides instead."
+   },
+   "games": [
+    "ocg"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Ryusei the Final, True Dragon of All Creation",
+    "url": "https://duelmasters.fandom.com/wiki/Ryusei_the_Final%2C_True_Dragon_of_All_Creation",
+    "licence": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "parallel-revolution-change",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Parallel Revolution Change"
+    ],
+    "ja": [
+     "P革命チェンジ"
+    ]
+   },
+   "definition": {
+    "en": "When your non-psychic creature meeting the printed condition attacks, you may switch it with this creature in your hyperspatial zone."
+   },
+   "games": [
+    "ocg"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Dogiragon X, Blue Awakened",
+    "url": "https://duelmasters.fandom.com/wiki/Dogiragon_X%2C_Blue_Awakened",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "45073",
+    "43244",
+    "40968",
+    "40837",
+    "40836",
+    "40835",
+    "40822",
+    "40821"
+   ]
+  },
+  {
+   "id": "psychic-chance",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Psychic Chance"
+    ],
+    "ja": [
+     "サイキック・チャンス"
+    ]
+   },
+   "definition": {
+    "en": "When your creature meeting the printed condition attacks, you may put this card from your hand into your hyperspatial zone to use the printed effect."
+   },
+   "games": [
+    "ocg"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Yattare Sennin",
+    "url": "https://duelmasters.fandom.com/wiki/Yattare_Sennin",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "40857",
+    "40856"
+   ]
+  },
+  {
+   "id": "victory-psychic-link",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Victory Psychic Link"
+    ],
+    "ja": [
+     "V覚醒リンク"
+    ]
+   },
+   "definition": {
+    "en": "When you have the named psychic creatures in the battle zone, flip and link them with this creature."
+   },
+   "games": [
+    "ocg"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Prin Prin, the Victorious",
+    "url": "https://duelmasters.fandom.com/wiki/Prin_Prin%2C_the_Victorious",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "40886",
+    "40373"
+   ]
+  },
+  {
+   "id": "ganpar-psychic-link",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Ganpar Psychic Link",
+     "Grand Prix Psychic Link"
+    ],
+    "ja": [
+     "GP覚醒リンク"
+    ]
+   },
+   "definition": {
+    "en": "When you have the named psychic creatures in the battle zone, flip and link them with this creature."
+   },
+   "games": [
+    "ocg"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Mica Tsukino Haruna, Dear Place",
+    "url": "https://duelmasters.fandom.com/wiki/Mica_Tsukino_Haruna%2C_Dear_Place",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "45569",
+    "45097",
+    "43932"
+   ]
+  },
+  {
+   "id": "plays-psychic-link",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "PLAY'S Psychic Link"
+    ],
+    "ja": [
+     "PLAYS覚醒リンク"
+    ]
+   },
+   "definition": {
+    "en": "At the printed timing, if you have the named creatures, flip and link one of each with this creature."
+   },
+   "games": [
+    "ocg"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Dragonic Pippi Play's",
+    "url": "https://duelmasters.fandom.com/wiki/Dragonic_Pippi_Play's",
+    "licence": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "meteorburn-awaken",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Meteorburn Awaken"
+    ],
+    "ja": [
+     "メテオバーン覚醒"
+    ]
+   },
+   "definition": {
+    "en": "At the start of your turn, put all cards under this creature into the graveyard, then flip it to its higher-cost side."
+   },
+   "games": [
+    "ocg"
+   ],
+   "era": null,
+   "source": {
+    "title": "Duel Masters Wiki (Fandom): Storm Genji Double Cross, the Super Temporal",
+    "url": "https://duelmasters.fandom.com/wiki/Storm_Genji_Double_Cross%2C_the_Super_Temporal",
+    "licence": "CC BY-SA 3.0"
+   },
+   "rulings": [
+    "41755"
+   ]
+  },
+  {
+   "id": "escape-plays",
+   "kind": "keyword",
+   "names": {
+    "en": [
+     "Escape PLAY'S",
+     "Escape PLAY’S"
+    ],
+    "ja": [
+     "エスケープP'S",
+     "エスケープP’S"
+    ]
+   },
+   "definition": {
+    "en": "Once per turn for each instance of this ability, when this creature would be destroyed and its power is greater than 0, you may return one of your random shields to your hand instead. You cannot use that shield’s Shield Trigger."
+   },
+   "games": [
+    "plays"
+   ],
+   "era": null,
+   "source": {
+    "title": "Takara Tomy: June 25, 2026 card ability changes",
+    "url": "https://dmps.takaratomy.co.jp/news/15460",
+    "licence": "Publisher reference; unofficial English summary by Duel Surfer"
+   }
+  }
+ ]
+}

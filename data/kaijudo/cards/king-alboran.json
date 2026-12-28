@@ -1,0 +1,247 @@
+{
+ "id": "kaijudo:king-alboran",
+ "game": "kaijudo",
+ "faces": [
+  {
+   "name": {
+    "en": {
+     "value": "King Alboran",
+     "status": "official"
+    }
+   },
+   "reading": null,
+   "type": "Creature",
+   "civilizations": [
+    "Water"
+   ],
+   "cost": 7,
+   "power": "7000",
+   "mana": null,
+   "races": [
+    "Leviathan"
+   ],
+   "keywords": [
+    "Double Breaker"
+   ],
+   "text": {
+    "en": {
+     "value": "Double Breaker (This creature breaks 2 shields.)\n\nForecast — At the start of each of your turns, look at the top card of your deck. You may put that card on the bottom of your deck.\n\nWaterspout — Whenever you cast a spell, you may return target creature that is the same level as that spell from the battle zone to its owner's hand.",
+     "status": "official"
+    }
+   }
+  }
+ ],
+ "printings": [
+  {
+   "id": "shattered-alliances-s2",
+   "game": "kaijudo",
+   "card": "kaijudo:king-alboran",
+   "set": "shattered-alliances",
+   "lang": "en",
+   "rarity": "Super Rare",
+   "artist": "Garoshi",
+   "flavor": {
+    "en": {
+     "value": "The cantankerous ruler of the swirling seas.",
+     "status": "official"
+    }
+   },
+   "number": "S2/S10",
+   "variant": null,
+   "images": [
+    {
+     "kind": "official-en",
+     "lang": "en",
+     "host": "www.kaijudochannel.com",
+     "url": "http://www.kaijudochannel.com/images/cards/King_Alboran.png",
+     "width": 308,
+     "height": 430,
+     "source": "Kaijudo Channel",
+     "credit": "Kaijudo Channel",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.10064935,
+       0.2,
+       0.82142857,
+       0.36976744
+      ],
+      "focal_point": [
+       0.51136364,
+       0.38488372
+      ],
+      "status": "default",
+      "source": "Kaijudo Channel",
+      "frame": "creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-en",
+     "lang": "en",
+     "source": "Kaijudo Wiki",
+     "host": "kaijudo.fandom.com",
+     "url": "https://static.wikia.nocookie.net/kaijudo/images/0/09/King_Alboran_%289SHA%29.png/revision/latest",
+     "file": "King Alboran (9SHA).png",
+     "width": 308,
+     "height": 430,
+     "rights": "third-party, linked",
+     "printing": "shattered-alliances-s2",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Kaijudo Wiki",
+      "frame": "creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "face": {
+    "en": {
+     "url": "http://www.kaijudochannel.com/images/cards/King_Alboran.png",
+     "kind": "official-en",
+     "lang": "en",
+     "source": "Kaijudo Channel",
+     "credit": "Kaijudo Channel",
+     "width": 308,
+     "height": 430
+    },
+    "ja": null
+   },
+   "illustrator": "garoshi"
+  }
+ ],
+ "related": [
+  {
+   "id": "ocg:king-mackensen",
+   "relation": "shares-art",
+   "evidence": [
+    "art"
+   ],
+   "differs": [
+    "name",
+    "text",
+    "text-numbers",
+    "power"
+   ],
+   "verified": false
+  }
+ ],
+ "tags": [
+  "Bounce",
+  "Level Based Removal"
+ ],
+ "images": [
+  {
+   "kind": "official-en",
+   "lang": "en",
+   "source": "Kaijudo Wiki",
+   "host": "kaijudo.fandom.com",
+   "url": "https://static.wikia.nocookie.net/kaijudo/images/0/09/King_Alboran_%289SHA%29.png/revision/latest",
+   "file": "King Alboran (9SHA).png",
+   "width": 308,
+   "height": 430,
+   "rights": "third-party, linked",
+   "printing": "shattered-alliances-s2",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Kaijudo Wiki",
+    "frame": "creature"
+   },
+   "orientation": "portrait"
+  }
+ ],
+ "source": {
+  "url": "https://kaijudo.fandom.com/wiki/King_Alboran",
+  "revid": 57172,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26"
+ },
+ "aliases": [
+  {
+   "value": "Alboran",
+   "lang": "en",
+   "kind": "short"
+  }
+ ],
+ "frame_classification": {
+  "status": "draft",
+  "method": "card-type-and-printing-date-v1",
+  "types": [
+   "creature"
+  ],
+  "printings": {
+   "shattered-alliances-s2": "creature"
+  }
+ },
+ "layout": "portrait",
+ "layout_basis": "image",
+ "face": {
+  "img": {
+   "kind": "official-en",
+   "lang": "en",
+   "host": "www.kaijudochannel.com",
+   "url": "http://www.kaijudochannel.com/images/cards/King_Alboran.png",
+   "width": 308,
+   "height": 430,
+   "source": "Kaijudo Channel",
+   "credit": "Kaijudo Channel",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": [
+     0.10064935,
+     0.2,
+     0.82142857,
+     0.36976744
+    ],
+    "focal_point": [
+     0.51136364,
+     0.38488372
+    ],
+    "status": "default",
+    "source": "Kaijudo Channel",
+    "frame": "creature"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "official-en",
+   "lang": "en",
+   "host": "www.kaijudochannel.com",
+   "url": "http://www.kaijudochannel.com/images/cards/King_Alboran.png",
+   "width": 308,
+   "height": 430,
+   "source": "Kaijudo Channel",
+   "credit": "Kaijudo Channel",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": [
+     0.10064935,
+     0.2,
+     0.82142857,
+     0.36976744
+    ],
+    "focal_point": [
+     0.51136364,
+     0.38488372
+    ],
+    "status": "default",
+    "source": "Kaijudo Channel",
+    "frame": "creature"
+   },
+   "orientation": "portrait"
+  },
+  "ja": null,
+  "rarity": "Super Rare",
+  "foil": "foil",
+  "lazy": false,
+  "printing": "shattered-alliances-s2",
+  "jaPrinting": null
+ }
+}

@@ -1,0 +1,291 @@
+{
+ "id": "ocg:hell-slash",
+ "game": "ocg",
+ "faces": [
+  {
+   "name": {
+    "ja": {
+     "value": "ヘル・スラッシュ",
+     "status": "official"
+    },
+    "en": {
+     "value": "Hell Slash",
+     "status": "community"
+    }
+   },
+   "reading": "Heru Surasshu",
+   "type": "Spell",
+   "civilizations": [
+    "Darkness"
+   ],
+   "cost": 8,
+   "power": null,
+   "mana": 1,
+   "races": [],
+   "keywords": [],
+   "text": {
+    "ja": {
+     "value": "■ 相手の山札を見る。その中から3枚選び、持ち主の墓地に置いてもよい。その後、相手は自分自身の山札をシャッフルする。",
+     "status": "official"
+    },
+    "en": {
+     "value": "■ Search your opponent's deck. Take up to 3 cards from their deck and put them into their graveyard. Then your opponent shuffles their deck.",
+     "status": "community"
+    }
+   }
+  }
+ ],
+ "printings": [
+  {
+   "id": "dm-06-057",
+   "game": "ocg",
+   "card": "ocg:hell-slash",
+   "set": "dm-06",
+   "lang": "ja",
+   "rarity": "Uncommon",
+   "artist": "Ryoya Yuki",
+   "flavor": {
+    "ja": {
+     "value": "骨を斬らせて、心を断つ。",
+     "status": "official"
+    },
+    "en": {
+     "value": "I will slash your bones, and sever your heart!",
+     "status": "community"
+    }
+   },
+   "number": "57/110",
+   "variant": null,
+   "images": [
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm06-057.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm06-057.jpg",
+     "id": "dm06-057",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.12,
+       0.27012128,
+       0.77076923,
+       0.33958104
+      ],
+      "focal_point": [
+       0.50538461,
+       0.4399118
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "old-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dm06/dm06-057.webp",
+     "id": "dm06-057",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "old-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/9/9f/Dm6-57.jpg/revision/latest",
+     "file": "dm6-57.jpg",
+     "width": 394,
+     "height": 557,
+     "rights": "third-party, linked",
+     "printing": "dm-06-057",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "old-spell"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "U",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dm06-057",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": null,
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm06-057.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm06-057.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "ryoya-yuki"
+  }
+ ],
+ "related": [
+  {
+   "id": "tcg:future-slash",
+   "relation": "adapted",
+   "evidence": [
+    "trivia"
+   ],
+   "differs": [
+    "name",
+    "text",
+    "text-numbers",
+    "cost"
+   ],
+   "verified": true,
+   "note": "TCG version puts 2 cards from the opponent's deck into the graveyard instead of 3.",
+   "source": {
+    "url": "https://duelmasters.fandom.com/wiki/Hell_Slash%2FTrivia",
+    "revid": 500770,
+    "licence": "CC-BY-SA",
+    "retrieved": "2026-12-26"
+   }
+  }
+ ],
+ "tags": [
+  "OCG",
+  "OCG Only",
+  "Mill",
+  "Deck Search"
+ ],
+ "images": [
+  {
+   "kind": "official-scan",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/9/9f/Dm6-57.jpg/revision/latest",
+   "file": "Dm6-57.jpg",
+   "width": 394,
+   "height": 557,
+   "rights": "third-party, linked",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Masters Wiki",
+    "frame": "unknown"
+   },
+   "orientation": "portrait"
+  }
+ ],
+ "source": {
+  "url": "https://duelmasters.fandom.com/wiki/Hell_Slash",
+  "revid": 601600,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26"
+ },
+ "aliases": [
+  {
+   "value": "ヘルスラ",
+   "lang": "ja",
+   "source": {
+    "url": "https://duelmasters.fandom.com/wiki/User%3AYami_Michael%2FCard_Nicknames",
+    "revid": 612970,
+    "licence": "CC-BY-SA",
+    "retrieved": "2026-12-26",
+    "credit": "Yami Michael"
+   }
+  }
+ ],
+ "frame_classification": {
+  "status": "draft",
+  "method": "card-type-and-printing-date-v1",
+  "types": [
+   "old-spell"
+  ],
+  "printings": {
+   "dm-06-057": "old-spell"
+  }
+ },
+ "layout": "portrait",
+ "layout_basis": "image",
+ "face": {
+  "img": {
+   "kind": "official-scan",
+   "lang": "ja",
+   "host": "dm.takaratomy.co.jp",
+   "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm06-057.jpg",
+   "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm06-057.jpg",
+   "id": "dm06-057",
+   "source": "Takara Tomy",
+   "credit": "Takara Tomy",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": [
+     0.12,
+     0.27012128,
+     0.77076923,
+     0.33958104
+    ],
+    "focal_point": [
+     0.50538461,
+     0.4399118
+    ],
+    "status": "default",
+    "source": "Takara Tomy",
+    "frame": "old-spell"
+   }
+  },
+  "en": null,
+  "ja": {
+   "kind": "official-scan",
+   "lang": "ja",
+   "host": "dm.takaratomy.co.jp",
+   "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm06-057.jpg",
+   "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm06-057.jpg",
+   "id": "dm06-057",
+   "source": "Takara Tomy",
+   "credit": "Takara Tomy",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": [
+     0.12,
+     0.27012128,
+     0.77076923,
+     0.33958104
+    ],
+    "focal_point": [
+     0.50538461,
+     0.4399118
+    ],
+    "status": "default",
+    "source": "Takara Tomy",
+    "frame": "old-spell"
+   }
+  },
+  "rarity": "Uncommon",
+  "foil": "none",
+  "lazy": false,
+  "printing": "dm-06-057",
+  "jaPrinting": "dm-06-057"
+ }
+}

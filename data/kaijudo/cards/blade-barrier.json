@@ -1,0 +1,242 @@
+{
+ "id": "kaijudo:blade-barrier",
+ "game": "kaijudo",
+ "faces": [
+  {
+   "name": {
+    "en": {
+     "value": "Blade Barrier",
+     "status": "official"
+    }
+   },
+   "reading": null,
+   "type": "Spell",
+   "civilizations": [
+    "Light"
+   ],
+   "cost": 3,
+   "power": null,
+   "mana": null,
+   "races": [],
+   "keywords": [],
+   "text": {
+    "en": {
+     "value": "Tap target enemy creature. It doesn't untap at the start of your opponent's next turn.",
+     "status": "official"
+    }
+   }
+  }
+ ],
+ "printings": [
+  {
+   "id": "shattered-alliances-001",
+   "game": "kaijudo",
+   "card": "kaijudo:blade-barrier",
+   "set": "shattered-alliances",
+   "lang": "en",
+   "rarity": "Common",
+   "artist": "Nakagawa",
+   "flavor": {
+    "en": {
+     "value": "\"Stand there and think about your crimes.\" —Princess Sasha",
+     "status": "official"
+    }
+   },
+   "number": "1/80",
+   "variant": null,
+   "images": [
+    {
+     "kind": "official-en",
+     "lang": "en",
+     "host": "www.kaijudochannel.com",
+     "url": "http://www.kaijudochannel.com/images/cards/Blade_Barrier.png",
+     "width": 308,
+     "height": 430,
+     "source": "Kaijudo Channel",
+     "credit": "Kaijudo Channel",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.19155844,
+       0.25116279,
+       0.72077922,
+       0.33953488
+      ],
+      "focal_point": [
+       0.55194805,
+       0.42093023
+      ],
+      "status": "default",
+      "source": "Kaijudo Channel",
+      "frame": "spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-en",
+     "lang": "en",
+     "source": "Kaijudo Wiki",
+     "host": "kaijudo.fandom.com",
+     "url": "https://static.wikia.nocookie.net/kaijudo/images/8/88/Blade_Barrier_%289SHA%29.png/revision/latest",
+     "file": "Blade Barrier (9SHA).png",
+     "width": 309,
+     "height": 430,
+     "rights": "third-party, linked",
+     "printing": "shattered-alliances-001",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Kaijudo Wiki",
+      "frame": "spell"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "face": {
+    "en": {
+     "url": "http://www.kaijudochannel.com/images/cards/Blade_Barrier.png",
+     "kind": "official-en",
+     "lang": "en",
+     "source": "Kaijudo Channel",
+     "credit": "Kaijudo Channel",
+     "width": 308,
+     "height": 430
+    },
+    "ja": null
+   },
+   "illustrator": "nakagawa"
+  }
+ ],
+ "related": [
+  {
+   "id": "ocg:blade-circle",
+   "relation": "inspired-by",
+   "evidence": [
+    "art"
+   ],
+   "differs": [
+    "name",
+    "text",
+    "cost"
+   ],
+   "verified": false
+  }
+ ],
+ "tags": [
+  "Creature Tapper",
+  "Prevents Untapping"
+ ],
+ "images": [
+  {
+   "kind": "official-en",
+   "lang": "en",
+   "source": "Kaijudo Wiki",
+   "host": "kaijudo.fandom.com",
+   "url": "https://static.wikia.nocookie.net/kaijudo/images/8/88/Blade_Barrier_%289SHA%29.png/revision/latest",
+   "file": "Blade Barrier (9SHA).png",
+   "width": 309,
+   "height": 430,
+   "rights": "third-party, linked",
+   "printing": "shattered-alliances-001",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Kaijudo Wiki",
+    "frame": "spell"
+   },
+   "orientation": "portrait"
+  }
+ ],
+ "source": {
+  "url": "https://kaijudo.fandom.com/wiki/Blade_Barrier",
+  "revid": 56807,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26"
+ },
+ "aliases": [
+  {
+   "value": "Barrier",
+   "lang": "en",
+   "kind": "short"
+  }
+ ],
+ "frame_classification": {
+  "status": "draft",
+  "method": "card-type-and-printing-date-v1",
+  "types": [
+   "spell"
+  ],
+  "printings": {
+   "shattered-alliances-001": "spell"
+  }
+ },
+ "layout": "portrait",
+ "layout_basis": "image",
+ "face": {
+  "img": {
+   "kind": "official-en",
+   "lang": "en",
+   "host": "www.kaijudochannel.com",
+   "url": "http://www.kaijudochannel.com/images/cards/Blade_Barrier.png",
+   "width": 308,
+   "height": 430,
+   "source": "Kaijudo Channel",
+   "credit": "Kaijudo Channel",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": [
+     0.19155844,
+     0.25116279,
+     0.72077922,
+     0.33953488
+    ],
+    "focal_point": [
+     0.55194805,
+     0.42093023
+    ],
+    "status": "default",
+    "source": "Kaijudo Channel",
+    "frame": "spell"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "official-en",
+   "lang": "en",
+   "host": "www.kaijudochannel.com",
+   "url": "http://www.kaijudochannel.com/images/cards/Blade_Barrier.png",
+   "width": 308,
+   "height": 430,
+   "source": "Kaijudo Channel",
+   "credit": "Kaijudo Channel",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": [
+     0.19155844,
+     0.25116279,
+     0.72077922,
+     0.33953488
+    ],
+    "focal_point": [
+     0.55194805,
+     0.42093023
+    ],
+    "status": "default",
+    "source": "Kaijudo Channel",
+    "frame": "spell"
+   },
+   "orientation": "portrait"
+  },
+  "ja": null,
+  "rarity": "Common",
+  "foil": "none",
+  "lazy": false,
+  "printing": "shattered-alliances-001",
+  "jaPrinting": null
+ }
+}

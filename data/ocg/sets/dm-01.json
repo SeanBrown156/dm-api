@@ -1,0 +1,794 @@
+{
+ "id": "dm-01",
+ "game": "ocg",
+ "code": "DM-01",
+ "name": {
+  "en": {
+   "value": "Base Set",
+   "status": "community"
+  }
+ },
+ "kind": "expansion",
+ "series": {
+  "S": {
+   "printed_total": 10,
+   "listed": 10
+  },
+  "main": {
+   "printed_total": 110,
+   "listed": 110
+  }
+ },
+ "card_pages": 120,
+ "source": {
+  "url": "https://duelmasters.fandom.com/wiki/DM-01_Base_Set_(OCG)",
+  "revid": 631278,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-10-18"
+ },
+ "released": "2002-05-30",
+ "printings": [
+  {
+   "id": "dm-01-014",
+   "card": "ocg:chilias-the-oracle",
+   "number": "14/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-01-013",
+   "card": "ocg:dia-nork-moonlight-guardian",
+   "number": "13/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-01-074",
+   "card": "ocg:emerald-grass",
+   "number": "74/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-01-043",
+   "card": "ocg:frei-vizier-of-air",
+   "number": "43/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-01-001",
+   "card": "ocg:gran-gure-space-guardian",
+   "number": "1/110",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm-01-072",
+   "card": "ocg:iere-vizier-of-bullets",
+   "number": "72/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-01-045",
+   "card": "ocg:iocant-the-oracle",
+   "number": "45/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-01-076",
+   "card": "ocg:la-ura-giga-sky-guardian",
+   "number": "76/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-01-012",
+   "card": "ocg:lah-purification-enforcer",
+   "number": "12/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-01-015",
+   "card": "ocg:holy-awe",
+   "number": "15/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-01-016",
+   "card": "ocg:laser-wing",
+   "number": "16/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-01-042",
+   "card": "ocg:lok-vizier-of-hunting",
+   "number": "42/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-01-s1",
+   "card": "ocg:hanusa-radiance-elemental",
+   "number": "S1/S10",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm-01-073",
+   "card": "ocg:miele-vizier-of-lightning",
+   "number": "73/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-01-046",
+   "card": "ocg:moonlight-flash",
+   "number": "46/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-01-078",
+   "card": "ocg:solar-ray",
+   "number": "78/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-01-077",
+   "card": "ocg:sonic-wing",
+   "number": "77/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-01-075",
+   "card": "ocg:reusol-the-oracle",
+   "number": "75/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-01-071",
+   "card": "ocg:senatine-jade-tree",
+   "number": "71/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-01-044",
+   "card": "ocg:ruby-grass",
+   "number": "44/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-01-041",
+   "card": "ocg:toel-vizier-of-hope",
+   "number": "41/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-01-011",
+   "card": "ocg:szubs-kin-twilight-guardian",
+   "number": "11/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-01-002",
+   "card": "ocg:rayla-truth-enforcer",
+   "number": "2/110",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm-01-s2",
+   "card": "ocg:urth-purifying-elemental",
+   "number": "S2/S10",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm-01-080",
+   "card": "ocg:aqua-hulcus",
+   "number": "80/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-01-017",
+   "card": "ocg:aqua-knight",
+   "number": "17/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-01-050",
+   "card": "ocg:aqua-soldier",
+   "number": "50/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-01-083",
+   "card": "ocg:aqua-vehicle",
+   "number": "83/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-01-081",
+   "card": "ocg:candy-drop",
+   "number": "81/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-01-049",
+   "card": "ocg:faerie-child",
+   "number": "49/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-01-082",
+   "card": "ocg:hunter-fish",
+   "number": "82/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-01-051",
+   "card": "ocg:king-coral",
+   "number": "51/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-01-047",
+   "card": "ocg:illusionary-merfolk",
+   "number": "47/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-01-003",
+   "card": "ocg:king-ripped-hide",
+   "number": "3/110",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm-01-079",
+   "card": "ocg:phantom-fish",
+   "number": "79/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-01-022",
+   "card": "ocg:crystal-memory",
+   "number": "22/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-01-048",
+   "card": "ocg:revolver-fish",
+   "number": "48/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-01-018",
+   "card": "ocg:saucer-head-shark",
+   "number": "18/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-01-004",
+   "card": "ocg:seamine",
+   "number": "4/110",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm-01-086",
+   "card": "ocg:spiral-gate",
+   "number": "86/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-01-021",
+   "card": "ocg:teleportation",
+   "number": "21/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-01-019",
+   "card": "ocg:tropico",
+   "number": "19/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-01-020",
+   "card": "ocg:unicorn-fish",
+   "number": "20/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-01-085",
+   "card": "ocg:virtual-tripwire",
+   "number": "85/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-01-092",
+   "card": "ocg:black-feather-shadow-of-rage",
+   "number": "92/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-01-089",
+   "card": "ocg:bloody-squito",
+   "number": "89/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-01-088",
+   "card": "ocg:bone-assassin-the-ripper",
+   "number": "88/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-01-056",
+   "card": "ocg:bone-spider",
+   "number": "56/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-01-028",
+   "card": "ocg:creeping-plague",
+   "number": "28/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-01-026",
+   "card": "ocg:dark-clown",
+   "number": "26/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-01-055",
+   "card": "ocg:dark-raven-shadow-of-grief",
+   "number": "55/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-01-058",
+   "card": "ocg:dark-reversal",
+   "number": "58/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-01-093",
+   "card": "ocg:death-smoke",
+   "number": "93/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-01-094",
+   "card": "ocg:ghost-touch",
+   "number": "94/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-01-024",
+   "card": "ocg:gigaberos",
+   "number": "24/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-01-025",
+   "card": "ocg:gigagiele",
+   "number": "25/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-01-006",
+   "card": "ocg:gigargon",
+   "number": "6/110",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm-01-054",
+   "card": "ocg:masked-horror-shadow-of-scorn",
+   "number": "54/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-01-023",
+   "card": "ocg:night-master-shadow-of-decay",
+   "number": "23/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-01-087",
+   "card": "ocg:skeleton-soldier-the-defiled",
+   "number": "87/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-01-057",
+   "card": "ocg:stinger-worm",
+   "number": "57/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-01-053",
+   "card": "ocg:swamp-worm",
+   "number": "53/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-01-027",
+   "card": "ocg:terror-pit",
+   "number": "27/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-01-005",
+   "card": "ocg:vampire-silphy",
+   "number": "5/110",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm-01-091",
+   "card": "ocg:wandering-braineater",
+   "number": "91/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-01-090",
+   "card": "ocg:writhing-bone-ghoul",
+   "number": "90/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-01-061",
+   "card": "ocg:armored-walker-urherion",
+   "number": "61/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-01-099",
+   "card": "ocg:artisan-picora",
+   "number": "99/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-01-008",
+   "card": "ocg:bolshack-dragon",
+   "number": "8/110",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm-01-098",
+   "card": "ocg:brawler-zyler",
+   "number": "98/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-01-102",
+   "card": "ocg:burning-power",
+   "number": "102/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-01-034",
+   "card": "ocg:chaos-strike",
+   "number": "34/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-01-101",
+   "card": "ocg:crimson-hammer",
+   "number": "101/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-01-100",
+   "card": "ocg:deadly-fighter-braid-claw",
+   "number": "100/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-01-030",
+   "card": "ocg:draglide",
+   "number": "30/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-01-029",
+   "card": "ocg:explosive-fighter-ucarn",
+   "number": "29/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-01-096",
+   "card": "ocg:fatal-attacker-horvath",
+   "number": "96/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-01-095",
+   "card": "ocg:fire-sweeper-burning-hellion",
+   "number": "95/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-01-007",
+   "card": "ocg:gatling-skyterror",
+   "number": "7/110",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm-01-097",
+   "card": "ocg:immortal-baron-vorg",
+   "number": "97/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-01-033",
+   "card": "ocg:magma-gazer",
+   "number": "33/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-01-060",
+   "card": "ocg:meteosaur",
+   "number": "60/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-01-031",
+   "card": "ocg:nomad-hero-gigio",
+   "number": "31/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-01-063",
+   "card": "ocg:onslaughter-triceps",
+   "number": "63/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-01-032",
+   "card": "ocg:rothus-the-traveler",
+   "number": "32/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-01-059",
+   "card": "ocg:stonesaur",
+   "number": "59/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-01-062",
+   "card": "ocg:super-explosive-volcanodon",
+   "number": "62/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-01-064",
+   "card": "ocg:tornado-flame",
+   "number": "64/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-01-040",
+   "card": "ocg:aura-blast",
+   "number": "40/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-01-106",
+   "card": "ocg:bronze-arm-tribe",
+   "number": "106/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-01-108",
+   "card": "ocg:burning-mane",
+   "number": "108/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-01-067",
+   "card": "ocg:coiling-vines",
+   "number": "67/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-01-110",
+   "card": "ocg:dimension-gate",
+   "number": "110/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-01-068",
+   "card": "ocg:dome-shell",
+   "number": "68/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-01-103",
+   "card": "ocg:fear-fang",
+   "number": "103/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-01-066",
+   "card": "ocg:forest-hornet",
+   "number": "66/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-01-104",
+   "card": "ocg:golden-wing-striker",
+   "number": "104/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-01-105",
+   "card": "ocg:mighty-shouter",
+   "number": "105/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-01-039",
+   "card": "ocg:natural-snare",
+   "number": "39/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-01-070",
+   "card": "ocg:pangaea-s-song",
+   "number": "70/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-01-065",
+   "card": "ocg:poisonous-dahlia",
+   "number": "65/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-01-069",
+   "card": "ocg:poisonous-mushroom",
+   "number": "69/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-01-037",
+   "card": "ocg:red-eye-scorpion",
+   "number": "37/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-01-038",
+   "card": "ocg:stampeding-longhorn",
+   "number": "38/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-01-107",
+   "card": "ocg:steel-smasher",
+   "number": "107/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-01-035",
+   "card": "ocg:storm-shell",
+   "number": "35/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-01-010",
+   "card": "ocg:thorny-mandra",
+   "number": "10/110",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm-01-009",
+   "card": "ocg:tower-shell",
+   "number": "9/110",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm-01-036",
+   "card": "ocg:tri-horn-shepherd",
+   "number": "36/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-01-109",
+   "card": "ocg:ultimate-force",
+   "number": "109/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-01-s3",
+   "card": "ocg:aqua-sniper",
+   "number": "S3/S10",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm-01-s4",
+   "card": "ocg:king-depthcon",
+   "number": "S4/S10",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm-01-s5",
+   "card": "ocg:deathliger-lion-of-chaos",
+   "number": "S5/S10",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm-01-s6",
+   "card": "ocg:zagaan-knight-of-darkness",
+   "number": "S6/S10",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm-01-s8",
+   "card": "ocg:astrocomet-dragon",
+   "number": "S8/S10",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm-01-s7",
+   "card": "ocg:scarlet-skyterror",
+   "number": "S7/S10",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm-01-s10",
+   "card": "ocg:deathblade-beetle",
+   "number": "S10/S10",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm-01-s9",
+   "card": "ocg:roaring-great-horn",
+   "number": "S9/S10",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm-01-084",
+   "card": "ocg:aqua-guard",
+   "number": "84/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-01-052",
+   "card": "ocg:cyber-brain",
+   "number": "52/110",
+   "rarity": "Uncommon"
+  }
+ ],
+ "pack": {
+  "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/packs/ocg/dm-01.webp",
+  "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/packs/ocg/thumbs/dm-01.webp",
+  "width": 230,
+  "height": 475,
+  "rights": "third-party, hosted",
+  "credit": "Takara Tomy",
+  "source": {
+   "name": "Takara Tomy",
+   "page": null,
+   "image": "https://dm.takaratomy.co.jp/wp-content/themes/dm2019/img/product/old/dm01.jpg",
+   "title_ja": "DM-01 デュエル・マスターズ TCG 拡張パック 第1弾(デュエル・マスターズ)",
+   "type_ja": "拡張パック",
+   "retrieved": "2026-11-17"
+  },
+  "wiki": {
+   "file": "DM-01 pack.jpg",
+   "file_page": "https://duelmasters.fandom.com/wiki/File:DM-01_pack.jpg",
+   "page": "https://duelmasters.fandom.com/wiki/DM-01_Base_Set_(OCG)",
+   "revid": 631278,
+   "width": 230,
+   "height": 475,
+   "licence": null,
+   "mirrored": false
+  },
+  "cutout": "none",
+  "shape": "pack",
+  "cutout_url": null,
+  "cutout_thumb": null,
+  "bbox": [
+   0,
+   0,
+   1,
+   1
+  ]
+ },
+ "format": "booster",
+ "format_source": {
+  "basis": "publisher-type",
+  "note": "拡張パック",
+  "retrieved": "2026-11-17"
+ }
+}

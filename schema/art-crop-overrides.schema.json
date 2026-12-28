@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://duelsurfer.com/schema/v1/art-crop-overrides.schema.json",
+  "type": "object",
+  "required": [
+    "version",
+    "overrides"
+  ],
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "overrides": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "card",
+          "source",
+          "box",
+          "focal_point",
+          "note"
+        ],
+        "properties": {
+          "card": {
+            "type": "string"
+          },
+          "source": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "printing": {
+            "type": "string"
+          },
+          "box": {
+            "$ref": "common.schema.json#/$defs/artBox"
+          },
+          "focal_point": {
+            "$ref": "common.schema.json#/$defs/artFocalPoint"
+          },
+          "note": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

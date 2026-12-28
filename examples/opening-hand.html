@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Opening hand</title>
+<style>
+  body { margin: 0; min-height: 100vh; display: grid; place-content: center; justify-items: center; gap: 24px; background: #0a2e62; font: 16px system-ui; color: #fff; }
+  #hand { display: flex; justify-content: center; padding: 0 16px; }
+  #hand img { width: min(20vw, 220px); border-radius: 4.5%/3.2%; }
+  button { font: inherit; padding: 12px 20px; }
+</style>
+<div id="hand"></div>
+<p id="note" role="status"></p>
+<button id="deal">Deal again</button>
+<script type="module">
+  // Light Fire Nature Heresy Bike, 40 cards
+  const deck = {
+    'redzone-roaring-heresy': 4, 'pizzastar-s-antihamuto': 4, 'humpty-lupia': 4, 'dagrajapanican-rampage-r': 4,
+    'chakra-del-fin-yggdrasil-y': 4, 'kiyuri-s-asmradio': 4, 'cotton-karma-s-judgment-judge-crystal-charger': 4,
+    'pandora-princess-prin': 4, 'caddy-beetle': 3, 'mixel-strange-stone-jamming-chaff': 2, 'kangoku-nyudo': 2, 'magnum-shortshot': 1,
+  };
+  const hand = document.querySelector('#hand'), note = document.querySelector('#note');
+
+  async function deal() {
+    // shuffle, then draw five
+    const drawn = Object.entries(deck)
+      .flatMap(([name, copies]) => Array(copies).fill(name))
+      .map((name) => [Math.random(), name])
+      .sort((a, b) => a[0] - b[0])
+      .slice(0, 5);
+    try {
+      const cards = await Promise.all(drawn.map(async ([, name]) =>
+        (await fetch(`https://api.duelsurfer.com/v1/ocg/cards/${name}.json`)).json()));
+      hand.replaceChildren(...cards.map((card) => Object.assign(new Image(), {
+        src: card.face.en.tile ?? card.face.en.url,
+        alt: card.faces.map((side) => side.name.en.value).join(' / '),
+      })));
+      note.textContent = 'Pictures: ' + [...new Set(cards.map((card) => card.face.en.credit))].join('; ');
+    } catch (error) {
+      note.textContent = `The cards didn't load: ${error.message}`;
+    }
+  }
+  document.querySelector('#deal').addEventListener('click', deal);
+  deal();
+</script>
+</html>

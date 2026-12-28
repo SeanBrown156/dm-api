@@ -1,0 +1,801 @@
+{
+ "id": "ocg:make-jam",
+ "game": "ocg",
+ "faces": [
+  {
+   "name": {
+    "ja": {
+     "value": "冥逝邪夢",
+     "status": "official"
+    },
+    "en": {
+     "value": "Make Jam",
+     "status": "community"
+    }
+   },
+   "reading": null,
+   "ruby": "メイク・ジャム",
+   "type": "Spell",
+   "civilizations": [
+    "Darkness"
+   ],
+   "cost": 9,
+   "power": null,
+   "mana": 1,
+   "races": [
+    "Invitation to the Abyss"
+   ],
+   "keywords": [],
+   "text": {
+    "ja": {
+     "value": "■ 自分の山札の上から3枚を墓地に置く。\n\n■ 自分のマナゾーンにあるカードの枚数以下のコストを持つクリーチャーをすべて、自分の墓地からタップして出す。それらのクリーチャーが出てそれらの能力がトリガーする時、かわりにそれらの能力はトリガーしない。",
+     "status": "official"
+    },
+    "en": {
+     "value": "■ Put the top 3 cards of your deck into your graveyard.\n\n■ Put all creatures from your graveyard that cost the same as or less than the number of cards in your mana zone into the battle zone tapped. When you put those creatures and their abilities would trigger, those abilities don't trigger instead.",
+     "status": "community"
+    }
+   }
+  }
+ ],
+ "printings": [
+  {
+   "id": "dm23-rp2-018",
+   "game": "ocg",
+   "card": "ocg:make-jam",
+   "set": "dm23-rp2",
+   "lang": "ja",
+   "rarity": "Rare",
+   "artist": "MATSUMOTO EIGHT",
+   "flavor": {
+    "ja": {
+     "value": "すべてを出し尽くしクラブも失ったゴルファンタジスタの身体は、肌はひび割れ、体毛は白く染まってまばらに抜けていった。「回転」によって酷使された命は限界を迎えていた。そんなボロボロの身体を、ジャシンの右手が容赦なく貫いた。",
+     "status": "official"
+    },
+    "en": {
+     "value": "Having exhausted everything and lost their club, the body of Golfantasista cracked, its skin fissured, and its body hair turning white and thinning out sporadically. The life force, strained by the \"rotation,\" had reached its limits. In such a tattered state, Jashin's right hand mercilessly pierced through the worn-out body.",
+     "status": "community"
+    }
+   },
+   "number": "18/74",
+   "variant": null,
+   "images": [
+    {
+     "kind": "generated-translation",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm23-rp2/full/dm23-rp2-018-2bf88e1b.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm23-rp2/thumb/dm23-rp2-018-2bf88e1b.webp",
+     "width": 1300,
+     "height": 1816,
+     "rights": "third-party, hosted",
+     "source": "Duel Surfer translation",
+     "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+     "embeddable": true,
+     "printing": "dm23-rp2-018",
+     "generated": {
+      "by": "duelsurfer-generated",
+      "method": "Duel Surfer: Japanese text removed, English set from DM API",
+      "date": "2026-12-29",
+      "from": null,
+      "fromNote": "Japanese card picture; no source address recorded",
+      "decision": "0066",
+      "issue": 362,
+      "text": [
+       {
+        "status": "community",
+        "sources": []
+       }
+      ],
+      "aiPlate": false,
+      "rightsNote": "Card art belongs to Takara Tomy, Wizards of the Coast and Shogakukan. English lettering by Duel Surfer. Taken down on request.",
+      "approvedBy": "Duel Surfer"
+     },
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm23-rp2/tile/dm23-rp2-018-2bf88e1b.webp",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Surfer translation",
+      "frame": "modern-spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/23RP2/23RP2-018-Make-Jam.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/23RP2/23RP2-018-Make-Jam.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/23RP2/23RP2-018-Make-Jam.webp",
+     "width": 1490,
+     "height": 2080,
+     "rights": "third-party, hosted",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "embeddable": true,
+     "printing": "dm23-rp2-018",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.22958694,
+       0.86040268,
+       0.36023055
+      ],
+      "focal_point": [
+       0.5,
+       0.40970221
+      ],
+      "status": "default",
+      "source": "Wolfvane (English proxies)",
+      "frame": "modern-spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/373-DM23-RP2-Chaos-of-Wicked-Ninjas/Dm23rp2-18.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/373-DM23-RP2-Chaos-of-Wicked-Ninjas/Dm23rp2-18.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dm23-rp2-018",
+     "path": "373 DM23-RP2 Chaos of Wicked Ninjas/Dm23rp2-18.png",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.22958694,
+       0.86040268,
+       0.36023055
+      ],
+      "focal_point": [
+       0.5,
+       0.40970221
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "modern-spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm23rp2-018.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm23rp2-018.jpg",
+     "id": "dm23rp2-018",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.07076923,
+       0.23017621,
+       0.86,
+       0.36013216
+      ],
+      "focal_point": [
+       0.50076923,
+       0.41024229
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "modern-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dm23rp2/dm23rp2-018.webp",
+     "id": "dm23rp2-018",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "modern-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/c/ce/Dm23rp2-18.jpg/revision/latest",
+     "file": "dm23rp2-18.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dm23-rp2-018",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "modern-spell"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "R",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dm23rp2-018",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm23-rp2/full/dm23-rp2-018-2bf88e1b.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm23-rp2/tile/dm23-rp2-018-2bf88e1b.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm23-rp2/thumb/dm23-rp2-018-2bf88e1b.webp",
+     "kind": "generated-translation",
+     "lang": "en",
+     "source": "Duel Surfer translation",
+     "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+     "width": 1300,
+     "height": 1816
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm23rp2-018.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm23rp2-018.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "matsumoto-eight"
+  },
+  {
+   "id": "dm23-rp2x-018",
+   "game": "ocg",
+   "card": "ocg:make-jam",
+   "set": "dm23-rp2x",
+   "lang": "ja",
+   "rarity": "Rare",
+   "artist": "MATSUMOTO EIGHT",
+   "flavor": {
+    "ja": {
+     "value": "すべてを出し尽くしクラブも失ったゴルファンタジスタの身体は、肌はひび割れ、体毛は白く染まってまばらに抜けていった。「回転」によって酷使された命は限界を迎えていた。そんなボロボロの身体を、ジャシンの右手が容赦なく貫いた。",
+     "status": "official"
+    },
+    "en": {
+     "value": "Having exhausted everything and lost their club, the body of Golfantasista cracked, its skin fissured, and its body hair turning white and thinning out sporadically. The life force, strained by the \"rotation,\" had reached its limits. In such a tattered state, Jashin's right hand mercilessly pierced through the worn-out body.",
+     "status": "community"
+    }
+   },
+   "number": "18/74",
+   "variant": null,
+   "images": [
+    {
+     "kind": "generated-translation",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm23-rp2x/full/dm23-rp2x-018-9522081a.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm23-rp2x/thumb/dm23-rp2x-018-9522081a.webp",
+     "width": 1300,
+     "height": 1816,
+     "rights": "third-party, hosted",
+     "source": "Duel Surfer translation",
+     "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+     "embeddable": true,
+     "printing": "dm23-rp2x-018",
+     "generated": {
+      "by": "duelsurfer-generated",
+      "method": "Duel Surfer: Japanese text removed, English set from DM API",
+      "date": "2026-12-29",
+      "from": null,
+      "fromNote": "Japanese card picture; no source address recorded",
+      "decision": "0066",
+      "issue": 362,
+      "text": [
+       {
+        "status": "community",
+        "sources": []
+       }
+      ],
+      "aiPlate": false,
+      "rightsNote": "Card art belongs to Takara Tomy, Wizards of the Coast and Shogakukan. English lettering by Duel Surfer. Taken down on request.",
+      "approvedBy": "Duel Surfer"
+     },
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm23-rp2x/tile/dm23-rp2x-018-9522081a.webp",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Surfer translation",
+      "frame": "modern-spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/374-DM23-RP2X-Chaos-of-Wicked-Ninjas-Adrenaline-Pack/Dm23rp2x-18.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/374-DM23-RP2X-Chaos-of-Wicked-Ninjas-Adrenaline-Pack/Dm23rp2x-18.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dm23-rp2x-018",
+     "path": "374 DM23-RP2X Chaos of Wicked Ninjas - Adrenaline Pack/Dm23rp2x-18.png",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.22958694,
+       0.86040268,
+       0.36023055
+      ],
+      "focal_point": [
+       0.5,
+       0.40970221
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "modern-spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm23rp2x-018.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm23rp2x-018.jpg",
+     "id": "dm23rp2x-018",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.07076923,
+       0.23017621,
+       0.86,
+       0.36013216
+      ],
+      "focal_point": [
+       0.50076923,
+       0.41024229
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "modern-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dm23rp2x/dm23rp2x-018.webp",
+     "id": "dm23rp2x-018",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "modern-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/2/2c/Dm23rp2x-18.jpg/revision/latest",
+     "file": "dm23rp2x-18.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dm23-rp2x-018",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "modern-spell"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "R",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dm23rp2x-018",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm23-rp2x/full/dm23-rp2x-018-9522081a.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm23-rp2x/tile/dm23-rp2x-018-9522081a.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm23-rp2x/thumb/dm23-rp2x-018-9522081a.webp",
+     "kind": "generated-translation",
+     "lang": "en",
+     "source": "Duel Surfer translation",
+     "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+     "width": 1300,
+     "height": 1816
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm23rp2x-018.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm23rp2x-018.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "matsumoto-eight"
+  }
+ ],
+ "related": [],
+ "tags": [
+  "OCG",
+  "OCG Only",
+  "Self Mill",
+  "Reanimate",
+  "Self Tapper",
+  "Come Into Play Anti-meta"
+ ],
+ "images": [
+  {
+   "kind": "official-scan",
+   "lang": "ja",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/c/ce/Dm23rp2-18.jpg/revision/latest",
+   "file": "dm23rp2-18.jpg",
+   "width": 650,
+   "height": 908,
+   "rights": "third-party, linked",
+   "printing": "dm23-rp2-018",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Masters Wiki",
+    "frame": "modern-spell"
+   },
+   "orientation": "portrait"
+  },
+  {
+   "kind": "artwork",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/3/37/Make_Jam_artwork.jpg/revision/latest",
+   "file": "Make Jam artwork.jpg",
+   "width": 800,
+   "height": 1031,
+   "rights": "third-party, linked",
+   "credit": "Artwork by MATSUMOTO EIGHT",
+   "art_crop": {
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "focal_point": [
+     0.5,
+     0.5
+    ],
+    "status": "artwork",
+    "source": "Duel Masters Wiki",
+    "frame": "artwork"
+   },
+   "orientation": "portrait"
+  }
+ ],
+ "source": {
+  "url": "https://duelmasters.fandom.com/wiki/Make_Jam",
+  "revid": 650043,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26"
+ },
+ "frame_classification": {
+  "status": "draft",
+  "method": "card-type-and-printing-date-v1",
+  "types": [
+   "modern-spell"
+  ],
+  "printings": {
+   "dm23-rp2-018": "modern-spell",
+   "dm23-rp2x-018": "modern-spell"
+  }
+ },
+ "layout": "portrait",
+ "layout_basis": "image",
+ "face": {
+  "img": {
+   "kind": "generated-translation",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm23-rp2x/full/dm23-rp2x-018-9522081a.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm23-rp2x/thumb/dm23-rp2x-018-9522081a.webp",
+   "width": 1300,
+   "height": 1816,
+   "rights": "third-party, hosted",
+   "source": "Duel Surfer translation",
+   "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+   "embeddable": true,
+   "printing": "dm23-rp2x-018",
+   "generated": {
+    "by": "duelsurfer-generated",
+    "method": "Duel Surfer: Japanese text removed, English set from DM API",
+    "date": "2026-12-29",
+    "from": null,
+    "fromNote": "Japanese card picture; no source address recorded",
+    "decision": "0066",
+    "issue": 362,
+    "text": [
+     {
+      "status": "community",
+      "sources": []
+     }
+    ],
+    "aiPlate": false,
+    "rightsNote": "Card art belongs to Takara Tomy, Wizards of the Coast and Shogakukan. English lettering by Duel Surfer. Taken down on request.",
+    "approvedBy": "Duel Surfer"
+   },
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm23-rp2x/tile/dm23-rp2x-018-9522081a.webp",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Surfer translation",
+    "frame": "modern-spell"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "generated-translation",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm23-rp2x/full/dm23-rp2x-018-9522081a.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm23-rp2x/thumb/dm23-rp2x-018-9522081a.webp",
+   "width": 1300,
+   "height": 1816,
+   "rights": "third-party, hosted",
+   "source": "Duel Surfer translation",
+   "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+   "embeddable": true,
+   "printing": "dm23-rp2x-018",
+   "generated": {
+    "by": "duelsurfer-generated",
+    "method": "Duel Surfer: Japanese text removed, English set from DM API",
+    "date": "2026-12-29",
+    "from": null,
+    "fromNote": "Japanese card picture; no source address recorded",
+    "decision": "0066",
+    "issue": 362,
+    "text": [
+     {
+      "status": "community",
+      "sources": []
+     }
+    ],
+    "aiPlate": false,
+    "rightsNote": "Card art belongs to Takara Tomy, Wizards of the Coast and Shogakukan. English lettering by Duel Surfer. Taken down on request.",
+    "approvedBy": "Duel Surfer"
+   },
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm23-rp2x/tile/dm23-rp2x-018-9522081a.webp",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Surfer translation",
+    "frame": "modern-spell"
+   },
+   "orientation": "portrait"
+  },
+  "ja": {
+   "kind": "official-scan",
+   "lang": "ja",
+   "host": "dm.takaratomy.co.jp",
+   "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm23rp2x-018.jpg",
+   "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm23rp2x-018.jpg",
+   "id": "dm23rp2x-018",
+   "source": "Takara Tomy",
+   "credit": "Takara Tomy",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": [
+     0.07076923,
+     0.23017621,
+     0.86,
+     0.36013216
+    ],
+    "focal_point": [
+     0.50076923,
+     0.41024229
+    ],
+    "status": "default",
+    "source": "Takara Tomy",
+    "frame": "modern-spell"
+   }
+  },
+  "rarity": "Rare",
+  "foil": "none",
+  "lazy": false,
+  "printing": "dm23-rp2x-018",
+  "jaPrinting": "dm23-rp2x-018"
+ },
+ "rulings": [
+  {
+   "id": "43353",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/43353/",
+   "date": "2023-06-23",
+   "verdict": "no",
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "No. The two replacement effects replace different events, so the 《Make Jam》 replacement still applies and the abilities do not trigger.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "自分の《弩闘！桃天守閣》がバトルゾーンにある状況です。\n自分は《冥逝邪夢》を唱えて、墓地から「出た時」の能力を持つクリーチャーを、タップして出すかわりにアンタップ状態で出しました。\n《弩闘！桃天守閣》の置換効果が適用された状態でクリーチャーが出たので、《冥逝邪夢》の置換効果が適用されず、それらが出ることによってトリガーする能力がトリガーするようになりますか？",
+    "en": {
+     "value": "I have 《Crossbow War! Momo Castle Tower》 in the battle zone.\nI cast 《Make Jam》 and put a creature with a \"when put into the battle zone\" ability from my graveyard into the battle zone untapped instead of tapped.\nSince the creature was put into the battle zone with the replacement effect of 《Crossbow War! Momo Castle Tower》 applied, does the replacement effect of 《Make Jam》 not apply, so that the abilities that trigger when those creatures are put into the battle zone will trigger?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "いいえ、その場合でも能力はトリガーしません。\n《弩闘！桃天守閣》は「タップしてバトルゾーンに出る」というイベントを置換しており、《冥逝邪夢》は「バトルゾーンに出て能力がトリガーする」というイベントを置換しています。\nその為、同一のイベントが置換されたことにはなりません。",
+    "en": {
+     "value": "No, the abilities will not trigger even in that case.\n《Crossbow War! Momo Castle Tower》 replaces the event \"enters the battle zone tapped,\" while 《Make Jam》 replaces the event \"enters the battle zone and abilities trigger.\"\nTherefore, the same event is not being replaced.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:crossbow-war-momo-castle-tower"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《弩闘！桃天守閣》",
+     "url": "https://dmwiki.net/%E3%80%8A%E5%BC%A9%E9%97%98%EF%BC%81%E6%A1%83%E5%A4%A9%E5%AE%88%E9%96%A3%E3%80%8B",
+     "by": "citation"
+    },
+    {
+     "source": "dmwiki",
+     "page": "《冥逝邪夢》",
+     "url": "https://dmwiki.net/%E3%80%8A%E5%86%A5%E9%80%9D%E9%82%AA%E5%A4%A2%E3%80%8B",
+     "by": "citation"
+    }
+   ]
+  },
+  {
+   "id": "43352",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/43352/",
+   "date": "2023-06-23",
+   "verdict": null,
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "It depends: with 4 or more Darkness creatures or Darkness Tamaseeds when 《Jablood, Wicked Dragon》's ability would trigger, it counts as a creature and does not trigger; with 3 or fewer, it counts only as a Tamaseed and triggers.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "自分は《冥逝邪夢》を唱えて、墓地からタマシード/クリーチャーを出しました。\n「このタマシードが出た時」の能力はトリガーしますか？",
+    "en": {
+     "value": "I cast 《Make Jam》 and put a Tamaseed/creature from my graveyard into the battle zone.\nDoes the \"When this Tamaseed enters\" ability trigger?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "状況によってトリガーするかどうかが変わります。\n例えば《邪龍 ジャブラッド》の「出た時」の能力がトリガーする時点で自分の闇のクリーチャーまたは闇のタマシードが４つ以上ある場合、クリーチャーが出たことになるので、能力はトリガーしません。闇のクリーチャーまたは闇のタマシードが３つ以下しかない場合、《邪龍 ジャブラッド》が出てもタマシードが出たことにしかならないので、能力がトリガーします。",
+    "en": {
+     "value": "It depends on the situation.\nFor example, if I have 4 or more Darkness creatures or Darkness Tamaseeds at the time the \"when this enters\" ability of 《Jablood, Wicked Dragon》 would trigger, it counts as a creature having entered, so the ability does not trigger. If I have only 3 or fewer Darkness creatures or Darkness Tamaseeds, then even when 《Jablood, Wicked Dragon》 enters it only counts as a Tamaseed having entered, so the ability triggers.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:jablood-wicked-dragon"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《冥逝邪夢》",
+     "url": "https://dmwiki.net/%E3%80%8A%E5%86%A5%E9%80%9D%E9%82%AA%E5%A4%A2%E3%80%8B",
+     "by": "citation"
+    }
+   ]
+  },
+  {
+   "id": "43351",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/43351/",
+   "date": "2023-06-23",
+   "verdict": "yes",
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "Yes, because a Fire Command was put out, the seal is removed from 《Forbidden ~The Sealed X~》 as a state-based action, not an ability.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "自分は《冥逝邪夢》を唱えて、墓地からコマンドを持つ火のエレメントを１つ出しました。この時、自分の《禁断 ～封印されしX～》についている封印を１つ外せますか？",
+    "en": {
+     "value": "I cast 《Make Jam》 and put one Fire element that has Command from my graveyard onto the battlefield. At this time, can I remove one seal from my 《Forbidden ~The Sealed X~》?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "はい、火のコマンドが出たので《禁断 ～封印されしX～》の封印を外します。\n封印を外すのは能力ではなく、状況起因処理です。\n（総合ルール　703.4j）",
+    "en": {
+     "value": "Yes, since a Fire Command came out, you remove a seal from 《Forbidden ~The Sealed X~》.\nRemoving a seal is not an ability; it is a state-based action.\n(Comprehensive Rules 703.4j)",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:forbidden-the-sealed-x"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《冥逝邪夢》",
+     "url": "https://dmwiki.net/%E3%80%8A%E5%86%A5%E9%80%9D%E9%82%AA%E5%A4%A2%E3%80%8B",
+     "by": "similarity"
+    }
+   ]
+  }
+ ]
+}

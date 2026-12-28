@@ -1,0 +1,262 @@
+{
+ "id": "kaijudo:forest-hornet",
+ "game": "kaijudo",
+ "faces": [
+  {
+   "name": {
+    "en": {
+     "value": "Forest Hornet",
+     "status": "official"
+    }
+   },
+   "reading": null,
+   "type": "Creature",
+   "civilizations": [
+    "Nature"
+   ],
+   "cost": 5,
+   "power": "3000",
+   "mana": 1,
+   "races": [
+    "Megabug"
+   ],
+   "keywords": [],
+   "text": {
+    "en": {
+     "value": "Insect Ally — When this creature enters the battle zone, choose one of your other creatures. It gets +3000 power until the end of that turn.",
+     "status": "official"
+    }
+   }
+  }
+ ],
+ "printings": [
+  {
+   "id": "the-dojo-edition-048",
+   "game": "kaijudo",
+   "card": "kaijudo:forest-hornet",
+   "set": "the-dojo-edition",
+   "lang": "en",
+   "rarity": "Common",
+   "artist": "Youichi Kai",
+   "flavor": {
+    "en": {
+     "value": "Living under a constant threat of invasion, forest hornets make allies wherever they can.",
+     "status": "official"
+    }
+   },
+   "number": "48/55",
+   "variant": null,
+   "images": [
+    {
+     "kind": "official-en",
+     "lang": "en",
+     "host": "www.kaijudochannel.com",
+     "url": "http://www.kaijudochannel.com/images/cards/Forest_Hornet.png",
+     "width": 308,
+     "height": 430,
+     "source": "Kaijudo Channel",
+     "credit": "Kaijudo Channel",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.10064935,
+       0.2,
+       0.82142857,
+       0.36976744
+      ],
+      "focal_point": [
+       0.51136364,
+       0.38488372
+      ],
+      "status": "default",
+      "source": "Kaijudo Channel",
+      "frame": "creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "face": {
+    "en": {
+     "url": "http://www.kaijudochannel.com/images/cards/Forest_Hornet.png",
+     "kind": "official-en",
+     "lang": "en",
+     "source": "Kaijudo Channel",
+     "credit": "Kaijudo Channel",
+     "width": 308,
+     "height": 430
+    },
+    "ja": null
+   },
+   "illustrator": "youichi-kai"
+  },
+  {
+   "id": "rise-of-the-duel-masters-142",
+   "game": "kaijudo",
+   "card": "kaijudo:forest-hornet",
+   "set": "rise-of-the-duel-masters",
+   "lang": "en",
+   "rarity": "Common",
+   "artist": "Youichi Kai",
+   "flavor": {},
+   "number": "142/165",
+   "variant": null,
+   "images": [
+    {
+     "kind": "official-en",
+     "lang": "en",
+     "source": "Kaijudo Wiki",
+     "host": "kaijudo.fandom.com",
+     "url": "https://static.wikia.nocookie.net/kaijudo/images/3/31/Forest_Hornet_%283RIS%29.png/revision/latest",
+     "file": "Forest Hornet (3RIS).png",
+     "width": 308,
+     "height": 430,
+     "rights": "third-party, linked",
+     "printing": "rise-of-the-duel-masters-142",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Kaijudo Wiki",
+      "frame": "creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "face": {
+    "en": {
+     "url": "https://static.wikia.nocookie.net/kaijudo/images/3/31/Forest_Hornet_%283RIS%29.png/revision/latest",
+     "kind": "official-en",
+     "lang": "en",
+     "source": "Kaijudo Wiki",
+     "width": 308,
+     "height": 430
+    },
+    "ja": null
+   },
+   "illustrator": "youichi-kai"
+  }
+ ],
+ "related": [
+  {
+   "id": "ocg:forest-hornet",
+   "relation": "shares-art",
+   "evidence": [
+    "art",
+    "name"
+   ],
+   "differs": [
+    "text",
+    "text-numbers",
+    "cost",
+    "power",
+    "race"
+   ],
+   "verified": false
+  }
+ ],
+ "tags": [
+  "Increase Power"
+ ],
+ "images": [
+  {
+   "kind": "official-en",
+   "lang": "en",
+   "source": "Kaijudo Wiki",
+   "host": "kaijudo.fandom.com",
+   "url": "https://static.wikia.nocookie.net/kaijudo/images/3/31/Forest_Hornet_%283RIS%29.png/revision/latest",
+   "file": "Forest Hornet (3RIS).png",
+   "width": 308,
+   "height": 430,
+   "rights": "third-party, linked",
+   "printing": "rise-of-the-duel-masters-142",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Kaijudo Wiki",
+    "frame": "creature"
+   },
+   "orientation": "portrait"
+  }
+ ],
+ "source": {
+  "url": "https://kaijudo.fandom.com/wiki/Forest_Hornet",
+  "revid": 25716,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26"
+ },
+ "aliases": [
+  {
+   "value": "Forest",
+   "lang": "en",
+   "kind": "short"
+  },
+  {
+   "value": "Hornet",
+   "lang": "en",
+   "kind": "short"
+  }
+ ],
+ "frame_classification": {
+  "status": "draft",
+  "method": "card-type-and-printing-date-v1",
+  "types": [
+   "creature"
+  ],
+  "printings": {
+   "the-dojo-edition-048": "creature",
+   "rise-of-the-duel-masters-142": "creature"
+  }
+ },
+ "layout": "portrait",
+ "layout_basis": "image",
+ "face": {
+  "img": {
+   "kind": "official-en",
+   "lang": "en",
+   "source": "Kaijudo Wiki",
+   "host": "kaijudo.fandom.com",
+   "url": "https://static.wikia.nocookie.net/kaijudo/images/3/31/Forest_Hornet_%283RIS%29.png/revision/latest",
+   "file": "Forest Hornet (3RIS).png",
+   "width": 308,
+   "height": 430,
+   "rights": "third-party, linked",
+   "printing": "rise-of-the-duel-masters-142",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Kaijudo Wiki",
+    "frame": "creature"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "official-en",
+   "lang": "en",
+   "source": "Kaijudo Wiki",
+   "host": "kaijudo.fandom.com",
+   "url": "https://static.wikia.nocookie.net/kaijudo/images/3/31/Forest_Hornet_%283RIS%29.png/revision/latest",
+   "file": "Forest Hornet (3RIS).png",
+   "width": 308,
+   "height": 430,
+   "rights": "third-party, linked",
+   "printing": "rise-of-the-duel-masters-142",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Kaijudo Wiki",
+    "frame": "creature"
+   },
+   "orientation": "portrait"
+  },
+  "ja": null,
+  "rarity": "Common",
+  "foil": "none",
+  "lazy": false,
+  "printing": "rise-of-the-duel-masters-142",
+  "jaPrinting": null
+ }
+}

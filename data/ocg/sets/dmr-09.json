@@ -1,0 +1,921 @@
+{
+ "id": "dmr-09",
+ "game": "ocg",
+ "code": "DMR-09",
+ "name": {
+  "en": {
+   "value": "Rage vs God",
+   "status": "community"
+  }
+ },
+ "kind": "expansion",
+ "source": {
+  "url": "https://duelmasters.fandom.com/wiki/DMR-09_Rage_vs_God",
+  "revid": 680747,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-10-18"
+ },
+ "released": "2013-06-22",
+ "printings": [
+  {
+   "id": "dmr-09-098",
+   "card": "ocg:nine-zero-zero",
+   "number": "98/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-09-98m",
+   "card": "ocg:nine-zero-zero",
+   "number": "98m/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-09-032",
+   "card": "ocg:testa-rossa-the-heat",
+   "number": "32/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-09-066",
+   "card": "ocg:goromaru-horn-horn",
+   "number": "66/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-09-051",
+   "card": "ocg:robby-cho-alchemy",
+   "number": "51/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-09-046",
+   "card": "ocg:nike-cosmo-cosmos",
+   "number": "46/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-09-056",
+   "card": "ocg:bhutan-piggy-blues",
+   "number": "56/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-09-061",
+   "card": "ocg:katsudon-kung-fu-dragon",
+   "number": "61/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-09-61m",
+   "card": "ocg:katsudon-kung-fu-dragon",
+   "number": "61m/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-09-v2",
+   "card": "ocg:katsuking-kung-fu-shogun",
+   "number": "V2/V2",
+   "rarity": "Victory Rare"
+  },
+  {
+   "id": "dmr-09-v2a",
+   "card": "ocg:katsuking-kung-fu-shogun",
+   "number": "㊙V2a/㊙V2",
+   "rarity": "Secret Card"
+  },
+  {
+   "id": "dmr-09-秘v2b",
+   "card": "ocg:katsuking-kung-fu-shogun",
+   "number": "㊙V2b/㊙V2",
+   "rarity": "Secret Card"
+  },
+  {
+   "id": "dmr-09-秘v2c",
+   "card": "ocg:katsuking-kung-fu-shogun",
+   "number": "㊙V2c/㊙V2",
+   "rarity": "Secret Card"
+  },
+  {
+   "id": "dmr-09-s5",
+   "card": "ocg:british-hell-blues",
+   "number": "S5/S10",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dmr-09-003",
+   "card": "ocg:michaelangelo-cosmo-beauty",
+   "number": "3/110",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dmr-09-s9",
+   "card": "ocg:global-matter-horn",
+   "number": "S9/S10",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dmr-09-v1",
+   "card": "ocg:yomi-humanity-god",
+   "number": "V1/V2",
+   "rarity": "Victory Rare"
+  },
+  {
+   "id": "dmr-09-v1a",
+   "card": "ocg:yomi-humanity-god",
+   "number": "㊙V1a/㊙V2",
+   "rarity": "Secret Card"
+  },
+  {
+   "id": "dmr-09-秘v1b",
+   "card": "ocg:yomi-humanity-god",
+   "number": "㊙V1b/㊙V2",
+   "rarity": "Secret Card"
+  },
+  {
+   "id": "dmr-09-秘v1c",
+   "card": "ocg:yomi-humanity-god",
+   "number": "㊙V1c/㊙V2",
+   "rarity": "Secret Card"
+  },
+  {
+   "id": "dmr-09-002",
+   "card": "ocg:justice-elemental-left-god",
+   "number": "2/110",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dmr-09-001",
+   "card": "ocg:daft-punk-demon-right-god",
+   "number": "1/110",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dmr-09-005",
+   "card": "ocg:robin-hood-mutcha-alchemy",
+   "number": "5/110",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dmr-09-016",
+   "card": "ocg:sufeeko-spirit-knight",
+   "number": "16/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-09-039",
+   "card": "ocg:mystery-cube",
+   "number": "39/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-09-027",
+   "card": "ocg:devil-hand",
+   "number": "27/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-09-27m",
+   "card": "ocg:devil-hand",
+   "number": "27m/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-09-021",
+   "card": "ocg:ragnarok-the-clock",
+   "number": "21/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-09-21m",
+   "card": "ocg:ragnarok-the-clock",
+   "number": "21m/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-09-s7",
+   "card": "ocg:diehard-ryusei-of-invincibility",
+   "number": "S7/S10",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dmr-09-s1",
+   "card": "ocg:velvet-flash-priest",
+   "number": "S1/S10",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dmr-09-s2",
+   "card": "ocg:impact-rigger-sky-elemental",
+   "number": "S2/S10",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dmr-09-s3",
+   "card": "ocg:cyber-w-spiral",
+   "number": "S3/S10",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dmr-09-s4",
+   "card": "ocg:marshall-crawler",
+   "number": "S4/S10",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dmr-09-s10",
+   "card": "ocg:lupus-full-armor",
+   "number": "S10/S10",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dmr-09-s8",
+   "card": "ocg:schumacher-new-world",
+   "number": "S8/S10",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dmr-09-s6",
+   "card": "ocg:marjoram-messiah-s-revival",
+   "number": "S6/S10",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dmr-09-007",
+   "card": "ocg:scream-blood-pit",
+   "number": "7/110",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dmr-09-040",
+   "card": "ocg:pearljam-faerie-left-god",
+   "number": "40/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-09-40m",
+   "card": "ocg:pearljam-faerie-left-god",
+   "number": "40m/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-09-022",
+   "card": "ocg:quattro-brain",
+   "number": "22/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-09-049",
+   "card": "ocg:vernelight-hard-guard",
+   "number": "49/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-09-024",
+   "card": "ocg:phantom-rose-blossom",
+   "number": "24/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-09-080",
+   "card": "ocg:sky-force-blue-divine-dragon",
+   "number": "80/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-09-083",
+   "card": "ocg:parlock-final-voyage",
+   "number": "83/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-09-009",
+   "card": "ocg:titan-giant",
+   "number": "9/110",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dmr-09-033",
+   "card": "ocg:katsudon-break-secret-fist",
+   "number": "33/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-09-014",
+   "card": "ocg:jetstone-over-size-dome",
+   "number": "14/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-09-018",
+   "card": "ocg:aqua-spellblue",
+   "number": "18/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-09-004",
+   "card": "ocg:iron-rose-full-metal",
+   "number": "4/110",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dmr-09-006",
+   "card": "ocg:matrix-hirame-kick",
+   "number": "6/110",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dmr-09-008",
+   "card": "ocg:cromwell-iron-cannon",
+   "number": "8/110",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dmr-09-013",
+   "card": "ocg:silence-topaz",
+   "number": "13/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-09-015",
+   "card": "ocg:fleece-satori-s-whirlwind",
+   "number": "15/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-09-15m",
+   "card": "ocg:fleece-satori-s-whirlwind",
+   "number": "15m/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-09-031",
+   "card": "ocg:infernal-affair-the-explosive",
+   "number": "31/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-09-029",
+   "card": "ocg:ngoro-ngoro-blastdragon",
+   "number": "29/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-09-028",
+   "card": "ocg:gushatto-shield",
+   "number": "28/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-09-023",
+   "card": "ocg:shadow-phantom-blood",
+   "number": "23/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-09-019",
+   "card": "ocg:ikari-hustle-commander",
+   "number": "19/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-09-19m",
+   "card": "ocg:ikari-hustle-commander",
+   "number": "19m/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-09-020",
+   "card": "ocg:bakubaku-crawler",
+   "number": "20/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-09-034",
+   "card": "ocg:public-enemy",
+   "number": "34/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-09-010",
+   "card": "ocg:misstina-protection-lotus-faerie",
+   "number": "10/110",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dmr-09-011",
+   "card": "ocg:strokes-explosive-right-god",
+   "number": "11/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-09-012",
+   "card": "ocg:libertines-fuuma-left-god",
+   "number": "12/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-09-050",
+   "card": "ocg:glorious-tactics",
+   "number": "50/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-09-041",
+   "card": "ocg:massive-attack-battle-attacking-right-god",
+   "number": "41/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-09-41m",
+   "card": "ocg:massive-attack-battle-attacking-right-god",
+   "number": "41m/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-09-043",
+   "card": "ocg:nirvana-spirit-knight-right-god",
+   "number": "43/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-09-036",
+   "card": "ocg:canis-wonderful-one",
+   "number": "36/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-09-037",
+   "card": "ocg:prin-domineering-princess",
+   "number": "37/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-09-37m",
+   "card": "ocg:prin-domineering-princess",
+   "number": "37m/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-09-038",
+   "card": "ocg:magnolia-satori-s-fertility",
+   "number": "38/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-09-042",
+   "card": "ocg:square-pusher-fantasy-left-god",
+   "number": "42/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-09-044",
+   "card": "ocg:izumo",
+   "number": "44/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-09-44m",
+   "card": "ocg:izumo",
+   "number": "44m/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-09-045",
+   "card": "ocg:nichiren-izanai-s-invitation",
+   "number": "45/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-09-45m",
+   "card": "ocg:nichiren-izanai-s-invitation",
+   "number": "45m/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-09-047",
+   "card": "ocg:pile-izanai-s-spirit-knight",
+   "number": "47/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-09-048",
+   "card": "ocg:ika-ikaga-excess-guardian",
+   "number": "48/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-09-060",
+   "card": "ocg:leatherface-texas-chainsaw",
+   "number": "60/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-09-059",
+   "card": "ocg:fuuma-huma",
+   "number": "59/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-09-058",
+   "card": "ocg:garam-masala-izanai-s-fuuma",
+   "number": "58/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-09-057",
+   "card": "ocg:rettoidd-demonic-dragon",
+   "number": "57/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-09-052",
+   "card": "ocg:milk-satori-s-salvation",
+   "number": "52/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-09-053",
+   "card": "ocg:akadashi-izanai-s-battle-attack",
+   "number": "53/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-09-054",
+   "card": "ocg:nebula-finalist-chain",
+   "number": "54/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-09-055",
+   "card": "ocg:duet-spiral",
+   "number": "55/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-09-062",
+   "card": "ocg:daidara-izanai-s-explosion",
+   "number": "62/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-09-063",
+   "card": "ocg:otokodama-the-explosive",
+   "number": "63/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-09-064",
+   "card": "ocg:moped-positiro-cannon",
+   "number": "64/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-09-065",
+   "card": "ocg:dekodekopin",
+   "number": "65/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-09-067",
+   "card": "ocg:erasou-satori-s-resonance",
+   "number": "67/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-09-069",
+   "card": "ocg:frog-jumping-jack",
+   "number": "69/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-09-068",
+   "card": "ocg:aurora-izanai-s-invitation",
+   "number": "68/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-09-077",
+   "card": "ocg:duet-spark",
+   "number": "77/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-09-071",
+   "card": "ocg:balbora-spirit-knight",
+   "number": "71/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-09-073",
+   "card": "ocg:schreiber-vizier-of-strictness",
+   "number": "73/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-09-73m",
+   "card": "ocg:schreiber-vizier-of-strictness",
+   "number": "73m/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-09-074",
+   "card": "ocg:guard-gainor-electro-troop",
+   "number": "74/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-09-076",
+   "card": "ocg:acroite-start-dash",
+   "number": "76/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-09-078",
+   "card": "ocg:shockingly-switch-on",
+   "number": "78/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-09-079",
+   "card": "ocg:ikasuze-crawler",
+   "number": "79/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-09-081",
+   "card": "ocg:anchor-captain",
+   "number": "81/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-09-082",
+   "card": "ocg:aqua-sharks",
+   "number": "82/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-09-086",
+   "card": "ocg:peeping-peeking",
+   "number": "86/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-09-085",
+   "card": "ocg:double-reset-punch",
+   "number": "85/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-09-088",
+   "card": "ocg:fuuma-dekarabia",
+   "number": "88/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-09-084",
+   "card": "ocg:mypad-start-dash",
+   "number": "84/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-09-089",
+   "card": "ocg:hettakuso-sax",
+   "number": "89/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-09-090",
+   "card": "ocg:sansho-satori-s-secret-maneuver",
+   "number": "90/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-09-091",
+   "card": "ocg:uza-darley-shadow-of-laziness",
+   "number": "91/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-09-092",
+   "card": "ocg:bloodrayne-start-dash",
+   "number": "92/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-09-093",
+   "card": "ocg:harvest-of-bhutan",
+   "number": "93/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-09-094",
+   "card": "ocg:like-a-rolling-storm",
+   "number": "94/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-09-94m",
+   "card": "ocg:like-a-rolling-storm",
+   "number": "94m/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-09-095",
+   "card": "ocg:hot-finger-the-explosive",
+   "number": "95/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-09-097",
+   "card": "ocg:dump-tank-silent-assassin",
+   "number": "97/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-09-099",
+   "card": "ocg:abura-bō-satori-s-passion",
+   "number": "99/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-09-100",
+   "card": "ocg:topgear-start-dash",
+   "number": "100/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-09-101",
+   "card": "ocg:slash-all-evil-secret-outrage",
+   "number": "101/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-09-101m",
+   "card": "ocg:slash-all-evil-secret-outrage",
+   "number": "101m/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-09-102",
+   "card": "ocg:rock-n-roll-battlefield",
+   "number": "102/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-09-103",
+   "card": "ocg:terradragon-garagyagas",
+   "number": "103/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-09-104",
+   "card": "ocg:koala-fighter",
+   "number": "104/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-09-105",
+   "card": "ocg:uncompromising-rakkyo",
+   "number": "105/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-09-106",
+   "card": "ocg:rendan-gentleman-faerie",
+   "number": "106/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-09-108",
+   "card": "ocg:kerasas-start-dash",
+   "number": "108/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-09-108m",
+   "card": "ocg:kerasas-start-dash",
+   "number": "108m/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-09-109",
+   "card": "ocg:goromaru-communication",
+   "number": "109/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-09-110",
+   "card": "ocg:guard-lesson-beginner",
+   "number": "110/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-09-017",
+   "card": "ocg:gods-ceremonial-light",
+   "number": "17/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-09-025",
+   "card": "ocg:screwmar-decaying-scar-commander",
+   "number": "25/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-09-026",
+   "card": "ocg:undeux-trois-darkness-princess",
+   "number": "26/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-09-035",
+   "card": "ocg:deirinojikan",
+   "number": "35/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-09-030",
+   "card": "ocg:oneezemu-nobile-brother",
+   "number": "30/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-09-070",
+   "card": "ocg:loxodonta-primitive-elephant",
+   "number": "70/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-09-075",
+   "card": "ocg:cotton-deep-faith",
+   "number": "75/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-09-087",
+   "card": "ocg:skabox-the-hidden-disappointment",
+   "number": "87/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-09-096",
+   "card": "ocg:onibore-drilling-brother",
+   "number": "96/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-09-107",
+   "card": "ocg:konchiwan-luck-pusher",
+   "number": "107/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-09-072",
+   "card": "ocg:disukun-the-patroller",
+   "number": "72/110",
+   "rarity": "Common"
+  }
+ ],
+ "pack": {
+  "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/packs/ocg/dmr-09.webp",
+  "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/packs/ocg/thumbs/dmr-09.webp",
+  "width": 230,
+  "height": 450,
+  "rights": "third-party, hosted",
+  "credit": "Takara Tomy",
+  "source": {
+   "name": "Takara Tomy",
+   "page": null,
+   "image": "https://dm.takaratomy.co.jp/wp-content/themes/dm2019/img/product/old/dmr09.jpg",
+   "title_ja": "DMR-09 デュエル・マスターズTCG エピソード3 拡張パック レイジVSゴッド",
+   "type_ja": "拡張パック",
+   "retrieved": "2026-11-17"
+  },
+  "wiki": {
+   "file": "DMR-9 pack.jpg",
+   "file_page": "https://duelmasters.fandom.com/wiki/File:DMR-9_pack.jpg",
+   "page": "https://duelmasters.fandom.com/wiki/DMR-09_Rage_vs_God",
+   "revid": 680747,
+   "width": 257,
+   "height": 515,
+   "licence": null,
+   "mirrored": false
+  },
+  "cutout": "none",
+  "shape": "pack",
+  "cutout_url": null,
+  "cutout_thumb": null,
+  "bbox": [
+   0,
+   0,
+   1,
+   1
+  ]
+ },
+ "format": "booster",
+ "format_source": {
+  "basis": "publisher-type",
+  "note": "拡張パック",
+  "retrieved": "2026-11-17"
+ }
+}

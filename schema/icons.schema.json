@@ -1,0 +1,375 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://duelsurfer.com/schema/v1/icons.schema.json",
+  "title": "Icons",
+  "description": "Set marks, block marks, keyword marks, card emblems and other icon originals, mirrored to the public card-image bucket. Each record points at the dm-api ids it marks; canonical is null where no record exists. When a set or keyword has no icon, show its text only: never substitute another set's mark.",
+  "type": "object",
+  "required": [
+    "note",
+    "issue",
+    "indexPage",
+    "retrievedAt",
+    "icons"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "name": {
+      "type": "object",
+      "required": [
+        "en",
+        "ja"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "en": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "ja": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "gameId": {
+      "type": "object",
+      "required": [
+        "game",
+        "id"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "game": {
+          "enum": [
+            "ocg",
+            "tcg",
+            "kaijudo",
+            "plays"
+          ]
+        },
+        "id": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "canonical": {
+      "oneOf": [
+        {
+          "type": "null"
+        },
+        {
+          "description": "A set mark: every {game, id} it covers (one file, several ids).",
+          "type": "object",
+          "required": [
+            "source",
+            "sets"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "source": {
+              "const": "sets"
+            },
+            "sets": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "$ref": "#/$defs/gameId"
+              }
+            }
+          }
+        },
+        {
+          "description": "A block mark or a keyword mark.",
+          "type": "object",
+          "required": [
+            "source",
+            "game",
+            "id"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "source": {
+              "enum": [
+                "blocks",
+                "keywords"
+              ]
+            },
+            "game": {
+              "enum": [
+                "ocg",
+                "tcg",
+                "kaijudo",
+                "plays",
+                null
+              ]
+            },
+            "id": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        }
+      ]
+    }
+  },
+  "properties": {
+    "note": {
+      "type": "string"
+    },
+    "issue": {
+      "description": "The GitHub issue that owns this file.",
+      "type": "integer"
+    },
+    "indexPage": {
+      "type": "string",
+      "format": "uri"
+    },
+    "retrievedAt": {
+      "type": "string"
+    },
+    "icons": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "kind",
+          "canonical",
+          "alsoMarks",
+          "variant",
+          "name",
+          "wikiLabel",
+          "wikiSection",
+          "indexId",
+          "fandom",
+          "r2Key",
+          "publicUrl",
+          "contentType",
+          "width",
+          "height",
+          "bytes",
+          "sha256",
+          "rights",
+          "retrievedAt"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "kind": {
+            "enum": [
+              "set",
+              "block",
+              "keyword",
+              "civilization",
+              "supertype",
+              "cost",
+              "rarity",
+              "alternate-artwork",
+              "emblem"
+            ]
+          },
+          "canonical": {
+            "$ref": "#/$defs/canonical"
+          },
+          "role": {
+            "description": "Keyword heading (default) or the marker for an ability it grants; both may reference the same keyword.",
+            "enum": [
+              "keyword",
+              "marker"
+            ]
+          },
+          "alsoMarks": {
+            "description": "Other keyword ids the wiki shows with the same mark.",
+            "type": [
+              "array",
+              "null"
+            ],
+            "items": {
+              "type": "string"
+            }
+          },
+          "variant": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "name": {
+            "$ref": "#/$defs/name"
+          },
+          "wikiLabel": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "wikiSection": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "indexId": {
+            "description": "The anchor on the wiki index page; null where the file has none.",
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "fandom": {
+            "description": "Where the wiki file came from; null for a mark supplied directly (supplied).",
+            "type": [
+              "object",
+              "null"
+            ],
+            "required": [
+              "filePage",
+              "originalUrl",
+              "indexPage"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "filePage": {
+                "type": "string",
+                "format": "uri"
+              },
+              "originalUrl": {
+                "type": "string",
+                "format": "uri"
+              },
+              "indexPage": {
+                "type": "string",
+                "format": "uri"
+              }
+            }
+          },
+          "svg": {
+            "description": "The same mark as a vector, for the one-colour marks.",
+            "type": "object",
+            "required": [
+              "r2Key",
+              "publicUrl",
+              "bytes",
+              "sha256"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "r2Key": {
+                "type": "string"
+              },
+              "publicUrl": {
+                "type": "string",
+                "format": "uri"
+              },
+              "bytes": {
+                "type": "integer"
+              },
+              "sha256": {
+                "type": "string"
+              }
+            }
+          },
+          "supplied": {
+            "description": "A mark with no wiki file, supplied directly: who supplied it, when, its origin as far as known, and how it was rebuilt.",
+            "type": "object",
+            "required": [
+              "by",
+              "date",
+              "origin",
+              "method"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "by": {
+                "type": "string"
+              },
+              "date": {
+                "type": "string"
+              },
+              "origin": {
+                "type": "string"
+              },
+              "method": {
+                "type": "string"
+              }
+            }
+          },
+          "r2Key": {
+            "description": "R2 key; null for an original UI mark embedded in publicUrl as a data URI.",
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "^icons/"
+          },
+          "publicUrl": {
+            "type": "string",
+            "format": "uri"
+          },
+          "contentType": {
+            "type": "string",
+            "pattern": "^image/"
+          },
+          "width": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "height": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "bytes": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "rights": {
+            "type": "string"
+          },
+          "retrievedAt": {
+            "type": "string"
+          },
+          "onDark": {
+            "description": "A white copy of a black mark for dark backgrounds, generated from the original (not redrawn); absent where the original reads on dark.",
+            "type": "object",
+            "required": [
+              "r2Key",
+              "publicUrl",
+              "bytes",
+              "sha256",
+              "method"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "r2Key": {
+                "type": "string",
+                "pattern": "^icons/"
+              },
+              "publicUrl": {
+                "type": "string",
+                "format": "uri"
+              },
+              "bytes": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "sha256": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$"
+              },
+              "method": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

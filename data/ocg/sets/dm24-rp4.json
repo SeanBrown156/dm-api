@@ -1,0 +1,922 @@
+{
+ "id": "dm24-rp4",
+ "game": "ocg",
+ "code": "DM24-RP4",
+ "name": {
+  "en": {
+   "value": "World of Ballom",
+   "status": "community"
+  }
+ },
+ "kind": "expansion",
+ "source": {
+  "url": "https://duelmasters.fandom.com/wiki/DM24-RP4_World_of_Ballom",
+  "revid": 690750,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-10-18"
+ },
+ "released": "2024-12-21",
+ "printings": [
+  {
+   "id": "dm24-rp4-td2",
+   "card": "ocg:ballom-monarch-lord-of-dark-reapers",
+   "number": "TD2/TD3",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm24-rp4-td3",
+   "card": "ocg:warashibabe-super-mirage",
+   "number": "TD3/TD3",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm24-rp4-t8",
+   "card": "ocg:kodamadance-charger",
+   "number": "T8/T12",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm24-rp4-sp1",
+   "card": "ocg:completely-unidentified",
+   "number": "SP1/SP5",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm24-rp4-sp4",
+   "card": "ocg:saizoumist-dolge",
+   "number": "SP4/SP5",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm24-rp4-sp5",
+   "card": "ocg:valchuris-dragon-armored",
+   "number": "SP5/SP5",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm24-rp4-tr4",
+   "card": "ocg:obuza-08-demon-dragon-armored-beginning-of-the-end",
+   "number": "TR4/TR9",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm24-rp4-t2",
+   "card": "ocg:basara-card",
+   "number": "T2/T12",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm24-rp4-t11",
+   "card": "ocg:tsuruhashi-doji",
+   "number": "T11/T12",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm24-rp4-t4",
+   "card": "ocg:oniyose-s-jutsu",
+   "number": "T4/T12",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm24-rp4-tr3",
+   "card": "ocg:emotional-hardcore-sacred-dragon",
+   "number": "TR3/TR9",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm24-rp4-t3",
+   "card": "ocg:hyakki-no-jaoumon",
+   "number": "T3/T12",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm24-rp4-tr5",
+   "card": "ocg:fuujinten-oni-of-gale",
+   "number": "TR5/TR9",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm24-rp4-tr2",
+   "card": "ocg:jaouga-oniga-great-king",
+   "number": "TR2/TR9",
+   "rarity": "King Master Card"
+  },
+  {
+   "id": "dm24-rp4-t5",
+   "card": "ocg:heinous-prison-oni-night-castle",
+   "number": "T5/T12",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm24-rp4-t1",
+   "card": "ocg:anyaku-yasha",
+   "number": "T1/T12",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm24-rp4-t9",
+   "card": "ocg:demon-s-ons",
+   "number": "T9/T12",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm24-rp4-tr8",
+   "card": "ocg:lulu-and-lucifer-light-s-brother-and-sister",
+   "number": "TR8/TR9",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm24-rp4-t10",
+   "card": "ocg:kangoku-nyudo",
+   "number": "T10/T12",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm24-rp4-t12",
+   "card": "ocg:kodamanma-gs-gil-gil-doll",
+   "number": "T12/T12",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm24-rp4-t7",
+   "card": "ocg:shiraz-s-death-oni-seal",
+   "number": "T7/T12",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm24-rp4-t6",
+   "card": "ocg:kooni-benten",
+   "number": "T6/T12",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm24-rp4-td1",
+   "card": "ocg:jablood-wicked-dragon",
+   "number": "TD1/TD3",
+   "rarity": "Over Rare"
+  },
+  {
+   "id": "dm24-rp4-tr9",
+   "card": "ocg:death-the-choice",
+   "number": "TR9/TR9",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm24-rp4-tr1",
+   "card": "ocg:5000vt-flying-v",
+   "number": "TR1/TR9",
+   "rarity": "Victory Rare"
+  },
+  {
+   "id": "dm24-rp4-tr6",
+   "card": "ocg:a-enu-makua",
+   "number": "TR6/TR9",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm24-rp4-sp2",
+   "card": "ocg:lakepoacher-par-zero-fifth-dragon",
+   "number": "SP2/SP5",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm24-rp4-sp3",
+   "card": "ocg:garyudeias-momomizu-twenty-two-hybrid-summit",
+   "number": "SP3/SP5",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm24-rp4-tr7",
+   "card": "ocg:akashic-zenon",
+   "number": "TR7/TR9",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm24-rp4-040",
+   "card": "ocg:genji-hyper-double-cross",
+   "number": "40/76",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm24-rp4-s4",
+   "card": "ocg:daidalos-furious-general-of-demon-s-birth",
+   "number": "S4/S11",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm24-rp4-秘5",
+   "card": "ocg:daidalos-furious-general-of-demon-s-birth",
+   "number": "㊙5/㊙24",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm24-rp4-069",
+   "card": "ocg:ageballo-demon-s-birth-flaming-anger",
+   "number": "69/76",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm24-rp4-052",
+   "card": "ocg:elballo-demon-s-birth-joyful-light",
+   "number": "52/76",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm24-rp4-037",
+   "card": "ocg:flyerposter-eliza",
+   "number": "37/76",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm24-rp4-or1",
+   "card": "ocg:worldballom-demon-world",
+   "number": "OR1/OR1",
+   "rarity": "Over Rare"
+  },
+  {
+   "id": "dm24-rp4-秘1",
+   "card": "ocg:worldballom-demon-world",
+   "number": "㊙1/㊙24",
+   "rarity": "Over Rare"
+  },
+  {
+   "id": "dm24-rp4-007",
+   "card": "ocg:magic-circle-of-the-wicked-brain",
+   "number": "7/76",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm24-rp4-009",
+   "card": "ocg:magic-circle-of-the-wicked-tail",
+   "number": "9/76",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm24-rp4-010",
+   "card": "ocg:magic-circle-of-the-wicked-claw",
+   "number": "10/76",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm24-rp4-008",
+   "card": "ocg:magic-circle-of-the-wicked-eye",
+   "number": "8/76",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm24-rp4-dm1",
+   "card": "ocg:jaouga-oniga-hyper",
+   "number": "DM1/DM1",
+   "rarity": "Dream Rare"
+  },
+  {
+   "id": "dm24-rp4-dm1秘",
+   "card": "ocg:jaouga-oniga-hyper",
+   "number": "DM1㊙/DM1",
+   "rarity": "Dream Rare"
+  },
+  {
+   "id": "dm24-rp4-017",
+   "card": "ocg:dolgo-barlowe-demon-s-birth-devil-priest",
+   "number": "17/76",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm24-rp4-秘16",
+   "card": "ocg:dolgo-barlowe-demon-s-birth-devil-priest",
+   "number": "㊙16/㊙24",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm24-rp4-003",
+   "card": "ocg:world-sign",
+   "number": "3/76",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm24-rp4-s1",
+   "card": "ocg:zagaan-knight-of-demon-s-birth",
+   "number": "S1/S11",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm24-rp4-秘2",
+   "card": "ocg:zagaan-knight-of-demon-s-birth",
+   "number": "㊙2/㊙24",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm24-rp4-s2",
+   "card": "ocg:olgate-blade-general-of-demon-s-birth",
+   "number": "S2/S11",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm24-rp4-秘3",
+   "card": "ocg:olgate-blade-general-of-demon-s-birth",
+   "number": "㊙3/㊙24",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm24-rp4-005",
+   "card": "ocg:quakes-fiendish-general-of-demon-s-birth",
+   "number": "5/76",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm24-rp4-秘13",
+   "card": "ocg:quakes-fiendish-general-of-demon-s-birth",
+   "number": "㊙13/㊙24",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm24-rp4-s9",
+   "card": "ocg:gedodaigongen-oni-of-nirvana",
+   "number": "S9/S11",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm24-rp4-秘10",
+   "card": "ocg:gedodaigongen-oni-of-nirvana",
+   "number": "㊙10/㊙24",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm24-rp4-041",
+   "card": "ocg:bakurodaihoshi-oni-of-hunger",
+   "number": "41/76",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm24-rp4-071",
+   "card": "ocg:rougoku-doji",
+   "number": "71/76",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm24-rp4-秘24",
+   "card": "ocg:rougoku-doji",
+   "number": "㊙24/㊙24",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm24-rp4-006",
+   "card": "ocg:etznab-nawal",
+   "number": "6/76",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm24-rp4-秘14",
+   "card": "ocg:etznab-nawal",
+   "number": "㊙14/㊙24",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm24-rp4-s3",
+   "card": "ocg:bojagaist-hyper-violent-abyss",
+   "number": "S3/S11",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm24-rp4-秘4",
+   "card": "ocg:bojagaist-hyper-violent-abyss",
+   "number": "㊙4/㊙24",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm24-rp4-s11",
+   "card": "ocg:kiyonaga-seeker-of-the-five-rings",
+   "number": "S11/S11",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm24-rp4-秘12",
+   "card": "ocg:kiyonaga-seeker-of-the-five-rings",
+   "number": "㊙12/㊙24",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm24-rp4-014",
+   "card": "ocg:world-flash",
+   "number": "14/76",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm24-rp4-016",
+   "card": "ocg:world-stream",
+   "number": "16/76",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm24-rp4-018",
+   "card": "ocg:jammer-ahead",
+   "number": "18/76",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm24-rp4-020",
+   "card": "ocg:world-blaze",
+   "number": "20/76",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm24-rp4-022",
+   "card": "ocg:world-blossom",
+   "number": "22/76",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm24-rp4-023",
+   "card": "ocg:syrix-electro-explorer",
+   "number": "23/76",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm24-rp4-秘17",
+   "card": "ocg:syrix-electro-explorer",
+   "number": "㊙17/㊙24",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm24-rp4-076",
+   "card": "ocg:muluc-kankin",
+   "number": "76/76",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm24-rp4-s8",
+   "card": "ocg:from-hack-temporarily-shift-ten-and-seven",
+   "number": "S8/S11",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm24-rp4-秘9",
+   "card": "ocg:from-hack-temporarily-shift-ten-and-seven",
+   "number": "㊙9/㊙24",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm24-rp4-058",
+   "card": "ocg:fumiballo-demon-s-birth-enjoyable-knowledge",
+   "number": "58/76",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm24-rp4-050",
+   "card": "ocg:malupia-demon-s-birth-riser",
+   "number": "50/76",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm24-rp4-047",
+   "card": "ocg:picador-demon-s-birth-beautiful-princess",
+   "number": "47/76",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm24-rp4-秘20",
+   "card": "ocg:picador-demon-s-birth-beautiful-princess",
+   "number": "㊙20/㊙24",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm24-rp4-048",
+   "card": "ocg:suisen-demon-s-birth-faerie",
+   "number": "48/76",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm24-rp4-秘21",
+   "card": "ocg:suisen-demon-s-birth-faerie",
+   "number": "㊙21/㊙24",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm24-rp4-051",
+   "card": "ocg:bonmee-demon-s-birth-phantom-beast",
+   "number": "51/76",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm24-rp4-049",
+   "card": "ocg:ranran-demon-s-birth-doll",
+   "number": "49/76",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm24-rp4-015",
+   "card": "ocg:drache-der-zen-violent-blue-moon",
+   "number": "15/76",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm24-rp4-004",
+   "card": "ocg:storm-hyper-double-cross",
+   "number": "4/76",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm24-rp4-053",
+   "card": "ocg:krone-gorghini-goldangel",
+   "number": "53/76",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm24-rp4-013",
+   "card": "ocg:en-gorghini-goldangel",
+   "number": "13/76",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm24-rp4-026",
+   "card": "ocg:ukondaimaru-and-sakondaimaru-oni-of-buttagiri",
+   "number": "26/76",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm24-rp4-s7",
+   "card": "ocg:sheba-elixia-brute-elemental",
+   "number": "S7/S11",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm24-rp4-秘8",
+   "card": "ocg:sheba-elixia-brute-elemental",
+   "number": "㊙8/㊙24",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm24-rp4-030",
+   "card": "ocg:aparicio-the-patroller",
+   "number": "30/76",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm24-rp4-024",
+   "card": "ocg:nutsmoon-brave-spectral",
+   "number": "24/76",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm24-rp4-s5",
+   "card": "ocg:deathliger-lion-of-demon-s-birth",
+   "number": "S5/S11",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm24-rp4-秘6",
+   "card": "ocg:deathliger-lion-of-demon-s-birth",
+   "number": "㊙6/㊙24",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm24-rp4-s10",
+   "card": "ocg:golfantasista-explosive-green-dragon",
+   "number": "S10/S11",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm24-rp4-秘11",
+   "card": "ocg:golfantasista-explosive-green-dragon",
+   "number": "㊙11/㊙24",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm24-rp4-021",
+   "card": "ocg:akane-explosive-green-moon",
+   "number": "21/76",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm24-rp4-046",
+   "card": "ocg:faaaaar-i-am-sorrowful",
+   "number": "46/76",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm24-rp4-011",
+   "card": "ocg:perfect-ballom",
+   "number": "11/76",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm24-rp4-秘15",
+   "card": "ocg:perfect-ballom",
+   "number": "㊙15/㊙24",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm24-rp4-002",
+   "card": "ocg:rising-up-demon-and-angel-will-they-fall",
+   "number": "2/76",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm24-rp4-s6",
+   "card": "ocg:merkius-heat-haze-elemental",
+   "number": "S6/S11",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm24-rp4-秘7",
+   "card": "ocg:merkius-heat-haze-elemental",
+   "number": "㊙7/㊙24",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm24-rp4-001",
+   "card": "ocg:gajirabute-underworld-champion-of-demon-s-birth",
+   "number": "1/76",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm24-rp4-012",
+   "card": "ocg:won-gorghini-goldangel",
+   "number": "12/76",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm24-rp4-019",
+   "card": "ocg:tornado-shiva-hyper-double-cross",
+   "number": "19/76",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm24-rp4-025",
+   "card": "ocg:poseidolite-soul-crystal-ridge",
+   "number": "25/76",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm24-rp4-027",
+   "card": "ocg:garou-the-warrior-savage",
+   "number": "27/76",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm24-rp4-秘18",
+   "card": "ocg:garou-the-warrior-savage",
+   "number": "㊙18/㊙24",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm24-rp4-028",
+   "card": "ocg:madeleine-channeler-of-suns",
+   "number": "28/76",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm24-rp4-029",
+   "card": "ocg:synchrotron-tree",
+   "number": "29/76",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm24-rp4-031",
+   "card": "ocg:jarrod-the-oracle",
+   "number": "31/76",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm24-rp4-032",
+   "card": "ocg:halftwin-insta-music-love",
+   "number": "32/76",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm24-rp4-033",
+   "card": "ocg:eine-k-reine-violent-blue-moon",
+   "number": "33/76",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm24-rp4-034",
+   "card": "ocg:screw-driver",
+   "number": "34/76",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm24-rp4-035",
+   "card": "ocg:for-our-friends-kerora-s-operation",
+   "number": "35/76",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm24-rp4-036",
+   "card": "ocg:yominoseimei-minus-one-oni-of-bukkomi",
+   "number": "36/76",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm24-rp4-秘19",
+   "card": "ocg:yominoseimei-minus-one-oni-of-bukkomi",
+   "number": "㊙19/㊙24",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm24-rp4-038",
+   "card": "ocg:energy-drain",
+   "number": "38/76",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm24-rp4-039",
+   "card": "ocg:pupan-lizard",
+   "number": "39/76",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm24-rp4-042",
+   "card": "ocg:arata-s-blade",
+   "number": "42/76",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm24-rp4-043",
+   "card": "ocg:shinballo-demon-s-birth-sorrowful-tree",
+   "number": "43/76",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm24-rp4-044",
+   "card": "ocg:suikawari-giant",
+   "number": "44/76",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm24-rp4-045",
+   "card": "ocg:blue-eyes-dragonfly",
+   "number": "45/76",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm24-rp4-054",
+   "card": "ocg:sha-mime-blue-sky-guardian",
+   "number": "54/76",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm24-rp4-055",
+   "card": "ocg:jonas-joyful-light-wicked-leg",
+   "number": "55/76",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm24-rp4-056",
+   "card": "ocg:amelia-channeler-of-suns",
+   "number": "56/76",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm24-rp4-057",
+   "card": "ocg:bakuto-da-bummer-violent-blue-moon",
+   "number": "57/76",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm24-rp4-059",
+   "card": "ocg:alimi-talented-doll",
+   "number": "59/76",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm24-rp4-秘22",
+   "card": "ocg:alimi-talented-doll",
+   "number": "㊙22/㊙24",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm24-rp4-060",
+   "card": "ocg:superromancingfinalfrontierfantasy-fish",
+   "number": "60/76",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm24-rp4-061",
+   "card": "ocg:plaisir-enjoyable-knowledge-demon-insect",
+   "number": "61/76",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm24-rp4-062",
+   "card": "ocg:bop-gallup-violent-abyss",
+   "number": "62/76",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm24-rp4-063",
+   "card": "ocg:kooni-kirei",
+   "number": "63/76",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm24-rp4-064",
+   "card": "ocg:conduct-darken",
+   "number": "64/76",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm24-rp4-065",
+   "card": "ocg:kante-lantern",
+   "number": "65/76",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm24-rp4-066",
+   "card": "ocg:fumenda-magenda",
+   "number": "66/76",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm24-rp4-秘23",
+   "card": "ocg:fumenda-magenda",
+   "number": "㊙23/㊙24",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm24-rp4-068",
+   "card": "ocg:angelos-flaming-anger-sound-statue",
+   "number": "68/76",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm24-rp4-070",
+   "card": "ocg:lyla-ide-aini",
+   "number": "70/76",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm24-rp4-072",
+   "card": "ocg:asagi-explosive-green-moon",
+   "number": "72/76",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm24-rp4-073",
+   "card": "ocg:griffa-sorrowful-tree-strange-mask",
+   "number": "73/76",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm24-rp4-074",
+   "card": "ocg:kohaku-explosive-green-moon",
+   "number": "74/76",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm24-rp4-075",
+   "card": "ocg:mogu-underground-exploration",
+   "number": "75/76",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm24-rp4-067",
+   "card": "ocg:danjite-yurusanmyaku",
+   "number": "67/76",
+   "rarity": "Common"
+  }
+ ],
+ "pack": {
+  "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/packs/ocg/dm24-rp4.webp",
+  "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/packs/ocg/thumbs/dm24-rp4.webp",
+  "width": 320,
+  "height": 625,
+  "rights": "third-party, hosted",
+  "credit": "Takara Tomy",
+  "source": {
+   "name": "Takara Tomy",
+   "page": "https://dm.takaratomy.co.jp/product/dm24rp4/",
+   "image": "https://dm.takaratomy.co.jp/wp-content/themes/dm2019/img/product/dm24rp4/thumb.png",
+   "title_ja": "DM24-RP4 デュエル・マスターズTCG 王道篇第4弾 「悪魔神、復活」",
+   "type_ja": "拡張パック",
+   "retrieved": "2026-11-17"
+  },
+  "wiki": {
+   "file": "DM24-RP4 pack.png",
+   "file_page": "https://duelmasters.fandom.com/wiki/File:DM24-RP4_pack.png",
+   "page": "https://duelmasters.fandom.com/wiki/DM24-RP4_World_of_Ballom",
+   "revid": 690750,
+   "width": 318,
+   "height": 623,
+   "licence": null,
+   "mirrored": false
+  },
+  "cutout": "clean",
+  "shape": "pack",
+  "cutout_url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/packs/ocg/cutouts/dm24-rp4-e1a35bd8.webp",
+  "cutout_thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/packs/ocg/cutouts/thumbs/dm24-rp4-e1a35bd8.webp",
+  "bbox": [
+   0.0156,
+   0.0096,
+   0.9688,
+   0.9808
+  ]
+ },
+ "format": "booster",
+ "format_source": {
+  "basis": "publisher-type",
+  "note": "拡張パック",
+  "url": "https://dm.takaratomy.co.jp/product/dm24rp4/",
+  "retrieved": "2026-11-17"
+ }
+}

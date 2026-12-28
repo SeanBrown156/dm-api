@@ -1,0 +1,783 @@
+{
+ "id": "clash-of-the-duel-masters",
+ "game": "kaijudo",
+ "code": "Clash of the Duel Masters",
+ "name": {
+  "en": {
+   "value": "Clash of the Duel Masters",
+   "status": "official"
+  }
+ },
+ "kind": "expansion",
+ "source": {
+  "url": "https://kaijudo.fandom.com/wiki/Clash_of_the_Duel_Masters",
+  "revid": 59748,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-10-19"
+ },
+ "released": "2013-05-24",
+ "printings": [
+  {
+   "id": "clash-of-the-duel-masters-s10",
+   "card": "kaijudo:tatsurion-the-relentless",
+   "number": "S10/S10",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "clash-of-the-duel-masters-052",
+   "card": "kaijudo:magma-dragon-melgars",
+   "number": "52/110",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "clash-of-the-duel-masters-082",
+   "card": "kaijudo:humonculon-the-blaster",
+   "number": "82/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "clash-of-the-duel-masters-097",
+   "card": "kaijudo:galzak-of-shadow-pass",
+   "number": "97/110",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "clash-of-the-duel-masters-102",
+   "card": "kaijudo:soul-vortex",
+   "number": "102/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "clash-of-the-duel-masters-076",
+   "card": "kaijudo:piercing-judgment",
+   "number": "76/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "clash-of-the-duel-masters-075",
+   "card": "kaijudo:panopter",
+   "number": "75/110",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "clash-of-the-duel-masters-074",
+   "card": "kaijudo:memory-keeper",
+   "number": "74/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "clash-of-the-duel-masters-099",
+   "card": "kaijudo:kronax-the-brutal",
+   "number": "99/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "clash-of-the-duel-masters-s6",
+   "card": "kaijudo:truthseeker-forion",
+   "number": "S6/S10",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "clash-of-the-duel-masters-s1",
+   "card": "kaijudo:sasha-the-observer",
+   "number": "S1/S10",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "clash-of-the-duel-masters-086",
+   "card": "kaijudo:sword-horned",
+   "number": "86/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "clash-of-the-duel-masters-084",
+   "card": "kaijudo:starseed-squadron",
+   "number": "84/110",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "clash-of-the-duel-masters-069",
+   "card": "kaijudo:slumbering-titan",
+   "number": "69/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "clash-of-the-duel-masters-104",
+   "card": "kaijudo:fight",
+   "number": "104/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "clash-of-the-duel-masters-098",
+   "card": "kaijudo:haunted-mech",
+   "number": "98/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "clash-of-the-duel-masters-s8",
+   "card": "kaijudo:squillace-scourge",
+   "number": "S8/S10",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "clash-of-the-duel-masters-034",
+   "card": "kaijudo:gregoria-s-fortress",
+   "number": "34/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "clash-of-the-duel-masters-033",
+   "card": "kaijudo:gregoria-the-malevolent",
+   "number": "33/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "clash-of-the-duel-masters-007",
+   "card": "kaijudo:keeper-of-laws",
+   "number": "7/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "clash-of-the-duel-masters-s4",
+   "card": "kaijudo:infernus-the-immolator",
+   "number": "S4/S10",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "clash-of-the-duel-masters-019",
+   "card": "kaijudo:cyber-lord-corile",
+   "number": "19/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "clash-of-the-duel-masters-001",
+   "card": "kaijudo:azuri-the-dawnbreaker",
+   "number": "1/110",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "clash-of-the-duel-masters-010",
+   "card": "kaijudo:rodi-gale-night-guardian",
+   "number": "10/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "clash-of-the-duel-masters-087",
+   "card": "kaijudo:cryptic-worm",
+   "number": "87/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "clash-of-the-duel-masters-094",
+   "card": "kaijudo:spelljacker",
+   "number": "94/110",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "clash-of-the-duel-masters-s2",
+   "card": "kaijudo:king-tritonus",
+   "number": "S2/S10",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "clash-of-the-duel-masters-021",
+   "card": "kaijudo:glu-urrgle-2-0",
+   "number": "21/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "clash-of-the-duel-masters-108",
+   "card": "kaijudo:steamtank-kryon",
+   "number": "108/110",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "clash-of-the-duel-masters-063",
+   "card": "kaijudo:noble-rumbling-terrasaur",
+   "number": "63/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "clash-of-the-duel-masters-107",
+   "card": "kaijudo:smolderhorn",
+   "number": "107/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "clash-of-the-duel-masters-110",
+   "card": "kaijudo:weaponized-razorcat",
+   "number": "110/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "clash-of-the-duel-masters-109",
+   "card": "kaijudo:tatsurion-the-champion",
+   "number": "109/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "clash-of-the-duel-masters-077",
+   "card": "kaijudo:sunspout-quartz",
+   "number": "77/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "clash-of-the-duel-masters-096",
+   "card": "kaijudo:chasmblaze-quartz",
+   "number": "96/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "clash-of-the-duel-masters-s7",
+   "card": "kaijudo:guardian-akhal-teek",
+   "number": "S7/S10",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "clash-of-the-duel-masters-103",
+   "card": "kaijudo:cindermoss-quartz",
+   "number": "103/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "clash-of-the-duel-masters-054",
+   "card": "kaijudo:redscale-drakon",
+   "number": "54/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "clash-of-the-duel-masters-101",
+   "card": "kaijudo:oozing-lavasaur",
+   "number": "101/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "clash-of-the-duel-masters-012",
+   "card": "kaijudo:spire-zealot",
+   "number": "12/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "clash-of-the-duel-masters-095",
+   "card": "kaijudo:baron-burnfingers",
+   "number": "95/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "clash-of-the-duel-masters-064",
+   "card": "kaijudo:reinforce",
+   "number": "64/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "clash-of-the-duel-masters-051",
+   "card": "kaijudo:kaboom",
+   "number": "51/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "clash-of-the-duel-masters-092",
+   "card": "kaijudo:seacurse-quartz",
+   "number": "92/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "clash-of-the-duel-masters-036",
+   "card": "kaijudo:shapeshifter-scaradorable",
+   "number": "36/110",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "clash-of-the-duel-masters-053",
+   "card": "kaijudo:mark-of-infernus",
+   "number": "53/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "clash-of-the-duel-masters-024",
+   "card": "kaijudo:mark-of-tritonus",
+   "number": "24/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "clash-of-the-duel-masters-042",
+   "card": "kaijudo:toxic-fog",
+   "number": "42/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "clash-of-the-duel-masters-038",
+   "card": "kaijudo:soul-schism",
+   "number": "38/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "clash-of-the-duel-masters-071",
+   "card": "kaijudo:aqua-strider",
+   "number": "71/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "clash-of-the-duel-masters-049",
+   "card": "kaijudo:flame-spinner",
+   "number": "49/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "clash-of-the-duel-masters-044",
+   "card": "kaijudo:blade-rush-wyvern",
+   "number": "44/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "clash-of-the-duel-masters-100",
+   "card": "kaijudo:lizard-skin-puppet",
+   "number": "100/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "clash-of-the-duel-masters-056",
+   "card": "kaijudo:toolbot",
+   "number": "56/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "clash-of-the-duel-masters-050",
+   "card": "kaijudo:jump-jets",
+   "number": "50/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "clash-of-the-duel-masters-047",
+   "card": "kaijudo:drill-storm",
+   "number": "47/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "clash-of-the-duel-masters-046",
+   "card": "kaijudo:chaotic-skyterror",
+   "number": "46/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "clash-of-the-duel-masters-043",
+   "card": "kaijudo:assault-dragon",
+   "number": "43/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "clash-of-the-duel-masters-037",
+   "card": "kaijudo:skeleton-soldier",
+   "number": "37/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "clash-of-the-duel-masters-078",
+   "card": "kaijudo:wave-lancer",
+   "number": "78/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "clash-of-the-duel-masters-030",
+   "card": "kaijudo:cave-gulper",
+   "number": "30/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "clash-of-the-duel-masters-072",
+   "card": "kaijudo:crusader-engine",
+   "number": "72/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "clash-of-the-duel-masters-028",
+   "card": "kaijudo:time-rime",
+   "number": "28/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "clash-of-the-duel-masters-027",
+   "card": "kaijudo:tenuous-trove",
+   "number": "27/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "clash-of-the-duel-masters-025",
+   "card": "kaijudo:queen-sargasso",
+   "number": "25/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "clash-of-the-duel-masters-018",
+   "card": "kaijudo:cyber-cyclones",
+   "number": "18/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "clash-of-the-duel-masters-016",
+   "card": "kaijudo:aqua-rider",
+   "number": "16/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "clash-of-the-duel-masters-015",
+   "card": "kaijudo:aeropica",
+   "number": "15/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "clash-of-the-duel-masters-013",
+   "card": "kaijudo:thunder-reaper",
+   "number": "13/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "clash-of-the-duel-masters-011",
+   "card": "kaijudo:shimmerwing",
+   "number": "11/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "clash-of-the-duel-masters-009",
+   "card": "kaijudo:rain-cloud-kraken",
+   "number": "9/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "clash-of-the-duel-masters-008",
+   "card": "kaijudo:lars-virtuous-imager",
+   "number": "8/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "clash-of-the-duel-masters-005",
+   "card": "kaijudo:containment-field",
+   "number": "5/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "clash-of-the-duel-masters-004",
+   "card": "kaijudo:citadel-steward",
+   "number": "4/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "clash-of-the-duel-masters-003",
+   "card": "kaijudo:citadel-magistrate",
+   "number": "3/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "clash-of-the-duel-masters-002",
+   "card": "kaijudo:beliqua-the-ascender",
+   "number": "2/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "clash-of-the-duel-masters-085",
+   "card": "kaijudo:suncloak-protector",
+   "number": "85/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "clash-of-the-duel-masters-048",
+   "card": "kaijudo:ember-eye",
+   "number": "48/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "clash-of-the-duel-masters-045",
+   "card": "kaijudo:blastforge-bruiser",
+   "number": "45/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "clash-of-the-duel-masters-060",
+   "card": "kaijudo:jackalax",
+   "number": "60/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "clash-of-the-duel-masters-070",
+   "card": "kaijudo:spore-siren",
+   "number": "70/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "clash-of-the-duel-masters-006",
+   "card": "kaijudo:halo-hawk",
+   "number": "6/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "clash-of-the-duel-masters-020",
+   "card": "kaijudo:cybergrid-bandit",
+   "number": "20/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "clash-of-the-duel-masters-055",
+   "card": "kaijudo:scaled-impaler",
+   "number": "55/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "clash-of-the-duel-masters-062",
+   "card": "kaijudo:mana-tick",
+   "number": "62/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "clash-of-the-duel-masters-081",
+   "card": "kaijudo:fullmetal-lemon",
+   "number": "81/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "clash-of-the-duel-masters-068",
+   "card": "kaijudo:silver-axe",
+   "number": "68/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "clash-of-the-duel-masters-065",
+   "card": "kaijudo:saber-mantis",
+   "number": "65/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "clash-of-the-duel-masters-039",
+   "card": "kaijudo:spectral-mummy",
+   "number": "39/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "clash-of-the-duel-masters-029",
+   "card": "kaijudo:arachnoir-of-cobweb-cavern",
+   "number": "29/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "clash-of-the-duel-masters-080",
+   "card": "kaijudo:dawnflower-quartz",
+   "number": "80/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "clash-of-the-duel-masters-s3",
+   "card": "kaijudo:death-liger-apex-predator",
+   "number": "S3/S10",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "clash-of-the-duel-masters-035",
+   "card": "kaijudo:mesmerize",
+   "number": "35/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "clash-of-the-duel-masters-023",
+   "card": "kaijudo:king-poseidon",
+   "number": "23/110",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "clash-of-the-duel-masters-s5",
+   "card": "kaijudo:the-hive-queen",
+   "number": "S5/S10",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "clash-of-the-duel-masters-s9",
+   "card": "kaijudo:shadeblaze-the-corruptor",
+   "number": "S9/S10",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "clash-of-the-duel-masters-073",
+   "card": "kaijudo:elevan-the-seeker",
+   "number": "73/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "clash-of-the-duel-masters-091",
+   "card": "kaijudo:ramis-the-cloaked",
+   "number": "91/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "clash-of-the-duel-masters-105",
+   "card": "kaijudo:gorim-the-striker",
+   "number": "105/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "clash-of-the-duel-masters-083",
+   "card": "kaijudo:oathsworn-call",
+   "number": "83/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "clash-of-the-duel-masters-090",
+   "card": "kaijudo:grip-of-despair",
+   "number": "90/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "clash-of-the-duel-masters-014",
+   "card": "kaijudo:zone-defense",
+   "number": "14/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "clash-of-the-duel-masters-017",
+   "card": "kaijudo:aqua-ranger-commander",
+   "number": "17/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "clash-of-the-duel-masters-022",
+   "card": "kaijudo:hazard-crawler",
+   "number": "22/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "clash-of-the-duel-masters-026",
+   "card": "kaijudo:reef-scout",
+   "number": "26/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "clash-of-the-duel-masters-031",
+   "card": "kaijudo:dreadhusk",
+   "number": "31/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "clash-of-the-duel-masters-032",
+   "card": "kaijudo:fanged-horror",
+   "number": "32/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "clash-of-the-duel-masters-040",
+   "card": "kaijudo:suffocate",
+   "number": "40/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "clash-of-the-duel-masters-041",
+   "card": "kaijudo:thunder-grub",
+   "number": "41/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "clash-of-the-duel-masters-057",
+   "card": "kaijudo:chief-thorn-bringer",
+   "number": "57/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "clash-of-the-duel-masters-058",
+   "card": "kaijudo:deepwood-druid",
+   "number": "58/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "clash-of-the-duel-masters-059",
+   "card": "kaijudo:ironvine-dragon",
+   "number": "59/110",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "clash-of-the-duel-masters-061",
+   "card": "kaijudo:lumbering-elderwood",
+   "number": "61/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "clash-of-the-duel-masters-066",
+   "card": "kaijudo:shaman-broccoli",
+   "number": "66/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "clash-of-the-duel-masters-067",
+   "card": "kaijudo:shardhide-tusker",
+   "number": "67/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "clash-of-the-duel-masters-079",
+   "card": "kaijudo:blade-seer",
+   "number": "79/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "clash-of-the-duel-masters-088",
+   "card": "kaijudo:featherfin-stalker",
+   "number": "88/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "clash-of-the-duel-masters-089",
+   "card": "kaijudo:freakish-test-subject",
+   "number": "89/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "clash-of-the-duel-masters-093",
+   "card": "kaijudo:skarvos-the-assassin",
+   "number": "93/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "clash-of-the-duel-masters-106",
+   "card": "kaijudo:lotus-warrior",
+   "number": "106/110",
+   "rarity": "Uncommon"
+  }
+ ],
+ "pack": {
+  "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/packs/kaijudo/clash-of-the-duel-masters-4a8823e9.webp",
+  "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/packs/kaijudo/thumbs/clash-of-the-duel-masters-4a8823e9.webp",
+  "width": 242,
+  "height": 426,
+  "rights": "third-party, hosted",
+  "credit": "Wizards of the Coast",
+  "source": {
+   "name": "Kaijudo Wiki",
+   "page": "https://kaijudo.fandom.com/wiki/File:Clash_of_the_Duel_Masters_booster_pack.png",
+   "image": "https://static.wikia.nocookie.net/kaijudo/images/6/6e/Clash_of_the_Duel_Masters_booster_pack.png/revision/latest?cb=20130828175256",
+   "file": "Clash of the Duel Masters booster pack.png",
+   "mirrored_by": "Duel Surfer",
+   "retrieved": "2026-11-17"
+  },
+  "wiki": {
+   "file": "Clash of the Duel Masters booster pack.png",
+   "file_page": "https://kaijudo.fandom.com/wiki/File:Clash_of_the_Duel_Masters_booster_pack.png",
+   "page": "https://kaijudo.fandom.com/wiki/Clash_of_the_Duel_Masters",
+   "revid": 59748,
+   "width": 242,
+   "height": 426,
+   "licence": null,
+   "mirrored": true
+  },
+  "cutout": "clean",
+  "shape": "pack",
+  "bbox": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "cutout_url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/packs/kaijudo/cutouts/clash-of-the-duel-masters-2e5db7b0.webp",
+  "cutout_thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/packs/kaijudo/cutouts/thumbs/clash-of-the-duel-masters-2e5db7b0.webp"
+ },
+ "format": "booster",
+ "format_source": {
+  "basis": "wiki-set-type",
+  "note": "expansion",
+  "url": "https://kaijudo.fandom.com/wiki/Clash_of_the_Duel_Masters"
+ }
+}

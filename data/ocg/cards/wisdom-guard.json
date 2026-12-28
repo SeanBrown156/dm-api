@@ -1,0 +1,515 @@
+{
+ "id": "ocg:wisdom-guard",
+ "game": "ocg",
+ "faces": [
+  {
+   "name": {
+    "ja": {
+     "value": "英知の防壁",
+     "status": "official"
+    },
+    "en": {
+     "value": "Wisdom Guard",
+     "status": "community"
+    }
+   },
+   "reading": null,
+   "ruby": "ウィズドム・ゲート",
+   "type": "Spell",
+   "civilizations": [
+    "Light",
+    "Darkness"
+   ],
+   "cost": 4,
+   "power": null,
+   "mana": 1,
+   "races": [],
+   "keywords": [],
+   "text": {
+    "ja": {
+     "value": "■ このターン、自分のエレメントは、呪文によって選ばれない。\n\n■ 相手のエレメントを1つ選び、破壊する。その後、その相手は山札の上から1枚目をシールド化する。その相手は、この呪文を、コストを支払わずに唱えてもよい。",
+     "status": "official"
+    },
+    "en": {
+     "value": "■ Your elements can't be chosen by spells this turn.\n\n■ Choose one of your opponent's elements and destroy it. Then that opponent shieldifies the top card of their deck. That opponent may cast this spell for no cost.",
+     "status": "community"
+    }
+   }
+  }
+ ],
+ "printings": [
+  {
+   "id": "dm23-bd7-009",
+   "game": "ocg",
+   "card": "ocg:wisdom-guard",
+   "set": "dm23-bd7",
+   "lang": "ja",
+   "rarity": "Uncommon",
+   "artist": "Muna-Ge",
+   "flavor": {
+    "ja": {
+     "value": "今日のテーマは、絶対防御。",
+     "status": "official"
+    },
+    "en": {
+     "value": "\"Today's theme is absolute defense.\" —Sapphire Wisdom",
+     "status": "community"
+    }
+   },
+   "number": "9/60",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/23BD7/23BD7-009-Wisdom-Guard.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/23BD7/23BD7-009-Wisdom-Guard.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/23BD7/23BD7-009-Wisdom-Guard.webp",
+     "width": 1490,
+     "height": 2080,
+     "rights": "third-party, hosted",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "embeddable": true,
+     "printing": "dm23-bd7-009",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.22958694,
+       0.86040268,
+       0.36023055
+      ],
+      "focal_point": [
+       0.5,
+       0.40970221
+      ],
+      "status": "default",
+      "source": "Wolfvane (English proxies)",
+      "frame": "modern-spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/shuriken/t/DM23BD7/DM23BD7%209%2060%20Wisdom%20Guard.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/shuriken/t/DM23BD7/DM23BD7%209%2060%20Wisdom%20Guard.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "shurikenking1 (English proxies)",
+     "credit": "shurikenking1 (English proxies)",
+     "embeddable": true,
+     "printing": "dm23-bd7-009",
+     "path": "DM23BD7/DM23BD7 9 60 Wisdom Guard.png",
+     "sha1": "eedd024b26e808f936e01e32d893fd2253ae561d",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "shurikenking1 (English proxies)",
+      "frame": "modern-spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/393-DM23-BD7-Exciting-Duepa-Deck-False-Pedant-of-Negotiation/Dm23bd7-9.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/393-DM23-BD7-Exciting-Duepa-Deck-False-Pedant-of-Negotiation/Dm23bd7-9.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dm23-bd7-009",
+     "path": "393 DM23-BD7 Exciting Duepa Deck - False Pedant of Negotiation/Dm23bd7-9.png",
+     "alternate": true,
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.22958694,
+       0.86040268,
+       0.36023055
+      ],
+      "focal_point": [
+       0.5,
+       0.40970221
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "modern-spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm23bd7-009.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm23bd7-009.jpg",
+     "id": "dm23bd7-009",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.07076923,
+       0.23017621,
+       0.86,
+       0.36013216
+      ],
+      "focal_point": [
+       0.50076923,
+       0.41024229
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "modern-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dm23bd7/dm23bd7-009.webp",
+     "id": "dm23bd7-009",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "modern-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/5/55/Dm23bd7-9.jpg/revision/latest",
+     "file": "dm23bd7-9.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dm23-bd7-009",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "modern-spell"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "U",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dm23bd7-009",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/23BD7/23BD7-009-Wisdom-Guard.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/23BD7/23BD7-009-Wisdom-Guard.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/23BD7/23BD7-009-Wisdom-Guard.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "width": 1490,
+     "height": 2080
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm23bd7-009.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm23bd7-009.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "muna-ge"
+  }
+ ],
+ "related": [],
+ "tags": [
+  "OCG",
+  "OCG Only",
+  "Destruction Substitution",
+  "Element Removal"
+ ],
+ "images": [
+  {
+   "kind": "official-scan",
+   "lang": "ja",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/5/55/Dm23bd7-9.jpg/revision/latest",
+   "file": "dm23bd7-9.jpg",
+   "width": 650,
+   "height": 908,
+   "rights": "third-party, linked",
+   "printing": "dm23-bd7-009",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Masters Wiki",
+    "frame": "modern-spell"
+   },
+   "orientation": "portrait"
+  }
+ ],
+ "source": {
+  "url": "https://duelmasters.fandom.com/wiki/Wisdom_Guard",
+  "revid": 597129,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26"
+ },
+ "frame_classification": {
+  "status": "draft",
+  "method": "card-type-and-printing-date-v1",
+  "types": [
+   "modern-spell"
+  ],
+  "printings": {
+   "dm23-bd7-009": "modern-spell"
+  }
+ },
+ "layout": "portrait",
+ "layout_basis": "image",
+ "face": {
+  "img": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/23BD7/23BD7-009-Wisdom-Guard.webp",
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/23BD7/23BD7-009-Wisdom-Guard.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/23BD7/23BD7-009-Wisdom-Guard.webp",
+   "width": 1490,
+   "height": 2080,
+   "rights": "third-party, hosted",
+   "source": "Wolfvane (English proxies)",
+   "credit": "Wolfvane",
+   "embeddable": true,
+   "printing": "dm23-bd7-009",
+   "art_crop": {
+    "box": [
+     0.06979866,
+     0.22958694,
+     0.86040268,
+     0.36023055
+    ],
+    "focal_point": [
+     0.5,
+     0.40970221
+    ],
+    "status": "default",
+    "source": "Wolfvane (English proxies)",
+    "frame": "modern-spell"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/23BD7/23BD7-009-Wisdom-Guard.webp",
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/23BD7/23BD7-009-Wisdom-Guard.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/23BD7/23BD7-009-Wisdom-Guard.webp",
+   "width": 1490,
+   "height": 2080,
+   "rights": "third-party, hosted",
+   "source": "Wolfvane (English proxies)",
+   "credit": "Wolfvane",
+   "embeddable": true,
+   "printing": "dm23-bd7-009",
+   "art_crop": {
+    "box": [
+     0.06979866,
+     0.22958694,
+     0.86040268,
+     0.36023055
+    ],
+    "focal_point": [
+     0.5,
+     0.40970221
+    ],
+    "status": "default",
+    "source": "Wolfvane (English proxies)",
+    "frame": "modern-spell"
+   },
+   "orientation": "portrait"
+  },
+  "ja": {
+   "kind": "official-scan",
+   "lang": "ja",
+   "host": "dm.takaratomy.co.jp",
+   "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm23bd7-009.jpg",
+   "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm23bd7-009.jpg",
+   "id": "dm23bd7-009",
+   "source": "Takara Tomy",
+   "credit": "Takara Tomy",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": [
+     0.07076923,
+     0.23017621,
+     0.86,
+     0.36013216
+    ],
+    "focal_point": [
+     0.50076923,
+     0.41024229
+    ],
+    "status": "default",
+    "source": "Takara Tomy",
+    "frame": "modern-spell"
+   }
+  },
+  "rarity": "Uncommon",
+  "foil": "none",
+  "lazy": false,
+  "printing": "dm23-bd7-009",
+  "jaPrinting": "dm23-bd7-009"
+ },
+ "rulings": [
+  {
+   "id": "44378",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/44378/",
+   "date": "2024-01-19",
+   "verdict": "yes",
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "Yes, because in Duel Party a player who has already cast 《Wisdom Guard》 once in a turn cannot cast it again even if specified by the effect.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "《英知の防壁》を唱えた際、効果を受ける相手として、エレメントを出していない相手や、エレメントが選ばれなくなっている相手を指定して、シールド化だけさせることはできますか？",
+    "en": {
+     "value": "When casting 《Wisdom Guard》, can you specify as the opponent affected by the effect an opponent who has not put out an Element, or an opponent whose Element can no longer be chosen, and have it only turn a card into a shield?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "はい、できます。\nデュエパーティーでは同名のカードを１ターンに一度しか使えないので、《英知の防壁》を一度唱えたプレイヤーは効果で指定されたとしてももう一度唱えることはできません。\n（デュエパーティールール 107.1）",
+    "en": {
+     "value": "Yes, you can.\nIn Duel Party, a card with the same name can only be used once per turn, so a player who has already cast 《Wisdom Guard》 once cannot cast it again even if they are specified by the effect.\n(Duel Party Rules 107.1)",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": []
+  },
+  {
+   "id": "44377",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/44377/",
+   "date": "2024-01-19",
+   "verdict": null,
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": 1,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "After the Element destruction and shield-making resolve, the affected opponent may cast 《Wisdom Guard》 again for free, repeating until nobody casts it, and then it goes to your graveyard.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "自分は《英知の防壁》を唱え、相手のエレメントを１つ選び破壊し、相手は山札の上から１枚シールド化しました。\n呪文の効果には「その相手は、この呪文を、コストを支払わずに唱えてもよい」とありますが、この効果はどう処理しますか？",
+    "en": {
+     "value": "I cast 《Wisdom Guard》, chose and destroyed one of my opponent's Elements, and my opponent put the top card of their deck into their shields. The spell's effect says \"that opponent may cast this spell without paying its cost,\" but how is this effect resolved?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "「相手のエレメントを１つ選び、破壊する。その後、その相手は山札の上から１枚目をシールド化する」まで処理した後、その効果を受けた相手は《英知の防壁》をもう一度、コストを支払わずに唱えることができます。\n例えばデュエパーティーで４人対戦中、自分が《英知の防壁》を唱えて相手Aを指定した場合、エレメントの破壊とシールド化の処理を行った後、相手Aは《英知の防壁》を再度唱えることができ、自分か相手B、相手Cのうちいずれかのプレイヤーを指定してその効果を解決できます。\nこの手順を繰り返していき、誰も《英知の防壁》を唱えなくなったら処理が終了し、《英知の防壁》は自分の墓地に置かれます。\nなお、デュエパーティーでは各プレイヤーはそれぞれ一度ずつしか同名カードを使用できません。一度《英知の防壁》を唱えたプレイヤーはこの呪文の効果でも《英知の防壁》を唱えられなくなることに注意してください。\n（デュエパーティールール　107.1.）",
+    "en": {
+     "value": "After resolving up to \"Choose one of your opponent's Elements and destroy it. Then, that opponent puts the top card of their deck into their shields,\" the opponent affected by that effect may cast 《Wisdom Guard》 again without paying its cost.\nFor example, in a 4-player Duel Party, if you cast 《Wisdom Guard》 and choose opponent A, after the Element destruction and the shield-making are resolved, opponent A may cast 《Wisdom Guard》 again, and can choose either you, opponent B, or opponent C as the player to resolve the effect on.\nThis procedure is repeated, and when no one casts 《Wisdom Guard》 anymore, the process ends and 《Wisdom Guard》 is put into your graveyard.\nNote that in a Duel Party, each player can only use a card of the same name once. Be aware that a player who has already cast 《Wisdom Guard》 cannot cast 《Wisdom Guard》 through this spell's effect either.\n(Duel Party Rules 107.1.)",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": []
+  },
+  {
+   "id": "44345",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/44345/",
+   "date": "2024-01-19",
+   "verdict": null,
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": 1,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "After the destroy-and-shield part resolves, the affected opponent may cast 《Wisdom Guard》 again for free, then you may, alternating until nobody casts it, and then it goes to your graveyard.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "自分は《英知の防壁》を唱え、相手のエレメントを１つ選び破壊し、相手は山札の上から１枚シールド化しました。\n呪文の効果には「その相手は、この呪文を、コストを支払わずに唱えてもよい」とありますが、この効果はどう処理しますか？",
+    "en": {
+     "value": "I cast 《Wisdom Guard》, chose 1 of my opponent's Elements and destroyed it, and my opponent put the top card of their deck into the shield zone as a shield. The spell's effect says \"that opponent may cast this spell without paying its cost.\" How is this effect resolved?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "「相手のエレメントを１つ選び、破壊する。その後、その相手は山札の上から１枚目をシールド化する」まで処理した後、その効果を受けた相手は《英知の防壁》をもう一度、コストを支払わずに唱えることができます。\n相手がこの効果でもう一度《英知の防壁》を唱えたら、次は自分が《英知の防壁》をもう一度、コストを支払わずに唱えることができます。\nこの手順を繰り返していき、誰も《英知の防壁》を唱えなくなったら処理が終了し、《英知の防壁》は自分の墓地に置かれます。",
+    "en": {
+     "value": "After resolving up to \"Choose 1 of your opponent's Elements and destroy it. Then, that opponent puts the top card of their deck into their shield zone as a shield,\" the opponent who was affected by that effect may cast 《Wisdom Guard》 again without paying its cost.\nIf the opponent casts 《Wisdom Guard》 again with this effect, then you may next cast 《Wisdom Guard》 again without paying its cost.\nThis procedure repeats, and when no one casts 《Wisdom Guard》 any more, the resolution ends and 《Wisdom Guard》 is put into your graveyard.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《英知の防壁》",
+     "url": "https://dmwiki.net/%E3%80%8A%E8%8B%B1%E7%9F%A5%E3%81%AE%E9%98%B2%E5%A3%81%E3%80%8B",
+     "by": "citation"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,663 @@
+{
+ "id": "dmr-19",
+ "game": "ocg",
+ "code": "DMR-19",
+ "name": {
+  "en": {
+   "value": "Forbidden Dokindam X",
+   "status": "community"
+  }
+ },
+ "kind": "expansion",
+ "source": {
+  "url": "https://duelmasters.fandom.com/wiki/DMR-19_Forbidden_Dokindam_X",
+  "revid": 640194,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-10-19"
+ },
+ "released": "2015-12-18",
+ "printings": [
+  {
+   "id": "dmr-19-040",
+   "card": "ocg:venom-charger",
+   "number": "40/87",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-19-086",
+   "card": "ocg:dreaming-moon-knife",
+   "number": "86/87",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-19-083",
+   "card": "ocg:peach-princess-fearless-faerie",
+   "number": "83/87",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-19-079",
+   "card": "ocg:dash-charger",
+   "number": "79/87",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-19-057",
+   "card": "ocg:de-baula-charger",
+   "number": "57/87",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-19-072",
+   "card": "ocg:nyanko-hand-of-hell",
+   "number": "72/87",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-19-055",
+   "card": "ocg:baronarde-glorious-wings",
+   "number": "55/87",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-19-012",
+   "card": "ocg:emeralda-pitch-dragon-elemental",
+   "number": "12/87",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-19-005",
+   "card": "ocg:duenyan-emperor",
+   "number": "5/87",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dmr-19-038",
+   "card": "ocg:sutenyanko",
+   "number": "38/87",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-19-043",
+   "card": "ocg:trooper-forbidden-u",
+   "number": "43/87",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-19-074",
+   "card": "ocg:marmo-forbidden-c",
+   "number": "74/87",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-19-s4",
+   "card": "ocg:completely-unidentified",
+   "number": "S4/S9",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dmr-19-020",
+   "card": "ocg:eagle-batocchi",
+   "number": "20/87",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-19-l2",
+   "card": "ocg:bolshack-dogiragon",
+   "number": "L2/L2, L2㊙1/L2, L2㊙2/L2, L2㊙3/L2",
+   "rarity": "Legend Card"
+  },
+  {
+   "id": "dmr-19-044",
+   "card": "ocg:flaming-borucchi",
+   "number": "44/87",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-19-fl1a",
+   "card": "ocg:forbidden-the-sealed-x",
+   "number": "FL1a㊙/FL1",
+   "rarity": "Forbidden Legend Card"
+  },
+  {
+   "id": "dmr-19-fl1b",
+   "card": "ocg:dokindam-x-the-legendary-forbidden",
+   "number": "FL1b㊙/FL1",
+   "rarity": "Forbidden Legend Card"
+  },
+  {
+   "id": "dmr-19-s7",
+   "card": "ocg:sonic-boom-sonic",
+   "number": "S7/S9",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dmr-19-s2",
+   "card": "ocg:faceless-invader",
+   "number": "S2/S9",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dmr-19-s8",
+   "card": "ocg:gyogyoras-traitorous-revolutionkind",
+   "number": "S8/S9",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dmr-19-l1",
+   "card": "ocg:g-o-d-extreme-invasion",
+   "number": "L1/L2, L1㊙1/L2, L1㊙2/L2, L1㊙3/L2",
+   "rarity": "Legend Card"
+  },
+  {
+   "id": "dmr-19-025",
+   "card": "ocg:gio-super-seven-extremes",
+   "number": "25/87",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-19-s6",
+   "card": "ocg:kill-the-live-revolution-demon-dragon",
+   "number": "S6/S9",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dmr-19-s5",
+   "card": "ocg:deadzone-s-rank-zombie",
+   "number": "S5/S9",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dmr-19-s3",
+   "card": "ocg:adamski-s-rank-space",
+   "number": "S3/S9",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dmr-19-s1",
+   "card": "ocg:ultra-star-revolution-holy-dragon",
+   "number": "S1/S9",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dmr-19-018",
+   "card": "ocg:dead-guerrilla-s-rank-zombie",
+   "number": "18/87",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-19-017",
+   "card": "ocg:dead-dollar-s-rank-zombie",
+   "number": "17/87",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-19-s9",
+   "card": "ocg:sanmadd-s-rank-tribe",
+   "number": "S9/S9",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dmr-19-008",
+   "card": "ocg:redzone-neo-supersonic",
+   "number": "8/87",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dmr-19-066",
+   "card": "ocg:dead-zombie",
+   "number": "66/87",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-19-021",
+   "card": "ocg:dogiragon-slash",
+   "number": "21/87",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-19-001",
+   "card": "ocg:kaiserbarra-war-dragon-elemental",
+   "number": "1/87",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dmr-19-002",
+   "card": "ocg:starry-sky-revolution-dragon",
+   "number": "2/87",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dmr-19-003",
+   "card": "ocg:plasma-revolution-dragon-formula",
+   "number": "3/87",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dmr-19-006",
+   "card": "ocg:gabute-revolution-dragon",
+   "number": "6/87",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dmr-19-004",
+   "card": "ocg:shuff-eureka",
+   "number": "4/87",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dmr-19-061",
+   "card": "ocg:gachanko-minirobo-no-3",
+   "number": "61/87",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-19-007",
+   "card": "ocg:glenmalt-explosive-revolution",
+   "number": "7/87",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dmr-19-010",
+   "card": "ocg:kinkong-beast-army",
+   "number": "10/87",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dmr-19-026",
+   "card": "ocg:di-seven-extremes",
+   "number": "26/87",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-19-009",
+   "card": "ocg:gyogyou-revolutionkind",
+   "number": "9/87",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dmr-19-011",
+   "card": "ocg:naraga-maagura-three-kingdoms",
+   "number": "11/87",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-19-013",
+   "card": "ocg:ultimate-gate",
+   "number": "13/87",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-19-023",
+   "card": "ocg:fufuwamokedake",
+   "number": "23/87",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-19-014",
+   "card": "ocg:gachanko-gachisky",
+   "number": "14/87",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-19-024",
+   "card": "ocg:boulder-of-revolution",
+   "number": "24/87",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-19-022",
+   "card": "ocg:cattonfa-beast-army",
+   "number": "22/87",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-19-019",
+   "card": "ocg:sidelan-supersonic",
+   "number": "19/87",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-19-016",
+   "card": "ocg:landhead-invader",
+   "number": "16/87",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-19-015",
+   "card": "ocg:cyber-p-goobie",
+   "number": "15/87",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-19-028",
+   "card": "ocg:pikkesu-agitate-wings",
+   "number": "28/87",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-19-029",
+   "card": "ocg:scale-of-offense-and-defense",
+   "number": "29/87",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-19-030",
+   "card": "ocg:station-space",
+   "number": "30/87",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-19-031",
+   "card": "ocg:h-senbon",
+   "number": "31/87",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-19-032",
+   "card": "ocg:rocket-man-space",
+   "number": "32/87",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-19-033",
+   "card": "ocg:the-dandy-aqua-agitator",
+   "number": "33/87",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-19-034",
+   "card": "ocg:scale-of-gold-and-binding",
+   "number": "34/87",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-19-035",
+   "card": "ocg:raiboddo-rear-warfare-demon-dragon",
+   "number": "35/87",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-19-036",
+   "card": "ocg:coffin-zombie",
+   "number": "36/87",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-19-037",
+   "card": "ocg:sonomanma-dark-armor",
+   "number": "37/87",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-19-027",
+   "card": "ocg:kokeshieru-invader",
+   "number": "27/87",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-19-039",
+   "card": "ocg:scale-of-life-and-death",
+   "number": "39/87",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-19-041",
+   "card": "ocg:mega-shock-dragon",
+   "number": "41/87",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-19-042",
+   "card": "ocg:baran-explosive-agitator",
+   "number": "42/87",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-19-046",
+   "card": "ocg:scale-of-bravery-and-love",
+   "number": "46/87",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-19-045",
+   "card": "ocg:side-sonic",
+   "number": "45/87",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-19-047",
+   "card": "ocg:flint-agitate-style",
+   "number": "47/87",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-19-048",
+   "card": "ocg:gyou-growthkind",
+   "number": "48/87",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-19-049",
+   "card": "ocg:sanmoth-tribe",
+   "number": "49/87",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-19-050",
+   "card": "ocg:trio-tribe",
+   "number": "50/87",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-19-051",
+   "card": "ocg:scale-of-net-and-axe",
+   "number": "51/87",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-19-052",
+   "card": "ocg:meditas-new-year-ball",
+   "number": "52/87",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-19-053",
+   "card": "ocg:rose-da-capo-revolution-dragon-elemental",
+   "number": "53/87",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-19-054",
+   "card": "ocg:lezosta-brilliant-ball",
+   "number": "54/87",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-19-056",
+   "card": "ocg:rurero-proof-technique-ball",
+   "number": "56/87",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-19-058",
+   "card": "ocg:fake-out-flash",
+   "number": "58/87",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-19-059",
+   "card": "ocg:drone-space",
+   "number": "59/87",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-19-060",
+   "card": "ocg:k-rage",
+   "number": "60/87",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-19-062",
+   "card": "ocg:birdman-aqua-agitator",
+   "number": "62/87",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-19-063",
+   "card": "ocg:k-rimi",
+   "number": "63/87",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-19-064",
+   "card": "ocg:t-anago",
+   "number": "64/87",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-19-065",
+   "card": "ocg:surf-spiral",
+   "number": "65/87",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-19-067",
+   "card": "ocg:torikama-trigger",
+   "number": "67/87",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-19-068",
+   "card": "ocg:gyagyan-dark-armor",
+   "number": "68/87",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-19-069",
+   "card": "ocg:the-live-dark-armor",
+   "number": "69/87",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-19-070",
+   "card": "ocg:bonedance-invader",
+   "number": "70/87",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-19-071",
+   "card": "ocg:sendou-nyanko",
+   "number": "71/87",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-19-073",
+   "card": "ocg:propeller-polka",
+   "number": "73/87",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-19-075",
+   "card": "ocg:carat-agecchi",
+   "number": "75/87",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-19-076",
+   "card": "ocg:islay-explosive-agitator",
+   "number": "76/87",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-19-077",
+   "card": "ocg:speed-sonic",
+   "number": "77/87",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-19-078",
+   "card": "ocg:sonic-slap",
+   "number": "78/87",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-19-080",
+   "card": "ocg:phenecdra-founderkind",
+   "number": "80/87",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-19-081",
+   "card": "ocg:pentagon-penguinkind",
+   "number": "81/87",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-19-082",
+   "card": "ocg:big-big-snow-faerie",
+   "number": "82/87",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-19-084",
+   "card": "ocg:uruse-agitate-style",
+   "number": "84/87",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-19-085",
+   "card": "ocg:saepoyo-snow-faerie",
+   "number": "85/87",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-19-087",
+   "card": "ocg:chakechake-trap",
+   "number": "87/87",
+   "rarity": "Common"
+  }
+ ],
+ "pack": {
+  "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/packs/ocg/dmr-19.webp",
+  "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/packs/ocg/thumbs/dmr-19.webp",
+  "width": 220,
+  "height": 443,
+  "rights": "third-party, hosted",
+  "credit": "Takara Tomy",
+  "source": {
+   "name": "Takara Tomy",
+   "page": null,
+   "image": "https://dm.takaratomy.co.jp/wp-content/themes/dm2019/img/product/dmr19/thumb.jpg",
+   "title_ja": "DMR-19　革命 拡張パック 第3章 禁断のドキンダムX",
+   "type_ja": "拡張パック",
+   "retrieved": "2026-11-17"
+  },
+  "wiki": {
+   "file": "DMR-19 pack.jpg",
+   "file_page": "https://duelmasters.fandom.com/wiki/File:DMR-19_pack.jpg",
+   "page": "https://duelmasters.fandom.com/wiki/DMR-19_Forbidden_Dokindam_X",
+   "revid": 640194,
+   "width": 304,
+   "height": 596,
+   "licence": null,
+   "mirrored": false
+  },
+  "cutout": "none",
+  "shape": "pack",
+  "cutout_url": null,
+  "cutout_thumb": null,
+  "bbox": [
+   0,
+   0,
+   1,
+   1
+  ]
+ },
+ "format": "booster",
+ "format_source": {
+  "basis": "publisher-type",
+  "note": "拡張パック",
+  "retrieved": "2026-11-17"
+ }
+}

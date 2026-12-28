@@ -1,0 +1,460 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://duelsurfer.com/schema/v1/rulings.schema.json",
+  "title": "Official rulings (Takara Tomy Q&A)",
+  "description": "Takara Tomy's よくある質問 for the OCG, one record per entry. Japanese as published; English is a machine translation that names cards and keywords by their DM API English names. Credit Takara Tomy and link each entry's url.",
+  "type": "object",
+  "required": [
+    "game",
+    "source",
+    "note",
+    "retrieved",
+    "coverage",
+    "unresolved",
+    "entries"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "english": {
+      "description": "A machine translation, for our records: which model made it and when. null until translated.",
+      "type": [
+        "object",
+        "null"
+      ],
+      "required": [
+        "value",
+        "status",
+        "model",
+        "date"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "value": {
+          "type": "string"
+        },
+        "status": {
+          "const": "machine"
+        },
+        "model": {
+          "type": "string"
+        },
+        "date": {
+          "type": "string",
+          "format": "date"
+        }
+      }
+    },
+    "text": {
+      "type": "object",
+      "required": [
+        "ja",
+        "en"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "ja": {
+          "type": "string",
+          "minLength": 1
+        },
+        "en": {
+          "$ref": "#/$defs/english"
+        }
+      }
+    },
+    "cardId": {
+      "type": "string",
+      "pattern": "^ocg:"
+    },
+    "about": {
+      "description": "Where the ruling sits on each card it is about: face, the index of the ability line among that face's non-empty Japanese text lines (the `----` Hyper Mode line not counted), and whether that line is in the Hyper Mode section. line null: the whole card.",
+      "type": "object",
+      "propertyNames": {
+        "pattern": "^ocg:"
+      },
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "face",
+          "line",
+          "hyper"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "face": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "line": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "hyper": {
+            "type": "boolean"
+          }
+        }
+      }
+    },
+    "answerShort": {
+      "description": "One English sentence that leads with the answer, machine like the rest; null until translated.",
+      "$ref": "#/$defs/english"
+    },
+    "translation": {
+      "description": "How the English was made: the DM API cards and keywords it was given, and anything that did not resolve (a 《name》 not in DM API, a required English name the check did not find, a term the model was unsure of).",
+      "type": "object",
+      "required": [
+        "status",
+        "model",
+        "date"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "status": {
+          "enum": [
+            "machine",
+            "failed"
+          ]
+        },
+        "model": {
+          "type": "string"
+        },
+        "date": {
+          "type": "string",
+          "format": "date"
+        },
+        "error": {
+          "type": "string"
+        },
+        "cards": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "keywords": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "unresolved": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "ja",
+              "kind",
+              "note"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "ja": {
+                "type": "string"
+              },
+              "kind": {
+                "enum": [
+                  "card",
+                  "check",
+                  "term"
+                ]
+              },
+              "note": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "names_corrected": {
+          "description": "Card names in the English that the model made up and DM API replaced with the card's English name: from what the English said, to the DM API name (cards.json, official English first, then the DM Wiki's), the Japanese name and card id it stands for, and when. Only the names changed.",
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "from",
+              "to",
+              "ja",
+              "card",
+              "date"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "from": {
+                "type": "string"
+              },
+              "to": {
+                "type": "string"
+              },
+              "ja": {
+                "type": "string"
+              },
+              "card": {
+                "type": "string"
+              },
+              "date": {
+                "type": "string",
+                "format": "date"
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "properties": {
+    "game": {
+      "const": "ocg"
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "title",
+        "url",
+        "credit",
+        "licence"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "title": {
+          "type": "string"
+        },
+        "url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "credit": {
+          "type": "string"
+        },
+        "licence": {
+          "type": "string"
+        }
+      }
+    },
+    "note": {
+      "type": "string"
+    },
+    "retrieved": {
+      "type": "string",
+      "format": "date"
+    },
+    "coverage": {
+      "type": "object"
+    },
+    "unresolved": {
+      "description": "Card names in the Q&A that did not resolve to a DM API card, with the entries that use them.",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "name",
+          "tt_id",
+          "reason",
+          "entries"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "tt_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "reason": {
+            "type": "string"
+          },
+          "candidates": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "entries": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "entries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "url",
+          "date",
+          "published",
+          "modified",
+          "q",
+          "a",
+          "verdict",
+          "cards",
+          "similar",
+          "refs",
+          "unresolved",
+          "keywords",
+          "related",
+          "about",
+          "answer_short",
+          "superseded_by",
+          "source",
+          "retrieved"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^\\d+$"
+          },
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "date": {
+            "description": "Publication date, Japan time.",
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date"
+          },
+          "published": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "modified": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "q": {
+            "$ref": "#/$defs/text"
+          },
+          "a": {
+            "$ref": "#/$defs/text"
+          },
+          "about": {
+            "$ref": "#/$defs/about"
+          },
+          "answer_short": {
+            "$ref": "#/$defs/answerShort"
+          },
+          "superseded_by": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "A more recent ruling on the same question with a different answer: an official id, or a dmwiki: id when the quotation is dated later. Hidden from cards and keywords, kept here."
+          },
+          "verdict": {
+            "description": "yes or no when the answer opens with はい or いいえ.",
+            "enum": [
+              "yes",
+              "no",
+              null
+            ]
+          },
+          "cards": {
+            "description": "Cards the question is about.",
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/cardId"
+            }
+          },
+          "similar": {
+            "description": "類似例: cards the answer also covers.",
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/cardId"
+            }
+          },
+          "refs": {
+            "description": "参照, and cards named only in the answer.",
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/cardId"
+            }
+          },
+          "names": {
+            "description": "Names several DM API cards share (a single card and a twinpact face, e.g. デーモン・ハンド), each with the card this ruling means, decided from the Takara Tomy page it links, the cards it lists or a twin face it names. The English names that card. Absent when no shared name appears.",
+            "type": "object",
+            "additionalProperties": {
+              "$ref": "#/$defs/cardId"
+            }
+          },
+          "unresolved": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "name",
+                "tt_id",
+                "role",
+                "reason"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "name": {
+                  "type": "string"
+                },
+                "tt_id": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "role": {
+                  "enum": [
+                    "about",
+                    "similar",
+                    "ref",
+                    "answer"
+                  ]
+                },
+                "reason": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "keywords": {
+            "description": "keywords.json ids the question is about.",
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "related": {
+            "description": "関連する質問: other entries.",
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "translation": {
+            "$ref": "#/$defs/translation"
+          },
+          "source": {
+            "const": "Takara Tomy"
+          },
+          "retrieved": {
+            "type": "string",
+            "format": "date"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,261 @@
+{
+ "id": "kaijudo:stampeding-longhorn",
+ "game": "kaijudo",
+ "faces": [
+  {
+   "name": {
+    "en": {
+     "value": "Stampeding Longhorn",
+     "status": "official"
+    }
+   },
+   "reading": null,
+   "type": "Creature",
+   "civilizations": [
+    "Nature"
+   ],
+   "cost": 5,
+   "power": "4000",
+   "mana": 1,
+   "races": [
+    "Tusker"
+   ],
+   "keywords": [],
+   "text": {
+    "en": {
+     "value": "Overrun — This creature can't be blocked by creatures that have less power than it.",
+     "status": "official"
+    }
+   }
+  }
+ ],
+ "printings": [
+  {
+   "id": "the-dojo-edition-055",
+   "game": "kaijudo",
+   "card": "kaijudo:stampeding-longhorn",
+   "set": "the-dojo-edition",
+   "lang": "en",
+   "rarity": "Rare",
+   "artist": "Norikatsu Miyoshi",
+   "flavor": {
+    "en": {
+     "value": "\"Thunderstorms are rare in the Nature civilization. That sound is actually a herd of longhorns.\" —Master Kimora",
+     "status": "official"
+    }
+   },
+   "number": "55/55",
+   "variant": null,
+   "images": [
+    {
+     "kind": "official-en",
+     "lang": "en",
+     "host": "www.kaijudochannel.com",
+     "url": "http://www.kaijudochannel.com/images/cards/Stampeding_Longhorn.png",
+     "width": 308,
+     "height": 430,
+     "source": "Kaijudo Channel",
+     "credit": "Kaijudo Channel",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.10064935,
+       0.2,
+       0.82142857,
+       0.36976744
+      ],
+      "focal_point": [
+       0.51136364,
+       0.38488372
+      ],
+      "status": "default",
+      "source": "Kaijudo Channel",
+      "frame": "creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "face": {
+    "en": {
+     "url": "http://www.kaijudochannel.com/images/cards/Stampeding_Longhorn.png",
+     "kind": "official-en",
+     "lang": "en",
+     "source": "Kaijudo Channel",
+     "credit": "Kaijudo Channel",
+     "width": 308,
+     "height": 430
+    },
+    "ja": null
+   },
+   "illustrator": "norikatsu-miyoshi"
+  },
+  {
+   "id": "rise-of-the-duel-masters-162",
+   "game": "kaijudo",
+   "card": "kaijudo:stampeding-longhorn",
+   "set": "rise-of-the-duel-masters",
+   "lang": "en",
+   "rarity": "Rare",
+   "artist": "Norikatsu Miyoshi",
+   "flavor": {},
+   "number": "162/165",
+   "variant": null,
+   "images": [
+    {
+     "kind": "official-en",
+     "lang": "en",
+     "source": "Kaijudo Wiki",
+     "host": "kaijudo.fandom.com",
+     "url": "https://static.wikia.nocookie.net/kaijudo/images/3/38/Stampeding_Longhorn_%283RIS%29.png/revision/latest",
+     "file": "Stampeding Longhorn (3RIS).png",
+     "width": 308,
+     "height": 430,
+     "rights": "third-party, linked",
+     "printing": "rise-of-the-duel-masters-162",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Kaijudo Wiki",
+      "frame": "creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "face": {
+    "en": {
+     "url": "https://static.wikia.nocookie.net/kaijudo/images/3/38/Stampeding_Longhorn_%283RIS%29.png/revision/latest",
+     "kind": "official-en",
+     "lang": "en",
+     "source": "Kaijudo Wiki",
+     "width": 308,
+     "height": 430
+    },
+    "ja": null
+   },
+   "illustrator": "norikatsu-miyoshi"
+  }
+ ],
+ "related": [
+  {
+   "id": "ocg:stampeding-longhorn",
+   "relation": "adapted",
+   "evidence": [
+    "art",
+    "name",
+    "stats"
+   ],
+   "differs": [
+    "text",
+    "text-numbers",
+    "race"
+   ],
+   "verified": false
+  }
+ ],
+ "tags": [
+  "Unblockable"
+ ],
+ "images": [
+  {
+   "kind": "official-en",
+   "lang": "en",
+   "source": "Kaijudo Wiki",
+   "host": "kaijudo.fandom.com",
+   "url": "https://static.wikia.nocookie.net/kaijudo/images/3/38/Stampeding_Longhorn_%283RIS%29.png/revision/latest",
+   "file": "Stampeding Longhorn (3RIS).png",
+   "width": 308,
+   "height": 430,
+   "rights": "third-party, linked",
+   "printing": "rise-of-the-duel-masters-162",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Kaijudo Wiki",
+    "frame": "creature"
+   },
+   "orientation": "portrait"
+  }
+ ],
+ "source": {
+  "url": "https://kaijudo.fandom.com/wiki/Stampeding_Longhorn",
+  "revid": 24344,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26"
+ },
+ "aliases": [
+  {
+   "value": "Stampeding",
+   "lang": "en",
+   "kind": "short"
+  },
+  {
+   "value": "Longhorn",
+   "lang": "en",
+   "kind": "short"
+  }
+ ],
+ "frame_classification": {
+  "status": "draft",
+  "method": "card-type-and-printing-date-v1",
+  "types": [
+   "creature"
+  ],
+  "printings": {
+   "the-dojo-edition-055": "creature",
+   "rise-of-the-duel-masters-162": "creature"
+  }
+ },
+ "layout": "portrait",
+ "layout_basis": "image",
+ "face": {
+  "img": {
+   "kind": "official-en",
+   "lang": "en",
+   "source": "Kaijudo Wiki",
+   "host": "kaijudo.fandom.com",
+   "url": "https://static.wikia.nocookie.net/kaijudo/images/3/38/Stampeding_Longhorn_%283RIS%29.png/revision/latest",
+   "file": "Stampeding Longhorn (3RIS).png",
+   "width": 308,
+   "height": 430,
+   "rights": "third-party, linked",
+   "printing": "rise-of-the-duel-masters-162",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Kaijudo Wiki",
+    "frame": "creature"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "official-en",
+   "lang": "en",
+   "source": "Kaijudo Wiki",
+   "host": "kaijudo.fandom.com",
+   "url": "https://static.wikia.nocookie.net/kaijudo/images/3/38/Stampeding_Longhorn_%283RIS%29.png/revision/latest",
+   "file": "Stampeding Longhorn (3RIS).png",
+   "width": 308,
+   "height": 430,
+   "rights": "third-party, linked",
+   "printing": "rise-of-the-duel-masters-162",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Kaijudo Wiki",
+    "frame": "creature"
+   },
+   "orientation": "portrait"
+  },
+  "ja": null,
+  "rarity": "Rare",
+  "foil": "none",
+  "lazy": false,
+  "printing": "rise-of-the-duel-masters-162",
+  "jaPrinting": null
+ }
+}

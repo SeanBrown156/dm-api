@@ -1,0 +1,940 @@
+{
+ "id": "ocg:akashic-third-the-electro-bandit",
+ "game": "ocg",
+ "faces": [
+  {
+   "name": {
+    "ja": {
+     "value": "電磁無頼アカシック・サード",
+     "status": "official"
+    },
+    "en": {
+     "value": "Akashic Third, the Electro-Bandit",
+     "status": "community"
+    }
+   },
+   "reading": null,
+   "type": "Creature",
+   "civilizations": [
+    "Water",
+    "Nature"
+   ],
+   "cost": 2,
+   "power": "1000",
+   "mana": 1,
+   "races": [
+    "Cyber Lord",
+    "Beast Folk"
+   ],
+   "keywords": [],
+   "text": {
+    "ja": {
+     "value": "■ このクリーチャーがバトルする時、自分の山札の上から、クリーチャーが出るまでカードを表向きにする。そのターンの終わりまで、このクリーチャーは、表向きにされたクリーチャーになる。表向きにしたカードをすべて自分の墓地に置く。",
+     "status": "official"
+    },
+    "en": {
+     "value": "■ Whenever this creature battles, reveal cards from the top of your deck until you reveal a creature. This creature becomes the revealed creature until the end of the turn. Put all cards revealed this way into your graveyard.",
+     "status": "community"
+    }
+   }
+  }
+ ],
+ "printings": [
+  {
+   "id": "dm-13-019",
+   "game": "ocg",
+   "card": "ocg:akashic-third-the-electro-bandit",
+   "set": "dm-13",
+   "lang": "ja",
+   "rarity": "Rare",
+   "artist": "Norikatsu Miyoshi",
+   "flavor": {},
+   "number": "19/55",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DM-13/DM13-019-English.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DM-13/DM13-019-English.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DM-13/DM13-019-English.webp",
+     "width": 1490,
+     "height": 2080,
+     "rights": "third-party, hosted",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "embeddable": true,
+     "printing": "dm-13-019",
+     "art_crop": {
+      "box": [
+       0.205,
+       0.195,
+       0.68,
+       0.39
+      ],
+      "focal_point": [
+       0.545,
+       0.39
+      ],
+      "status": "default",
+      "source": "Wolfvane (English proxies)",
+      "frame": "old-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/raz/DM-13/Akashic%20Third%2C%20the%20Electro%20Bandit.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/raz/DM-13/Akashic%20Third%2C%20the%20Electro%20Bandit.webp",
+     "width": 744,
+     "height": 1033,
+     "rights": "third-party, hosted",
+     "source": "Raz (English proxies)",
+     "credit": "Raz (English proxies)",
+     "embeddable": true,
+     "printing": "dm-13-019",
+     "path": "DM-13/Akashic Third, the Electro Bandit.png",
+     "sha1": "2b38aeed7ffb2886f57dbc9025ae3fb131d563af",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Raz (English proxies)",
+      "frame": "old-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/DM-13/Akashic-Third-the-Electro-Bandit-jpg.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/DM-13/Akashic-Third-the-Electro-Bandit-jpg.webp",
+     "width": 745,
+     "height": 1013,
+     "rights": "third-party, hosted",
+     "source": "Raz (English proxies, MakePlayingCards upscale by spectralpumpkin12)",
+     "credit": "Raz (English proxies, MakePlayingCards upscale by spectralpumpkin12)",
+     "embeddable": true,
+     "printing": "dm-13-019",
+     "path": "DM-13/Akashic Third, the Electro Bandit.jpg",
+     "alternate": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Raz (English proxies, MakePlayingCards upscale by spectralpumpkin12)",
+      "frame": "old-creature"
+     },
+     "trim": [
+      0.04659,
+      0.03525,
+      0.9095,
+      0.9285
+     ],
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm13-019.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm13-019.jpg",
+     "id": "dm13-019",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.2,
+       0.16979052,
+       0.74,
+       0.42998897
+      ],
+      "focal_point": [
+       0.57,
+       0.38478501
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "old-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dm13/dm13-019.webp",
+     "id": "dm13-019",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "old-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/a/a4/Dm13-19.jpg/revision/latest",
+     "file": "dm13-19.jpg",
+     "width": 650,
+     "height": 909,
+     "rights": "third-party, linked",
+     "printing": "dm-13-019",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "old-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "R",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dm13-019",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DM-13/DM13-019-English.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DM-13/DM13-019-English.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DM-13/DM13-019-English.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "width": 1490,
+     "height": 2080
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm13-019.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm13-019.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "norikatsu-miyoshi"
+  },
+  {
+   "id": "dmex-18-030",
+   "game": "ocg",
+   "card": "ocg:akashic-third-the-electro-bandit",
+   "set": "dmex-18",
+   "lang": "ja",
+   "rarity": "Rare",
+   "artist": "Norikatsu Miyoshi",
+   "flavor": {
+    "ja": {
+     "value": "アカシック計画の元となったサバイバー。彼らが現れた漂流大陸の正体は、まだ誰も知らない。",
+     "status": "official"
+    },
+    "en": {
+     "value": "The Survivors who became the basis of the Akashic Plan. The true nature of the drifting continent where they appeared is still unknown to anyone.",
+     "status": "community"
+    }
+   },
+   "number": "30/75",
+   "variant": null,
+   "images": [
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmex18-030.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmex18-030.jpg",
+     "id": "dmex18-030",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.07076923,
+       0.17951542,
+       0.86,
+       0.39977974
+      ],
+      "focal_point": [
+       0.50076923,
+       0.37940529
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "modern-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmex18/dmex18-030.webp",
+     "id": "dmex18-030",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "modern-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/6/6b/Dmex18-30.jpg/revision/latest",
+     "file": "dmex18-30.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dmex-18-030",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "R",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmex18-030",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": null,
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmex18-030.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmex18-030.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "norikatsu-miyoshi"
+  }
+ ],
+ "related": [
+  {
+   "id": "kaijudo:oktuska-the-infused",
+   "relation": "shares-art",
+   "evidence": [
+    "art"
+   ],
+   "differs": [
+    "name",
+    "text",
+    "cost",
+    "power",
+    "race"
+   ],
+   "verified": false
+  },
+  {
+   "id": "plays:akashic-third-the-electro-bandit",
+   "relation": "same-card",
+   "differs": [
+    "text"
+   ],
+   "verified": false
+  }
+ ],
+ "tags": [
+  "OCG",
+  "OCG Only",
+  "Self Mill",
+  "Transform"
+ ],
+ "images": [
+  {
+   "kind": "official-scan",
+   "lang": "ja",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/6/6b/Dmex18-30.jpg/revision/latest",
+   "file": "dmex18-30.jpg",
+   "width": 650,
+   "height": 908,
+   "rights": "third-party, linked",
+   "printing": "dmex-18-030",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Masters Wiki",
+    "frame": "modern-creature"
+   },
+   "orientation": "portrait"
+  }
+ ],
+ "source": {
+  "url": "https://duelmasters.fandom.com/wiki/Akashic_Third%2C_the_Electro-Bandit",
+  "revid": 644322,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26"
+ },
+ "aliases": [
+  {
+   "value": "Akashic Third",
+   "lang": "en",
+   "kind": "short"
+  },
+  {
+   "value": "Electro-Bandit",
+   "lang": "en",
+   "kind": "short"
+  }
+ ],
+ "frame_classification": {
+  "status": "draft",
+  "method": "card-type-and-printing-date-v1",
+  "types": [
+   "modern-creature",
+   "old-creature"
+  ],
+  "printings": {
+   "dm-13-019": "old-creature",
+   "dmex-18-030": "modern-creature"
+  }
+ },
+ "layout": "portrait",
+ "layout_basis": "image",
+ "face": {
+  "img": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DM-13/DM13-019-English.webp",
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DM-13/DM13-019-English.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DM-13/DM13-019-English.webp",
+   "width": 1490,
+   "height": 2080,
+   "rights": "third-party, hosted",
+   "source": "Wolfvane (English proxies)",
+   "credit": "Wolfvane",
+   "embeddable": true,
+   "printing": "dm-13-019",
+   "art_crop": {
+    "box": [
+     0.205,
+     0.195,
+     0.68,
+     0.39
+    ],
+    "focal_point": [
+     0.545,
+     0.39
+    ],
+    "status": "default",
+    "source": "Wolfvane (English proxies)",
+    "frame": "old-creature"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DM-13/DM13-019-English.webp",
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DM-13/DM13-019-English.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DM-13/DM13-019-English.webp",
+   "width": 1490,
+   "height": 2080,
+   "rights": "third-party, hosted",
+   "source": "Wolfvane (English proxies)",
+   "credit": "Wolfvane",
+   "embeddable": true,
+   "printing": "dm-13-019",
+   "art_crop": {
+    "box": [
+     0.205,
+     0.195,
+     0.68,
+     0.39
+    ],
+    "focal_point": [
+     0.545,
+     0.39
+    ],
+    "status": "default",
+    "source": "Wolfvane (English proxies)",
+    "frame": "old-creature"
+   },
+   "orientation": "portrait"
+  },
+  "ja": {
+   "kind": "official-scan",
+   "lang": "ja",
+   "host": "dm.takaratomy.co.jp",
+   "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm13-019.jpg",
+   "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm13-019.jpg",
+   "id": "dm13-019",
+   "source": "Takara Tomy",
+   "credit": "Takara Tomy",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": [
+     0.2,
+     0.16979052,
+     0.74,
+     0.42998897
+    ],
+    "focal_point": [
+     0.57,
+     0.38478501
+    ],
+    "status": "default",
+    "source": "Takara Tomy",
+    "frame": "old-creature"
+   }
+  },
+  "rarity": "Rare",
+  "foil": "none",
+  "lazy": false,
+  "printing": "dm-13-019",
+  "jaPrinting": "dm-13-019"
+ },
+ "rulings": [
+  {
+   "id": "40869",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/40869/",
+   "date": "2022-02-18",
+   "verdict": "yes",
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "Yes. The face-up card becomes 《Necrodragon Izorist Vhal》 before it is put into the graveyard, so 《Akashic Third, the Electro-Bandit》 is put into the graveyard first.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "《電磁無頼アカシック・サード》がバトルする時、表向きにされたクリーチャーが 《黒神龍イゾリストヴァル》で、墓地に闇のクリーチャーが1体もない場合、《電磁無頼アカシック・サード》はバトルする前に墓地に置かれますか？",
+    "en": {
+     "value": "When 《Akashic Third, the Electro-Bandit》 battles, if the creature that was turned face up is 《Necrodragon Izorist Vhal》 and there are no Darkness creatures in the graveyard, is 《Akashic Third, the Electro-Bandit》 put into the graveyard before it battles?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "はい、バトルする前に墓地に置かれます。《電磁無頼アカシック・サード》の効果で表向きにしたカードを墓地に置く前に《黒神龍イゾリストヴァル》になりますので、その《電磁無頼アカシック・サード》を墓地に置いてから、表向きにしたカードを墓地に置きます。",
+    "en": {
+     "value": "Yes, it is put into the graveyard before it battles. Before the card turned face up by the effect of 《Akashic Third, the Electro-Bandit》 is put into the graveyard, it becomes 《Necrodragon Izorist Vhal》, so that 《Akashic Third, the Electro-Bandit》 is put into the graveyard first, and then the card that was turned face up is put into the graveyard.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:necrodragon-izorist-vhal"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《電磁無頼アカシック・サード》",
+     "url": "https://dmwiki.net/%E3%80%8A%E9%9B%BB%E7%A3%81%E7%84%A1%E9%A0%BC%E3%82%A2%E3%82%AB%E3%82%B7%E3%83%83%E3%82%AF%E3%83%BB%E3%82%B5%E3%83%BC%E3%83%89%E3%80%8B",
+     "by": "citation"
+    }
+   ]
+  },
+  {
+   "id": "33288",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/33288/",
+   "date": "2020-02-26",
+   "verdict": null,
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": 0,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "《Bronze-Arm Tribe》's \"when this creature enters the battle zone\" ability is used, because the creature that became it keeps the effect even after Evolution.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "《電磁無頼アカシック・サード》が「このクリーチャーがバトルする時」の能力で《青銅の鎧》になっています。この《電磁無頼アカシック・サード》が《大勇者「ふたつ牙」》に進化した時、「このクリーチャーがバトルゾーンに出た時」の能力はどうなりますか？",
+    "en": {
+     "value": "《Akashic Third, the Electro-Bandit》 has become 《Bronze-Arm Tribe》 through its \"when this creature battles\" ability. When this 《Akashic Third, the Electro-Bandit》 is Evolved into 《Fighter Dual Fang》, what happens with the \"when this creature enters the battle zone\" ability?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "別のクリーチャーになっている《電磁無頼アカシック・サード》は、進化しても効果を引き継いでいます。この場合、《電磁無頼アカシック・サード》は進化しても《青銅の鎧》ですので、《青銅の鎧》が持つ「このクリーチャーがバトルゾーンに出た時」の能力を使用します。",
+    "en": {
+     "value": "《Akashic Third, the Electro-Bandit》, which has become a different creature, keeps carrying over the effect even after being Evolved. In this case, 《Akashic Third, the Electro-Bandit》 is still 《Bronze-Arm Tribe》 even after being Evolved, so you use the \"when this creature enters the battle zone\" ability that 《Bronze-Arm Tribe》 has.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:bronze-arm-tribe",
+    "ocg:fighter-dual-fang"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《電磁無頼アカシック・サード》",
+     "url": "https://dmwiki.net/%E3%80%8A%E9%9B%BB%E7%A3%81%E7%84%A1%E9%A0%BC%E3%82%A2%E3%82%AB%E3%82%B7%E3%83%83%E3%82%AF%E3%83%BB%E3%82%B5%E3%83%BC%E3%83%89%E3%80%8B",
+     "by": "citation"
+    }
+   ]
+  },
+  {
+   "id": "dmwiki:akashic-third-the-electro-bandit:n9",
+   "source": "dmwiki",
+   "url": "https://dmwiki.net/%E3%80%8A%E9%9B%BB%E7%A3%81%E7%84%A1%E9%A0%BC%E3%82%A2%E3%82%AB%E3%82%B7%E3%83%83%E3%82%AF%E3%83%BB%E3%82%B5%E3%83%BC%E3%83%89%E3%80%8B",
+   "date": null,
+   "verdict": "yes",
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "Yes. Under the 2006 rules revision, an Evolution creature that is in the battle zone stays there even without an evolution source, so it can battle.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "《電磁無頼アカシック・サード》がバトルする時、表向きにされたクリーチャーが進化クリーチャー《パシフィック・チャンピオン》でした。この時、《パシフィック・チャンピオン》に変身した《電磁無頼アカシック・サード》はバトルを行うことができますか？(06.05.25）",
+    "en": {
+     "value": "When 《Akashic Third, the Electro-Bandit》 battles, the creature that was turned face up was the Evolution creature 《Pacific Champion》. In this case, can 《Akashic Third, the Electro-Bandit》, which has transformed into 《Pacific Champion》, still battle? (06.05.25)",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "はい、バトルを行う事ができます。2006年のルール改正により、一度場に出てしまった進化クリーチャーは進化元がなくなってしまっても、バトルゾーンに残れることになりました。",
+    "en": {
+     "value": "Yes, it can battle. Due to the 2006 rules revision, an Evolution creature that has once entered the battle zone can remain in the battle zone even if it has no evolution source.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [],
+   "cites": null
+  },
+  {
+   "id": "dmwiki:akashic-third-the-electro-bandit:n8",
+   "source": "dmwiki",
+   "url": "https://dmwiki.net/%E3%80%8A%E9%9B%BB%E7%A3%81%E7%84%A1%E9%A0%BC%E3%82%A2%E3%82%AB%E3%82%B7%E3%83%83%E3%82%AF%E3%83%BB%E3%82%B5%E3%83%BC%E3%83%89%E3%80%8B",
+   "date": null,
+   "verdict": null,
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": 0,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "It means 《Akashic Third, the Electro-Bandit》 takes on all the characteristics of the creature turned face up, and everything it originally had is nullified in the meantime.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "《電磁無頼アカシック・サード》の「このクリーチャーは、表向きにされたクリーチャーになる」とはどういうことですか？ (05.03.26）",
+    "en": {
+     "value": "What does 《Akashic Third, the Electro-Bandit》's \"This creature becomes the creature that was turned face up\" mean? (05.03.26)",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "《電磁無頼アカシック・サード》は、表向きにされたクリーチャーのカードの特性などを全て備えた物になるという意味です。その間、もともと《電磁無頼アカシック・サード》が持っていたものはすべて無効になります。",
+    "en": {
+     "value": "It means that 《Akashic Third, the Electro-Bandit》 becomes something that has all of the characteristics and so on of the creature card that was turned face up. During that time, everything that 《Akashic Third, the Electro-Bandit》 originally had is all nullified.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [],
+   "cites": null
+  },
+  {
+   "id": "dmwiki:akashic-third-the-electro-bandit:n7",
+   "source": "dmwiki",
+   "url": "https://dmwiki.net/%E3%80%8A%E9%9B%BB%E7%A3%81%E7%84%A1%E9%A0%BC%E3%82%A2%E3%82%AB%E3%82%B7%E3%83%83%E3%82%AF%E3%83%BB%E3%82%B5%E3%83%BC%E3%83%89%E3%80%8B",
+   "date": null,
+   "verdict": "no",
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "No. The creature was not put into the battle zone; its contents only changed, so such abilities, including attack-triggered and blocked-triggered ones, do not trigger.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "《電磁無頼アカシック・サード》がバトルする時、表向きにしたクリーチャーが《フェイト・カーペンター》でした。この場合、《電磁無頼アカシック・サード》は《フェイト・カーペンター》になりますが、「このクリーチャーをバトルゾーンに出した時」のトリガー効果を使うことはできますか？(05.03.26）",
+    "en": {
+     "value": "When 《Akashic Third, the Electro-Bandit》 battles, the creature turned face up was 《Wily Carpenter》. In this case, 《Akashic Third, the Electro-Bandit》 becomes 《Wily Carpenter》, but can its \"When you put this creature into the battle zone\" trigger ability be used? (05.03.26)",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "いいえ、クリーチャーをバトルゾーンに出したわけではないので、その能力を使うことはできません。《電磁無頼アカシック・サード》はクリーチャーの内容が変わっただけになりますので、「このクリーチャーが攻撃する時〜」や「このクリーチャーがブロックされた時〜」で始まる能力も発動されません。",
+    "en": {
+     "value": "No, since no creature was put into the battle zone, that ability cannot be used. 《Akashic Third, the Electro-Bandit》 has only had the contents of the creature changed, so abilities that begin with \"Whenever this creature attacks...\" or \"Whenever this creature is blocked...\" will not trigger either.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [],
+   "cites": null
+  },
+  {
+   "id": "dmwiki:akashic-third-the-electro-bandit:n6",
+   "source": "dmwiki",
+   "url": "https://dmwiki.net/%E3%80%8A%E9%9B%BB%E7%A3%81%E7%84%A1%E9%A0%BC%E3%82%A2%E3%82%AB%E3%82%B7%E3%83%83%E3%82%AF%E3%83%BB%E3%82%B5%E3%83%BC%E3%83%89%E3%80%8B",
+   "date": null,
+   "verdict": "no",
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "No. It was not put into the battle zone; only the creature's contents changed.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "《電磁無頼アカシック・サード》が表向きにされたクリーチャー《プリーチ・トマト》になった時、このクリーチャーは召喚酔いしますか？(05.03.26）",
+    "en": {
+     "value": "When 《Akashic Third, the Electro-Bandit》 becomes the face-up creature 《Scowling Tomato》, does this creature have summoning sickness? (05.03.26)",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "いいえ、バトルゾーンに出したのではなく、クリーチャーの内容が変わっただけなので、召喚酔いはありません。",
+    "en": {
+     "value": "No. It was not put into the battle zone; only the creature's contents changed, so it does not have summoning sickness.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [],
+   "cites": null
+  },
+  {
+   "id": "dmwiki:akashic-third-the-electro-bandit:n5",
+   "source": "dmwiki",
+   "url": "https://dmwiki.net/%E3%80%8A%E9%9B%BB%E7%A3%81%E7%84%A1%E9%A0%BC%E3%82%A2%E3%82%AB%E3%82%B7%E3%83%83%E3%82%AF%E3%83%BB%E3%82%B5%E3%83%BC%E3%83%89%E3%80%8B",
+   "date": null,
+   "verdict": "no",
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "No. The effect of 《Scowling Tomato》 only applies while it is in the battle zone, so it reverts to 《Akashic Third, the Electro-Bandit》 as soon as it leaves.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "《電磁無頼アカシック・サード》は、表向きにされたクリーチャー《プリーチ・トマト》になり、ターンが終わる前に破壊されました。墓地に置かれた後でも、このカードは表向きにされたクリーチャー《プリーチ・トマト》のままですか？(05.03.26）",
+    "en": {
+     "value": "《Akashic Third, the Electro-Bandit》 became the face-up creature 《Scowling Tomato》 and was destroyed before the end of the turn. After it is put into the graveyard, does this card remain the face-up creature 《Scowling Tomato》? (05.03.26)",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "いいえ、《プリーチ・トマト》の能力はバトルゾーンにある間だけ有効なので、それがバトルゾーンを離れた瞬間に、またもとの《電磁無頼アカシック・サード》に戻ります。",
+    "en": {
+     "value": "No. The ability of 《Scowling Tomato》 is only effective while it is in the battle zone, so the moment it leaves the battle zone, it returns to being 《Akashic Third, the Electro-Bandit》 again.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [],
+   "cites": null
+  },
+  {
+   "id": "dmwiki:akashic-third-the-electro-bandit:n4",
+   "source": "dmwiki",
+   "url": "https://dmwiki.net/%E3%80%8A%E9%9B%BB%E7%A3%81%E7%84%A1%E9%A0%BC%E3%82%A2%E3%82%AB%E3%82%B7%E3%83%83%E3%82%AF%E3%83%BB%E3%82%B5%E3%83%BC%E3%83%89%E3%80%8B",
+   "date": null,
+   "verdict": "yes",
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "Yes, 《Bazagazeal Dragon》 is returned to your hand at the end of the turn.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "《電磁無頼アカシック・サード》がバトルする時、表向きにされたクリーチャーが《バザガジール・ドラゴン》だった場合、自分のターンの終わりに手札に戻しますか？(05.03.26）",
+    "en": {
+     "value": "When 《Akashic Third, the Electro-Bandit》 battles, if the creature that was turned face up is 《Bazagazeal Dragon》, do you return it to your hand at the end of your turn? (05.03.26)",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "はい、ターンの終わりに手札に戻します。",
+    "en": {
+     "value": "Yes, you return it to your hand at the end of the turn.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [],
+   "cites": null
+  },
+  {
+   "id": "dmwiki:akashic-third-the-electro-bandit:n3",
+   "source": "dmwiki",
+   "url": "https://dmwiki.net/%E3%80%8A%E9%9B%BB%E7%A3%81%E7%84%A1%E9%A0%BC%E3%82%A2%E3%82%AB%E3%82%B7%E3%83%83%E3%82%AF%E3%83%BB%E3%82%B5%E3%83%BC%E3%83%89%E3%80%8B",
+   "date": null,
+   "verdict": "yes",
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "Yes, because the ability of 《Aqua Knight》 returns 《Akashic Third, the Electro-Bandit》 to the hand instead of putting it into the graveyard.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "《電磁無頼アカシック・サード》がバトルする時、表向きにされたクリーチャーが《アクア・ナイト》で、『電磁無頼アカシック・サード』がターン終了までに破壊された場合、手札に戻りますか？(05.03.26）",
+    "en": {
+     "value": "When 《Akashic Third, the Electro-Bandit》 battles, if the creature that was turned face up is 《Aqua Knight》 and 《Akashic Third, the Electro-Bandit》 is destroyed by the end of the turn, does it return to the hand? (05.03.26)",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "はい、《アクア・ナイト》の能力によって、《電磁無頼アカシック・サード》は墓地に置かれるかわりに手札に戻されます。",
+    "en": {
+     "value": "Yes, due to the ability of 《Aqua Knight》, 《Akashic Third, the Electro-Bandit》 is returned to the hand instead of being put into the graveyard.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [],
+   "cites": null
+  },
+  {
+   "id": "dmwiki:akashic-third-the-electro-bandit:n2",
+   "source": "dmwiki",
+   "url": "https://dmwiki.net/%E3%80%8A%E9%9B%BB%E7%A3%81%E7%84%A1%E9%A0%BC%E3%82%A2%E3%82%AB%E3%82%B7%E3%83%83%E3%82%AF%E3%83%BB%E3%82%B5%E3%83%BC%E3%83%89%E3%80%8B",
+   "date": null,
+   "verdict": null,
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "It becomes 《Bombazar, Dragon of Destiny》 and gains Speed Attacker and Double Breaker until end of turn, but since it was not put into the battle zone, none of that card's other effects happen.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "《電磁無頼アカシック・サード》がバトルする時、表向きにされたクリーチャーが《無双竜機ボルバルザーク》だった場合、どうなりますか？(05.03.26）",
+    "en": {
+     "value": "When 《Akashic Third, the Electro-Bandit》 battles, what happens if the creature that was turned face up is 《Bombazar, Dragon of Destiny》? (05.03.26)",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "《電磁無頼アカシック・サード》はパワー6000のアーマード・ドラゴン/アース・ドラゴン《無双竜機ボルバルザーク》となり、ターンの終わりまでスピードアタッカーとW・ブレイカーを得ます。ただし《無双竜機ボルバルザーク》をバトルゾーンに出したわけではないので、他のパワー6000のクリーチャーをすべて破壊したり、追加ターンを得たり、次のターンの終わりにゲームに負ける、ということはありません。",
+    "en": {
+     "value": "《Akashic Third, the Electro-Bandit》 becomes the 6000-power Armored Dragon / Earth Dragon 《Bombazar, Dragon of Destiny》, and gains Speed Attacker and Double Breaker until the end of the turn. However, since 《Bombazar, Dragon of Destiny》 was not put into the battle zone, it does not destroy all other creatures with power 6000, you do not get an extra turn, and you do not lose the game at the end of the next turn.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [],
+   "cites": null
+  }
+ ]
+}

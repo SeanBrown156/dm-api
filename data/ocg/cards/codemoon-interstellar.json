@@ -1,0 +1,951 @@
+{
+ "id": "ocg:codemoon-interstellar",
+ "game": "ocg",
+ "faces": [
+  {
+   "name": {
+    "ja": {
+     "value": "偽りの月 インターステラ",
+     "status": "official"
+    },
+    "en": {
+     "value": "Codemoon Interstellar",
+     "status": "community"
+    }
+   },
+   "reading": null,
+   "ruby": "コードムーン インターステラ",
+   "type": "Creature",
+   "civilizations": [
+    "Water",
+    "Darkness"
+   ],
+   "cost": 7,
+   "power": "9000",
+   "mana": 1,
+   "races": [
+    "Cyber Moon Command",
+    "Unknown"
+   ],
+   "keywords": [
+    "Blocker",
+    "Justdiver",
+    "Double Breaker"
+   ],
+   "text": {
+    "ja": {
+     "value": "ブロッカー\n\n■ ジャストダイバー\n\n■ W・ブレイカー\n\n■ このクリーチャーが出た時、水または闇の、コスト7以下の呪文を１枚、自分の手札または墓地からコストを支払わずに唱えてもよい。そうしたら、それを唱えた後、墓地のかわりに超次元ゾーンに置く。\n\n■ このクリーチャーが攻撃する時、呪文を1枚、自分の超次元ゾーンからコストを支払わずに唱えてもよい。そうしたら、それを唱えた後、墓地のかわりに山札の下に置く。",
+     "status": "official"
+    },
+    "en": {
+     "value": "Blocker\n\n■ Justdiver\n\n■ Double breaker\n\n■ When you put this creature, you may cast a water or darkness spell that costs 7 or less from your hand or graveyard for no cost. If you do, after you cast it, put it into your hyperspatial zone instead of your graveyard.\n\n■ Whenever this creature attacks, you may cast a spell from your hyperspatial zone for no cost. If you do, after you cast it, put it on the bottom of your deck instead of your graveyard.",
+     "status": "community"
+    }
+   }
+  }
+ ],
+ "printings": [
+  {
+   "id": "dm24-ex4-017",
+   "game": "ocg",
+   "card": "ocg:codemoon-interstellar",
+   "set": "dm24-ex4",
+   "lang": "ja",
+   "rarity": "Super Rare",
+   "artist": "KISUKE",
+   "flavor": {},
+   "number": "17/100",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/24EX4/24EX4-017-Codemoon-Interstellar.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/24EX4/24EX4-017-Codemoon-Interstellar.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/24EX4/24EX4-017-Codemoon-Interstellar.webp",
+     "width": 1490,
+     "height": 2080,
+     "rights": "third-party, hosted",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "embeddable": true,
+     "printing": "dm24-ex4-017",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.17963497,
+       0.86040268,
+       0.39961575
+      ],
+      "focal_point": [
+       0.5,
+       0.37944285
+      ],
+      "status": "default",
+      "source": "Wolfvane (English proxies)",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/431-DM24-EX4-NIJISANJI-Collab-Masters-Virtual-Duelist/Dm24ex4-17.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/431-DM24-EX4-NIJISANJI-Collab-Masters-Virtual-Duelist/Dm24ex4-17.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dm24-ex4-017",
+     "path": "431 DM24-EX4 NIJISANJI Collab Masters - Virtual Duelist/Dm24ex4-17.png",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.17963497,
+       0.86040268,
+       0.39961575
+      ],
+      "focal_point": [
+       0.5,
+       0.37944285
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm24ex4-017.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm24ex4-017.jpg",
+     "id": "dm24ex4-017",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.07076923,
+       0.17951542,
+       0.86,
+       0.39977974
+      ],
+      "focal_point": [
+       0.50076923,
+       0.37940529
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "modern-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dm24ex4/dm24ex4-017.webp",
+     "id": "dm24ex4-017",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "modern-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/0/00/Dm24ex4-17.jpg/revision/latest",
+     "file": "dm24ex4-17.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dm24-ex4-017",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "SR",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dm24ex4-017",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/24EX4/24EX4-017-Codemoon-Interstellar.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/24EX4/24EX4-017-Codemoon-Interstellar.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/24EX4/24EX4-017-Codemoon-Interstellar.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "width": 1490,
+     "height": 2080
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm24ex4-017.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm24ex4-017.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "kisuke"
+  },
+  {
+   "id": "dm24-ex4-5",
+   "game": "ocg",
+   "card": "ocg:codemoon-interstellar",
+   "set": "dm24-ex4",
+   "lang": "ja",
+   "rarity": "Secret Card",
+   "artist": "sk_kun",
+   "flavor": {},
+   "number": "㊙5/㊙10",
+   "variant": "秘|5",
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/431-DM24-EX4-NIJISANJI-Collab-Masters-Virtual-Duelist/Dm24ex4-%E7%A7%985.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/431-DM24-EX4-NIJISANJI-Collab-Masters-Virtual-Duelist/Dm24ex4-%E7%A7%985.webp",
+     "width": 745,
+     "height": 1042,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dm24-ex4-5",
+     "path": "431 DM24-EX4 NIJISANJI Collab Masters - Virtual Duelist/Dm24ex4-㊙5.png",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.17963497,
+       0.86040268,
+       0.39961575
+      ],
+      "focal_point": [
+       0.5,
+       0.37944285
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/d/dd/Dm24ex4-%E3%8A%995.jpg/revision/latest",
+     "file": "dm24ex4-㊙5.jpg",
+     "width": 650,
+     "height": 909,
+     "rights": "third-party, linked",
+     "printing": "dm24-ex4-5",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "SR",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dm24ex4-017",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity; the code of its base printing, as Takara Tomy lists no ㊙ printings"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/431-DM24-EX4-NIJISANJI-Collab-Masters-Virtual-Duelist/Dm24ex4-%E7%A7%985.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/431-DM24-EX4-NIJISANJI-Collab-Masters-Virtual-Duelist/Dm24ex4-%E7%A7%985.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "width": 745,
+     "height": 1042
+    },
+    "ja": {
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/d/dd/Dm24ex4-%E3%8A%995.jpg/revision/latest",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "width": 650,
+     "height": 909
+    }
+   },
+   "illustrator": "sk-kun"
+  },
+  {
+   "id": "dm24-ex4-秘5超",
+   "game": "ocg",
+   "card": "ocg:codemoon-interstellar",
+   "set": "dm24-ex4",
+   "lang": "ja",
+   "rarity": "Secret Card",
+   "artist": "sk_kun",
+   "flavor": {},
+   "number": "㊙5超/㊙10",
+   "variant": "秘超|5",
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/431-DM24-EX4-NIJISANJI-Collab-Masters-Virtual-Duelist/Dm24ex4-%E7%A7%985%E8%B6%85.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/431-DM24-EX4-NIJISANJI-Collab-Masters-Virtual-Duelist/Dm24ex4-%E7%A7%985%E8%B6%85.webp",
+     "width": 745,
+     "height": 1042,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dm24-ex4-秘5超",
+     "path": "431 DM24-EX4 NIJISANJI Collab Masters - Virtual Duelist/Dm24ex4-㊙5超.png",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.17963497,
+       0.86040268,
+       0.39961575
+      ],
+      "focal_point": [
+       0.5,
+       0.37944285
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/7/71/Dm24ex4-%E3%8A%995%E8%B6%85.jpg/revision/latest",
+     "file": "dm24ex4-㊙5超.jpg",
+     "width": 650,
+     "height": 909,
+     "rights": "third-party, linked",
+     "printing": "dm24-ex4-秘5超",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "SR",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dm24ex4-017",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity; the code of its base printing, as Takara Tomy lists no ㊙ printings"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/431-DM24-EX4-NIJISANJI-Collab-Masters-Virtual-Duelist/Dm24ex4-%E7%A7%985%E8%B6%85.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/431-DM24-EX4-NIJISANJI-Collab-Masters-Virtual-Duelist/Dm24ex4-%E7%A7%985%E8%B6%85.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "width": 745,
+     "height": 1042
+    },
+    "ja": {
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/7/71/Dm24ex4-%E3%8A%995%E8%B6%85.jpg/revision/latest",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "width": 650,
+     "height": 909
+    }
+   },
+   "illustrator": "sk-kun"
+  },
+  {
+   "id": "dm25-ex4-tr11",
+   "game": "ocg",
+   "card": "ocg:codemoon-interstellar",
+   "set": "dm25-ex4",
+   "lang": "ja",
+   "rarity": "Super Rare",
+   "artist": "KISUKE",
+   "flavor": {},
+   "number": "TR11/TR21",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/454-DM25-EX4-Episode-4-Pandora-Wars/Dm25ex4-tr11.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/454-DM25-EX4-Episode-4-Pandora-Wars/Dm25ex4-tr11.webp",
+     "width": 745,
+     "height": 1042,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dm25-ex4-tr11",
+     "path": "454 DM25-EX4 Episode 4 - Pandora Wars/Dm25ex4-tr11.png",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.17963497,
+       0.86040268,
+       0.39961575
+      ],
+      "focal_point": [
+       0.5,
+       0.37944285
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm25ex4-TR11.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm25ex4-TR11.jpg",
+     "id": "dm25ex4-TR11",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.07076923,
+       0.17951542,
+       0.86,
+       0.39977974
+      ],
+      "focal_point": [
+       0.50076923,
+       0.37940529
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "modern-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dm25ex4/dm25ex4-TR11.webp",
+     "id": "dm25ex4-TR11",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "modern-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/0/09/Dm25ex4-tr11.jpg/revision/latest",
+     "file": "dm25ex4-tr11.jpg",
+     "width": 650,
+     "height": 909,
+     "rights": "third-party, linked",
+     "printing": "dm25-ex4-tr11",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "SR",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dm25ex4-TR11",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/454-DM25-EX4-Episode-4-Pandora-Wars/Dm25ex4-tr11.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/454-DM25-EX4-Episode-4-Pandora-Wars/Dm25ex4-tr11.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "width": 745,
+     "height": 1042
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm25ex4-TR11.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm25ex4-TR11.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "kisuke"
+  }
+ ],
+ "related": [],
+ "tags": [
+  "OCG",
+  "OCG Only"
+ ],
+ "images": [
+  {
+   "kind": "official-scan",
+   "lang": "ja",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/0/09/Dm25ex4-tr11.jpg/revision/latest",
+   "file": "dm25ex4-tr11.jpg",
+   "width": 650,
+   "height": 909,
+   "rights": "third-party, linked",
+   "printing": "dm25-ex4-tr11",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Masters Wiki",
+    "frame": "modern-creature"
+   },
+   "orientation": "portrait"
+  },
+  {
+   "kind": "artwork",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/6/6f/Codemoon_Interstellar_artwork.jpg/revision/latest",
+   "file": "Codemoon Interstellar artwork.jpg",
+   "width": 1000,
+   "height": 1467,
+   "rights": "third-party, linked",
+   "credit": "Artwork by KISUKE",
+   "art_crop": {
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "focal_point": [
+     0.5,
+     0.5
+    ],
+    "status": "artwork",
+    "source": "Duel Masters Wiki",
+    "frame": "artwork"
+   },
+   "orientation": "portrait"
+  },
+  {
+   "kind": "artwork",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/0/0a/Codemoon_Interstellar_secret_artwork.jpg/revision/latest",
+   "file": "Codemoon Interstellar secret artwork.jpg",
+   "width": 1000,
+   "height": 1357,
+   "rights": "third-party, linked",
+   "credit": "Artwork by Sk kun",
+   "art_crop": {
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "focal_point": [
+     0.5,
+     0.5
+    ],
+    "status": "artwork",
+    "source": "Duel Masters Wiki",
+    "frame": "artwork"
+   },
+   "orientation": "portrait"
+  },
+  {
+   "kind": "artwork",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/5/53/Codemoon_Interstellar_DM25-EX4_treasure_artwork.jpg/revision/latest",
+   "file": "Codemoon Interstellar DM25-EX4 treasure artwork.jpg",
+   "width": 736,
+   "height": 1000,
+   "rights": "third-party, linked",
+   "credit": "Artwork by KISUKE",
+   "art_crop": {
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "focal_point": [
+     0.5,
+     0.5
+    ],
+    "status": "artwork",
+    "source": "Duel Masters Wiki",
+    "frame": "artwork"
+   },
+   "orientation": "portrait"
+  }
+ ],
+ "source": {
+  "url": "https://duelmasters.fandom.com/wiki/Codemoon_Interstellar",
+  "revid": 681113,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26"
+ },
+ "aliases": [
+  {
+   "value": "Codemoon",
+   "lang": "en",
+   "kind": "short"
+  },
+  {
+   "value": "Interstellar",
+   "lang": "en",
+   "kind": "short"
+  }
+ ],
+ "frame_classification": {
+  "status": "draft",
+  "method": "card-type-and-printing-date-v1",
+  "types": [
+   "modern-creature"
+  ],
+  "printings": {
+   "dm24-ex4-017": "modern-creature",
+   "dm24-ex4-5": "modern-creature",
+   "dm24-ex4-秘5超": "modern-creature",
+   "dm25-ex4-tr11": "modern-creature"
+  }
+ },
+ "layout": "portrait",
+ "layout_basis": "image",
+ "face": {
+  "img": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/24EX4/24EX4-017-Codemoon-Interstellar.webp",
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/24EX4/24EX4-017-Codemoon-Interstellar.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/24EX4/24EX4-017-Codemoon-Interstellar.webp",
+   "width": 1490,
+   "height": 2080,
+   "rights": "third-party, hosted",
+   "source": "Wolfvane (English proxies)",
+   "credit": "Wolfvane",
+   "embeddable": true,
+   "printing": "dm24-ex4-017",
+   "art_crop": {
+    "box": [
+     0.06979866,
+     0.17963497,
+     0.86040268,
+     0.39961575
+    ],
+    "focal_point": [
+     0.5,
+     0.37944285
+    ],
+    "status": "default",
+    "source": "Wolfvane (English proxies)",
+    "frame": "modern-creature"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/24EX4/24EX4-017-Codemoon-Interstellar.webp",
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/24EX4/24EX4-017-Codemoon-Interstellar.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/24EX4/24EX4-017-Codemoon-Interstellar.webp",
+   "width": 1490,
+   "height": 2080,
+   "rights": "third-party, hosted",
+   "source": "Wolfvane (English proxies)",
+   "credit": "Wolfvane",
+   "embeddable": true,
+   "printing": "dm24-ex4-017",
+   "art_crop": {
+    "box": [
+     0.06979866,
+     0.17963497,
+     0.86040268,
+     0.39961575
+    ],
+    "focal_point": [
+     0.5,
+     0.37944285
+    ],
+    "status": "default",
+    "source": "Wolfvane (English proxies)",
+    "frame": "modern-creature"
+   },
+   "orientation": "portrait"
+  },
+  "ja": {
+   "kind": "official-scan",
+   "lang": "ja",
+   "host": "dm.takaratomy.co.jp",
+   "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm24ex4-017.jpg",
+   "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm24ex4-017.jpg",
+   "id": "dm24ex4-017",
+   "source": "Takara Tomy",
+   "credit": "Takara Tomy",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": [
+     0.07076923,
+     0.17951542,
+     0.86,
+     0.39977974
+    ],
+    "focal_point": [
+     0.50076923,
+     0.37940529
+    ],
+    "status": "default",
+    "source": "Takara Tomy",
+    "frame": "modern-creature"
+   }
+  },
+  "rarity": "Super Rare",
+  "foil": "foil",
+  "lazy": false,
+  "printing": "dm24-ex4-017",
+  "jaPrinting": "dm24-ex4-017"
+ },
+ "rulings": [
+  {
+   "id": "46250",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/46250/",
+   "date": "2025-03-14",
+   "verdict": null,
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": 3,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "It is the zone that starts empty in 40-card deck games, where card effects can place cards face up for all players to see, and they stay there until the game ends unless an ability referring to that zone is used.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "《偽りの月 インターステラ》や《テレポート・チャージャー》のテキストに書かれている「超次元ゾーン」とは何ですか？",
+    "en": {
+     "value": "What is the \"Hyperspatial Zone\" written in the text of 《Codemoon Interstellar》 and 《Teleport Charger》?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "40枚デッキで対戦する際、最初は何もカードが置かれていないゾーンです。カードの効果でここにカードが置かれることがあります。\n超次元ゾーンに置かれたカードはバトルゾーンやマナゾーンに表向きで置かれているカードと同じように、すべてのプレイヤーが確認できます。\n超次元ゾーンに置かれたカードは、《偽りの月 インターステラ》の「攻撃する時」のような超次元ゾーンを参照する能力を使わない限り、ゲーム終了時までそこに置かれたままになります。",
+    "en": {
+     "value": "It is a zone where no cards are placed at first when playing with a 40-card deck. Cards may be placed here by card effects.\nCards placed in the Hyperspatial Zone can be checked by all players, just like cards placed face up in the battle zone or the mana zone.\nCards placed in the Hyperspatial Zone remain there until the end of the game, unless an ability that refers to the Hyperspatial Zone is used, such as the \"when this creature attacks\" ability of 《Codemoon Interstellar》.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:teleport-charger"
+   ]
+  },
+  {
+   "id": "46249",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/46249/",
+   "date": "2025-03-14",
+   "verdict": null,
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": 3,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "You choose either the hyperspatial zone or the bottom of the deck, because two replacement effects apply to the same event and only one of them is applied.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "自分の《龍素記号ｗD サイクルペディア》がバトルゾーンにいる状況です。\n自分の《偽りの月 インターステラ》の「出た時」の能力で、墓地から呪文を唱えました。\nその後、唱えた呪文は山札の下と超次元ゾーンのどちらに置かれますか？",
+    "en": {
+     "value": "I have my 《wD Cyclepedia, Dragment Symbol》 in the battle zone.\nI cast a spell from my graveyard with the \"when this enters\" ability of my 《Codemoon Interstellar》.\nAfterward, is the cast spell put at the bottom of the deck or into the hyperspatial zone?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "超次元ゾーンに置くか、山札の下に置くか選べます。\n同じイベントを置換する効果が２つある際、片方を選んでその効果のみを適用します。\n唱えた呪文を墓地に置く際に《偽りの月 インターステラ》の「唱えた後、墓地のかわりに自分の超次元ゾーンに置く」と《龍素記号ｗD サイクルペディア》の「自分の墓地から呪文を唱えた後、墓地のかわりに山札の下に置く」が２つ適用される状況なので、そのうち片方を選んで適用します。\n（総合ルール　609.8.）",
+    "en": {
+     "value": "You can choose to put it into the hyperspatial zone or at the bottom of the deck.\nWhen there are two effects that replace the same event, you choose one of them and apply only that effect.\nWhen the cast spell is put into the graveyard, two effects apply: 《Codemoon Interstellar》's \"after you cast it, put it into your hyperspatial zone instead of the graveyard\" and 《wD Cyclepedia, Dragment Symbol》's \"after you cast a spell from your graveyard, put it at the bottom of your deck instead of the graveyard.\" You choose one of them and apply it.\n(Comprehensive Rules 609.8.)",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:wd-cyclepedia-dragment-symbol"
+   ]
+  },
+  {
+   "id": "46248",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/46248/",
+   "date": "2025-03-14",
+   "verdict": null,
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": 3,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "It is placed in the mana zone, because Charger takes priority over the other replacement effects.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "自分の《偽りの月 インターステラ》の「出た時」の能力で、墓地から《終断γ ドルブロ / ボーンおどり・チャージャー》を唱えました。\n≪ボーンおどり・チャージャー≫は「チャージャー」を持っているのですが、超次元ゾーンとマナゾーンのどちらに置かれますか？",
+    "en": {
+     "value": "With the \"when this creature enters the battle zone\" ability of my 《Codemoon Interstellar》, I cast 《Dorbro, Final Forbidden Gamma / Bone Dance Charger》 from my graveyard.\n≪Bone Dance Charger≫ has \"Charger\", but is it placed in the Super Dimension Zone or in the mana zone?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "マナゾーンに置かれます。\n「チャージャー」が他の置換効果よりも優先して適用されるため、超次元ゾーンには置けません。\n呪文の効果で、その呪文自身の移動が置換される場合、その効果が他の置換効果より優先して適用されます。\n（総合ルール　609.8a）",
+    "en": {
+     "value": "It is placed in the mana zone.\nBecause \"Charger\" is applied with priority over other replacement effects, it cannot be placed in the Super Dimension Zone.\nWhen a spell's effect replaces the movement of that spell itself, that effect is applied with priority over other replacement effects.\n(Comprehensive Rules 609.8a)",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:dorbro-final-forbidden-gamma-bone-dance-charger",
+    "ocg:cyber-j-eleven-i-m-glad-i-got-to-fight-alongside-everyone"
+   ]
+  },
+  {
+   "id": "46247",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/46247/",
+   "date": "2025-03-14",
+   "verdict": null,
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": 3,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "It goes to the hyperspatial zone, because it goes to the bottom of the deck only when cast from the graveyard by its own effect.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "自分の《偽りの月 インターステラ》の「出た時」の能力で、墓地から《絶望と反魂と滅殺の決断》を唱えました。\n《絶望と反魂と滅殺の決断》のテキストに「この呪文を、自分の墓地から唱えてもよい。そうしたら、唱えた後、墓地に置くかわりに山札の下に置く」と書かれているのですが、唱えた後で《絶望と反魂と滅殺の決断》は山札の下と超次元ゾーンのどちらに置かれますか？",
+    "en": {
+     "value": "I cast 《Perfect Darkness》 from my graveyard with the \"when this creature enters the battle zone\" ability of my 《Codemoon Interstellar》.\nThe text of 《Perfect Darkness》 says \"You may cast this spell from your graveyard. If you do, after you cast it, put it on the bottom of your deck instead of into your graveyard.\" After it is cast, is 《Perfect Darkness》 put on the bottom of the deck or into the hyperspatial zone?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "超次元ゾーンに置かれます。\n《絶望と反魂と滅殺の決断》は、自身の効果で墓地から唱えた時のみ山札の下に置かれます。",
+    "en": {
+     "value": "It is put into the hyperspatial zone.\n《Perfect Darkness》 is put on the bottom of the deck only when it is cast from the graveyard by its own effect.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:perfect-darkness"
+   ]
+  }
+ ]
+}

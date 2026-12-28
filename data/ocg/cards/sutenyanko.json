@@ -1,0 +1,975 @@
+{
+ "id": "ocg:sutenyanko",
+ "game": "ocg",
+ "faces": [
+  {
+   "name": {
+    "ja": {
+     "value": "ステニャンコ",
+     "status": "official"
+    },
+    "en": {
+     "value": "Sutenyanko",
+     "status": "community"
+    }
+   },
+   "reading": "Sutenyanko",
+   "type": "Creature",
+   "civilizations": [
+    "Darkness"
+   ],
+   "cost": 2,
+   "power": "1000",
+   "mana": 1,
+   "races": [
+    "Funky Knightmare",
+    "Invader"
+   ],
+   "keywords": [
+    "Slayer"
+   ],
+   "text": {
+    "ja": {
+     "value": "■ スレイヤー（このクリーチャーがバトルする時、バトルの後、相手クリーチャーを破壊する）\n\n■ 自分のターンのはじめに、このクリーチャーが自分の墓地にあれば、自分のクリーチャーを1体破壊してもよい。そうしたら、このクリーチャーをバトルゾーンに出す。",
+     "status": "official"
+    },
+    "en": {
+     "value": "■ Slayer (Whenever this creature battles, destroy the other creature after the battle.)\n\n■ At the start of your turn, if this creature is in your graveyard, you may destroy one of your creatures. If you do, put this creature into the battle zone.",
+     "status": "community"
+    }
+   }
+  }
+ ],
+ "printings": [
+  {
+   "id": "dmr-19-038",
+   "game": "ocg",
+   "card": "ocg:sutenyanko",
+   "set": "dmr-19",
+   "lang": "ja",
+   "rarity": "Uncommon",
+   "artist": "Tutui Misa",
+   "flavor": {
+    "ja": {
+     "value": "ひろってにゃん",
+     "status": "official"
+    },
+    "en": {
+     "value": "\"Pick me nyan\" ─Sutenyanko",
+     "status": "community"
+    }
+   },
+   "number": "38/87",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DMR-19/DMR19-038-Sutenyanko.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DMR-19/DMR19-038-Sutenyanko.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DMR-19/DMR19-038-Sutenyanko.webp",
+     "width": 1490,
+     "height": 2080,
+     "rights": "third-party, hosted",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "embeddable": true,
+     "printing": "dmr-19-038",
+     "art_crop": {
+      "box": [
+       0.11946309,
+       0.17021277,
+       0.80939597,
+       0.44003868
+      ],
+      "focal_point": [
+       0.52416107,
+       0.39023211
+      ],
+      "status": "default",
+      "source": "Wolfvane (English proxies)",
+      "frame": "round-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/186-DMR-19-Forbidden-Dokindam-X/Dmr19-38.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/186-DMR-19-Forbidden-Dokindam-X/Dmr19-38.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dmr-19-038",
+     "path": "186 DMR-19 Forbidden Dokindam X/Dmr19-38.png",
+     "art_crop": {
+      "box": [
+       0.11946309,
+       0.17021277,
+       0.80939597,
+       0.44003868
+      ],
+      "focal_point": [
+       0.52416107,
+       0.39023211
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "round-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmr19-038.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmr19-038.jpg",
+     "id": "dmr19-038",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.13076923,
+       0.15969163,
+       0.81076923,
+       0.46035242
+      ],
+      "focal_point": [
+       0.53615384,
+       0.38986784
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "round-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmr19/dmr19-038.webp",
+     "id": "dmr19-038",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "round-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/3/3d/Dmr19-38.jpg/revision/latest",
+     "file": "dmr19-38.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dmr-19-038",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "round-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "U",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmr19-038",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DMR-19/DMR19-038-Sutenyanko.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DMR-19/DMR19-038-Sutenyanko.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DMR-19/DMR19-038-Sutenyanko.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "width": 1490,
+     "height": 2080
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmr19-038.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmr19-038.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "tutui-misa"
+  },
+  {
+   "id": "dmx-26-047",
+   "game": "ocg",
+   "card": "ocg:sutenyanko",
+   "set": "dmx-26",
+   "lang": "ja",
+   "rarity": "Uncommon",
+   "artist": "Shigenobu Matsumoto",
+   "flavor": {
+    "ja": {
+     "value": "九極の侵略者たちは、元々はデュエにゃん皇帝と覇権を争う種族だった。互いに侵略者となった後も、その戦いは終わらなかった。",
+     "status": "official"
+    },
+    "en": {
+     "value": "The Nine Extremes Invaders were originally tribes who fought for hegemony with Duenyan Emperor. Even after they became Invaders, the battle did not end.",
+     "status": "community"
+    }
+   },
+   "number": "47/54",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/209-DMX-26-Final-Memorial-Pack-DS-Rev-RevF-edition/Dmx26-47.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/209-DMX-26-Final-Memorial-Pack-DS-Rev-RevF-edition/Dmx26-47.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dmx-26-047",
+     "path": "209 DMX-26 Final Memorial Pack ~DS, Rev, RevF edition~/Dmx26-47.png",
+     "art_crop": {
+      "box": [
+       0.11946309,
+       0.17021277,
+       0.80939597,
+       0.44003868
+      ],
+      "focal_point": [
+       0.52416107,
+       0.39023211
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "round-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmx26-047.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmx26-047.jpg",
+     "id": "dmx26-047",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.13076923,
+       0.15969163,
+       0.81076923,
+       0.46035242
+      ],
+      "focal_point": [
+       0.53615384,
+       0.38986784
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "round-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmx26/dmx26-047.webp",
+     "id": "dmx26-047",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "round-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/d/d2/Dmx26-47.jpg/revision/latest",
+     "file": "Dmx26-47.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dmx-26-047",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "round-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "U",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmx26-047",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/209-DMX-26-Final-Memorial-Pack-DS-Rev-RevF-edition/Dmx26-47.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/209-DMX-26-Final-Memorial-Pack-DS-Rev-RevF-edition/Dmx26-47.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "width": 745,
+     "height": 1041
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmx26-047.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmx26-047.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "shigenobu-matsumoto"
+  },
+  {
+   "id": "dmex-12-062",
+   "game": "ocg",
+   "card": "ocg:sutenyanko",
+   "set": "dmex-12",
+   "lang": "ja",
+   "rarity": "Uncommon",
+   "artist": "Tutui Misa",
+   "flavor": {
+    "ja": {
+     "value": "ファンキー・ナイトメアの力を持ったガルザ・ガルザ・ガルザは、ファンキー・ナイトメアが一番嫌う罰、つまり死ねない罰を与えるドラゴンとして降臨した。",
+     "status": "official"
+    },
+    "en": {
+     "value": "With the power of the Funky Knightmares, Galza Galza Galza became a Dragon that gave the Funky Knightmares their most dreaded punishment, the capital punishment.",
+     "status": "community"
+    }
+   },
+   "number": "62/110",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/289-DMEX-12-Super-Powerful-Strategies-Draring-Pack/Dmex12-62.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/289-DMEX-12-Super-Powerful-Strategies-Draring-Pack/Dmex12-62.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dmex-12-062",
+     "path": "289 DMEX-12 Super Powerful Strategies!! Draring Pack/Dmex12-62.png",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.17963497,
+       0.86040268,
+       0.39961575
+      ],
+      "focal_point": [
+       0.5,
+       0.37944285
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmex12-062.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmex12-062.jpg",
+     "id": "dmex12-062",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.07076923,
+       0.17951542,
+       0.86,
+       0.39977974
+      ],
+      "focal_point": [
+       0.50076923,
+       0.37940529
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "modern-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmex12/dmex12-062.webp",
+     "id": "dmex12-062",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "modern-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/f/f4/Dmex12-62.jpg/revision/latest",
+     "file": "Dmex12-62.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dmex-12-062",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "U",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmex12-062",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/289-DMEX-12-Super-Powerful-Strategies-Draring-Pack/Dmex12-62.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/289-DMEX-12-Super-Powerful-Strategies-Draring-Pack/Dmex12-62.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "width": 745,
+     "height": 1041
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmex12-062.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmex12-062.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "tutui-misa"
+  },
+  {
+   "id": "promotional-p39-y14",
+   "game": "ocg",
+   "card": "ocg:sutenyanko",
+   "set": "promotional",
+   "lang": "ja",
+   "rarity": "Uncommon",
+   "artist": "Tutui Misa",
+   "flavor": {
+    "ja": {
+     "value": "きれいなデュエにゃんこ、爆誕!!",
+     "status": "official"
+    },
+    "en": {
+     "value": "Beautiful Duenyanko is born here!!",
+     "status": "community"
+    }
+   },
+   "number": "P39/Y14",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/100-Japanese-Promotional-Cards-Gallery-Year-11-15/Dm-p39-y14.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/100-Japanese-Promotional-Cards-Gallery-Year-11-15/Dm-p39-y14.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "promotional-p39-y14",
+     "path": "100 Japanese Promotional Cards Gallery (Year 11-15)/Dm-p39-y14.png",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "unknown"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/185-Grab-It-6-Pack-Volume-3/Dm-p39-y14.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/185-Grab-It-6-Pack-Volume-3/Dm-p39-y14.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "promotional-p39-y14",
+     "path": "185 Grab It 6 Pack - Volume 3/Dm-p39-y14.png",
+     "alternate": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "unknown"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/promoy14-039.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/promoy14-039.jpg",
+     "id": "promoy14-039",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Takara Tomy",
+      "frame": "unknown"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/promoy14/promoy14-039.webp",
+     "id": "promoy14-039",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "unknown"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/b/bc/Dm-p39-y14.jpg/revision/latest",
+     "file": "dm-p39-y14.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "promotional-p39-y14",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "unknown"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "U",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=promoy14-039",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/100-Japanese-Promotional-Cards-Gallery-Year-11-15/Dm-p39-y14.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/100-Japanese-Promotional-Cards-Gallery-Year-11-15/Dm-p39-y14.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "width": 745,
+     "height": 1041
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/promoy14-039.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/promoy14-039.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "tutui-misa"
+  }
+ ],
+ "related": [
+  {
+   "id": "plays:sutenyanko",
+   "relation": "same-card",
+   "differs": [
+    "text"
+   ],
+   "verified": false
+  }
+ ],
+ "tags": [
+  "OCG",
+  "OCG Only",
+  "Self Removal",
+  "Reanimate"
+ ],
+ "images": [
+  {
+   "kind": "official-scan",
+   "lang": "ja",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/f/f4/Dmex12-62.jpg/revision/latest",
+   "file": "Dmex12-62.jpg",
+   "width": 650,
+   "height": 908,
+   "rights": "third-party, linked",
+   "printing": "dmex-12-062",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Masters Wiki",
+    "frame": "modern-creature"
+   },
+   "orientation": "portrait"
+  },
+  {
+   "kind": "artwork",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/f/fc/Sutenyanko_artwork.jpg/revision/latest",
+   "file": "Sutenyanko artwork.jpg",
+   "width": 700,
+   "height": 606,
+   "rights": "third-party, linked",
+   "credit": "Artwork by Tutui Misa",
+   "art_crop": {
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "focal_point": [
+     0.5,
+     0.5
+    ],
+    "status": "artwork",
+    "source": "Duel Masters Wiki",
+    "frame": "artwork"
+   },
+   "orientation": "landscape"
+  }
+ ],
+ "source": {
+  "url": "https://duelmasters.fandom.com/wiki/Sutenyanko",
+  "revid": 640697,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26"
+ },
+ "frame_classification": {
+  "status": "draft",
+  "method": "card-type-and-printing-date-v1",
+  "types": [
+   "modern-creature",
+   "round-creature",
+   "unknown"
+  ],
+  "printings": {
+   "dmr-19-038": "round-creature",
+   "dmx-26-047": "round-creature",
+   "dmex-12-062": "modern-creature",
+   "promotional-p39-y14": "unknown"
+  }
+ },
+ "layout": "portrait",
+ "layout_basis": "image",
+ "face": {
+  "img": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DMR-19/DMR19-038-Sutenyanko.webp",
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DMR-19/DMR19-038-Sutenyanko.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DMR-19/DMR19-038-Sutenyanko.webp",
+   "width": 1490,
+   "height": 2080,
+   "rights": "third-party, hosted",
+   "source": "Wolfvane (English proxies)",
+   "credit": "Wolfvane",
+   "embeddable": true,
+   "printing": "dmr-19-038",
+   "art_crop": {
+    "box": [
+     0.11946309,
+     0.17021277,
+     0.80939597,
+     0.44003868
+    ],
+    "focal_point": [
+     0.52416107,
+     0.39023211
+    ],
+    "status": "default",
+    "source": "Wolfvane (English proxies)",
+    "frame": "round-creature"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DMR-19/DMR19-038-Sutenyanko.webp",
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DMR-19/DMR19-038-Sutenyanko.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DMR-19/DMR19-038-Sutenyanko.webp",
+   "width": 1490,
+   "height": 2080,
+   "rights": "third-party, hosted",
+   "source": "Wolfvane (English proxies)",
+   "credit": "Wolfvane",
+   "embeddable": true,
+   "printing": "dmr-19-038",
+   "art_crop": {
+    "box": [
+     0.11946309,
+     0.17021277,
+     0.80939597,
+     0.44003868
+    ],
+    "focal_point": [
+     0.52416107,
+     0.39023211
+    ],
+    "status": "default",
+    "source": "Wolfvane (English proxies)",
+    "frame": "round-creature"
+   },
+   "orientation": "portrait"
+  },
+  "ja": {
+   "kind": "official-scan",
+   "lang": "ja",
+   "host": "dm.takaratomy.co.jp",
+   "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmr19-038.jpg",
+   "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmr19-038.jpg",
+   "id": "dmr19-038",
+   "source": "Takara Tomy",
+   "credit": "Takara Tomy",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": [
+     0.13076923,
+     0.15969163,
+     0.81076923,
+     0.46035242
+    ],
+    "focal_point": [
+     0.53615384,
+     0.38986784
+    ],
+    "status": "default",
+    "source": "Takara Tomy",
+    "frame": "round-creature"
+   }
+  },
+  "rarity": "Uncommon",
+  "foil": "none",
+  "lazy": false,
+  "printing": "dmr-19-038",
+  "jaPrinting": "dmr-19-038"
+ },
+ "rulings": [
+  {
+   "id": "39128",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/39128/",
+   "date": "2020-12-15",
+   "verdict": "yes",
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "Yes, because an effect lasting until the start of the turn ends before the untap step at the start of that turn, so it can be destroyed.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "《兵繰凄の鎖 サイノ・ブサイ》の「アバレチェーン」能力で、次の自分のターンのはじめまで破壊されなくなった《兵繰凄の鎖 サイノ・ブサイ》がバトルゾーンにいる状況です。次の自分のターンのはじめに、墓地から《ステニャンコ》の能力を使い、破壊するクリーチャーとしてこの《兵繰凄の鎖 サイノ・ブサイ》を選んだ場合、破壊されますか？",
+    "en": {
+     "value": "Suppose 《Sino Busai, Hercules Chain》 is in the battle zone and, through its Abarechain ability, it can't be destroyed until the start of your next turn. At the start of your next turn, you use the ability of 《Sutenyanko》 from the graveyard and choose this 《Sino Busai, Hercules Chain》 as the creature to destroy. Is it destroyed?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "はい、破壊されます。「ターンのはじめまで」続く効果は、ターン開始時のアンタップより先に消滅します。",
+    "en": {
+     "value": "Yes, it is destroyed. An effect that lasts \"until the start of the turn\" ends before the untap at the start of the turn.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:sino-busai-hercules-chain"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《兵繰凄の鎖 サイノ・ブサイ》",
+     "url": "https://dmwiki.net/%E3%80%8A%E5%85%B5%E7%B9%B0%E5%87%84%E3%81%AE%E9%8E%96+%E3%82%B5%E3%82%A4%E3%83%8E%E3%83%BB%E3%83%96%E3%82%B5%E3%82%A4%E3%80%8B",
+     "by": "citation"
+    },
+    {
+     "source": "dmwiki",
+     "page": "《ステニャンコ》",
+     "url": "https://dmwiki.net/%E3%80%8A%E3%82%B9%E3%83%86%E3%83%8B%E3%83%A3%E3%83%B3%E3%82%B3%E3%80%8B",
+     "by": "citation"
+    }
+   ]
+  },
+  {
+   "id": "38621",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/38621/",
+   "date": "2020-07-17",
+   "verdict": "yes",
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "Yes, the opponent can destroy one of their creatures, and 《Sutenyanko》 remains in the graveyard as a result.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "《怒流牙忍法 次元隠しの術》を唱え、バトルゾーンにいる相手のコスト2のクリーチャーを超次元ゾーンに置きました。\n次のターンのはじめに、相手は《ステニャンコ》をバトルゾーンに出そうとし、自分のクリーチャーを1体破壊することはできますか？",
+    "en": {
+     "value": "I cast 《Dolge Ninpo, Dimension Hiding Jutsu》 and put my opponent's cost 2 creature in the battle zone into the hyperspatial zone.\nAt the start of the next turn, can the opponent try to put 《Sutenyanko》 into the battle zone and destroy one of their own creatures?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "はい、破壊することはできます。\n結果として《ステニャンコ》は墓地に残ります。",
+    "en": {
+     "value": "Yes, they can destroy it.\nAs a result, 《Sutenyanko》 remains in the graveyard.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:dolge-ninpo-dimension-hiding-jutsu"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《怒流牙忍法 次元隠しの術》",
+     "url": "https://dmwiki.net/%E3%80%8A%E6%80%92%E6%B5%81%E7%89%99%E5%BF%8D%E6%B3%95+%E6%AC%A1%E5%85%83%E9%9A%A0%E3%81%97%E3%81%AE%E8%A1%93%E3%80%8B",
+     "by": "citation"
+    },
+    {
+     "source": "dmwiki",
+     "page": "《ステニャンコ》",
+     "url": "https://dmwiki.net/%E3%80%8A%E3%82%B9%E3%83%86%E3%83%8B%E3%83%A3%E3%83%B3%E3%82%B3%E3%80%8B",
+     "by": "citation"
+    }
+   ]
+  }
+ ]
+}

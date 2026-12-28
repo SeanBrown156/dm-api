@@ -1,0 +1,254 @@
+{
+ "id": "tcg:q-tronic-omnistrain",
+ "game": "tcg",
+ "faces": [
+  {
+   "name": {
+    "ja": {
+     "value": "シータ・トゥレイト",
+     "status": "official"
+    },
+    "en": {
+     "value": "Q-tronic Omnistrain",
+     "status": "official"
+    }
+   },
+   "reading": "Shīta Tureito (Theta Trait)",
+   "type": "Evolution Creature",
+   "civilizations": [
+    "Nature"
+   ],
+   "cost": 6,
+   "power": "3000",
+   "mana": 1,
+   "races": [
+    "Survivor"
+   ],
+   "keywords": [
+    "Shield Trigger"
+   ],
+   "text": {
+    "ja": {
+     "value": "S・トリガー （この呪文をシールドゾーンから手札に加える時、コストを支払わずにすぐ唱えてもよい）\n\n■ 進化－自分のサバイバー1体の上に置く。\n\n■ このクリーチャーがバトルゾーンにある間、バトルゾーンにある自分のクリーチャーはすべて、それぞれの種族に加えてサバイバー種族を得る。",
+     "status": "official"
+    },
+    "en": {
+     "value": "Shield trigger (When this creature is put into your hand from your shield zone, you may summon it immediately for no cost.)\n\n■ Evolution—Put on one of your Survivors.\n\n■ Each of your creatures in the battle zone is a Survivor in addition to its other races.",
+     "status": "official"
+    }
+   }
+  }
+ ],
+ "printings": [
+  {
+   "id": "promotional-l2y2",
+   "game": "tcg",
+   "card": "tcg:q-tronic-omnistrain",
+   "set": "promotional",
+   "lang": "en",
+   "rarity": null,
+   "artist": "Atsushi Kawasaki",
+   "flavor": {},
+   "number": "L2 Y2",
+   "variant": null,
+   "images": [
+    {
+     "kind": "official-en",
+     "lang": "en",
+     "host": "duelmastersarena.com",
+     "url": "https://duelmastersarena.com/art/9022.webp",
+     "width": 1000,
+     "height": 1410,
+     "source": "DM Arena",
+     "credit": "DM Arena",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.16028226,
+       0.16028881,
+       0.79032258,
+       0.43971119
+      ],
+      "focal_point": [
+       0.55544355,
+       0.38014441
+      ],
+      "status": "default",
+      "source": "DM Arena",
+      "frame": "evolution"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-en",
+     "lang": "en",
+     "host": "trackmydm.com",
+     "url": "https://trackmydm.com/img/Dm-l2-y2.webp",
+     "width": 400,
+     "height": 561,
+     "source": "TrackMyDM",
+     "credit": "TrackMyDM",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.16,
+       0.16064982,
+       0.78,
+       0.44043321
+      ],
+      "focal_point": [
+       0.55,
+       0.38086643
+      ],
+      "status": "default",
+      "source": "TrackMyDM",
+      "frame": "evolution"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-en",
+     "lang": "en",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/5/54/Dm-l2-y2.jpg/revision/latest",
+     "file": "dm-l2-y2.jpg",
+     "width": 737,
+     "height": 1032,
+     "rights": "third-party, linked",
+     "printing": "promotional-l2y2",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "evolution"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "face": {
+    "en": {
+     "url": "https://duelmastersarena.com/art/9022.webp",
+     "kind": "official-en",
+     "lang": "en",
+     "source": "DM Arena",
+     "credit": "DM Arena",
+     "width": 1000,
+     "height": 1410
+    },
+    "ja": null
+   },
+   "illustrator": "atsushi-kawasaki"
+  }
+ ],
+ "related": [
+  {
+   "id": "ocg:q-tronic-omnistrain",
+   "relation": "same-card",
+   "differs": [],
+   "verified": true,
+   "check": {
+    "method": "stats and English text compared; Japanese vs English text compared for numbers, keywords and ability count; flagged cards and DM wiki Trivia notes read by a reviewer (data/versions.json same_card_check)",
+    "date": "2026-10-22"
+   }
+  }
+ ],
+ "tags": [
+  "TCG",
+  "OCG",
+  "Adds Race"
+ ],
+ "images": [],
+ "source": {
+  "url": "https://duelmasters.fandom.com/wiki/Q-tronic_Omnistrain",
+  "revid": 658413,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26"
+ },
+ "aliases": [
+  {
+   "value": "Omnistrain",
+   "lang": "en",
+   "kind": "short"
+  }
+ ],
+ "frame_classification": {
+  "status": "draft",
+  "method": "card-type-and-printing-date-v1",
+  "types": [
+   "evolution"
+  ],
+  "printings": {
+   "promotional-l2y2": "evolution"
+  }
+ },
+ "layout": "portrait",
+ "layout_basis": "default",
+ "face": {
+  "img": {
+   "kind": "official-en",
+   "lang": "en",
+   "host": "duelmastersarena.com",
+   "url": "https://duelmastersarena.com/art/9022.webp",
+   "width": 1000,
+   "height": 1410,
+   "source": "DM Arena",
+   "credit": "DM Arena",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": [
+     0.16028226,
+     0.16028881,
+     0.79032258,
+     0.43971119
+    ],
+    "focal_point": [
+     0.55544355,
+     0.38014441
+    ],
+    "status": "default",
+    "source": "DM Arena",
+    "frame": "evolution"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "official-en",
+   "lang": "en",
+   "host": "duelmastersarena.com",
+   "url": "https://duelmastersarena.com/art/9022.webp",
+   "width": 1000,
+   "height": 1410,
+   "source": "DM Arena",
+   "credit": "DM Arena",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": [
+     0.16028226,
+     0.16028881,
+     0.79032258,
+     0.43971119
+    ],
+    "focal_point": [
+     0.55544355,
+     0.38014441
+    ],
+    "status": "default",
+    "source": "DM Arena",
+    "frame": "evolution"
+   },
+   "orientation": "portrait"
+  },
+  "ja": null,
+  "rarity": null,
+  "foil": "none",
+  "lazy": false,
+  "printing": "promotional-l2y2",
+  "jaPrinting": null
+ }
+}

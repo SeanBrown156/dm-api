@@ -1,0 +1,964 @@
+{
+ "id": "ocg:cloud-giant",
+ "game": "ocg",
+ "faces": [
+  {
+   "name": {
+    "ja": {
+     "value": "雲の超人",
+     "status": "official"
+    },
+    "en": {
+     "value": "Cloud Giant",
+     "status": "community"
+    }
+   },
+   "reading": "Kuraudo Jaianto",
+   "ruby": "クラウド・ジャイアント",
+   "type": "Creature",
+   "civilizations": [
+    "Nature"
+   ],
+   "cost": 4,
+   "power": "4000",
+   "mana": 1,
+   "races": [
+    "Giant"
+   ],
+   "keywords": [],
+   "text": {
+    "ja": {
+     "value": "■ このクリーチャーが出た時、自分の山札の上から3枚を表向きにする。その中から、ジャイアントをすべてタップしてマナゾーンに置き、残りを好きな順序で山札の下に置く。",
+     "status": "official"
+    },
+    "en": {
+     "value": "■ When you put this creature, reveal the top 3 cards of your deck. Put all Giants from among them into your mana zone tapped and put the rest on the bottom of your deck in any order.",
+     "status": "community"
+    }
+   }
+  }
+ ],
+ "printings": [
+  {
+   "id": "dm22-ex1-124",
+   "game": "ocg",
+   "card": "ocg:cloud-giant",
+   "set": "dm22-ex1",
+   "lang": "ja",
+   "rarity": "Common",
+   "artist": "hatapug",
+   "flavor": {
+    "ja": {
+     "value": "森羅万象の力が表出した存在とも言われるジャイアント。オリジンではなく、彼らこそが最古の種族であると信じる一派がいる。",
+     "status": "official"
+    },
+    "en": {
+     "value": "Giants, said to be the manifestation of the power of all things in existence. There is a faction that believes they are not of origin, but rather the oldest race of all.",
+     "status": "community"
+    }
+   },
+   "number": "124/130",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/22EX1/22EX1-124-Cloud-Giant.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/22EX1/22EX1-124-Cloud-Giant.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/22EX1/22EX1-124-Cloud-Giant.webp",
+     "width": 1490,
+     "height": 2080,
+     "rights": "third-party, hosted",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "embeddable": true,
+     "printing": "dm22-ex1-124",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.17963497,
+       0.86040268,
+       0.39961575
+      ],
+      "focal_point": [
+       0.5,
+       0.37944285
+      ],
+      "status": "default",
+      "source": "Wolfvane (English proxies)",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/353-DM22-EX1-Golden-Strategy-Dueking-MAX-2022/Dm22ex1-124.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/353-DM22-EX1-Golden-Strategy-Dueking-MAX-2022/Dm22ex1-124.webp",
+     "width": 745,
+     "height": 1040,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dm22-ex1-124",
+     "path": "353 DM22-EX1 Golden Strategy!! Dueking MAX 2022/Dm22ex1-124.png",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.17963497,
+       0.86040268,
+       0.39961575
+      ],
+      "focal_point": [
+       0.5,
+       0.37944285
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm22ex1-124.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm22ex1-124.jpg",
+     "id": "dm22ex1-124",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.07076923,
+       0.17951542,
+       0.86,
+       0.39977974
+      ],
+      "focal_point": [
+       0.50076923,
+       0.37940529
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "modern-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dm22ex1/dm22ex1-124.webp",
+     "id": "dm22ex1-124",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "modern-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/5/5c/Dm22ex1-124.jpg/revision/latest",
+     "file": "dm22ex1-124.jpg",
+     "width": 650,
+     "height": 907,
+     "rights": "third-party, linked",
+     "printing": "dm22-ex1-124",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "C",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dm22ex1-124",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/22EX1/22EX1-124-Cloud-Giant.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/22EX1/22EX1-124-Cloud-Giant.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/22EX1/22EX1-124-Cloud-Giant.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "width": 1490,
+     "height": 2080
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm22ex1-124.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm22ex1-124.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "hatapug"
+  },
+  {
+   "id": "dm23-rp1-tf9",
+   "game": "ocg",
+   "card": "ocg:cloud-giant",
+   "set": "dm23-rp1",
+   "lang": "ja",
+   "rarity": "Common",
+   "artist": "hatapug",
+   "flavor": {
+    "ja": {
+     "value": "ジャイアントの時代の幕開けだ。",
+     "status": "official"
+    },
+    "en": {
+     "value": "The dawn of the era of giants has begun.",
+     "status": "community"
+    }
+   },
+   "number": "TF9/TF10",
+   "variant": "ft|9",
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/367-DM23-RP1-Battle-Tales-of-Twin-Dragons/Dm23rp1-tf9.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/367-DM23-RP1-Battle-Tales-of-Twin-Dragons/Dm23rp1-tf9.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dm23-rp1-tf9",
+     "path": "367 DM23-RP1 Battle Tales of Twin Dragons/Dm23rp1-tf9.png",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.17963497,
+       0.86040268,
+       0.39961575
+      ],
+      "focal_point": [
+       0.5,
+       0.37944285
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/d/db/Dm23rp1-tf9.jpg/revision/latest",
+     "file": "dm23rp1-tf9.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dm23-rp1-tf9",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "C",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dm23rp1-TF9",
+     "licence": "Publisher reference; card names, numbers and rarity labels only",
+     "retrieved": "2026-11-06",
+     "credit": "Takara Tomy card page, matched by name, set and number"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/367-DM23-RP1-Battle-Tales-of-Twin-Dragons/Dm23rp1-tf9.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/367-DM23-RP1-Battle-Tales-of-Twin-Dragons/Dm23rp1-tf9.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "width": 745,
+     "height": 1041
+    },
+    "ja": {
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/d/db/Dm23rp1-tf9.jpg/revision/latest",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "width": 650,
+     "height": 908
+    }
+   },
+   "illustrator": "hatapug"
+  },
+  {
+   "id": "dm23-rp1-t9",
+   "game": "ocg",
+   "card": "ocg:cloud-giant",
+   "set": "dm23-rp1",
+   "lang": "ja",
+   "rarity": "Common",
+   "artist": "hatapug",
+   "flavor": {
+    "ja": {
+     "value": "ジャイアントの時代の幕開けだ。",
+     "status": "official"
+    },
+    "en": {
+     "value": "The dawn of the era of giants has begun.",
+     "status": "community"
+    }
+   },
+   "number": "T9/T10",
+   "variant": "t|9",
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/367-DM23-RP1-Battle-Tales-of-Twin-Dragons/Dm23rp1-t9.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/367-DM23-RP1-Battle-Tales-of-Twin-Dragons/Dm23rp1-t9.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dm23-rp1-t9",
+     "path": "367 DM23-RP1 Battle Tales of Twin Dragons/Dm23rp1-t9.png",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.17963497,
+       0.86040268,
+       0.39961575
+      ],
+      "focal_point": [
+       0.5,
+       0.37944285
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm23rp1-T9.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm23rp1-T9.jpg",
+     "id": "dm23rp1-T9",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.07076923,
+       0.17951542,
+       0.86,
+       0.39977974
+      ],
+      "focal_point": [
+       0.50076923,
+       0.37940529
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "modern-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dm23rp1/dm23rp1-T9.webp",
+     "id": "dm23rp1-T9",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "modern-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/d/db/Dm23rp1-t9.jpg/revision/latest",
+     "file": "dm23rp1-t9.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dm23-rp1-t9",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "C",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dm23rp1-T9",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/367-DM23-RP1-Battle-Tales-of-Twin-Dragons/Dm23rp1-t9.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/367-DM23-RP1-Battle-Tales-of-Twin-Dragons/Dm23rp1-t9.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "width": 745,
+     "height": 1041
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm23rp1-T9.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm23rp1-T9.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "hatapug"
+  },
+  {
+   "id": "dm23-rp2-t10",
+   "game": "ocg",
+   "card": "ocg:cloud-giant",
+   "set": "dm23-rp2",
+   "lang": "ja",
+   "rarity": "Common",
+   "artist": "hatapug",
+   "flavor": {
+    "ja": {
+     "value": "周りの雲を身体にくっつけてしまうので、雲の超人が通った後には晴れやかな青空が広がるという。",
+     "status": "official"
+    },
+    "en": {
+     "value": "They stick the surrounding clouds to their bodies, so after the Cloud Giant passes by, a clear and radiant blue sky unfolds.",
+     "status": "community"
+    }
+   },
+   "number": "T10/T10",
+   "variant": "t|10",
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/373-DM23-RP2-Chaos-of-Wicked-Ninjas/Dm23rp2-t10.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/373-DM23-RP2-Chaos-of-Wicked-Ninjas/Dm23rp2-t10.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dm23-rp2-t10",
+     "path": "373 DM23-RP2 Chaos of Wicked Ninjas/Dm23rp2-t10.png",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.17963497,
+       0.86040268,
+       0.39961575
+      ],
+      "focal_point": [
+       0.5,
+       0.37944285
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/6/6e/Dm23rp2-t10.jpg/revision/latest",
+     "file": "dm23rp2-t10.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dm23-rp2-t10",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "C",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dm23rp2-T10",
+     "licence": "Publisher reference; card names, numbers and rarity labels only",
+     "retrieved": "2026-11-06",
+     "credit": "Takara Tomy card page, matched by name, set and number"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/373-DM23-RP2-Chaos-of-Wicked-Ninjas/Dm23rp2-t10.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/373-DM23-RP2-Chaos-of-Wicked-Ninjas/Dm23rp2-t10.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "width": 745,
+     "height": 1041
+    },
+    "ja": {
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/6/6e/Dm23rp2-t10.jpg/revision/latest",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "width": 650,
+     "height": 908
+    }
+   },
+   "illustrator": "hatapug"
+  },
+  {
+   "id": "dm23-rp2-tf10",
+   "game": "ocg",
+   "card": "ocg:cloud-giant",
+   "set": "dm23-rp2",
+   "lang": "ja",
+   "rarity": "Common",
+   "artist": "hatapug",
+   "flavor": {
+    "ja": {
+     "value": "周りの雲を身体にくっつけてしまうので、雲の超人が通った後には晴れやかな青空が広がるという。",
+     "status": "official"
+    },
+    "en": {
+     "value": "They stick the surrounding clouds to their bodies, so after the Cloud Giant passes by, a clear and radiant blue sky unfolds.",
+     "status": "community"
+    }
+   },
+   "number": "TF10/T10",
+   "variant": "ft|10",
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/373-DM23-RP2-Chaos-of-Wicked-Ninjas/Dm23rp2-tf10.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/373-DM23-RP2-Chaos-of-Wicked-Ninjas/Dm23rp2-tf10.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dm23-rp2-tf10",
+     "path": "373 DM23-RP2 Chaos of Wicked Ninjas/Dm23rp2-tf10.png",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.17963497,
+       0.86040268,
+       0.39961575
+      ],
+      "focal_point": [
+       0.5,
+       0.37944285
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm23rp2-TF10.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm23rp2-TF10.jpg",
+     "id": "dm23rp2-TF10",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.07076923,
+       0.17951542,
+       0.86,
+       0.39977974
+      ],
+      "focal_point": [
+       0.50076923,
+       0.37940529
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "modern-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dm23rp2/dm23rp2-TF10.webp",
+     "id": "dm23rp2-TF10",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "modern-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/c/c9/Dm23rp2-tf10.jpg/revision/latest",
+     "file": "dm23rp2-tf10.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dm23-rp2-tf10",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "C",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dm23rp2-TF10",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/373-DM23-RP2-Chaos-of-Wicked-Ninjas/Dm23rp2-tf10.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/373-DM23-RP2-Chaos-of-Wicked-Ninjas/Dm23rp2-tf10.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "width": 745,
+     "height": 1041
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm23rp2-TF10.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm23rp2-TF10.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "hatapug"
+  }
+ ],
+ "related": [
+  {
+   "id": "plays:cloud-giant",
+   "relation": "same-card",
+   "differs": [
+    "text"
+   ],
+   "verified": false
+  }
+ ],
+ "tags": [
+  "OCG",
+  "OCG Only",
+  "Come Into Play Trigger",
+  "Mana Acceleration"
+ ],
+ "images": [
+  {
+   "kind": "official-scan",
+   "lang": "ja",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/6/6e/Dm23rp2-t10.jpg/revision/latest",
+   "file": "dm23rp2-t10.jpg",
+   "width": 650,
+   "height": 908,
+   "rights": "third-party, linked",
+   "printing": "dm23-rp2-t10",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Masters Wiki",
+    "frame": "modern-creature"
+   },
+   "orientation": "portrait"
+  },
+  {
+   "kind": "artwork",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/2/28/Cloud_Giant_artwork.jpg/revision/latest",
+   "file": "Cloud Giant artwork.jpg",
+   "width": 1444,
+   "height": 1189,
+   "rights": "third-party, linked",
+   "credit": "Artwork by Hatapug",
+   "art_crop": {
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "focal_point": [
+     0.5,
+     0.5
+    ],
+    "status": "artwork",
+    "source": "Duel Masters Wiki",
+    "frame": "artwork"
+   },
+   "orientation": "landscape"
+  }
+ ],
+ "source": {
+  "url": "https://duelmasters.fandom.com/wiki/Cloud_Giant",
+  "revid": 654700,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26"
+ },
+ "frame_classification": {
+  "status": "draft",
+  "method": "card-type-and-printing-date-v1",
+  "types": [
+   "modern-creature"
+  ],
+  "printings": {
+   "dm22-ex1-124": "modern-creature",
+   "dm23-rp1-tf9": "modern-creature",
+   "dm23-rp1-t9": "modern-creature",
+   "dm23-rp2-t10": "modern-creature",
+   "dm23-rp2-tf10": "modern-creature"
+  }
+ },
+ "layout": "portrait",
+ "layout_basis": "image",
+ "face": {
+  "img": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/22EX1/22EX1-124-Cloud-Giant.webp",
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/22EX1/22EX1-124-Cloud-Giant.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/22EX1/22EX1-124-Cloud-Giant.webp",
+   "width": 1490,
+   "height": 2080,
+   "rights": "third-party, hosted",
+   "source": "Wolfvane (English proxies)",
+   "credit": "Wolfvane",
+   "embeddable": true,
+   "printing": "dm22-ex1-124",
+   "art_crop": {
+    "box": [
+     0.06979866,
+     0.17963497,
+     0.86040268,
+     0.39961575
+    ],
+    "focal_point": [
+     0.5,
+     0.37944285
+    ],
+    "status": "default",
+    "source": "Wolfvane (English proxies)",
+    "frame": "modern-creature"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/22EX1/22EX1-124-Cloud-Giant.webp",
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/22EX1/22EX1-124-Cloud-Giant.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/22EX1/22EX1-124-Cloud-Giant.webp",
+   "width": 1490,
+   "height": 2080,
+   "rights": "third-party, hosted",
+   "source": "Wolfvane (English proxies)",
+   "credit": "Wolfvane",
+   "embeddable": true,
+   "printing": "dm22-ex1-124",
+   "art_crop": {
+    "box": [
+     0.06979866,
+     0.17963497,
+     0.86040268,
+     0.39961575
+    ],
+    "focal_point": [
+     0.5,
+     0.37944285
+    ],
+    "status": "default",
+    "source": "Wolfvane (English proxies)",
+    "frame": "modern-creature"
+   },
+   "orientation": "portrait"
+  },
+  "ja": {
+   "kind": "official-scan",
+   "lang": "ja",
+   "host": "dm.takaratomy.co.jp",
+   "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm22ex1-124.jpg",
+   "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm22ex1-124.jpg",
+   "id": "dm22ex1-124",
+   "source": "Takara Tomy",
+   "credit": "Takara Tomy",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": [
+     0.07076923,
+     0.17951542,
+     0.86,
+     0.39977974
+    ],
+    "focal_point": [
+     0.50076923,
+     0.37940529
+    ],
+    "status": "default",
+    "source": "Takara Tomy",
+    "frame": "modern-creature"
+   }
+  },
+  "rarity": "Common",
+  "foil": "none",
+  "lazy": false,
+  "printing": "dm22-ex1-124",
+  "jaPrinting": "dm22-ex1-124"
+ },
+ "rulings": [
+  {
+   "id": "43044",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/43044/",
+   "date": "2023-04-21",
+   "verdict": "no",
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": 0,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "No. When Giant Insect is chosen, only cards that include Giant Insect in their races can be added, and neither card does.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "《カート・ビートル》の「出た時」の能力で、ジャイアント・インセクトを選びました。\n自分の山札の上からジャイアント・スノーフェアリーである《チアスカーレット アカネ》とジャイアントである《雲の超人》の２枚が表向きになりました。\nこれらをすべて手札に加えられますか？",
+    "en": {
+     "value": "With the \"when this creature enters the battle zone\" ability of 《Cart Beetle》, I chose Giant Insect.\nFrom the top of my deck, two cards were turned face up: 《Akane, Cheer Scarlet》, which is a Giant Snow Fairy, and 《Cloud Giant》, which is a Giant.\nCan I add all of them to my hand?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "いいえ、１枚も手札に加えられません。\n《カート・ビートル》の「出た時」の能力でジャイアント・インセクトを選んだ場合、ジャイアント・インセクトを種族に含むカードだけを手札に加えることができます。",
+    "en": {
+     "value": "No, you cannot add any of them to your hand.\nWhen Giant Insect is chosen with the \"when this creature enters the battle zone\" ability of 《Cart Beetle》, you can add to your hand only cards that include Giant Insect in their races.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:cart-beetle",
+    "ocg:akane-cheer-scarlet"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《カート・ビートル》",
+     "url": "https://dmwiki.net/%E3%80%8A%E3%82%AB%E3%83%BC%E3%83%88%E3%83%BB%E3%83%93%E3%83%BC%E3%83%88%E3%83%AB%E3%80%8B",
+     "by": "citation"
+    }
+   ]
+  }
+ ]
+}

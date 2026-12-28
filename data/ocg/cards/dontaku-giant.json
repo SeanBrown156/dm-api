@@ -1,0 +1,695 @@
+{
+ "id": "ocg:dontaku-giant",
+ "game": "ocg",
+ "faces": [
+  {
+   "name": {
+    "ja": {
+     "value": "祭喰の超人",
+     "status": "official"
+    },
+    "en": {
+     "value": "Dontaku Giant",
+     "status": "community"
+    }
+   },
+   "reading": null,
+   "ruby": "ドンタク・ジャイアント",
+   "type": "Creature",
+   "civilizations": [
+    "Nature"
+   ],
+   "cost": 5,
+   "power": "5000+",
+   "mana": 1,
+   "races": [
+    "Giant",
+    "Unnoise"
+   ],
+   "keywords": [],
+   "text": {
+    "ja": {
+     "value": "■ 自分のアンノウン・クリーチャーの召喚コストを1、ゼニス・クリーチャーの召喚コストを1少なくしてもよい。ただし、コストは0以下にはならない。\n\n■ 自分のアンノウンがあれば、このクリーチャーのパワーを+5000し、「W・ブレイカー」を与える。（「W・ブレイカー」を持つクリーチャーはシールドを2つブレイクする）",
+     "status": "official"
+    },
+    "en": {
+     "value": "■ Your Unknown creatures cost 1 less to summon and your Zenith creatures cost 1 less to summon. They can't cost 0 or less.\n\n■ While you have an Unknown, this creature gets +5000 power and \"double breaker\". (A creature that has \"double breaker\" breaks 2 shields.)",
+     "status": "community"
+    }
+   }
+  }
+ ],
+ "printings": [
+  {
+   "id": "dmr-05-067",
+   "game": "ocg",
+   "card": "ocg:dontaku-giant",
+   "set": "dmr-05",
+   "lang": "ja",
+   "rarity": "Uncommon",
+   "artist": "hippo",
+   "flavor": {},
+   "number": "67/110",
+   "variant": "|67",
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/107-DMR-05-Golden-Age/Crops/0af71b2b-938c-46d3-8eed-897c4be6812f.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/107-DMR-05-Golden-Age/Crops/0af71b2b-938c-46d3-8eed-897c4be6812f.webp",
+     "width": 745,
+     "height": 1034,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dmr-05-067",
+     "path": "107 DMR-05 Golden Age/Crops/0af71b2b-938c-46d3-8eed-897c4be6812f.png",
+     "art_crop": {
+      "box": [
+       0.11946309,
+       0.17021277,
+       0.80939597,
+       0.44003868
+      ],
+      "focal_point": [
+       0.52416107,
+       0.39023211
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "round-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmr05-067.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmr05-067.jpg",
+     "id": "dmr05-067",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.13076923,
+       0.15969163,
+       0.81076923,
+       0.46035242
+      ],
+      "focal_point": [
+       0.53615384,
+       0.38986784
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "round-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmr05/dmr05-067.webp",
+     "id": "dmr05-067",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "round-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/5/57/Dmr5-67.jpg/revision/latest",
+     "file": "dmr5-67.jpg",
+     "width": 376,
+     "height": 522,
+     "rights": "third-party, linked",
+     "printing": "dmr-05-067",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "round-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "U",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmr05-067",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/107-DMR-05-Golden-Age/Crops/0af71b2b-938c-46d3-8eed-897c4be6812f.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/107-DMR-05-Golden-Age/Crops/0af71b2b-938c-46d3-8eed-897c4be6812f.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "width": 745,
+     "height": 1034
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmr05-067.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmr05-067.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "hippo"
+  },
+  {
+   "id": "dmr-05-67m",
+   "game": "ocg",
+   "card": "ocg:dontaku-giant",
+   "set": "dmr-05",
+   "lang": "ja",
+   "rarity": "Uncommon",
+   "artist": "hippo",
+   "flavor": {},
+   "number": "67m/110",
+   "variant": "m|67",
+   "images": [
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/1/1f/Dmr5-67m.jpg/revision/latest",
+     "file": "dmr5-67m.jpg",
+     "width": 376,
+     "height": 517,
+     "rights": "third-party, linked",
+     "credit": "(Mode Change Card)",
+     "printing": "dmr-05-67m",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "round-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "U",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmr05-067M",
+     "licence": "Publisher reference; card names, numbers and rarity labels only",
+     "retrieved": "2026-11-06",
+     "credit": "Takara Tomy card page, matched by name, set and number"
+    }
+   },
+   "face": {
+    "en": null,
+    "ja": {
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/1/1f/Dmr5-67m.jpg/revision/latest",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "credit": "(Mode Change Card)",
+     "width": 376,
+     "height": 517
+    }
+   },
+   "illustrator": "hippo"
+  },
+  {
+   "id": "dmx-13-025",
+   "game": "ocg",
+   "card": "ocg:dontaku-giant",
+   "set": "dmx-13",
+   "lang": "ja",
+   "rarity": "Uncommon",
+   "artist": "hippo",
+   "flavor": {
+    "ja": {
+     "value": "新たなゼニス、黄金竜となった鬼丸と、ベートーベンの戦い。その中で、ゴールデン・エイジのメンバーたちもゼロの力に目覚めていく。 -正伝ゼニス大戦 3章 第3節",
+     "status": "official"
+    },
+    "en": {
+     "value": "\"The battle between Onimaru, who had become a new Zenith and a Golden Dragon, and Beethoven. Amidst it, members of the 'Golden Age' began awakening to the power of Zero.\" —from True Story Zenith Great War\" Chapter 3, Section 3",
+     "status": "community"
+    }
+   },
+   "number": "25/36",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/122-DMX-13-White-Zenith-Pack/Dmx13-25.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/122-DMX-13-White-Zenith-Pack/Dmx13-25.webp",
+     "width": 745,
+     "height": 1034,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dmx-13-025",
+     "path": "122 DMX-13 White Zenith Pack/Dmx13-25.png",
+     "art_crop": {
+      "box": [
+       0.11946309,
+       0.17021277,
+       0.80939597,
+       0.44003868
+      ],
+      "focal_point": [
+       0.52416107,
+       0.39023211
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "round-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmx13-025.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmx13-025.jpg",
+     "id": "dmx13-025",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.13076923,
+       0.15969163,
+       0.81076923,
+       0.46035242
+      ],
+      "focal_point": [
+       0.53615384,
+       0.38986784
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "round-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmx13/dmx13-025.webp",
+     "id": "dmx13-025",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "round-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/4/41/Dmx13-25.jpg/revision/latest",
+     "file": "dmx13-25.jpg",
+     "width": 515,
+     "height": 715,
+     "rights": "third-party, linked",
+     "printing": "dmx-13-025",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "round-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "U",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmx13-025",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/122-DMX-13-White-Zenith-Pack/Dmx13-25.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/122-DMX-13-White-Zenith-Pack/Dmx13-25.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "width": 745,
+     "height": 1034
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmx13-025.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmx13-025.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "hippo"
+  },
+  {
+   "id": "dm23-ex3-t15",
+   "game": "ocg",
+   "card": "ocg:dontaku-giant",
+   "set": "dm23-ex3",
+   "lang": "ja",
+   "rarity": "Uncommon",
+   "artist": "hippo",
+   "flavor": {
+    "ja": {
+     "value": "かつてあった、ゼニスとゴールデン・エイジの、そしてオラクルとアウトレイジの戦い。しかし、別世界では、全く別のオラクルの物語がクリス=タブラ=ラーサによって生み出されていたのだった。",
+     "status": "official"
+    },
+    "en": {
+     "value": "The battle between Zenith and the 'Golden Age', as well as Oracle and Outrage, once occurred. However, in a different world, an entirely different story of Oracle was being created by Crys=Tabula=Rasa.",
+     "status": "community"
+    }
+   },
+   "number": "T15/T20",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/395-DM23-EX3-Deathbell-Crystal/Dm23ex3-t15.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/395-DM23-EX3-Deathbell-Crystal/Dm23ex3-t15.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dm23-ex3-t15",
+     "path": "395 DM23-EX3 Deathbell Crystal/Dm23ex3-t15.png",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.17963497,
+       0.86040268,
+       0.39961575
+      ],
+      "focal_point": [
+       0.5,
+       0.37944285
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm23ex3-T15.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm23ex3-T15.jpg",
+     "id": "dm23ex3-T15",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.07076923,
+       0.17951542,
+       0.86,
+       0.39977974
+      ],
+      "focal_point": [
+       0.50076923,
+       0.37940529
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "modern-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dm23ex3/dm23ex3-T15.webp",
+     "id": "dm23ex3-T15",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "modern-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/d/da/Dm23ex3-t15.jpg/revision/latest",
+     "file": "dm23ex3-t15.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dm23-ex3-t15",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "U",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dm23ex3-T15",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/395-DM23-EX3-Deathbell-Crystal/Dm23ex3-t15.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/395-DM23-EX3-Deathbell-Crystal/Dm23ex3-t15.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "width": 745,
+     "height": 1041
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm23ex3-T15.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm23ex3-T15.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "hippo"
+  }
+ ],
+ "related": [],
+ "tags": [
+  "5000 Power Creatures",
+  "OCG",
+  "OCG Only",
+  "Cost Reduction",
+  "Self Increase Power",
+  "Conditional Double Breaker"
+ ],
+ "images": [
+  {
+   "kind": "official-scan",
+   "lang": "ja",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/d/da/Dm23ex3-t15.jpg/revision/latest",
+   "file": "dm23ex3-t15.jpg",
+   "width": 650,
+   "height": 908,
+   "rights": "third-party, linked",
+   "printing": "dm23-ex3-t15",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Masters Wiki",
+    "frame": "modern-creature"
+   },
+   "orientation": "portrait"
+  }
+ ],
+ "source": {
+  "url": "https://duelmasters.fandom.com/wiki/Dontaku_Giant",
+  "revid": 640461,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26"
+ },
+ "aliases": [
+  {
+   "value": "Dontaku",
+   "lang": "en",
+   "kind": "short"
+  }
+ ],
+ "frame_classification": {
+  "status": "draft",
+  "method": "card-type-and-printing-date-v1",
+  "types": [
+   "modern-creature",
+   "round-creature"
+  ],
+  "printings": {
+   "dmr-05-067": "round-creature",
+   "dmr-05-67m": "round-creature",
+   "dmx-13-025": "round-creature",
+   "dm23-ex3-t15": "modern-creature"
+  }
+ },
+ "layout": "portrait",
+ "layout_basis": "image",
+ "face": {
+  "img": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/395-DM23-EX3-Deathbell-Crystal/Dm23ex3-t15.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/395-DM23-EX3-Deathbell-Crystal/Dm23ex3-t15.webp",
+   "width": 745,
+   "height": 1041,
+   "rights": "third-party, hosted",
+   "source": "Lazy (Duel Online English scans)",
+   "credit": "Lazy (Duel Online English scans)",
+   "embeddable": true,
+   "printing": "dm23-ex3-t15",
+   "path": "395 DM23-EX3 Deathbell Crystal/Dm23ex3-t15.png",
+   "art_crop": {
+    "box": [
+     0.06979866,
+     0.17963497,
+     0.86040268,
+     0.39961575
+    ],
+    "focal_point": [
+     0.5,
+     0.37944285
+    ],
+    "status": "default",
+    "source": "Lazy (Duel Online English scans)",
+    "frame": "modern-creature"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/395-DM23-EX3-Deathbell-Crystal/Dm23ex3-t15.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/395-DM23-EX3-Deathbell-Crystal/Dm23ex3-t15.webp",
+   "width": 745,
+   "height": 1041,
+   "rights": "third-party, hosted",
+   "source": "Lazy (Duel Online English scans)",
+   "credit": "Lazy (Duel Online English scans)",
+   "embeddable": true,
+   "printing": "dm23-ex3-t15",
+   "path": "395 DM23-EX3 Deathbell Crystal/Dm23ex3-t15.png",
+   "art_crop": {
+    "box": [
+     0.06979866,
+     0.17963497,
+     0.86040268,
+     0.39961575
+    ],
+    "focal_point": [
+     0.5,
+     0.37944285
+    ],
+    "status": "default",
+    "source": "Lazy (Duel Online English scans)",
+    "frame": "modern-creature"
+   },
+   "orientation": "portrait"
+  },
+  "ja": {
+   "kind": "official-scan",
+   "lang": "ja",
+   "host": "dm.takaratomy.co.jp",
+   "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm23ex3-T15.jpg",
+   "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm23ex3-T15.jpg",
+   "id": "dm23ex3-T15",
+   "source": "Takara Tomy",
+   "credit": "Takara Tomy",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": [
+     0.07076923,
+     0.17951542,
+     0.86,
+     0.39977974
+    ],
+    "focal_point": [
+     0.50076923,
+     0.37940529
+    ],
+    "status": "default",
+    "source": "Takara Tomy",
+    "frame": "modern-creature"
+   }
+  },
+  "rarity": "Uncommon",
+  "foil": "none",
+  "lazy": true,
+  "printing": "dm23-ex3-t15",
+  "jaPrinting": "dm23-ex3-t15"
+ }
+}

@@ -1,0 +1,619 @@
+{
+ "id": "ocg:marshall-crawler",
+ "game": "ocg",
+ "faces": [
+  {
+   "name": {
+    "ja": {
+     "value": "マーシャル・クロウラー",
+     "status": "official"
+    },
+    "en": {
+     "value": "Marshall Crawler",
+     "status": "community"
+    }
+   },
+   "reading": null,
+   "type": "Creature",
+   "civilizations": [
+    "Water"
+   ],
+   "cost": 8,
+   "power": "8000",
+   "mana": 1,
+   "races": [
+    "Earth Eater"
+   ],
+   "keywords": [
+    "Double Breaker"
+   ],
+   "text": {
+    "ja": {
+     "value": "■ W・ブレイカー\n\n■ このクリーチャーが出た時、自分の手札を好きな枚数シールド化してもよい。その後、このクリーチャーは同じ数の自分のシールドをブレイクする。",
+     "status": "official"
+    },
+    "en": {
+     "value": "■ Double breaker\n\n■ When you put this creature, you may shieldify any number of cards from your hand. Then this creature breaks the same number of your shields.",
+     "status": "community"
+    }
+   }
+  }
+ ],
+ "printings": [
+  {
+   "id": "dmr-09-s4",
+   "game": "ocg",
+   "card": "ocg:marshall-crawler",
+   "set": "dmr-09",
+   "lang": "ja",
+   "rarity": "Super Rare",
+   "artist": "MITSUAKI MATSUMOTO",
+   "flavor": {},
+   "number": "S4/S10",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DMR-09/DMR09-S04-English.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DMR-09/DMR09-S04-English.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DMR-09/DMR09-S04-English.webp",
+     "width": 1490,
+     "height": 2080,
+     "rights": "third-party, hosted",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "embeddable": true,
+     "printing": "dmr-09-s4",
+     "art_crop": {
+      "box": [
+       0.11946309,
+       0.17021277,
+       0.80939597,
+       0.44003868
+      ],
+      "focal_point": [
+       0.52416107,
+       0.39023211
+      ],
+      "status": "default",
+      "source": "Wolfvane (English proxies)",
+      "frame": "round-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/133-DMR-09-Rage-vs-God/Dmr9-s4.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/133-DMR-09-Rage-vs-God/Dmr9-s4.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dmr-09-s4",
+     "path": "133 DMR-09 Rage vs God/Dmr9-s4.png",
+     "art_crop": {
+      "box": [
+       0.11946309,
+       0.17021277,
+       0.80939597,
+       0.44003868
+      ],
+      "focal_point": [
+       0.52416107,
+       0.39023211
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "round-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmr09-s04.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmr09-s04.jpg",
+     "id": "dmr09-s04",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.13076923,
+       0.15969163,
+       0.81076923,
+       0.46035242
+      ],
+      "focal_point": [
+       0.53615384,
+       0.38986784
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "round-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmr09/dmr09-s04.webp",
+     "id": "dmr09-s04",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "round-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/2/2b/Dmr9-s4.jpg/revision/latest",
+     "file": "dmr9-s4.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dmr-09-s4",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "round-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "SR",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmr09-s04",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DMR-09/DMR09-S04-English.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DMR-09/DMR09-S04-English.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DMR-09/DMR09-S04-English.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "width": 1490,
+     "height": 2080
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmr09-s04.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmr09-s04.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "mitsuaki-matsumoto"
+  },
+  {
+   "id": "dmex-06-019",
+   "game": "ocg",
+   "card": "ocg:marshall-crawler",
+   "set": "dmex-06",
+   "lang": "ja",
+   "rarity": "Super Rare",
+   "artist": "MITSUAKI MATSUMOTO",
+   "flavor": {
+    "ja": {
+     "value": "《マーシャル・クロウラー》 の能力で《フォース・アゲイン》を使い《マーシャル・クロウラー》を出し直すと、さらに 《転生スイッチ》 で手札から 《光霊姫アレフティナ》 をバトルゾーンに出す。 手札を全て伏せる動作は時として投了のサインだが、このデッキでは勝利のサインだ。 — DMGP2nd 決勝戦より",
+     "status": "official"
+    },
+    "en": {
+     "value": "\"Using Marshall Crawler's ability to cast Force Again, you can re-summon Marshall Crawler and then use Switch Reincarnation to bring Alephtina, Spiritual Princess into the battle zone from your hand. The action of setting all cards face down, often a sign of concession, becomes a signal of victory in this deck.\" ―from the DMGP 2nd Finals",
+     "status": "community"
+    }
+   },
+   "number": "19/98",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/267-DMEX-06-The-Super-King-DueKing-Pack/Dmex6-19.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/267-DMEX-06-The-Super-King-DueKing-Pack/Dmex6-19.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dmex-06-019",
+     "path": "267 DMEX-06 The Super King!! DueKing Pack/Dmex6-19.png",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.17963497,
+       0.86040268,
+       0.39961575
+      ],
+      "focal_point": [
+       0.5,
+       0.37944285
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmex06-019.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmex06-019.jpg",
+     "id": "dmex06-019",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.07076923,
+       0.17951542,
+       0.86,
+       0.39977974
+      ],
+      "focal_point": [
+       0.50076923,
+       0.37940529
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "modern-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmex06/dmex06-019.webp",
+     "id": "dmex06-019",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "modern-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/0/05/Dmex6-19.jpg/revision/latest",
+     "file": "dmex6-19.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dmex-06-019",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "SR",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmex06-019",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/267-DMEX-06-The-Super-King-DueKing-Pack/Dmex6-19.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/267-DMEX-06-The-Super-King-DueKing-Pack/Dmex6-19.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "width": 745,
+     "height": 1041
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmex06-019.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmex06-019.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "mitsuaki-matsumoto"
+  },
+  {
+   "id": "dm23-ex2-超g4",
+   "game": "ocg",
+   "card": "ocg:marshall-crawler",
+   "set": "dm23-ex2",
+   "lang": "ja",
+   "rarity": "Super Rare",
+   "artist": "MITSUAKI MATSUMOTO",
+   "flavor": {},
+   "number": "超G4/超G12",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/382-DM23-EX2-Battle-of-Top-Dueking-MAX-2023/Dm23ex2-%E8%B6%85g4.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/382-DM23-EX2-Battle-of-Top-Dueking-MAX-2023/Dm23ex2-%E8%B6%85g4.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dm23-ex2-超g4",
+     "path": "382 DM23-EX2 Battle of Top!! Dueking MAX 2023/Dm23ex2-超g4.png",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.17963497,
+       0.86040268,
+       0.39961575
+      ],
+      "focal_point": [
+       0.5,
+       0.37944285
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/7/7c/Dm23ex2-%E8%B6%85g4.jpg/revision/latest",
+     "file": "dm23ex2-超g4.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dm23-ex2-超g4",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "SR",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dm23ex2-ChoG004",
+     "licence": "Publisher reference; card names, numbers and rarity labels only",
+     "retrieved": "2026-11-06",
+     "credit": "Takara Tomy card page, matched by name, set and number"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/382-DM23-EX2-Battle-of-Top-Dueking-MAX-2023/Dm23ex2-%E8%B6%85g4.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/382-DM23-EX2-Battle-of-Top-Dueking-MAX-2023/Dm23ex2-%E8%B6%85g4.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "width": 745,
+     "height": 1041
+    },
+    "ja": {
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/7/7c/Dm23ex2-%E8%B6%85g4.jpg/revision/latest",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "width": 650,
+     "height": 908
+    }
+   },
+   "illustrator": "mitsuaki-matsumoto"
+  }
+ ],
+ "related": [],
+ "tags": [
+  "OCG",
+  "OCG Only",
+  "Shield Manipulation",
+  "Come Into Play Trigger"
+ ],
+ "images": [
+  {
+   "kind": "official-scan",
+   "lang": "ja",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/7/7c/Dm23ex2-%E8%B6%85g4.jpg/revision/latest",
+   "file": "dm23ex2-超g4.jpg",
+   "width": 650,
+   "height": 908,
+   "rights": "third-party, linked",
+   "printing": "dm23-ex2-超g4",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Masters Wiki",
+    "frame": "modern-creature"
+   },
+   "orientation": "portrait"
+  }
+ ],
+ "source": {
+  "url": "https://duelmasters.fandom.com/wiki/Marshall_Crawler",
+  "revid": 639585,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26"
+ },
+ "aliases": [
+  {
+   "value": "マークロ",
+   "lang": "ja",
+   "source": {
+    "url": "https://duelmasters.fandom.com/wiki/User%3AYami_Michael%2FCard_Nicknames",
+    "revid": 612970,
+    "licence": "CC-BY-SA",
+    "retrieved": "2026-12-26",
+    "credit": "Yami Michael"
+   }
+  }
+ ],
+ "frame_classification": {
+  "status": "draft",
+  "method": "card-type-and-printing-date-v1",
+  "types": [
+   "modern-creature",
+   "round-creature"
+  ],
+  "printings": {
+   "dmr-09-s4": "round-creature",
+   "dmex-06-019": "modern-creature",
+   "dm23-ex2-超g4": "modern-creature"
+  }
+ },
+ "layout": "portrait",
+ "layout_basis": "image",
+ "face": {
+  "img": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DMR-09/DMR09-S04-English.webp",
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DMR-09/DMR09-S04-English.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DMR-09/DMR09-S04-English.webp",
+   "width": 1490,
+   "height": 2080,
+   "rights": "third-party, hosted",
+   "source": "Wolfvane (English proxies)",
+   "credit": "Wolfvane",
+   "embeddable": true,
+   "printing": "dmr-09-s4",
+   "art_crop": {
+    "box": [
+     0.11946309,
+     0.17021277,
+     0.80939597,
+     0.44003868
+    ],
+    "focal_point": [
+     0.52416107,
+     0.39023211
+    ],
+    "status": "default",
+    "source": "Wolfvane (English proxies)",
+    "frame": "round-creature"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DMR-09/DMR09-S04-English.webp",
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DMR-09/DMR09-S04-English.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DMR-09/DMR09-S04-English.webp",
+   "width": 1490,
+   "height": 2080,
+   "rights": "third-party, hosted",
+   "source": "Wolfvane (English proxies)",
+   "credit": "Wolfvane",
+   "embeddable": true,
+   "printing": "dmr-09-s4",
+   "art_crop": {
+    "box": [
+     0.11946309,
+     0.17021277,
+     0.80939597,
+     0.44003868
+    ],
+    "focal_point": [
+     0.52416107,
+     0.39023211
+    ],
+    "status": "default",
+    "source": "Wolfvane (English proxies)",
+    "frame": "round-creature"
+   },
+   "orientation": "portrait"
+  },
+  "ja": {
+   "kind": "official-scan",
+   "lang": "ja",
+   "host": "dm.takaratomy.co.jp",
+   "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmr09-s04.jpg",
+   "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmr09-s04.jpg",
+   "id": "dmr09-s04",
+   "source": "Takara Tomy",
+   "credit": "Takara Tomy",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": [
+     0.13076923,
+     0.15969163,
+     0.81076923,
+     0.46035242
+    ],
+    "focal_point": [
+     0.53615384,
+     0.38986784
+    ],
+    "status": "default",
+    "source": "Takara Tomy",
+    "frame": "round-creature"
+   }
+  },
+  "rarity": "Super Rare",
+  "foil": "foil",
+  "lazy": false,
+  "printing": "dmr-09-s4",
+  "jaPrinting": "dmr-09-s4"
+ }
+}

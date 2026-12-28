@@ -1,0 +1,187 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://duelsurfer.com/schema/v1/terms.schema.json",
+  "title": "Terms",
+  "description": "Sourced player vocabulary, draft explanations and card shorthand. Inheritance references other game catalogues without copying them or changing their card identities.",
+  "type": "object",
+  "required": [
+    "source",
+    "civilization_names",
+    "card_groups"
+  ],
+  "properties": {
+    "source": {
+      "$ref": "common.schema.json#/$defs/source"
+    },
+    "civilization_names": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "civilizations",
+          "label",
+          "names"
+        ],
+        "properties": {
+          "civilizations": {
+            "type": "array",
+            "items": {
+              "enum": [
+                "Light",
+                "Water",
+                "Darkness",
+                "Fire",
+                "Nature"
+              ]
+            }
+          },
+          "label": {
+            "description": "The combination as Japanese players write it, in colours: 白 Light, 青 Water, 黒 Darkness, 赤 Fire, 緑 Nature.",
+            "type": "string"
+          },
+          "names": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "card_groups": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "game",
+          "kind",
+          "label",
+          "cards",
+          "names"
+        ],
+        "properties": {
+          "game": {
+            "enum": [
+              "ocg",
+              "plays"
+            ]
+          },
+          "kind": {
+            "description": "combo: cards played together. group: cards that share a nickname.",
+            "enum": [
+              "combo",
+              "group"
+            ]
+          },
+          "label": {
+            "description": "The entry as the source writes it.",
+            "type": "string"
+          },
+          "cards": {
+            "description": "Card ids, null where a named card wasn't found.",
+            "type": "array",
+            "items": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          },
+          "names": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "inherits": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^(ocg|tcg|plays|kaijudo)/terms\\.json$"
+      }
+    },
+    "entries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "game",
+          "kind",
+          "label",
+          "aliases",
+          "name",
+          "definition",
+          "source"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "game": {
+            "$ref": "common.schema.json#/$defs/game"
+          },
+          "kind": {
+            "enum": [
+              "card-shorthand",
+              "deck-name",
+              "color-name",
+              "format",
+              "mechanic",
+              "community",
+              "section-heading"
+            ]
+          },
+          "label": {
+            "type": "string",
+            "minLength": 1
+          },
+          "aliases": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "name": {
+            "$ref": "common.schema.json#/$defs/localized"
+          },
+          "definition": {
+            "$ref": "common.schema.json#/$defs/localized"
+          },
+          "source": {
+            "$ref": "common.schema.json#/$defs/source"
+          },
+          "cards": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "archetype": {
+            "type": "string"
+          },
+          "civilizations": {
+            "type": "array",
+            "items": {
+              "enum": [
+                "Light",
+                "Water",
+                "Darkness",
+                "Fire",
+                "Nature"
+              ]
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

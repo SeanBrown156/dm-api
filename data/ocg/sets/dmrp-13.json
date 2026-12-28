@@ -1,0 +1,808 @@
+{
+ "id": "dmrp-13",
+ "game": "ocg",
+ "code": "DMRP-13",
+ "name": {
+  "en": {
+   "value": "Kirifuda x Onifuda King Wars!!!",
+   "status": "community"
+  }
+ },
+ "kind": "expansion",
+ "source": {
+  "url": "https://duelmasters.fandom.com/wiki/DMRP-13_Kirifuda_x_Onifuda_King_Wars!!!",
+  "revid": 607649,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-10-19"
+ },
+ "released": "2020-03-28",
+ "printings": [
+  {
+   "id": "dmrp-13-km1",
+   "card": "ocg:momoking-jonetsu-hero",
+   "number": "KM1/KM3",
+   "rarity": "King Master Card"
+  },
+  {
+   "id": "dmrp-13-秘1",
+   "card": "ocg:momoking-jonetsu-hero",
+   "number": "秘1/秘15",
+   "rarity": "King Master Card"
+  },
+  {
+   "id": "dmrp-13-km2",
+   "card": "ocg:jaouga-oniga-overlord",
+   "number": "KM2/KM3",
+   "rarity": "King Master Card"
+  },
+  {
+   "id": "dmrp-13-秘6",
+   "card": "ocg:jaouga-oniga-overlord",
+   "number": "秘6/秘15",
+   "rarity": "King Master Card"
+  },
+  {
+   "id": "dmrp-13-054",
+   "card": "ocg:kokuyo-doji",
+   "number": "54/95",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-13-秘8",
+   "card": "ocg:kokuyo-doji",
+   "number": "秘8/秘15",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-13-094",
+   "card": "ocg:hanasaka-gentle",
+   "number": "94/95",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-13-086",
+   "card": "ocg:u-s-a-eleki",
+   "number": "86/95",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-13-011",
+   "card": "ocg:momodachi-kentnark",
+   "number": "11/95",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dmrp-13-秘3",
+   "card": "ocg:momodachi-kentnark",
+   "number": "秘3/秘15",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dmrp-13-042",
+   "card": "ocg:momodachi-canbello",
+   "number": "42/95",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-13-秘4",
+   "card": "ocg:momodachi-canbello",
+   "number": "秘4/秘15",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-13-045",
+   "card": "ocg:momodachi-monkid",
+   "number": "45/95",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-13-秘5",
+   "card": "ocg:momodachi-monkid",
+   "number": "秘5/秘15",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-13-021",
+   "card": "ocg:momodachi-power",
+   "number": "21/95",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmrp-13-s3",
+   "card": "ocg:gokensai-oni-of-outrage",
+   "number": "S3/S11",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dmrp-13-秘7",
+   "card": "ocg:gokensai-oni-of-outrage",
+   "number": "秘7/秘15",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dmrp-13-041",
+   "card": "ocg:u-s-a-brella",
+   "number": "41/95",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-13-081",
+   "card": "ocg:zizo-town",
+   "number": "81/95",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-13-046",
+   "card": "ocg:retweegyo-cherry-full-bloom",
+   "number": "46/95",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-13-095",
+   "card": "ocg:nothankyou",
+   "number": "95/95",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-13-022",
+   "card": "ocg:hospiyogale",
+   "number": "22/95",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmrp-13-012",
+   "card": "ocg:purelove-crimson",
+   "number": "12/95",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmrp-13-082",
+   "card": "ocg:mecha-movie-dome",
+   "number": "82/95",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-13-078",
+   "card": "ocg:rymer-imockle",
+   "number": "78/95",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-13-050",
+   "card": "ocg:u-s-a-ssin",
+   "number": "50/95",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-13-007",
+   "card": "ocg:gooosoku-thebomber",
+   "number": "7/95",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dmrp-13-s8",
+   "card": "ocg:umakin-project",
+   "number": "S8/S11",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dmrp-13-002",
+   "card": "ocg:azure-rising-general",
+   "number": "2/95",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dmrp-13-018",
+   "card": "ocg:underkane-fearless-monster",
+   "number": "18/95",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmrp-13-024",
+   "card": "ocg:mage-of-cursebreaker",
+   "number": "24/95",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmrp-13-023",
+   "card": "ocg:natura-scorpion",
+   "number": "23/95",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmrp-13-005",
+   "card": "ocg:takenoko-douchiyuu-hiawigou",
+   "number": "5/95",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dmrp-13-s4",
+   "card": "ocg:lock-clock-rock",
+   "number": "S4/S11",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dmrp-13-003",
+   "card": "ocg:vivaladrange",
+   "number": "3/95",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dmrp-13-027",
+   "card": "ocg:assault-onifuda-kingdom",
+   "number": "27/95",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmrp-13-077",
+   "card": "ocg:sokkou-doji",
+   "number": "77/95",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-13-秘10",
+   "card": "ocg:sokkou-doji",
+   "number": "秘10/秘15",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-13-089",
+   "card": "ocg:kiyuri-coral-faerie",
+   "number": "89/95",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-13-s6",
+   "card": "ocg:lightning-sword-paladin",
+   "number": "S6/S11",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dmrp-13-066",
+   "card": "ocg:alphagorilla",
+   "number": "66/95",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-13-061",
+   "card": "ocg:sazan-zasan",
+   "number": "61/95",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-13-s1",
+   "card": "ocg:absolute-shield-knight",
+   "number": "S1/S11",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dmrp-13-004",
+   "card": "ocg:kadablumpoo",
+   "number": "4/95",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dmrp-13-013",
+   "card": "ocg:ancient-guardian",
+   "number": "13/95",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmrp-13-052",
+   "card": "ocg:selfie-giant",
+   "number": "52/95",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-13-057",
+   "card": "ocg:hoart-sakeby-junior",
+   "number": "57/95",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-13-km3",
+   "card": "ocg:gigandydanos-big-tree-king",
+   "number": "KM3/KM3",
+   "rarity": "King Master Card"
+  },
+  {
+   "id": "dmrp-13-秘11",
+   "card": "ocg:gigandydanos-big-tree-king",
+   "number": "秘11/秘15",
+   "rarity": "King Master Card"
+  },
+  {
+   "id": "dmrp-13-008",
+   "card": "ocg:ushikin-channel",
+   "number": "8/95",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dmrp-13-014",
+   "card": "ocg:favoleon",
+   "number": "14/95",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmrp-13-006",
+   "card": "ocg:magin-crossnome-the-masked",
+   "number": "6/95",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dmrp-13-s11",
+   "card": "ocg:ocean-zurashima",
+   "number": "S11/S11",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dmrp-13-秘2",
+   "card": "ocg:ocean-zurashima",
+   "number": "秘2/秘15",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dmrp-13-026",
+   "card": "ocg:kirinkin-tv",
+   "number": "26/95",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmrp-13-s7",
+   "card": "ocg:doooppler-macule",
+   "number": "S7/S11",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dmrp-13-049",
+   "card": "ocg:nevergiveup-ring",
+   "number": "49/95",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-13-028",
+   "card": "ocg:vyston-earth-s-death",
+   "number": "28/95",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmrp-13-秘13",
+   "card": "ocg:vyston-earth-s-death",
+   "number": "秘13/秘15",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmrp-13-010",
+   "card": "ocg:rymer-druid",
+   "number": "10/95",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dmrp-13-033",
+   "card": "ocg:waterside-sentinel",
+   "number": "33/95",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-13-037",
+   "card": "ocg:darthshigikei",
+   "number": "37/95",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-13-055",
+   "card": "ocg:belladoane-immortal-faerie",
+   "number": "55/95",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-13-秘14",
+   "card": "ocg:belladoane-immortal-faerie",
+   "number": "秘14/秘15",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-13-040",
+   "card": "ocg:grenma-nyudo",
+   "number": "40/95",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-13-048",
+   "card": "ocg:hope-from-sunset",
+   "number": "48/95",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-13-s5",
+   "card": "ocg:dakliedrange",
+   "number": "S5/S11",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dmrp-13-秘12",
+   "card": "ocg:dakliedrange",
+   "number": "秘12/秘15",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dmrp-13-087",
+   "card": "ocg:metcha-mecha",
+   "number": "87/95",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-13-093",
+   "card": "ocg:rymer-knight",
+   "number": "93/95",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-13-秘15",
+   "card": "ocg:rymer-knight",
+   "number": "秘15/秘15",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-13-068",
+   "card": "ocg:otakebi-henge",
+   "number": "68/95",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-13-秘9",
+   "card": "ocg:otakebi-henge",
+   "number": "秘9/秘15",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-13-092",
+   "card": "ocg:rymer-broco",
+   "number": "92/95",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-13-090",
+   "card": "ocg:ayatsuri-nyudo",
+   "number": "90/95",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-13-091",
+   "card": "ocg:demonio-s-onigourd",
+   "number": "91/95",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-13-088",
+   "card": "ocg:compligle",
+   "number": "88/95",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-13-s2",
+   "card": "ocg:cospandamethod",
+   "number": "S2/S11",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dmrp-13-s9",
+   "card": "ocg:dokuganryu-oni-of-kagekiri",
+   "number": "S9/S11",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dmrp-13-001",
+   "card": "ocg:fenixxx-glory",
+   "number": "1/95",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dmrp-13-009",
+   "card": "ocg:bakurohoshi-oni-of-musabori",
+   "number": "9/95",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dmrp-13-015",
+   "card": "ocg:aegis-of-stream",
+   "number": "15/95",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmrp-13-016",
+   "card": "ocg:evidencebird",
+   "number": "16/95",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmrp-13-017",
+   "card": "ocg:leccopavrow-runaway-chief",
+   "number": "17/95",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmrp-13-019",
+   "card": "ocg:onifudashima-hyakkiyajo",
+   "number": "19/95",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmrp-13-020",
+   "card": "ocg:u-s-a-magic",
+   "number": "20/95",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmrp-13-025",
+   "card": "ocg:u-s-a-hood",
+   "number": "25/95",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmrp-13-029",
+   "card": "ocg:ojison-inventor",
+   "number": "29/95",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmrp-13-030",
+   "card": "ocg:dadan-grande",
+   "number": "30/95",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-13-031",
+   "card": "ocg:vivi-grafi",
+   "number": "31/95",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-13-032",
+   "card": "ocg:garter-emergency-ball",
+   "number": "32/95",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-13-034",
+   "card": "ocg:the-aerial-flagship",
+   "number": "34/95",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-13-035",
+   "card": "ocg:zerobasehery",
+   "number": "35/95",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-13-036",
+   "card": "ocg:spicy-spiral",
+   "number": "36/95",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-13-038",
+   "card": "ocg:gigagrau",
+   "number": "38/95",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-13-043",
+   "card": "ocg:demonio-hachikanabo-kokujoukon",
+   "number": "43/95",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-13-044",
+   "card": "ocg:fortune-wind",
+   "number": "44/95",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-13-047",
+   "card": "ocg:wakamimeer",
+   "number": "47/95",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-13-051",
+   "card": "ocg:one-two-three-team-bomber-yeah",
+   "number": "51/95",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-13-053",
+   "card": "ocg:aqua-odottemita",
+   "number": "53/95",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-13-056",
+   "card": "ocg:gigantofushigidake",
+   "number": "56/95",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-13-039",
+   "card": "ocg:wappam-misfortune-demon-84",
+   "number": "39/95",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-13-s10",
+   "card": "ocg:infeldrange",
+   "number": "S10/S11",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dmrp-13-058",
+   "card": "ocg:tulk-unchained",
+   "number": "58/95",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-13-059",
+   "card": "ocg:re-cues-seeker-of-first-aid",
+   "number": "59/95",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-13-060",
+   "card": "ocg:vuotaru-red-attack-silver",
+   "number": "60/95",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-13-062",
+   "card": "ocg:nitvelous-spark",
+   "number": "62/95",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-13-063",
+   "card": "ocg:luna-stadium",
+   "number": "63/95",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-13-064",
+   "card": "ocg:ameizinger-heaven-armored-equipment",
+   "number": "64/95",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-13-065",
+   "card": "ocg:kamehara-backwater-beast",
+   "number": "65/95",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-13-067",
+   "card": "ocg:san-ki-ryo-ran",
+   "number": "67/95",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-13-069",
+   "card": "ocg:dead-wall-shadow-of-sin-tree",
+   "number": "69/95",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-13-070",
+   "card": "ocg:kirisaki-doji",
+   "number": "70/95",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-13-071",
+   "card": "ocg:jobseeking-man",
+   "number": "71/95",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-13-072",
+   "card": "ocg:fear-pianica",
+   "number": "72/95",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-13-073",
+   "card": "ocg:chukatsu-churis",
+   "number": "73/95",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-13-074",
+   "card": "ocg:gagan-rock",
+   "number": "74/95",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-13-075",
+   "card": "ocg:gyagal-marky",
+   "number": "75/95",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-13-076",
+   "card": "ocg:strong-fighter-flame-claw",
+   "number": "76/95",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-13-079",
+   "card": "ocg:yorosik-totem",
+   "number": "79/95",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-13-080",
+   "card": "ocg:fashion-nasuo",
+   "number": "80/95",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-13-084",
+   "card": "ocg:guard-in-the-shell",
+   "number": "84/95",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-13-083",
+   "card": "ocg:chimpanjy",
+   "number": "83/95",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-13-085",
+   "card": "ocg:gin-ga-shutsu-geki",
+   "number": "85/95",
+   "rarity": "Common"
+  }
+ ],
+ "pack": {
+  "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/packs/ocg/dmrp-13.webp",
+  "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/packs/ocg/thumbs/dmrp-13.webp",
+  "width": 223,
+  "height": 435,
+  "rights": "third-party, hosted",
+  "credit": "Takara Tomy",
+  "source": {
+   "name": "Takara Tomy",
+   "page": "https://dm.takaratomy.co.jp/product/dmrp13/",
+   "image": "https://dm.takaratomy.co.jp/wp-content/themes/dm2019/img/product/dmrp13/thumb.png",
+   "title_ja": "DMRP-13 デュエル・マスターズＴＣＧ 十王篇拡張パック第1弾 切札x鬼札 キングウォーズ!!!",
+   "type_ja": "拡張パック",
+   "retrieved": "2026-11-17"
+  },
+  "wiki": {
+   "file": "DMRP-13 pack.jpg",
+   "file_page": "https://duelmasters.fandom.com/wiki/File:DMRP-13_pack.jpg",
+   "page": "https://duelmasters.fandom.com/wiki/DMRP-13_Kirifuda_x_Onifuda_King_Wars!!!",
+   "revid": 607649,
+   "width": 518,
+   "height": 1047,
+   "licence": null,
+   "mirrored": false
+  },
+  "cutout": "clean",
+  "shape": "pack",
+  "cutout_url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/packs/ocg/cutouts/dmrp-13-300e811b.webp",
+  "cutout_thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/packs/ocg/cutouts/thumbs/dmrp-13-300e811b.webp",
+  "bbox": [
+   0.0135,
+   0,
+   0.9731,
+   1
+  ]
+ },
+ "format": "booster",
+ "format_source": {
+  "basis": "publisher-type",
+  "note": "拡張パック",
+  "url": "https://dm.takaratomy.co.jp/product/dmrp13/",
+  "retrieved": "2026-11-17"
+ }
+}

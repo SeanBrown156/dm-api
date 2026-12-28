@@ -1,0 +1,781 @@
+{
+ "id": "ocg:rockyrock",
+ "game": "ocg",
+ "faces": [
+  {
+   "name": {
+    "ja": {
+     "value": "ロッキーロック",
+     "status": "official"
+    },
+    "en": {
+     "value": "Rockyrock",
+     "status": "community"
+    }
+   },
+   "reading": "Rokkīrokku",
+   "type": "Gacharange Creature",
+   "civilizations": [
+    "Fire"
+   ],
+   "cost": 4,
+   "power": "1000",
+   "mana": null,
+   "races": [
+    "Beat Jockey",
+    "Wonderforce"
+   ],
+   "keywords": [],
+   "text": {
+    "ja": {
+     "value": "■ このクリーチャーがバトルゾーンを離れた時、GR召喚する。そのGRクリーチャーはタップしてバトルゾーンに出る。（GR召喚：自分の超GRの上から1枚目を、コストを支払ったものとして召喚する）\n（ゲーム開始時、GRクリーチャーは山札に含めず、自分の超GRに置き、バトルゾーン以外のゾーンに行った場合、超GRの一番下に戻す）",
+     "status": "official"
+    },
+    "en": {
+     "value": "■ When this creature leaves the battle zone, gacharange summon. That gacharange creature is put into the battle zone tapped. (Gacharange summon: Summon the top card of your super gacharange with its cost paid.)\n\n(At the start of the game, gacharange creatures aren't put into your deck and are put into your super gacharange, and if a gacharange creature would be put into a zone other than the battle zone, return them to the bottom of your super gacharange.)",
+     "status": "community"
+    }
+   }
+  }
+ ],
+ "printings": [
+  {
+   "id": "dmrp-09-023",
+   "game": "ocg",
+   "card": "ocg:rockyrock",
+   "set": "dmrp-09",
+   "lang": "ja",
+   "rarity": "Rare",
+   "artist": "KOUSAKU",
+   "flavor": {},
+   "number": "23/102",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/RP09/RP09-023-Rockyrock.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/RP09/RP09-023-Rockyrock.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/RP09/RP09-023-Rockyrock.webp",
+     "width": 1490,
+     "height": 2080,
+     "rights": "third-party, hosted",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "embeddable": true,
+     "printing": "dmrp-09-023",
+     "art_crop": {
+      "box": [
+       0.10067114,
+       0.07973103,
+       0.8,
+       0.39961575
+      ],
+      "focal_point": [
+       0.50067114,
+       0.27953891
+      ],
+      "status": "default",
+      "source": "Wolfvane (English proxies)",
+      "frame": "gr"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/257-DMRP-09-New-Zone-Was-Born-Super-GR-and-Orega-Ora/Dmrp9-23.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/257-DMRP-09-New-Zone-Was-Born-Super-GR-and-Orega-Ora/Dmrp9-23.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dmrp-09-023",
+     "path": "257 DMRP-09 New Zone Was Born! Super GR and Orega Ora!!/Dmrp9-23.png",
+     "art_crop": {
+      "box": [
+       0.10067114,
+       0.07973103,
+       0.8,
+       0.39961575
+      ],
+      "focal_point": [
+       0.50067114,
+       0.27953891
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "gr"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmrp09-023.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmrp09-023.jpg",
+     "id": "dmrp09-023",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.1,
+       0.08039648,
+       0.8,
+       0.39977974
+      ],
+      "focal_point": [
+       0.5,
+       0.28028635
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "gr"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmrp09/dmrp09-023.webp",
+     "id": "dmrp09-023",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "gr"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/f/f6/Dmrp9-23.jpg/revision/latest",
+     "file": "dmrp9-23.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dmrp-09-023",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "gr"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "R",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmrp09-023",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/RP09/RP09-023-Rockyrock.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/RP09/RP09-023-Rockyrock.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/RP09/RP09-023-Rockyrock.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "width": 1490,
+     "height": 2080
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmrp09-023.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmrp09-023.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "kousaku"
+  },
+  {
+   "id": "dmex-05-032",
+   "game": "ocg",
+   "card": "ocg:rockyrock",
+   "set": "dmex-05",
+   "lang": "ja",
+   "rarity": "Rare",
+   "artist": "KOUSAKU",
+   "flavor": {},
+   "number": "32/87",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/258-DMEX-05-100-New-Zone-Super-GR-Pack-100/Dmex5-32.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/258-DMEX-05-100-New-Zone-Super-GR-Pack-100/Dmex5-32.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dmex-05-032",
+     "path": "258 DMEX-05 100% New Zone! Super GR Pack 100/Dmex5-32.png",
+     "art_crop": {
+      "box": [
+       0.10067114,
+       0.07973103,
+       0.8,
+       0.39961575
+      ],
+      "focal_point": [
+       0.50067114,
+       0.27953891
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "gr"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmex05-032.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmex05-032.jpg",
+     "id": "dmex05-032",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.1,
+       0.08039648,
+       0.8,
+       0.39977974
+      ],
+      "focal_point": [
+       0.5,
+       0.28028635
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "gr"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmex05/dmex05-032.webp",
+     "id": "dmex05-032",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "gr"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/e/ee/Dmex5-32.jpg/revision/latest",
+     "file": "dmex5-32.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dmex-05-032",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "gr"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "R",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmex05-032",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/258-DMEX-05-100-New-Zone-Super-GR-Pack-100/Dmex5-32.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/258-DMEX-05-100-New-Zone-Super-GR-Pack-100/Dmex5-32.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "width": 745,
+     "height": 1041
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmex05-032.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmex05-032.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "kousaku"
+  },
+  {
+   "id": "dmbd-22-011",
+   "game": "ocg",
+   "card": "ocg:rockyrock",
+   "set": "dmbd-22",
+   "lang": "ja",
+   "rarity": "Rare",
+   "artist": "KOUSAKU",
+   "flavor": {},
+   "number": "11/25",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/348-DMBD-22-Chronicle-Dark-Side-Deck-Zero-Birth/Dmbd22-11.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/348-DMBD-22-Chronicle-Dark-Side-Deck-Zero-Birth/Dmbd22-11.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dmbd-22-011",
+     "path": "348 DMBD-22 Chronicle Dark Side Deck - Zero Birth/Dmbd22-11.png",
+     "art_crop": {
+      "box": [
+       0.10067114,
+       0.07973103,
+       0.8,
+       0.39961575
+      ],
+      "focal_point": [
+       0.50067114,
+       0.27953891
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "gr"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmbd22-011.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmbd22-011.jpg",
+     "id": "dmbd22-011",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.1,
+       0.08039648,
+       0.8,
+       0.39977974
+      ],
+      "focal_point": [
+       0.5,
+       0.28028635
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "gr"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmbd22/dmbd22-011.webp",
+     "id": "dmbd22-011",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "gr"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/a/a4/Dmbd22-11.jpg/revision/latest",
+     "file": "dmbd22-11.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dmbd-22-011",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "gr"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "R",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmbd22-011",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/348-DMBD-22-Chronicle-Dark-Side-Deck-Zero-Birth/Dmbd22-11.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/348-DMBD-22-Chronicle-Dark-Side-Deck-Zero-Birth/Dmbd22-11.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "width": 745,
+     "height": 1041
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmbd22-011.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmbd22-011.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "kousaku"
+  }
+ ],
+ "related": [],
+ "tags": [
+  "OCG",
+  "OCG Only",
+  "Gacharange Summon",
+  "Self Tapper",
+  "Leave Trigger"
+ ],
+ "images": [
+  {
+   "kind": "official-scan",
+   "lang": "ja",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/a/a4/Dmbd22-11.jpg/revision/latest",
+   "file": "dmbd22-11.jpg",
+   "width": 650,
+   "height": 908,
+   "rights": "third-party, linked",
+   "printing": "dmbd-22-011",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Masters Wiki",
+    "frame": "gr"
+   },
+   "orientation": "portrait"
+  }
+ ],
+ "source": {
+  "url": "https://duelmasters.fandom.com/wiki/Rockyrock",
+  "revid": 629430,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26"
+ },
+ "frame_classification": {
+  "status": "draft",
+  "method": "card-type-and-printing-date-v1",
+  "types": [
+   "gr"
+  ],
+  "printings": {
+   "dmrp-09-023": "gr",
+   "dmex-05-032": "gr",
+   "dmbd-22-011": "gr"
+  }
+ },
+ "layout": "portrait",
+ "layout_basis": "image",
+ "face": {
+  "img": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/RP09/RP09-023-Rockyrock.webp",
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/RP09/RP09-023-Rockyrock.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/RP09/RP09-023-Rockyrock.webp",
+   "width": 1490,
+   "height": 2080,
+   "rights": "third-party, hosted",
+   "source": "Wolfvane (English proxies)",
+   "credit": "Wolfvane",
+   "embeddable": true,
+   "printing": "dmrp-09-023",
+   "art_crop": {
+    "box": [
+     0.10067114,
+     0.07973103,
+     0.8,
+     0.39961575
+    ],
+    "focal_point": [
+     0.50067114,
+     0.27953891
+    ],
+    "status": "default",
+    "source": "Wolfvane (English proxies)",
+    "frame": "gr"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/RP09/RP09-023-Rockyrock.webp",
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/RP09/RP09-023-Rockyrock.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/RP09/RP09-023-Rockyrock.webp",
+   "width": 1490,
+   "height": 2080,
+   "rights": "third-party, hosted",
+   "source": "Wolfvane (English proxies)",
+   "credit": "Wolfvane",
+   "embeddable": true,
+   "printing": "dmrp-09-023",
+   "art_crop": {
+    "box": [
+     0.10067114,
+     0.07973103,
+     0.8,
+     0.39961575
+    ],
+    "focal_point": [
+     0.50067114,
+     0.27953891
+    ],
+    "status": "default",
+    "source": "Wolfvane (English proxies)",
+    "frame": "gr"
+   },
+   "orientation": "portrait"
+  },
+  "ja": {
+   "kind": "official-scan",
+   "lang": "ja",
+   "host": "dm.takaratomy.co.jp",
+   "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmrp09-023.jpg",
+   "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmrp09-023.jpg",
+   "id": "dmrp09-023",
+   "source": "Takara Tomy",
+   "credit": "Takara Tomy",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": [
+     0.1,
+     0.08039648,
+     0.8,
+     0.39977974
+    ],
+    "focal_point": [
+     0.5,
+     0.28028635
+    ],
+    "status": "default",
+    "source": "Takara Tomy",
+    "frame": "gr"
+   }
+  },
+  "rarity": "Rare",
+  "foil": "none",
+  "lazy": false,
+  "printing": "dmrp-09-023",
+  "jaPrinting": "dmrp-09-023"
+ },
+ "rulings": [
+  {
+   "id": "41749",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/41749/",
+   "date": "2022-08-05",
+   "verdict": "no",
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "No. The attacked creature was sealed during the turn player's effect resolution, so the attack was cancelled and the non-turn player has no chance to declare the ability's use.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "相手は≪終焉の覚醒者 レッドゾーンBSR≫で自分のタップ状態の《ロッキーロック》に攻撃し、その「攻撃する時」の能力で、攻撃していた《ロッキーロック》を封印しました。\nこの時、自分は《終断χ ベガスランチャー》の「ニンジャストライク」を使えますか？",
+    "en": {
+     "value": "The opponent attacked my tapped 《Rockyrock》 with ≪Redzone Basara, Final Awakened≫, and with its \"when this creature attacks\" ability, sealed the 《Rockyrock》 that was being attacked.\nIn this case, can I use \"Ninja Strike\" of 《Vegaslauncher, Final Forbidden Kai》?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "いいえ、使えません。「ニンジャストライク」や「革命０トリガー」など、非公開ゾーンでトリガーする能力を使うには、使用宣言を行う必要があります。今回の場合、ターン・プレイヤーの効果解決中に攻撃先のクリーチャーが封印されたので、その攻撃は中止され、非ターン・プレイヤーは能力の使用宣言を行うことができません。\n（総合ルール　505.6a 506.1）",
+    "en": {
+     "value": "No, you cannot. To use an ability that triggers from a hidden zone, such as \"Ninja Strike\" or \"Revolution 0 Trigger\", you must declare its use. In this case, the creature being attacked was sealed while the turn player's effect was resolving, so that attack was cancelled, and the non-turn player cannot declare the use of the ability.\n(Comprehensive Rules 505.6a 506.1)",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:vegaslauncher-final-forbidden-kai",
+    "ocg:bolshack-dogiragon"
+   ]
+  },
+  {
+   "id": "41748",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/41748/",
+   "date": "2022-08-05",
+   "verdict": "yes",
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "Yes. Although the attack is cancelled when the attacked creature is sealed, an ability that has already triggered still resolves.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "バトルゾーンに自分の《邪王来混沌三眼鬼》がいる状況で、相手は≪終焉の覚醒者 レッドゾーンBSR≫で自分のタップ状態の《ロッキーロック》に攻撃し、その「攻撃する時」の能力で、攻撃していた《ロッキーロック》を封印しました。\nこの時、自分は《邪王来混沌三眼鬼》の「クリーチャーが攻撃する時」の能力を使えますか？",
+    "en": {
+     "value": "While you have 《Chaos Vi Na Shura》 in the battle zone, your opponent attacks your tapped 《Rockyrock》 with 《Redzone Basara, Final Awakened》, and with its \"when attacking\" ability, seals the attacked 《Rockyrock》. In this case, can you use the \"when a creature attacks\" ability of 《Chaos Vi Na Shura》?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "はい、使えます。攻撃先のクリーチャーが封印されたことで、その攻撃は中止されますが、その場合でもすでにトリガーしている能力は解決します。\n（総合ルール　505.6a）",
+    "en": {
+     "value": "Yes, you can. Because the creature being attacked was sealed, that attack is cancelled, but even so, abilities that have already triggered are resolved.\n(Comprehensive Rules 505.6a)",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:chaos-vi-na-shura"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《邪王来混沌三眼鬼》",
+     "url": "https://dmwiki.net/%E3%80%8A%E9%82%AA%E7%8E%8B%E6%9D%A5%E6%B7%B7%E6%B2%8C%E4%B8%89%E7%9C%BC%E9%AC%BC%E3%80%8B",
+     "by": "similarity"
+    }
+   ]
+  },
+  {
+   "id": "32486",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/32486/",
+   "date": "2019-09-30",
+   "verdict": null,
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "It is left to the judge's decision on the spot.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "自分のバトルゾーンに封印されたGRクリーチャーが11体いて、相手に《百発人形マグナム》がいます。自分が《パラリラ・セーリング》を唱えてGR召喚で《ロッキーロック》が出ますが、《百発人形マグナム》の効果で破壊されて超GRに戻った後、《ロッキーロック》の効果でGR召喚するとまた《ロッキーロック》が出て《百発人形マグナム》の効果で破壊され・・・と無限ループになりますが、どのように止めればいいでしょうか？",
+    "en": {
+     "value": "I have 11 sealed GR creatures in my battle zone, and my opponent has 《Magnum, Allshot Puppet》. I cast 《Paralira Sailing》 and 《Rockyrock》 comes out from the GR summon, but it is destroyed by the effect of 《Magnum, Allshot Puppet》 and returns to the Super GR deck. Then, when I GR summon with the effect of 《Rockyrock》, 《Rockyrock》 comes out again and is destroyed by the effect of 《Magnum, Allshot Puppet》, and so on, resulting in an infinite loop. How should this be stopped?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "その場のジャッジ判断でお願いします。",
+    "en": {
+     "value": "Please follow the judge's decision on the spot.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:magnum-allshot-puppet",
+    "ocg:paralira-sailing"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《百発人形マグナム》",
+     "url": "https://dmwiki.net/%E3%80%8A%E7%99%BE%E7%99%BA%E4%BA%BA%E5%BD%A2%E3%83%9E%E3%82%B0%E3%83%8A%E3%83%A0%E3%80%8B",
+     "by": "citation"
+    }
+   ]
+  }
+ ]
+}

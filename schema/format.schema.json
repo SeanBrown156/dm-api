@@ -1,0 +1,516 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://duelsurfer.com/schema/v1/format.schema.json",
+  "title": "Format",
+  "description": "A Duel Masters format, official or community, past or present: its card pool, deck size, zones and restrictions as the publisher or organiser published them. Formats whose restrictions are an official list (the OCG Hall of Fame, Play's DP/AD Hall of Fame) point to it with ban_list; the list itself is regulations.json / hall-of-fame.json. Unconfirmed rules are null and named in unconfirmed. Data only; website/deck-builder/rules and DM Agent apply it.",
+  "type": "object",
+  "required": [
+    "id",
+    "game",
+    "name",
+    "status",
+    "pool",
+    "deck_size",
+    "banned",
+    "limits",
+    "sources"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "game": {
+      "enum": [
+        "ocg",
+        "tcg",
+        "kaijudo",
+        "plays"
+      ]
+    },
+    "name": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "status": {
+      "description": "official-current: run by the publisher today. official-retired: a publisher format no longer run (or the game's official play has ended). community-active: a fan or organiser format still played. community-archived: a fan format no longer played.",
+      "enum": [
+        "official-current",
+        "official-retired",
+        "community-active",
+        "community-archived"
+      ]
+    },
+    "kind": {
+      "description": "How the format is played: constructed (bring a deck), limited (build from product opened at the event), multiplayer (constructed, more than two players).",
+      "enum": [
+        "constructed",
+        "limited",
+        "multiplayer"
+      ]
+    },
+    "introduced": {
+      "description": "First day the format applied (YYYY, YYYY-MM or YYYY-MM-DD), or null when unknown.",
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "retired": {
+      "description": "Last day, or when it stopped being run; null while it is current or when unknown.",
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "updated": {
+      "description": "Date of the organiser's list.",
+      "type": "string"
+    },
+    "players": {
+      "type": "object",
+      "properties": {
+        "min": {
+          "type": "integer"
+        },
+        "max": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "pool": {
+      "description": "Which cards are legal: every card of the game (all), those first printed by a date (first_printed_by), or named sets (sets). also: another game's cards allowed as well (TCG+). rotating: the pool changes with releases (see blocks.json, new-division.json). cards: how many that is in the API.",
+      "type": "object",
+      "properties": {
+        "all": {
+          "type": "boolean"
+        },
+        "first_printed_by": {
+          "type": "string"
+        },
+        "note": {
+          "type": "string"
+        },
+        "cards": {
+          "type": "integer"
+        },
+        "sets": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "rotating": {
+          "type": "boolean"
+        },
+        "promo_years": {
+          "description": "With sets: promo cards of these product years (Y1, Y2) are also legal.",
+          "type": "array",
+          "items": {
+            "type": "integer"
+          }
+        },
+        "promo_sets": {
+          "description": "With sets: Kaijudo promo cards numbered by these set numbers (13 = 13PRM) are also legal.",
+          "type": "array",
+          "items": {
+            "type": "integer"
+          }
+        },
+        "also": {
+          "type": "object",
+          "required": [
+            "game"
+          ],
+          "properties": {
+            "game": {
+              "enum": [
+                "ocg",
+                "tcg",
+                "kaijudo",
+                "plays"
+              ]
+            },
+            "first_printed_by": {
+              "type": "string"
+            },
+            "promo_years": {
+              "description": "With first_printed_by: promo cards of these product years (Y1, Y2) are also legal, since a promo's own date is not on the wiki.",
+              "type": "array",
+              "items": {
+                "type": "integer"
+              }
+            },
+            "note": {
+              "type": "string"
+            },
+            "cards": {
+              "type": "integer"
+            }
+          },
+          "additionalProperties": false
+        },
+        "excluded_sets": {
+          "description": "With all: sets left out of the pool (Community: Eye of the Storm).",
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "deck_size": {
+      "description": "Main deck size; max null: no maximum.",
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "min": {
+          "type": "integer"
+        },
+        "max": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "copies": {
+      "description": "Most copies of one card in a deck unless a list says otherwise; null when not confirmed.",
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "zones": {
+      "description": "Extra zones: hyperspatial_max (null: not confirmed), gr (none, 0-or-12, or null), start_of_game (cards that begin the game outside the deck allowed).",
+      "type": "object",
+      "properties": {
+        "hyperspatial_max": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "gr": {
+          "enum": [
+            "none",
+            "0-or-12",
+            null
+          ]
+        },
+        "start_of_game": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "note": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "ban_list": {
+      "description": "Which list restricts cards: ocg-hall-of-fame (regulations.json), plays-dp or plays-ad (plays/hall-of-fame.json), own (banned/limits/choose_one here), none (no restrictions), or null when not confirmed.",
+      "enum": [
+        "ocg-hall-of-fame",
+        "plays-dp",
+        "plays-ad",
+        "own",
+        "none",
+        null
+      ]
+    },
+    "banned": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/entry"
+      }
+    },
+    "limits": {
+      "description": "At most `copies` of each of these cards.",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "copies",
+          "cards"
+        ],
+        "properties": {
+          "copies": {
+            "type": "integer"
+          },
+          "cards": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/entry"
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "choose_one": {
+      "description": "A group from which a deck may hold `copies` of one card only (Classic 05's お助けカード).",
+      "type": "object",
+      "required": [
+        "copies",
+        "cards"
+      ],
+      "properties": {
+        "copies": {
+          "type": "integer"
+        },
+        "note": {
+          "type": "string"
+        },
+        "cards": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/entry"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "substitutes": {
+      "description": "Cards of another game a deck may hold in place of one of this game's (DMF's Japanese originals). A substitute is played as its `for` card: that card's text, and it counts as that card for limits.",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "card",
+          "name",
+          "for"
+        ],
+        "properties": {
+          "card": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "name": {
+            "type": "string"
+          },
+          "for": {
+            "$ref": "#/$defs/entry"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "substitutes_note": {
+      "type": "string"
+    },
+    "outside_cards": {
+      "description": "Cards of another game a deck of this format may hold as themselves (TCG+'s OCG exclusives), with the set and this game's adjusted version where one was released.",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "card",
+          "name",
+          "game"
+        ],
+        "properties": {
+          "card": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "name": {
+            "type": "string"
+          },
+          "game": {
+            "enum": [
+              "ocg",
+              "tcg",
+              "kaijudo",
+              "plays"
+            ]
+          },
+          "set": {
+            "type": "string"
+          },
+          "adjusted": {
+            "oneOf": [
+              {
+                "$ref": "#/$defs/entry"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "special_rules": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "event_structure": {
+      "type": "string"
+    },
+    "checkable": {
+      "description": "Whether DM Agent's check_deck can validate a deck for it. false: listed, but check_deck says it can't validate.",
+      "type": "boolean"
+    },
+    "rule_gaps": {
+      "description": "Rules that decide what a legal deck is (deck size, copies, restrictions, card pool) and that no source confirms. A format with any rule gap is not buildable: the deck builder does not offer it and check_deck does not certify it.",
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "unconfirmed": {
+      "description": "Facts that could not be confirmed from a source and do not change what a legal deck is (dates, whether a format is still played). Rules go in rule_gaps.",
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "history": {
+      "description": "Earlier versions of the list, oldest first; each applied from its date until the next (the last until `updated`). substitutes: whether the substitute rule was in force.",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "updated",
+          "deck_size",
+          "banned",
+          "limits",
+          "source"
+        ],
+        "properties": {
+          "updated": {
+            "type": "string"
+          },
+          "deck_size": {
+            "type": [
+              "object",
+              "null"
+            ]
+          },
+          "banned": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/entry"
+            }
+          },
+          "limits": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "copies",
+                "cards"
+              ],
+              "properties": {
+                "copies": {
+                  "type": "integer"
+                },
+                "cards": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/$defs/entry"
+                  }
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "substitutes": {
+            "type": "boolean"
+          },
+          "source": {
+            "type": "string"
+          },
+          "excluded_sets": {
+            "description": "Sets left out of the pool from this date.",
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "note": {
+            "type": "string"
+          },
+          "sources": {
+            "description": "Every source for this entry when more than one; source holds the first.",
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "url"
+        ],
+        "properties": {
+          "url": {
+            "type": "string"
+          },
+          "credit": {
+            "type": "string"
+          },
+          "date": {
+            "type": "string"
+          },
+          "note": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "notes": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "entry": {
+      "type": "object",
+      "required": [
+        "card",
+        "name"
+      ],
+      "properties": {
+        "card": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "name": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

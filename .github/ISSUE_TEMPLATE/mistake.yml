@@ -1,0 +1,22 @@
+name: Something's wrong with a card
+description: Wrong text, a missing printing, a bad picture or a missing credit
+labels: [data]
+body:
+  - type: input
+    id: address
+    attributes:
+      label: The card's address
+      placeholder: https://api.duelsurfer.com/v1/ocg/cards/aqua-surfer.json
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What's wrong, and what should it say?
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Where did you see the right answer?
+      description: The printed card, an official page or a wiki page

@@ -1,0 +1,702 @@
+{
+ "id": "ocg:django-nyanz",
+ "game": "ocg",
+ "faces": [
+  {
+   "name": {
+    "ja": {
+     "value": "ジャンゴ・ニャーンズ",
+     "status": "official"
+    },
+    "en": {
+     "value": "Django Nyanz",
+     "status": "community"
+    }
+   },
+   "reading": null,
+   "type": "Neo Creature",
+   "civilizations": [
+    "Nature"
+   ],
+   "cost": 6,
+   "power": "6000",
+   "mana": 1,
+   "races": [
+    "Jokers"
+   ],
+   "keywords": [
+    "Neo Evolution",
+    "Jokers Change",
+    "Double Breaker"
+   ],
+   "text": {
+    "ja": {
+     "value": "■ NEO進化：自分のジョーカーズ・クリーチャー1体の上に置いてもよい。（クリーチャーが下にあれば、これをNEO進化クリーチャーとして扱う）\n\n■ Jチェンジ8（このクリーチャーが攻撃する時、このクリーチャーと自分のマナゾーンにあるコスト8以下のジョーカーズ1体を入れ替えてもよい）\n\n■ W・ブレイカー(このクリーチャーはシールドを2つブレイクする)\n\n■ このクリーチャーがバトルゾーンを離れた時、そのターン、自分のクリーチャー1体のパワーは+5000され、シールドをさらに1つブレイクする。",
+     "status": "official"
+    },
+    "en": {
+     "value": "■ Neo Evolution: You may put it on one of your jokers creatures. (If a creature is under it, treat it as a Neo Evolution Creature.)\n\n■ Jokers Change 8 (When this creature attacks, you may switch this creature with a Jokers creature that costs 8 or less from your mana zone.)\n\n■ Double breaker (This creature breaks 2 shields.)\n\n■ When this creature leaves the battle zone, one of your creatures gets +5000 power and breaks an additional shield until the end of the turn.",
+     "status": "community"
+    }
+   }
+  }
+ ],
+ "printings": [
+  {
+   "id": "dmrp-07-024",
+   "game": "ocg",
+   "card": "ocg:django-nyanz",
+   "set": "dmrp-07",
+   "lang": "ja",
+   "rarity": "Rare",
+   "artist": "MATSUMOTO EIGHT",
+   "flavor": {},
+   "number": "24/94",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/RP07/RP07-024-Django-Nyanz.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/RP07/RP07-024-Django-Nyanz.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/RP07/RP07-024-Django-Nyanz.webp",
+     "width": 1490,
+     "height": 2080,
+     "rights": "third-party, hosted",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "embeddable": true,
+     "printing": "dmrp-07-024",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Wolfvane (English proxies)",
+      "frame": "unknown"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/247-DMRP-07-Ghira-Ghira-Ghiramessiah-and-Finaling-QX/Dmrp7-24.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/247-DMRP-07-Ghira-Ghira-Ghiramessiah-and-Finaling-QX/Dmrp7-24.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dmrp-07-024",
+     "path": "247 DMRP-07 Ghira Ghira Ghiramessiah and Finaling QX!!/Dmrp7-24.png",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "unknown"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmrp07-024.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmrp07-024.jpg",
+     "id": "dmrp07-024",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Takara Tomy",
+      "frame": "unknown"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmrp07/dmrp07-024.webp",
+     "id": "dmrp07-024",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "unknown"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/7/72/Dmrp7-24.jpg/revision/latest",
+     "file": "dmrp7-24.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dmrp-07-024",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "unknown"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "R",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmrp07-024",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/RP07/RP07-024-Django-Nyanz.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/RP07/RP07-024-Django-Nyanz.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/RP07/RP07-024-Django-Nyanz.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "width": 1490,
+     "height": 2080
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmrp07-024.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmrp07-024.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "matsumoto-eight"
+  },
+  {
+   "id": "dmbd-07-a8",
+   "game": "ocg",
+   "card": "ocg:django-nyanz",
+   "set": "dmbd-07",
+   "lang": "ja",
+   "rarity": "Rare",
+   "artist": "Shosuke",
+   "flavor": {},
+   "number": "a8/14",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/249-DMBD-07-Behold-Twin-Hero-Deck-80-Jokers-Deluxe-VS-Calibur-Saga/Dmbd7a-8.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/249-DMBD-07-Behold-Twin-Hero-Deck-80-Jokers-Deluxe-VS-Calibur-Saga/Dmbd7a-8.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dmbd-07-a8",
+     "path": "249 DMBD-07 Behold!! Twin Hero Deck 80 - Jokers Deluxe VS Calibur Saga/Dmbd7a-8.png",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "unknown"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/c/c1/Dmbd7a-8.jpg/revision/latest",
+     "file": "dmbd7a-8.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dmbd-07-a8",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "unknown"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "R",
+    "source": {
+     "url": "https://duelmasters.fandom.com/wiki/Django_Nyanz",
+     "revid": 593593,
+     "licence": "CC-BY-SA",
+     "retrieved": "2026-12-26",
+     "credit": "Duel Masters Wiki rarity \"Rare\", read as R (4751 of 4782 printings with that rarity have R on Takara Tomy); Takara Tomy lists no code for this printing"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/249-DMBD-07-Behold-Twin-Hero-Deck-80-Jokers-Deluxe-VS-Calibur-Saga/Dmbd7a-8.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/249-DMBD-07-Behold-Twin-Hero-Deck-80-Jokers-Deluxe-VS-Calibur-Saga/Dmbd7a-8.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "width": 745,
+     "height": 1041
+    },
+    "ja": {
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/c/c1/Dmbd7a-8.jpg/revision/latest",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "width": 650,
+     "height": 908
+    }
+   },
+   "illustrator": "shosuke"
+  },
+  {
+   "id": "promotional-p82-y17",
+   "game": "ocg",
+   "card": "ocg:django-nyanz",
+   "set": "promotional",
+   "lang": "ja",
+   "rarity": "Rare",
+   "artist": "MATSUMOTO EIGHT",
+   "flavor": {},
+   "number": "P82/Y17",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/213-Japanese-Promotional-Cards-Gallery-Year-16-20/Dm-p82-y17.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/213-Japanese-Promotional-Cards-Gallery-Year-16-20/Dm-p82-y17.webp",
+     "width": 745,
+     "height": 1028,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "promotional-p82-y17",
+     "path": "213 Japanese Promotional Cards Gallery (Year 16-20)/Dm-p82-y17.png",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "unknown"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/promoy17-082.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/promoy17-082.jpg",
+     "id": "promoy17-082",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Takara Tomy",
+      "frame": "unknown"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/promoy17/promoy17-082.webp",
+     "id": "promoy17-082",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "unknown"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/d/d3/Dm-p82-y17.jpg/revision/latest",
+     "file": "Dm-p82-y17.jpg",
+     "width": 392,
+     "height": 541,
+     "rights": "third-party, linked",
+     "printing": "promotional-p82-y17",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "unknown"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "R",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=promoy17-082",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/213-Japanese-Promotional-Cards-Gallery-Year-16-20/Dm-p82-y17.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/213-Japanese-Promotional-Cards-Gallery-Year-16-20/Dm-p82-y17.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "width": 745,
+     "height": 1028
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/promoy17-082.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/promoy17-082.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "matsumoto-eight"
+  }
+ ],
+ "related": [
+  {
+   "id": "plays:django-nyanz",
+   "relation": "same-card",
+   "differs": [
+    "text",
+    "text-numbers"
+   ],
+   "verified": false
+  }
+ ],
+ "tags": [
+  "OCG",
+  "OCG Only",
+  "Increase Power",
+  "Additional Break",
+  "Leave Trigger"
+ ],
+ "images": [
+  {
+   "kind": "official-scan",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/7/72/Dmrp7-24.jpg/revision/latest",
+   "file": "dmrp7-24.jpg",
+   "width": 650,
+   "height": 908,
+   "rights": "third-party, linked",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Masters Wiki",
+    "frame": "unknown"
+   },
+   "orientation": "portrait"
+  },
+  {
+   "kind": "artwork",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/c/c2/Jungo_Nyanz_artwork.jpg/revision/latest",
+   "file": "Jungo Nyanz artwork.jpg",
+   "width": 1000,
+   "height": 938,
+   "rights": "third-party, linked",
+   "credit": "Artwork by MATSUMOTO EIGHT",
+   "art_crop": {
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "focal_point": [
+     0.5,
+     0.5
+    ],
+    "status": "artwork",
+    "source": "Duel Masters Wiki",
+    "frame": "artwork"
+   },
+   "orientation": "landscape"
+  },
+  {
+   "kind": "artwork",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/4/41/Django_Nyanz_and_Bonto_Plantbo_artwork.jpg/revision/latest",
+   "file": "Django Nyanz and Bonto Plantbo artwork.jpg",
+   "width": 995,
+   "height": 689,
+   "rights": "third-party, linked",
+   "credit": "Artwork by Shosuke",
+   "art_crop": {
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "focal_point": [
+     0.5,
+     0.5
+    ],
+    "status": "artwork",
+    "source": "Duel Masters Wiki",
+    "frame": "artwork"
+   },
+   "orientation": "landscape"
+  }
+ ],
+ "source": {
+  "url": "https://duelmasters.fandom.com/wiki/Django_Nyanz",
+  "revid": 593593,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26"
+ },
+ "aliases": [
+  {
+   "value": "Django",
+   "lang": "en",
+   "kind": "short"
+  },
+  {
+   "value": "Nyanz",
+   "lang": "en",
+   "kind": "short"
+  }
+ ],
+ "frame_classification": {
+  "status": "draft",
+  "method": "card-type-and-printing-date-v1",
+  "types": [
+   "unknown"
+  ],
+  "printings": {
+   "dmrp-07-024": "unknown",
+   "dmbd-07-a8": "unknown",
+   "promotional-p82-y17": "unknown"
+  }
+ },
+ "layout": "portrait",
+ "layout_basis": "image",
+ "face": {
+  "img": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/RP07/RP07-024-Django-Nyanz.webp",
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/RP07/RP07-024-Django-Nyanz.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/RP07/RP07-024-Django-Nyanz.webp",
+   "width": 1490,
+   "height": 2080,
+   "rights": "third-party, hosted",
+   "source": "Wolfvane (English proxies)",
+   "credit": "Wolfvane",
+   "embeddable": true,
+   "printing": "dmrp-07-024",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Wolfvane (English proxies)",
+    "frame": "unknown"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/RP07/RP07-024-Django-Nyanz.webp",
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/RP07/RP07-024-Django-Nyanz.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/RP07/RP07-024-Django-Nyanz.webp",
+   "width": 1490,
+   "height": 2080,
+   "rights": "third-party, hosted",
+   "source": "Wolfvane (English proxies)",
+   "credit": "Wolfvane",
+   "embeddable": true,
+   "printing": "dmrp-07-024",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Wolfvane (English proxies)",
+    "frame": "unknown"
+   },
+   "orientation": "portrait"
+  },
+  "ja": {
+   "kind": "official-scan",
+   "lang": "ja",
+   "host": "dm.takaratomy.co.jp",
+   "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmrp07-024.jpg",
+   "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmrp07-024.jpg",
+   "id": "dmrp07-024",
+   "source": "Takara Tomy",
+   "credit": "Takara Tomy",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Takara Tomy",
+    "frame": "unknown"
+   }
+  },
+  "rarity": "Rare",
+  "foil": "none",
+  "lazy": false,
+  "printing": "dmrp-07-024",
+  "jaPrinting": "dmrp-07-024"
+ },
+ "rulings": [
+  {
+   "id": "32482",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/32482/",
+   "date": "2019-09-30",
+   "verdict": null,
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "Neither; Jokers Change cannot be used because the swap cannot be completed, since 《Yadoc, Beast Army》 would put 《Jhot Gun Joragon》 into the mana zone, so the attack continues with 《Django Nyanz》.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "GRクリーチャーからNEO進化した《ジャンゴ・ニャーンズ》のアタック時、マナゾーンが6枚でJチェンジでマナから《ジョット・ガン・ジョラゴン》を出そうとして同時に入れ替わりますが、相手に《獣軍隊 ヤドック》がいるとマナの枚数をチェックするタイミングと、マナに置いたGRクリーチャーがGRゾーンに移動するタイミングはどちらが先になりますか？",
+    "en": {
+     "value": "When 《Django Nyanz》, which was Neo Evolution'd from a GR creature, attacks with 6 cards in the mana zone, and Jokers Change is used to put 《Jhot Gun Joragon》 from the mana zone and they swap at the same time, if the opponent has 《Yadoc, Beast Army》, which comes first: the timing at which the number of cards in the mana zone is checked, or the timing at which the GR creature placed in the mana zone moves to the GR zone?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "Jチェンジを行う場合は完全に入れ換わる必要があります。今回の場合、入れ換わるはずの《ジョット・ガン・ジョラゴン》はマナよりコストが大きいため、《獣軍隊 ヤドック》の効果でマナに置かれてしまい、入れ換わることができないのでJチェンジが行えません。Jチェンジが行えないため、攻撃クリーチャーでのアタック続行となります。",
+    "en": {
+     "value": "When you use Jokers Change, the swap must be completed fully. In this case, the 《Jhot Gun Joragon》 that is supposed to be swapped in has a higher cost than the mana, so because of the effect of 《Yadoc, Beast Army》 it would be put into the mana zone, and the swap cannot be completed, so Jokers Change cannot be used. Since Jokers Change cannot be used, the attack continues with the attacking creature.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:jhot-gun-joragon",
+    "ocg:yadoc-beast-army",
+    "ocg:caddy-beetle"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《獣軍隊 ヤドック》",
+     "url": "https://dmwiki.net/%E3%80%8A%E7%8D%A3%E8%BB%8D%E9%9A%8A+%E3%83%A4%E3%83%89%E3%83%83%E3%82%AF%E3%80%8B",
+     "by": "citation"
+    }
+   ]
+  },
+  {
+   "id": "32337",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/32337/",
+   "date": "2019-09-20",
+   "verdict": null,
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": 3,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "The ability still applies, because although the \"end of the turn\" timing has begun, that turn has not completely ended until all processing finishes and the turn changes.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "《ジョリー・ザ・ジョルネード》のマスターJトルネードで《ジャンゴ・ニャーンズ》を手札に戻しました。ターンの終わりを過ぎていますが、「そのターン」で始まる能力はどうなりますか？",
+    "en": {
+     "value": "I returned 《Django Nyanz》 to my hand with the Master J Tornado of 《Jolly the Jornado》. The \"end of the turn\" has already passed, so what happens to an ability that begins with \"that turn\"?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "「ターンの終わり」というタイミングの始まりは過ぎていますが、そのターンはまだ完全に終わっていません。すべての処理が終わってターンが移り変わる時、「そのターン」で示された能力は完全になくなります。",
+    "en": {
+     "value": "The start of the timing called \"the end of the turn\" has passed, but that turn has not completely ended yet. When all processing is finished and the turn changes over, the ability indicated by \"that turn\" disappears completely.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:jolly-the-jornado"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《ジョリー・ザ・ジョルネード》",
+     "url": "https://dmwiki.net/%E3%80%8A%E3%82%B8%E3%83%A7%E3%83%AA%E3%83%BC%E3%83%BB%E3%82%B6%E3%83%BB%E3%82%B8%E3%83%A7%E3%83%AB%E3%83%8D%E3%83%BC%E3%83%89%E3%80%8B",
+     "by": "citation"
+    }
+   ]
+  }
+ ]
+}

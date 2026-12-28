@@ -1,0 +1,256 @@
+{
+ "id": "kaijudo:moorna-gatling-dragon",
+ "game": "kaijudo",
+ "faces": [
+  {
+   "name": {
+    "en": {
+     "value": "Moorna, Gatling Dragon",
+     "status": "official"
+    }
+   },
+   "reading": null,
+   "type": "Creature",
+   "civilizations": [
+    "Fire"
+   ],
+   "cost": 7,
+   "power": "7000",
+   "mana": 1,
+   "races": [
+    "Armored Dragon"
+   ],
+   "keywords": [
+    "Double Breaker"
+   ],
+   "text": {
+    "en": {
+     "value": "Double Breaker (This creature breaks 2 shields.)\n\nTwin Cannons — This creature can attack untapped creatures.",
+     "status": "official"
+    }
+   }
+  }
+ ],
+ "printings": [
+  {
+   "id": "rise-of-the-duel-masters-120",
+   "game": "kaijudo",
+   "card": "kaijudo:moorna-gatling-dragon",
+   "set": "rise-of-the-duel-masters",
+   "lang": "en",
+   "rarity": "Very Rare",
+   "artist": "Wayne Reynolds",
+   "flavor": {
+    "en": {
+     "value": "Ray: \"Wow, who's your friend?\"\n Bob: \"Moorna. And she's not my friend, she's my sister.\"",
+     "status": "official"
+    }
+   },
+   "number": "120/165",
+   "variant": null,
+   "images": [
+    {
+     "kind": "official-en",
+     "lang": "en",
+     "host": "www.kaijudochannel.com",
+     "url": "http://www.kaijudochannel.com/images/cards/Moorna,_Gatling_Dragon.png",
+     "width": 308,
+     "height": 430,
+     "source": "Kaijudo Channel",
+     "credit": "Kaijudo Channel",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.10064935,
+       0.2,
+       0.82142857,
+       0.36976744
+      ],
+      "focal_point": [
+       0.51136364,
+       0.38488372
+      ],
+      "status": "default",
+      "source": "Kaijudo Channel",
+      "frame": "creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "face": {
+    "en": {
+     "url": "http://www.kaijudochannel.com/images/cards/Moorna,_Gatling_Dragon.png",
+     "kind": "official-en",
+     "lang": "en",
+     "source": "Kaijudo Channel",
+     "credit": "Kaijudo Channel",
+     "width": 308,
+     "height": 430
+    },
+    "ja": null
+   },
+   "illustrator": "wayne-reynolds"
+  },
+  {
+   "id": "triple-strike-018",
+   "game": "kaijudo",
+   "card": "kaijudo:moorna-gatling-dragon",
+   "set": "triple-strike",
+   "lang": "en",
+   "rarity": "Very Rare",
+   "artist": "Wayne Reynolds",
+   "flavor": {},
+   "number": "18/22",
+   "variant": null,
+   "images": [
+    {
+     "kind": "official-en",
+     "lang": "en",
+     "source": "Kaijudo Wiki",
+     "host": "kaijudo.fandom.com",
+     "url": "https://static.wikia.nocookie.net/kaijudo/images/7/71/Moorna%2C_Gatling_Dragon_%288TRI%29.png/revision/latest",
+     "file": "Moorna, Gatling Dragon (8TRI).png",
+     "width": 310,
+     "height": 430,
+     "rights": "third-party, linked",
+     "printing": "triple-strike-018",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Kaijudo Wiki",
+      "frame": "creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "face": {
+    "en": {
+     "url": "https://static.wikia.nocookie.net/kaijudo/images/7/71/Moorna%2C_Gatling_Dragon_%288TRI%29.png/revision/latest",
+     "kind": "official-en",
+     "lang": "en",
+     "source": "Kaijudo Wiki",
+     "width": 310,
+     "height": 430
+    },
+    "ja": null
+   },
+   "illustrator": "wayne-reynolds"
+  }
+ ],
+ "related": [
+  {
+   "id": "ocg:gatling-skyterror",
+   "relation": "similar",
+   "evidence": [
+    "text"
+   ],
+   "differs": [
+    "name",
+    "text",
+    "race"
+   ],
+   "verified": false
+  }
+ ],
+ "tags": [
+  "Can Attack Untapped Creatures"
+ ],
+ "images": [
+  {
+   "kind": "official-en",
+   "lang": "en",
+   "source": "Kaijudo Wiki",
+   "host": "kaijudo.fandom.com",
+   "url": "https://static.wikia.nocookie.net/kaijudo/images/7/71/Moorna%2C_Gatling_Dragon_%288TRI%29.png/revision/latest",
+   "file": "Moorna, Gatling Dragon (8TRI).png",
+   "width": 310,
+   "height": 430,
+   "rights": "third-party, linked",
+   "printing": "triple-strike-018",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Kaijudo Wiki",
+    "frame": "creature"
+   },
+   "orientation": "portrait"
+  }
+ ],
+ "source": {
+  "url": "https://kaijudo.fandom.com/wiki/Moorna%2C_Gatling_Dragon",
+  "revid": 49918,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26"
+ },
+ "aliases": [
+  {
+   "value": "Moorna",
+   "lang": "en",
+   "kind": "short"
+  }
+ ],
+ "frame_classification": {
+  "status": "draft",
+  "method": "card-type-and-printing-date-v1",
+  "types": [
+   "creature"
+  ],
+  "printings": {
+   "rise-of-the-duel-masters-120": "creature",
+   "triple-strike-018": "creature"
+  }
+ },
+ "layout": "portrait",
+ "layout_basis": "image",
+ "face": {
+  "img": {
+   "kind": "official-en",
+   "lang": "en",
+   "source": "Kaijudo Wiki",
+   "host": "kaijudo.fandom.com",
+   "url": "https://static.wikia.nocookie.net/kaijudo/images/7/71/Moorna%2C_Gatling_Dragon_%288TRI%29.png/revision/latest",
+   "file": "Moorna, Gatling Dragon (8TRI).png",
+   "width": 310,
+   "height": 430,
+   "rights": "third-party, linked",
+   "printing": "triple-strike-018",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Kaijudo Wiki",
+    "frame": "creature"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "official-en",
+   "lang": "en",
+   "source": "Kaijudo Wiki",
+   "host": "kaijudo.fandom.com",
+   "url": "https://static.wikia.nocookie.net/kaijudo/images/7/71/Moorna%2C_Gatling_Dragon_%288TRI%29.png/revision/latest",
+   "file": "Moorna, Gatling Dragon (8TRI).png",
+   "width": 310,
+   "height": 430,
+   "rights": "third-party, linked",
+   "printing": "triple-strike-018",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Kaijudo Wiki",
+    "frame": "creature"
+   },
+   "orientation": "portrait"
+  },
+  "ja": null,
+  "rarity": "Very Rare",
+  "foil": "foil",
+  "lazy": false,
+  "printing": "triple-strike-018",
+  "jaPrinting": null
+ }
+}

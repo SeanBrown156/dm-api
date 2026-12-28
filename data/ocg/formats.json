@@ -1,0 +1,1000 @@
+[
+ {
+  "id": "ocg-advance",
+  "game": "ocg",
+  "name": {
+   "en": "Advance",
+   "ja": "アドバンス"
+  },
+  "status": "official-current",
+  "kind": "constructed",
+  "introduced": "2021-01-01",
+  "retired": null,
+  "pool": {
+   "all": true,
+   "note": "Every card released or distributed in Japan.",
+   "cards": 11997
+  },
+  "deck_size": {
+   "min": 40,
+   "max": 40
+  },
+  "copies": 4,
+  "zones": {
+   "hyperspatial_max": 8,
+   "gr": "0-or-12",
+   "start_of_game": true
+  },
+  "ban_list": "ocg-hall-of-fame",
+  "banned": [],
+  "limits": [],
+  "special_rules": [
+   "Constructed defaults in the competition rules: exactly 40 cards in the main deck, up to 8 in the hyperspatial zone, 0 or exactly 12 in the super GR zone, at most 4 of a name across deck and hyperspatial zone unless a card says otherwise.",
+   "The same format as 殿堂レギュレーション before 2021, renamed when Original split off."
+  ],
+  "checkable": true,
+  "sources": [
+   {
+    "url": "https://dm.takaratomy.co.jp/img/dm_competition_rule_20250501.pdf",
+    "credit": "Takara Tomy, 競技イベント運営ルール (competition event rules), in force from 1 May 2025",
+    "date": "2025-05-01"
+   },
+   {
+    "url": "https://dm.takaratomy.co.jp/cls/creatorsletter39/",
+    "credit": "Takara Tomy, Creators' Letter Vol.39 (announces Advance and Original from 1 Jan 2021)"
+   },
+   {
+    "url": "https://dm.takaratomy.co.jp/rule/regulation/",
+    "credit": "Takara Tomy, 殿堂レギュレーション (the Hall of Fame list)"
+   },
+   {
+    "url": "https://dmwiki.net/%E3%82%A2%E3%83%89%E3%83%90%E3%83%B3%E3%82%B9",
+    "credit": "DM Wiki (announcement date 30 Oct 2020; facts only)"
+   }
+  ]
+ },
+ {
+  "id": "ocg-original",
+  "game": "ocg",
+  "name": {
+   "en": "Original",
+   "ja": "オリジナル"
+  },
+  "status": "official-current",
+  "kind": "constructed",
+  "introduced": "2021-01-01",
+  "retired": null,
+  "pool": {
+   "all": true,
+   "note": "Every card, except those placed outside the main deck at the start of the game.",
+   "cards": 11997
+  },
+  "deck_size": {
+   "min": 40,
+   "max": 40
+  },
+  "copies": 4,
+  "zones": {
+   "hyperspatial_max": 0,
+   "gr": "none",
+   "start_of_game": false,
+   "note": "Nothing in the hyperspatial or super GR zone at the start, and no cards that start the game in the battle zone (Forbidden ~The Sealed X~, Zero Hour cards). The zones still exist during play. Forbidden cards played from the main deck normally stay legal."
+  },
+  "ban_list": "ocg-hall-of-fame",
+  "banned": [],
+  "limits": [],
+  "special_rules": [
+   "The same Hall of Fame list as Advance."
+  ],
+  "checkable": true,
+  "sources": [
+   {
+    "url": "https://dm.takaratomy.co.jp/img/dm_competition_rule_20250501.pdf",
+    "credit": "Takara Tomy, 競技イベント運営ルール (competition event rules), in force from 1 May 2025",
+    "date": "2025-05-01"
+   },
+   {
+    "url": "https://dm.takaratomy.co.jp/cls/creatorsletter39/",
+    "credit": "Takara Tomy, Creators' Letter Vol.39 (announces Advance and Original from 1 Jan 2021)"
+   },
+   {
+    "url": "https://dm.takaratomy.co.jp/rule/regulation/",
+    "credit": "Takara Tomy, 殿堂レギュレーション (the Hall of Fame list)"
+   },
+   {
+    "url": "https://dmwiki.net/%E3%82%AA%E3%83%AA%E3%82%B8%E3%83%8A%E3%83%AB",
+    "credit": "DM Wiki (facts only)"
+   }
+  ]
+ },
+ {
+  "id": "ocg-two-block",
+  "game": "ocg",
+  "name": {
+   "en": "2 Block Constructed",
+   "ja": "2ブロック構築"
+  },
+  "status": "official-current",
+  "kind": "constructed",
+  "introduced": "2018-03-31",
+  "retired": null,
+  "pool": {
+   "rotating": true,
+   "note": "Cards with this year's or last year's block mark, and cards of the same name (dm-api ocg/blocks.json)."
+  },
+  "deck_size": {
+   "min": 40,
+   "max": 40
+  },
+  "copies": 4,
+  "zones": {
+   "hyperspatial_max": 8,
+   "gr": "0-or-12",
+   "start_of_game": true
+  },
+  "ban_list": "ocg-hall-of-fame",
+  "banned": [],
+  "limits": [],
+  "special_rules": [
+   "Relaunched for the 2024 national championship store events and area qualifiers, and added to the CS promo range from April 2024 (Creators' Letter Vol.55)."
+  ],
+  "checkable": true,
+  "unconfirmed": [
+   "The exact first day: block constructed began in 革命編 and the two-year pool in 双極篇 (DM Wiki); 2018-03-31 is the start DM Agent's block data uses."
+  ],
+  "sources": [
+   {
+    "url": "https://dm.takaratomy.co.jp/img/dm_competition_rule_20250501.pdf",
+    "credit": "Takara Tomy, 競技イベント運営ルール (competition event rules), in force from 1 May 2025",
+    "date": "2025-05-01"
+   },
+   {
+    "url": "https://dm.takaratomy.co.jp/cls/creatorsletter55/",
+    "credit": "Takara Tomy, Creators' Letter Vol.55 (FY2024 pool and relaunch)"
+   },
+   {
+    "url": "https://dm.takaratomy.co.jp/cls/creatorsletter39/",
+    "credit": "Takara Tomy, Creators' Letter Vol.39 (announces Advance and Original from 1 Jan 2021)"
+   },
+   {
+    "url": "https://duelmasters.fandom.com/wiki/2_Block_Constructed",
+    "credit": "Duel Masters Wiki (Fandom), CC BY-SA"
+   },
+   {
+    "url": "https://dmwiki.net/%E3%83%96%E3%83%AD%E3%83%83%E3%82%AF%E6%A7%8B%E7%AF%89",
+    "credit": "DM Wiki (facts only)"
+   }
+  ]
+ },
+ {
+  "id": "ocg-hall-of-fame-zero",
+  "game": "ocg",
+  "name": {
+   "en": "Hall of Fame Zero Duel",
+   "ja": "殿堂ゼロデュエル"
+  },
+  "status": "official-current",
+  "kind": "constructed",
+  "introduced": "2011-08",
+  "retired": null,
+  "pool": {
+   "all": true,
+   "note": "Every Japanese card; overseas-version cards are not allowed.",
+   "cards": 11997
+  },
+  "deck_size": {
+   "min": 40,
+   "max": 40
+  },
+  "copies": 4,
+  "zones": {
+   "hyperspatial_max": 8,
+   "gr": "0-or-12",
+   "start_of_game": true
+  },
+  "ban_list": "own",
+  "banned": [],
+  "limits": [],
+  "special_rules": [
+   "The Hall of Fame and Premium Hall of Fame do not apply: up to 4 copies of any card, and Premium combo cards together.",
+   "Cards banned outright (使用禁止) stay banned.",
+   "Only one set of cards that start the game in the battle zone."
+  ],
+  "checkable": false,
+  "unconfirmed": [
+   "The competition rules (2025) list 殿堂ゼロ as a certified constructed format but give no rules section; the rules above are from DM Wiki.",
+   "Whether official events still run it: DM Wiki says official tournaments ran from Episode 1 to 革命ファイナル."
+  ],
+  "sources": [
+   {
+    "url": "https://dm.takaratomy.co.jp/img/dm_competition_rule_20250501.pdf",
+    "credit": "Takara Tomy, 競技イベント運営ルール (competition event rules), in force from 1 May 2025",
+    "date": "2025-05-01"
+   },
+   {
+    "url": "https://dmwiki.net/%E6%AE%BF%E5%A0%82%E3%82%BC%E3%83%AD%E3%83%87%E3%83%A5%E3%82%A8%E3%83%AB",
+    "credit": "DM Wiki (facts only)"
+   }
+  ]
+ },
+ {
+  "id": "ocg-dueparty",
+  "game": "ocg",
+  "name": {
+   "en": "DueParty",
+   "ja": "デュエパーティー"
+  },
+  "status": "official-current",
+  "kind": "multiplayer",
+  "introduced": "2022-08-05",
+  "retired": null,
+  "players": {
+   "min": 3,
+   "max": 4
+  },
+  "pool": {
+   "all": true,
+   "note": "Every card of the partner's civilizations, plus colourless cards, except those below.",
+   "cards": 11997
+  },
+  "deck_size": {
+   "min": 60,
+   "max": 60
+  },
+  "copies": 1,
+  "zones": {
+   "hyperspatial_max": 0,
+   "gr": "none",
+   "start_of_game": false,
+   "note": "No hyperspatial or super GR cards and no cards that start the game in the battle zone. The partner starts in its own partner zone."
+  },
+  "ban_list": "own",
+  "banned": [],
+  "limits": [],
+  "special_rules": [
+   "Recommended for 3 or 4 players; players drop out one by one and the last one left wins.",
+   "60 cards including the partner: one creature of cost 5 or more, which starts the game in the partner zone. It can be summoned for its cost or by summoning abilities (Kirifuda Dash, Ninja Strike), not by Revolution Change. A twinpact partner's civilizations all count, but its spell side can't be cast from the partner zone. A partner that leaves the battle zone may go back to the partner zone face down and turns face up later.",
+   "Singleton: 1 copy of each name, except cards whose text allows more than 4.",
+   "Only cards of the partner's civilizations and colourless cards.",
+   "Banned: Premium Hall of Fame cards and Premium combos, hyperspatial and super GR cards, and cards that start the game in the battle zone.",
+   "6 shields and 6 cards in the opening hand; the first player draws on the first turn.",
+   "Each player may use only one card of a name per turn, and only one card of a name may enter the battle zone per turn.",
+   "Effects that make a player win or an opponent lose, and extra-turn effects, do nothing.",
+   "A player may target or attack any opponent. A single-target 'opponent' effect affects the one chosen; continuous effects affect every opponent; simultaneous effects resolve in turn order from the active player.",
+   "The rules are recommended: players may change them by agreement (play levels Fun, Casual, Competitive)."
+  ],
+  "checkable": false,
+  "unconfirmed": [
+   "Whether 1-copy Hall of Fame cards are affected: the rules page names only the Premium tiers (it matters little in a singleton format).",
+   "A fixed upper player count: the page recommends 3 to 4."
+  ],
+  "sources": [
+   {
+    "url": "https://dm.takaratomy.co.jp/rule/dhueparty/",
+    "credit": "Takara Tomy, デュエパーティー rules page (recommended rules)"
+   },
+   {
+    "url": "https://dm.takaratomy.co.jp/cls/creatorsletter46/",
+    "credit": "Takara Tomy, Creators' Letter Vol.46 (announced 5 Aug 2022 as beta rules; Grand Prix 2022 side event 1–2 Oct 2022; casual events from 1 Jan 2023)"
+   },
+   {
+    "url": "https://dmwiki.net/%E3%83%87%E3%83%A5%E3%82%A8%E3%83%91%E3%83%BC%E3%83%86%E3%82%A3%E3%83%BC",
+    "credit": "DM Wiki (rules document Ver.1.02, Oct 2023; facts only)"
+   },
+   {
+    "url": "https://dmwiki.net/%E3%82%A8%E3%82%AD%E3%82%B5%E3%82%A4%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%BB%E3%83%87%E3%83%A5%E3%82%A8%E3%83%91%E3%83%BB%E3%83%87%E3%83%83%E3%82%AD",
+    "credit": "DM Wiki, Exciting Duepa Deck products (facts only)"
+   }
+  ],
+  "notes": "Products: the Exciting Duepa Deck line (エキサイティング・デュエパ・デッキ), ready-to-play 60-card decks of different cards, 10 new in each: DM23-BD4 to DM23-BD7 (from 20 Jan 2024) and DM24-BD5, DM24-BD6 (from 15 Feb 2025). DM Agent's check_deck doesn't model the partner, civilization or per-turn rules, so it can't validate DueParty decks."
+ },
+ {
+  "id": "ocg-tokkyu-8",
+  "game": "ocg",
+  "name": {
+   "en": "Tokkyu 8",
+   "ja": "トッキュー８"
+  },
+  "status": "official-current",
+  "kind": "limited",
+  "introduced": null,
+  "retired": null,
+  "pool": {
+   "note": "The product opened or drafted at the event."
+  },
+  "deck_size": null,
+  "copies": null,
+  "ban_list": "none",
+  "banned": [],
+  "limits": [],
+  "special_rules": [
+   "Every card received goes into the deck, the hyperspatial zone or the GR zone; the deck may be under 40 cards.",
+   "Run at certified events for about a month after each regular expansion (DM Wiki).",
+   "Recommended deck registration time 20 minutes."
+  ],
+  "checkable": false,
+  "unconfirmed": [
+   "When the format was introduced."
+  ],
+  "sources": [
+   {
+    "url": "https://dm.takaratomy.co.jp/img/dm_competition_rule_20250501.pdf",
+    "credit": "Takara Tomy, 競技イベント運営ルール (competition event rules), in force from 1 May 2025",
+    "date": "2025-05-01"
+   },
+   {
+    "url": "https://dmwiki.net/%E3%83%88%E3%83%83%E3%82%AD%E3%83%A5%E3%83%BC%EF%BC%98",
+    "credit": "DM Wiki (facts only)"
+   }
+  ]
+ },
+ {
+  "id": "ocg-booster-draft",
+  "game": "ocg",
+  "name": {
+   "en": "Booster Draft",
+   "ja": "ブースタードラフト"
+  },
+  "status": "official-current",
+  "kind": "limited",
+  "introduced": null,
+  "retired": null,
+  "pool": {
+   "note": "The product opened or drafted at the event."
+  },
+  "deck_size": null,
+  "copies": null,
+  "ban_list": "none",
+  "banned": [],
+  "limits": [],
+  "special_rules": [
+   "Every card received goes into the deck, the hyperspatial zone or the GR zone; the deck may be under 40 cards.",
+   "Pick timers start at 45 seconds with 10 cards left in the pack and fall to 5 seconds.",
+   "Recommended deck registration time 20 minutes."
+  ],
+  "checkable": false,
+  "unconfirmed": [
+   "When the format was introduced."
+  ],
+  "sources": [
+   {
+    "url": "https://dm.takaratomy.co.jp/img/dm_competition_rule_20250501.pdf",
+    "credit": "Takara Tomy, 競技イベント運営ルール (competition event rules), in force from 1 May 2025",
+    "date": "2025-05-01"
+   }
+  ]
+ },
+ {
+  "id": "ocg-sealed",
+  "game": "ocg",
+  "name": {
+   "en": "Sealed",
+   "ja": "シールド"
+  },
+  "status": "official-current",
+  "kind": "limited",
+  "introduced": null,
+  "retired": null,
+  "pool": {
+   "note": "The product opened or drafted at the event."
+  },
+  "deck_size": null,
+  "copies": null,
+  "ban_list": "none",
+  "banned": [],
+  "limits": [],
+  "special_rules": [
+   "Every card received goes into the deck, the hyperspatial zone or the GR zone; the deck may be under 40 cards.",
+   "20 minutes to open and check the product, then 40 minutes to register the deck."
+  ],
+  "checkable": false,
+  "unconfirmed": [
+   "When the format was introduced."
+  ],
+  "sources": [
+   {
+    "url": "https://dm.takaratomy.co.jp/img/dm_competition_rule_20250501.pdf",
+    "credit": "Takara Tomy, 競技イベント運営ルール (competition event rules), in force from 1 May 2025",
+    "date": "2025-05-01"
+   }
+  ]
+ },
+ {
+  "id": "ocg-hall-of-fame-regulation",
+  "game": "ocg",
+  "name": {
+   "en": "Hall of Fame Regulation (to 2020)",
+   "ja": "殿堂レギュレーション"
+  },
+  "status": "official-retired",
+  "kind": "constructed",
+  "introduced": "2004-03-15",
+  "retired": "2020-12-31",
+  "pool": {
+   "all": true,
+   "note": "Every card released in Japan by the date.",
+   "cards": 11997
+  },
+  "deck_size": {
+   "min": 40,
+   "max": 40
+  },
+  "copies": 4,
+  "zones": {
+   "hyperspatial_max": 8,
+   "gr": "0-or-12",
+   "start_of_game": true,
+   "note": "The hyperspatial zone arrived with DM-36 (26 Jun 2010) and the super GR zone with DMRP-09 (30 Mar 2019); before those, the main deck only."
+  },
+  "ban_list": "ocg-hall-of-fame",
+  "banned": [],
+  "limits": [],
+  "special_rules": [
+   "The one official constructed format until 2021, under the Hall of Fame list of its date: first Hall of Fame 15 Mar 2004, first direct Premium Hall of Fame 15 Mar 2006, first Premium combo 23 Nov 2007, first hyperspatial combo 23 Jul 2011.",
+   "Renamed Advance on 1 Jan 2021 with no rule change."
+  ],
+  "checkable": false,
+  "sources": [
+   {
+    "url": "https://dm.takaratomy.co.jp/rule/regulation/",
+    "credit": "Takara Tomy, 殿堂レギュレーション (the Hall of Fame list)"
+   },
+   {
+    "url": "https://dm.takaratomy.co.jp/cls/creatorsletter39/",
+    "credit": "Takara Tomy, Creators' Letter Vol.39 (announces Advance and Original from 1 Jan 2021)"
+   },
+   {
+    "url": "https://dmwiki.net/%E6%AE%BF%E5%A0%82%E6%96%BD%E8%A1%8C%E3%81%AE%E5%B1%A5%E6%AD%B4",
+    "credit": "DM Wiki, history of Hall of Fame changes (facts only)"
+   }
+  ],
+  "notes": "A historical record. To check a deck from before 2021, use ocg-advance with the event's date: it applies the Hall of Fame list then in force (every list since 2004 is in ocg/regulations.json)."
+ },
+ {
+  "id": "ocg-block-limited",
+  "game": "ocg",
+  "name": {
+   "en": "Block and era limited events",
+   "ja": "ブロック構築・限定構築"
+  },
+  "status": "official-retired",
+  "kind": "constructed",
+  "introduced": null,
+  "retired": null,
+  "pool": {
+   "note": "One block or era's cards only, set per event: e.g. PS限定戦 (覚醒編), エピソードワン限定戦, エピソードツー限定戦, E1–E3限定, ドラゴン・サーガ限定構築戦, the 2015 Duelma☆Star Cup block constructed, a 十王・王来 block in 2021."
+  },
+  "deck_size": {
+   "min": 40,
+   "max": 40
+  },
+  "copies": 4,
+  "ban_list": "ocg-hall-of-fame",
+  "banned": [],
+  "limits": [],
+  "special_rules": [
+   "ブロック構築 is a certified constructed format in the 2025 competition rules; 2 Block Constructed (ocg-two-block) is the current one.",
+   "Other past official variants: 10種族デッキバトル, メガデッキデュエル7, ゼロ文明キング決定戦, 1文明限定構築王者決定戦, リミット10, コモン・アンコモン限定戦, スーパーデッキ・ゼロ・デュエル (a preconstructed deck with up to 10 cards swapped)."
+  ],
+  "checkable": false,
+  "sources": [
+   {
+    "url": "https://dm.takaratomy.co.jp/img/dm_competition_rule_20250501.pdf",
+    "credit": "Takara Tomy, 競技イベント運営ルール (competition event rules), in force from 1 May 2025",
+    "date": "2025-05-01"
+   },
+   {
+    "url": "https://dmwiki.net/%E3%83%95%E3%82%A9%E3%83%BC%E3%83%9E%E3%83%83%E3%83%88",
+    "credit": "DM Wiki, format list (facts only)"
+   }
+  ],
+  "notes": "A catalogue entry for one-off official events, not one format.",
+  "rule_gaps": [
+   "Dates and pools of each event: from DM Wiki's format list, not verified one by one."
+  ]
+ },
+ {
+  "id": "ocg-duema-classic",
+  "game": "ocg",
+  "name": {
+   "en": "Duema Classic (basic era)",
+   "ja": "デュエマクラシック（基本編）"
+  },
+  "status": "community-active",
+  "kind": "constructed",
+  "introduced": null,
+  "retired": null,
+  "updated": "2026-03-24",
+  "pool": {
+   "note": "Cards of the DM-01 to DM-05 era (the basic set, 基本編): their reprints and promos bearing the basic-set mark."
+  },
+  "deck_size": {
+   "min": 40,
+   "max": 40
+  },
+  "copies": 4,
+  "ban_list": "own",
+  "banned": [
+   {
+    "card": "ocg:cyber-brain",
+    "name": "Cyber Brain"
+   }
+  ],
+  "limits": [
+   {
+    "copies": 1,
+    "cards": [
+     {
+      "card": "ocg:aqua-hulcus",
+      "name": "Aqua Hulcus"
+     },
+     {
+      "card": "ocg:aquan",
+      "name": "Aquan"
+     },
+     {
+      "card": "ocg:astral-reef",
+      "name": "Astral Reef"
+     },
+     {
+      "card": "ocg:emeral",
+      "name": "Emeral"
+     },
+     {
+      "card": "ocg:streaming-shaper",
+      "name": "Streaming Shaper"
+     },
+     {
+      "card": "ocg:spiral-gate",
+      "name": "Spiral Gate"
+     },
+     {
+      "card": "ocg:deep-operation",
+      "name": "Deep Operation"
+     },
+     {
+      "card": "ocg:ghastly-drain",
+      "name": "Ghastly Drain"
+     },
+     {
+      "card": "ocg:hydro-hurricane",
+      "name": "Hydro Hurricane"
+     },
+     {
+      "card": "ocg:mist-rias-sonic-guardian",
+      "name": "Mist Rias, Sonic Guardian"
+     }
+    ]
+   }
+  ],
+  "checkable": false,
+  "sources": [
+   {
+    "url": "https://kaitori-toretoku.jp/column/duelmasters/duelmasters-what-is-dmclassic.html",
+    "credit": "Toretoku column (17 Jun 2019, updated 24 Mar 2026)",
+    "note": "Read 28 Oct 2026: its list matches this record. It states only these rules and says everything else is as usual, so the OCG constructed default of exactly 40 cards is assumed."
+   }
+  ],
+  "unconfirmed": [
+   "Deck size: the column says all other rules are as usual, so exactly 40 cards is assumed."
+  ],
+  "rule_gaps": [
+   "The exact card pool: by era and set mark, not a set list DM Agent holds."
+  ]
+ },
+ {
+  "id": "ocg-duema-classic-08",
+  "game": "ocg",
+  "name": {
+   "en": "Duema Classic 08",
+   "ja": "デュエマクラシック08"
+  },
+  "status": "community-active",
+  "kind": "constructed",
+  "introduced": null,
+  "retired": null,
+  "pool": {
+   "first_printed_by": "2008-12-31",
+   "note": "Cards first printed by the end of 2008: Duema Classic 05's expansions (DM-01 to DM-16) plus 転生編 4th set to 戦国編 3rd set.",
+   "cards": 2241
+  },
+  "deck_size": null,
+  "copies": null,
+  "ban_list": "own",
+  "banned": [],
+  "limits": [],
+  "checkable": false,
+  "special_rules": [
+   "Devised by the YouTuber 思い出のデュエマ, with its own restrictions: some Classic 05 limited cards are choose-one (お助け) cards here and some are unrestricted.",
+   "Premium combos are also restricted: 龍仙ロマネスク may not be played with the 母なる cards, and アクアパトロール and ラストアヴァタール may not be played together."
+  ],
+  "sources": [
+   {
+    "url": "https://note.com/latte_matchadmp/n/nd5f24341ecda",
+    "credit": "ラテ (note, 19 Dec 2024)",
+    "note": "Read 28 Oct 2026: gives the pool and the kinds of restriction, but not the card list or deck size."
+   }
+  ],
+  "rule_gaps": [
+   "The restriction list and deck size: the article names the kinds of restriction but not the cards."
+  ]
+ },
+ {
+  "id": "duema-classic-05",
+  "game": "ocg",
+  "name": {
+   "en": "Duema Classic 05",
+   "ja": "デュエマクラシック05"
+  },
+  "status": "community-active",
+  "updated": "2025-12",
+  "pool": {
+   "first_printed_by": "2005-12-31",
+   "note": "Cards first printed by 31 Dec 2005: OCG DM-01 to DM-16 with the decks, packs and promos of that time. Later reprints of those cards are allowed.",
+   "cards": 1213
+  },
+  "deck_size": {
+   "min": 40,
+   "max": 40
+  },
+  "banned": [],
+  "limits": [
+   {
+    "copies": 1,
+    "cards": [
+     {
+      "card": "ocg:mist-rias-sonic-guardian",
+      "name": "Mist Rias, Sonic Guardian"
+     },
+     {
+      "card": "ocg:petrova-channeler-of-suns",
+      "name": "Petrova, Channeler of Suns"
+     },
+     {
+      "card": "ocg:emeral",
+      "name": "Emeral"
+     },
+     {
+      "card": "ocg:paradise-aroma",
+      "name": "Paradise Aroma"
+     },
+     {
+      "card": "ocg:hell-slash",
+      "name": "Hell Slash"
+     },
+     {
+      "card": "ocg:future-slash",
+      "name": "Future Slash"
+     },
+     {
+      "card": "ocg:cloned-nightmare",
+      "name": "Cloned Nightmare"
+     },
+     {
+      "card": "ocg:bajula-s-soul",
+      "name": "Bajula's Soul"
+     },
+     {
+      "card": "ocg:sapian-tark-flame-dervish",
+      "name": "Sapian Tark, Flame Dervish"
+     },
+     {
+      "card": "ocg:miraculous-snare",
+      "name": "Miraculous Snare"
+     },
+     {
+      "card": "ocg:galamuta-matchless-fear-lord",
+      "name": "Galamuta, Matchless Fear Lord"
+     },
+     {
+      "card": "ocg:nariel-the-oracle",
+      "name": "Nariel, the Oracle"
+     },
+     {
+      "card": "ocg:spiral-gate",
+      "name": "Spiral Gate"
+     },
+     {
+      "card": "ocg:hydro-hurricane",
+      "name": "Hydro Hurricane"
+     },
+     {
+      "card": "ocg:astral-reef",
+      "name": "Astral Reef"
+     },
+     {
+      "card": "ocg:slash-charger",
+      "name": "Slash Charger"
+     },
+     {
+      "card": "ocg:jagila-the-hidden-pillager",
+      "name": "Jagila, the Hidden Pillager"
+     },
+     {
+      "card": "ocg:dark-hydra-evil-planet-lord",
+      "name": "Dark Hydra, Evil Planet Lord"
+     },
+     {
+      "card": "ocg:überdragon-bajula",
+      "name": "Überdragon Bajula"
+     },
+     {
+      "card": "ocg:miraculous-truce",
+      "name": "Miraculous Truce"
+     },
+     {
+      "card": "ocg:miraculous-plague",
+      "name": "Miraculous Plague"
+     },
+     {
+      "card": "ocg:judgement-of-the-flame-s-spear-and-the-water-s-blade",
+      "name": "Judgement of the Flame's Spear and the Water's Blade"
+     }
+    ]
+   }
+  ],
+  "choose_one": {
+   "copies": 1,
+   "note": "お助けカード: a deck may include one copy of one of these.",
+   "cards": [
+    {
+     "card": "ocg:cyber-brain",
+     "name": "Cyber Brain"
+    },
+    {
+     "card": "ocg:streaming-shaper",
+     "name": "Streaming Shaper"
+    },
+    {
+     "card": "ocg:aquan",
+     "name": "Aquan"
+    },
+    {
+     "card": "ocg:skeleton-vice",
+     "name": "Skeleton Vice"
+    },
+    {
+     "card": "ocg:curse-totem",
+     "name": "Curse Totem"
+    },
+    {
+     "card": "ocg:soulswap",
+     "name": "Soulswap"
+    },
+    {
+     "card": "ocg:bombazar-dragon-of-destiny",
+     "name": "Bombazar, Dragon of Destiny"
+    },
+    {
+     "card": "ocg:galberius-dragon",
+     "name": "Galberius Dragon"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "url": "https://note.com/latte_matchadmp/n/nbe96eb30e3db",
+    "credit": "ラテ (Dec 2025)",
+    "note": "Read 28 Oct 2026: confirms the pool (first printed by 31 Dec 2005, DM-01 to DM-16 plus decks and promos), limited cards at 1 copy, choose-one cards at one kind and one copy, and that organisers may vary the rules."
+   },
+   {
+    "url": "https://henrietta1321.hatenablog.com/entry/duelmasters-classic05",
+    "credit": "ばしぇ (Oct 2020)"
+   },
+   {
+    "url": "https://discord.com/channels/962670646129741865/1444024161201688760",
+    "credit": "DM Classic05 tournament server (English, Discord), #tournament-info",
+    "date": "2025-11-29",
+    "note": "Pool DM-16 + DMC-26 + DMS-04 + promos until 2005; TCG-only cards not allowed; 40 cards; one deck per tournament; Bo3 on OCTGN."
+   },
+   {
+    "url": "https://discord.com/channels/962670646129741865/1444012152787832953",
+    "credit": "DM Classic05 tournament server (English, Discord), #classic05-banlist",
+    "date": "2025-11-29",
+    "note": "The same 22 Hall of Fame (1 copy) cards and the same 8 choose-one cards as the Japanese lists."
+   }
+  ],
+  "notes": "Confirmed as the format English players mean (20 Oct 2026). Created by the YouTuber しゃま. Run by volunteers in Japan and by an English Duema Classic 05 Tournament Series Discord. Organisers may change details for each event."
+ },
+ {
+  "id": "ocg-dm-13",
+  "game": "ocg",
+  "name": {
+   "en": "DM-13 (online)"
+  },
+  "status": "community-active",
+  "kind": "constructed",
+  "introduced": null,
+  "retired": null,
+  "pool": {
+   "note": "OCG DM-01 to DM-13: the English card pool plus the set that finishes its block, played online."
+  },
+  "deck_size": null,
+  "copies": null,
+  "ban_list": null,
+  "banned": [],
+  "limits": [],
+  "checkable": false,
+  "sources": [
+   {
+    "url": "https://duelmasters.fi/pelaaminen",
+    "credit": "Duel Masters Finland",
+    "note": "Read 28 Oct 2026: states the pool (Japanese DM-01 to DM-13, most also released in English) and that it is played mainly online; gives no deck size, copy limit or restriction list, and names no organiser."
+   }
+  ],
+  "rule_gaps": [
+   "Deck size, copies and restrictions: Duel Masters Finland describes the format and its pool but gives no rules."
+  ]
+ },
+ {
+  "id": "ocg-octgn-set-17",
+  "game": "ocg",
+  "name": {
+   "en": "Set 17 (OCTGN)"
+  },
+  "status": "community-archived",
+  "kind": "constructed",
+  "introduced": "2016-01-26",
+  "retired": null,
+  "updated": "2018-06-15",
+  "pool": {
+   "note": "The OCG to DM-17 as the OCTGN set files hold it."
+  },
+  "deck_size": {
+   "min": 40,
+   "max": 40
+  },
+  "copies": 4,
+  "ban_list": "own",
+  "banned": [
+   {
+    "card": "ocg:bombazar-dragon-of-destiny",
+    "name": "Bombazar, Dragon of Destiny"
+   },
+   {
+    "card": "ocg:bolmeteus-sapphire-dragon",
+    "name": "Bolmeteus Sapphire Dragon"
+   },
+   {
+    "card": "ocg:future-slash",
+    "name": "Future Slash"
+   },
+   {
+    "card": "ocg:hell-slash",
+    "name": "Hell Slash"
+   },
+   {
+    "card": "ocg:slash-charger",
+    "name": "Slash Charger"
+   },
+   {
+    "card": "ocg:curse-totem",
+    "name": "Curse Totem"
+   }
+  ],
+  "limits": [
+   {
+    "copies": 1,
+    "cards": [
+     {
+      "card": "ocg:astral-reef",
+      "name": "Astral Reef"
+     },
+     {
+      "card": "ocg:cyber-brain",
+      "name": "Cyber Brain"
+     },
+     {
+      "card": "ocg:emeral",
+      "name": "Emeral"
+     },
+     {
+      "card": "ocg:deep-operation",
+      "name": "Deep Operation"
+     },
+     {
+      "card": "ocg:streaming-shaper",
+      "name": "Streaming Shaper"
+     },
+     {
+      "card": "ocg:aquan",
+      "name": "Aquan"
+     },
+     {
+      "card": "ocg:skeleton-vice",
+      "name": "Skeleton Vice"
+     },
+     {
+      "card": "ocg:judgement-of-the-flame-s-spear-and-the-water-s-blade",
+      "name": "Judgement of the Flame's Spear and the Water's Blade"
+     }
+    ]
+   }
+  ],
+  "history": [
+   {
+    "updated": "2016-01-26",
+    "deck_size": {
+     "min": 40,
+     "max": 40
+    },
+    "banned": [
+     {
+      "card": "ocg:bombazar-dragon-of-destiny",
+      "name": "Bombazar, Dragon of Destiny"
+     },
+     {
+      "card": "ocg:bolmeteus-sapphire-dragon",
+      "name": "Bolmeteus Sapphire Dragon"
+     },
+     {
+      "card": "ocg:future-slash",
+      "name": "Future Slash"
+     },
+     {
+      "card": "ocg:hell-slash",
+      "name": "Hell Slash"
+     },
+     {
+      "card": "ocg:slash-charger",
+      "name": "Slash Charger"
+     }
+    ],
+    "limits": [
+     {
+      "copies": 1,
+      "cards": [
+       {
+        "card": "ocg:astral-reef",
+        "name": "Astral Reef"
+       },
+       {
+        "card": "ocg:cyber-brain",
+        "name": "Cyber Brain"
+       },
+       {
+        "card": "ocg:emeral",
+        "name": "Emeral"
+       },
+       {
+        "card": "ocg:deep-operation",
+        "name": "Deep Operation"
+       },
+       {
+        "card": "ocg:streaming-shaper",
+        "name": "Streaming Shaper"
+       },
+       {
+        "card": "ocg:aquan",
+        "name": "Aquan"
+       },
+       {
+        "card": "ocg:skeleton-vice",
+        "name": "Skeleton Vice"
+       },
+       {
+        "card": "ocg:judgement-of-the-flame-s-spear-and-the-water-s-blade",
+        "name": "Judgement of the Flame's Spear and the Water's Blade"
+       }
+      ]
+     }
+    ],
+    "source": "https://dmoctgn.proboards.com/thread/235/banlists-formats"
+   }
+  ],
+  "checkable": false,
+  "unconfirmed": [
+   "Whether it is still played."
+  ],
+  "sources": [
+   {
+    "url": "https://dmoctgn.proboards.com/thread/235/banlists-formats",
+    "credit": "nitrox, DM OCTGN forum (Set 17 list from 26 Jan 2016; Curse Totem banned 15 Jun 2018)"
+   }
+  ],
+  "notes": "The same thread also held S35 and E3 (DMR-12 pool) lists, not recorded here.",
+  "rule_gaps": [
+   "The exact card pool (DM-17 and which decks and promos)."
+  ]
+ }
+]

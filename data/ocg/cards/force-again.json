@@ -1,0 +1,997 @@
+{
+ "id": "ocg:force-again",
+ "game": "ocg",
+ "faces": [
+  {
+   "name": {
+    "ja": {
+     "value": "フォース・アゲイン",
+     "status": "official"
+    },
+    "en": {
+     "value": "Force Again",
+     "status": "community"
+    }
+   },
+   "reading": "Fōsu Agein",
+   "type": "Spell",
+   "civilizations": [
+    "Water"
+   ],
+   "cost": 4,
+   "power": null,
+   "mana": 1,
+   "races": [],
+   "keywords": [
+    "Shield Trigger"
+   ],
+   "text": {
+    "ja": {
+     "value": "S・トリガー (この呪文をシールドゾーンから手札に加える時、コストを支払わずにすぐ唱えてもよい)\n\n■ 自分のクリーチャーを1体破壊する。その後、そのクリーチャーを自分の墓地からバトルゾーンに出す。",
+     "status": "official"
+    },
+    "en": {
+     "value": "Shield trigger (When this spell is put into your hand from your shield zone, you may cast it immediately for no cost.)\n\n■ Destroy one of your creatures. Then put that creature from your graveyard into the battle zone.",
+     "status": "community"
+    }
+   }
+  }
+ ],
+ "printings": [
+  {
+   "id": "dm-31-025",
+   "game": "ocg",
+   "card": "ocg:force-again",
+   "set": "dm-31",
+   "lang": "ja",
+   "rarity": "Uncommon",
+   "artist": "Mikio Masuda",
+   "flavor": {
+    "ja": {
+     "value": "最後の試合の幕切れと共に、シノビ達は次元の狭間へと帰っていった。",
+     "status": "official"
+    },
+    "en": {
+     "value": "With the final match's conclusion, the Shinobi returned to the gaps between dimensions.",
+     "status": "community"
+    }
+   },
+   "number": "25/55",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DM-31/DM31-025-English.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DM-31/DM31-025-English.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DM-31/DM31-025-English.webp",
+     "width": 1490,
+     "height": 2080,
+     "rights": "third-party, hosted",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "embeddable": true,
+     "printing": "dm-31-025",
+     "art_crop": {
+      "box": [
+       0.135,
+       0.29,
+       0.72,
+       0.3
+      ],
+      "focal_point": [
+       0.495,
+       0.44
+      ],
+      "status": "default",
+      "source": "Wolfvane (English proxies)",
+      "frame": "old-spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/raz/DM-31/Force%20Again.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/raz/DM-31/Force%20Again.webp",
+     "width": 744,
+     "height": 1039,
+     "rights": "third-party, hosted",
+     "source": "Raz (English proxies)",
+     "credit": "Raz (English proxies)",
+     "embeddable": true,
+     "printing": "dm-31-025",
+     "path": "DM-31/Force Again.png",
+     "sha1": "ff3143341fb4b077899c3c186b415ec1eba139a0",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Raz (English proxies)",
+      "frame": "old-spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/DM-31/Force-Again-jpg.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/DM-31/Force-Again-jpg.webp",
+     "width": 745,
+     "height": 1013,
+     "rights": "third-party, hosted",
+     "source": "Raz (English proxies, MakePlayingCards upscale by spectralpumpkin12)",
+     "credit": "Raz (English proxies, MakePlayingCards upscale by spectralpumpkin12)",
+     "embeddable": true,
+     "printing": "dm-31-025",
+     "path": "DM-31/Force Again.jpg",
+     "alternate": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Raz (English proxies, MakePlayingCards upscale by spectralpumpkin12)",
+      "frame": "old-spell"
+     },
+     "trim": [
+      0.04827,
+      0.03648,
+      0.90213,
+      0.92703
+     ],
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm31-025.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm31-025.jpg",
+     "id": "dm31-025",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.12,
+       0.27012128,
+       0.77076923,
+       0.33958104
+      ],
+      "focal_point": [
+       0.50538461,
+       0.4399118
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "old-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dm31/dm31-025.webp",
+     "id": "dm31-025",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "old-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/4/47/Dm31-25.jpg/revision/latest",
+     "file": "dm31-25.jpg",
+     "width": 650,
+     "height": 909,
+     "rights": "third-party, linked",
+     "printing": "dm-31-025",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "old-spell"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "U",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dm31-025",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DM-31/DM31-025-English.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DM-31/DM31-025-English.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DM-31/DM31-025-English.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "width": 1490,
+     "height": 2080
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm31-025.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm31-025.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "mikio-masuda"
+  },
+  {
+   "id": "dmx-22-a26",
+   "game": "ocg",
+   "card": "ocg:force-again",
+   "set": "dmx-22",
+   "lang": "ja",
+   "rarity": "Uncommon",
+   "artist": "Mikio Masuda",
+   "flavor": {
+    "ja": {
+     "value": "超ブラック・ボックスのウワサ：超ブラック・ボックスではカード開発の秘密が明かされる、らしい!?",
+     "status": "official"
+    },
+    "en": {
+     "value": "The rumor of the Super Black Box: It seems that the secrets of card development will be revealed in the Super Black Box!?",
+     "status": "community"
+    }
+   },
+   "number": "a26/59",
+   "variant": null,
+   "images": [
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmx22a-026.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmx22a-026.jpg",
+     "id": "dmx22a-026",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.12,
+       0.23017621,
+       0.82,
+       0.37004405
+      ],
+      "focal_point": [
+       0.53,
+       0.41519823
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "round-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmx22a/dmx22a-026.webp",
+     "id": "dmx22a-026",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "round-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/0/0d/Dmx22a-26.jpg/revision/latest",
+     "file": "Dmx22a-26.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dmx-22-a26",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "round-spell"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "U",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmx22a-026",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": null,
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmx22a-026.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmx22a-026.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "mikio-masuda"
+  },
+  {
+   "id": "dmex-08-279",
+   "game": "ocg",
+   "card": "ocg:force-again",
+   "set": "dmex-08",
+   "lang": "ja",
+   "rarity": "Uncommon",
+   "artist": "Mikio Masuda",
+   "flavor": {
+    "ja": {
+     "value": "繰り返していい力と、繰り返してはいけない力がある。",
+     "status": "official"
+    },
+    "en": {
+     "value": "There are powers that can be repeated, and powers that shouldn't be repeated.",
+     "status": "community"
+    }
+   },
+   "number": "279/???",
+   "variant": null,
+   "images": [
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmex08-279.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmex08-279.jpg",
+     "id": "dmex08-279",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.07076923,
+       0.23017621,
+       0.86,
+       0.36013216
+      ],
+      "focal_point": [
+       0.50076923,
+       0.41024229
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "modern-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmex08/dmex08-279.webp",
+     "id": "dmex08-279",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "modern-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/5/57/Dmex8-279.jpg/revision/latest",
+     "file": "Dmex8-279.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dmex-08-279",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "modern-spell"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "U",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmex08-279",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": null,
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmex08-279.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmex08-279.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "mikio-masuda"
+  }
+ ],
+ "related": [],
+ "tags": [
+  "OCG",
+  "OCG Only",
+  "Self Removal",
+  "Reanimate"
+ ],
+ "images": [
+  {
+   "kind": "official-scan",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/5/57/Dmex8-279.jpg/revision/latest",
+   "file": "dmex8-279.jpg",
+   "width": 650,
+   "height": 908,
+   "rights": "third-party, linked",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Masters Wiki",
+    "frame": "unknown"
+   },
+   "orientation": "portrait"
+  }
+ ],
+ "source": {
+  "url": "https://duelmasters.fandom.com/wiki/Force_Again",
+  "revid": 665705,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26"
+ },
+ "frame_classification": {
+  "status": "draft",
+  "method": "card-type-and-printing-date-v1",
+  "types": [
+   "modern-spell",
+   "old-spell",
+   "round-spell"
+  ],
+  "printings": {
+   "dm-31-025": "old-spell",
+   "dmx-22-a26": "round-spell",
+   "dmex-08-279": "modern-spell"
+  }
+ },
+ "layout": "portrait",
+ "layout_basis": "image",
+ "face": {
+  "img": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DM-31/DM31-025-English.webp",
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DM-31/DM31-025-English.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DM-31/DM31-025-English.webp",
+   "width": 1490,
+   "height": 2080,
+   "rights": "third-party, hosted",
+   "source": "Wolfvane (English proxies)",
+   "credit": "Wolfvane",
+   "embeddable": true,
+   "printing": "dm-31-025",
+   "art_crop": {
+    "box": [
+     0.135,
+     0.29,
+     0.72,
+     0.3
+    ],
+    "focal_point": [
+     0.495,
+     0.44
+    ],
+    "status": "default",
+    "source": "Wolfvane (English proxies)",
+    "frame": "old-spell"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DM-31/DM31-025-English.webp",
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DM-31/DM31-025-English.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DM-31/DM31-025-English.webp",
+   "width": 1490,
+   "height": 2080,
+   "rights": "third-party, hosted",
+   "source": "Wolfvane (English proxies)",
+   "credit": "Wolfvane",
+   "embeddable": true,
+   "printing": "dm-31-025",
+   "art_crop": {
+    "box": [
+     0.135,
+     0.29,
+     0.72,
+     0.3
+    ],
+    "focal_point": [
+     0.495,
+     0.44
+    ],
+    "status": "default",
+    "source": "Wolfvane (English proxies)",
+    "frame": "old-spell"
+   },
+   "orientation": "portrait"
+  },
+  "ja": {
+   "kind": "official-scan",
+   "lang": "ja",
+   "host": "dm.takaratomy.co.jp",
+   "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm31-025.jpg",
+   "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm31-025.jpg",
+   "id": "dm31-025",
+   "source": "Takara Tomy",
+   "credit": "Takara Tomy",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": [
+     0.12,
+     0.27012128,
+     0.77076923,
+     0.33958104
+    ],
+    "focal_point": [
+     0.50538461,
+     0.4399118
+    ],
+    "status": "default",
+    "source": "Takara Tomy",
+    "frame": "old-spell"
+   }
+  },
+  "rarity": "Uncommon",
+  "foil": "none",
+  "lazy": false,
+  "printing": "dm-31-025",
+  "jaPrinting": "dm-31-025"
+ },
+ "rulings": [
+  {
+   "id": "43794",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/43794/",
+   "date": "2023-09-15",
+   "verdict": "no",
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "No. The card moved again from the graveyard to the battle zone after the Mega Last Burst ability triggered, so it cannot be used.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "《フォース・アゲイン》で《Napo獅子-Vi無粋 / ♪オレの歌 聞けよ聞かなきゃ 殴り合い》を破壊してバトルゾーンに出した時、「メガ・ラスト・バースト」は使えますか？",
+    "en": {
+     "value": "When you destroy 《Napoleon Vibes / ♪ Listen to my song, if you don't listen, we'll fight》 with 《Force Again》 and put it into the battle zone, can you use \"Mega Last Burst\"?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "いいえ、使えません。「メガ・ラスト・バースト」は、トリガーした時にあったゾーンから再度移動してしまった場合は使えません。今回の場合、バトルゾーンから墓地に移動して能力がトリガーした後、バトルゾーンに再度移動してしまっているので、使えません。",
+    "en": {
+     "value": "No, you cannot. \"Mega Last Burst\" cannot be used if the card has moved again from the zone it was in when the ability triggered. In this case, the card moved from the battle zone to the graveyard and the ability triggered, but then it moved to the battle zone again, so you cannot use it.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:napoleon-vibes-listen-to-my-song-if-you-don-t-listen-we-ll-fight"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《Napo獅子-Vi無粋／♪オレの歌 聞けよ聞かなきゃ 殴り合い》",
+     "url": "https://dmwiki.net/%E3%80%8ANapo%E7%8D%85%E5%AD%90-Vi%E7%84%A1%E7%B2%8B%EF%BC%8F%E2%99%AA%E3%82%AA%E3%83%AC%E3%81%AE%E6%AD%8C+%E8%81%9E%E3%81%91%E3%82%88%E8%81%9E%E3%81%8B%E3%81%AA%E3%81%8D%E3%82%83+%E6%AE%B4%E3%82%8A%E5%90%88%E3%81%84%E3%80%8B",
+     "by": "citation"
+    }
+   ]
+  },
+  {
+   "id": "41157",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/41157/",
+   "date": "2022-04-22",
+   "verdict": "yes",
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "Yes, because a card that leaves the battle zone and is put into it again is treated as a different card, so the ability can be used again.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-09"
+   },
+   "q": {
+    "ja": "自分の《「正義星帝」 <ライオネル.Star>》の「自分のタマシードが出た時」の能力を使った後、その《「正義星帝」 <ライオネル.Star>》に対して《フォース・アゲイン》を唱え、破壊した後に墓地からバトルゾーンに出しました。\nこの状況で自分がまたタマシードを出した場合、新たに出した《「正義星帝」 <ライオネル.Star>》でもう１度「自分のタマシードが出た時」の能力を使えますか？",
+    "en": {
+     "value": "After using the \"when you put a Tamaseed into the battle zone\" ability of my 《Still Justice Till The End》, I cast 《Force Again》 on that 《Still Justice Till The End》, destroyed it, and then put it from the graveyard into the battle zone.\nIf I then put another Tamaseed into the battle zone in this situation, can I use the \"when you put a Tamaseed into the battle zone\" ability again with the newly put 《Still Justice Till The End》?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-09"
+    }
+   },
+   "a": {
+    "ja": "はい、もう１度能力を使えます。１度バトルゾーンを離れた後、再度バトルゾーンに置かれたカードは、離れる前とは別のカードとして扱われます。",
+    "en": {
+     "value": "Yes, you can use the ability again. A card that has left the battle zone once and is then put into the battle zone again is treated as a different card from the one before it left.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-09"
+    }
+   },
+   "cards": [
+    "ocg:still-justice-till-the-end-lionel-star",
+    "ocg:wd-cyclepedia-dragment-symbol"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《「正義星帝」 ＜ライオネル.Star＞》",
+     "url": "https://dmwiki.net/%E3%80%8A%E3%80%8C%E6%AD%A3%E7%BE%A9%E6%98%9F%E5%B8%9D%E3%80%8D+%EF%BC%9C%E3%83%A9%E3%82%A4%E3%82%AA%E3%83%8D%E3%83%AB.Star%EF%BC%9E%E3%80%8B",
+     "by": "citation"
+    }
+   ]
+  },
+  {
+   "id": "40254",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/40254/",
+   "date": "2021-09-24",
+   "verdict": "no",
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "No. The 《Critive-1, Heaven Wings》 in the graveyard was not destroyed this turn.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "バトルゾーンと自分の墓地に《天翼 クリティブ-１》がある状況で、自分は《フォース・アゲイン》を唱えて、《天翼 クリティブ-１》を破壊し、バトルゾーンに出しました。自分のターンの終わりに《祈跡連結 ミルザビ・ミラ》の効果で墓地にある別の《天翼 クリティブ-１》をバトルゾーンに出せますか？",
+    "en": {
+     "value": "With 《Critive-1, Heaven Wings》 in the battle zone and another in my graveyard, I cast 《Force Again》, destroyed 《Critive-1, Heaven Wings》, and put it into the battle zone. At the end of my turn, can I use the effect of 《Milzabi Mira, Concatenated Miracle Prayer》 to put the other 《Critive-1, Heaven Wings》 in my graveyard into the battle zone?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "いいえ、出せません。墓地にある《天翼 クリティブ-１》は、このターン中に破壊された《天翼 クリティブ-１》ではありません。",
+    "en": {
+     "value": "No, you cannot. The 《Critive-1, Heaven Wings》 in the graveyard is not a 《Critive-1, Heaven Wings》 that was destroyed this turn.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:critive-1-heaven-wings",
+    "ocg:milzabi-mira-concatenated-miracle-prayer"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《祈跡連結 ミルザビ・ミラ》",
+     "url": "https://dmwiki.net/%E3%80%8A%E7%A5%88%E8%B7%A1%E9%80%A3%E7%B5%90+%E3%83%9F%E3%83%AB%E3%82%B6%E3%83%93%E3%83%BB%E3%83%9F%E3%83%A9%E3%80%8B",
+     "by": "citation"
+    }
+   ]
+  },
+  {
+   "id": "38599",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/38599/",
+   "date": "2020-07-17",
+   "verdict": "no",
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "No, Last Burst cannot be used in that case.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "《フォース・アゲイン》で《ソプラノ裁徒 / メロディアス・メロディ》を破壊してバトルゾーンに出した時、ラストバーストは使えますか？",
+    "en": {
+     "value": "When you destroy 《Soprano Sabato / Melodious Melody》 with 《Force Again》 and put it into the battle zone, can you use Last Burst?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "いいえ、使えません。",
+    "en": {
+     "value": "No, you cannot.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:soprano-sabato-melodious-melody"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《フォース・アゲイン》",
+     "url": "https://dmwiki.net/%E3%80%8A%E3%83%95%E3%82%A9%E3%83%BC%E3%82%B9%E3%83%BB%E3%82%A2%E3%82%B2%E3%82%A4%E3%83%B3%E3%80%8B",
+     "by": "citation"
+    },
+    {
+     "source": "dmwiki",
+     "page": "《ソプラノ裁徒／メロディアス・メロディ》",
+     "url": "https://dmwiki.net/%E3%80%8A%E3%82%BD%E3%83%97%E3%83%A9%E3%83%8E%E8%A3%81%E5%BE%92%EF%BC%8F%E3%83%A1%E3%83%AD%E3%83%87%E3%82%A3%E3%82%A2%E3%82%B9%E3%83%BB%E3%83%A1%E3%83%AD%E3%83%87%E3%82%A3%E3%80%8B",
+     "by": "citation"
+    }
+   ]
+  },
+  {
+   "id": "38598",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/38598/",
+   "date": "2020-07-17",
+   "verdict": "no",
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "No, \"Last Burst\" cannot be used in that case.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "《フォース・アゲイン》で《ゴリガン砕車 ゴルドーザ / ダイナマウス・スクラッパー》を破壊してバトルゾーンに出した時、「ラストバースト」は使えますか？",
+    "en": {
+     "value": "When you destroy 《Goldoza, Gorigan Crusher / Dynamouse Scrapper》 with 《Force Again》 and put it into the battle zone, can you use \"Last Burst\"?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "いいえ、使えません。",
+    "en": {
+     "value": "No, you cannot.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:goldoza-gorigan-crusher-dynamouse-scrapper"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《フォース・アゲイン》",
+     "url": "https://dmwiki.net/%E3%80%8A%E3%83%95%E3%82%A9%E3%83%BC%E3%82%B9%E3%83%BB%E3%82%A2%E3%82%B2%E3%82%A4%E3%83%B3%E3%80%8B",
+     "by": "citation"
+    },
+    {
+     "source": "dmwiki",
+     "page": "《ゴリガン砕車 ゴルドーザ／ダイナマウス・スクラッパー》",
+     "url": "https://dmwiki.net/%E3%80%8A%E3%82%B4%E3%83%AA%E3%82%AC%E3%83%B3%E7%A0%95%E8%BB%8A+%E3%82%B4%E3%83%AB%E3%83%89%E3%83%BC%E3%82%B6%EF%BC%8F%E3%83%80%E3%82%A4%E3%83%8A%E3%83%9E%E3%82%A6%E3%82%B9%E3%83%BB%E3%82%B9%E3%82%AF%E3%83%A9%E3%83%83%E3%83%91%E3%83%BC%E3%80%8B",
+     "by": "citation"
+    }
+   ]
+  },
+  {
+   "id": "32493",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/32493/",
+   "date": "2019-09-30",
+   "verdict": "no",
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "No, it cannot be put into the battle zone from the bottom of the deck.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "《フォース・アゲイン》で破壊した《龍素記号Sr スペルサイクリカ》を山札の下からバトルゾーンに出せますか？",
+    "en": {
+     "value": "Can 《Sr Spellcyclica, Dragment Symbol》 that was destroyed with 《Force Again》 be put into the battle zone from the bottom of the deck?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "いいえ、出せません。",
+    "en": {
+     "value": "No, it cannot be put into the battle zone.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:sr-spellcyclica-dragment-symbol"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《フォース・アゲイン》",
+     "url": "https://dmwiki.net/%E3%80%8A%E3%83%95%E3%82%A9%E3%83%BC%E3%82%B9%E3%83%BB%E3%82%A2%E3%82%B2%E3%82%A4%E3%83%B3%E3%80%8B",
+     "by": "citation"
+    },
+    {
+     "source": "dmwiki",
+     "page": "《龍素記号Sr スペルサイクリカ》",
+     "url": "https://dmwiki.net/%E3%80%8A%E9%BE%8D%E7%B4%A0%E8%A8%98%E5%8F%B7Sr+%E3%82%B9%E3%83%9A%E3%83%AB%E3%82%B5%E3%82%A4%E3%82%AF%E3%83%AA%E3%82%AB%E3%80%8B",
+     "by": "citation"
+    }
+   ]
+  },
+  {
+   "id": "dmwiki:force-again:n2",
+   "source": "dmwiki",
+   "url": "https://dmwiki.net/%E3%80%8A%E3%83%95%E3%82%A9%E3%83%BC%E3%82%B9%E3%83%BB%E3%82%A2%E3%82%B2%E3%82%A4%E3%83%B3%E3%80%8B",
+   "date": null,
+   "verdict": null,
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "The whole stack goes to the graveyard and only the top card can return, but only if a creature that can serve as its Evolution source is in the battle zone; otherwise it stays in the graveyard.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "《フォース・アゲイン》の効果で、自分の進化クリーチャーを破壊した場合、どうなりますか？",
+    "en": {
+     "value": "What happens if I destroy one of my own Evolution creatures with the effect of 《Force Again》?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "その進化クリーチャーを重ねた束まるごと、墓地に置かれ、その後、一番上のカードだけが場に戻されます。バトルゾーンに出す時は、進化元として使えるクリーチャーがそこになければなりません。使える進化元がない場合、そのクリーチャーは墓地にとどまることになります。",
+    "en": {
+     "value": "That Evolution creature's entire stack is put into the graveyard, and then only the top card is returned to the battle zone. When it is put into the battle zone, there must be a creature there that can be used as its evolution source. If there is no creature that can be used as an evolution source, that creature stays in the graveyard.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [],
+   "cites": null
+  },
+  {
+   "id": "dmwiki:force-again:n1",
+   "source": "dmwiki",
+   "url": "https://dmwiki.net/%E3%80%8A%E3%83%95%E3%82%A9%E3%83%BC%E3%82%B9%E3%83%BB%E3%82%A2%E3%82%B2%E3%82%A4%E3%83%B3%E3%80%8B",
+   "date": null,
+   "verdict": "no",
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "No. It has various uses, such as untapping a creature, triggering its destroyed or put-into-the-battle-zone effects, and letting a Shield Force creature attach a new shield.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "《フォース・アゲイン》の効果は、自分のクリーチャーを破壊して、それを墓地からまた場に出すので、結局意味ないんじゃないですか？",
+    "en": {
+     "value": "The effect of 《Force Again》 destroys my own creature and then puts it from the graveyard onto the battlefield again, so isn't it pointless in the end?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "いいえ。いろいろな使い方はできます。 例えば、タップされているクリーチャーに使った場合、アンタップされて場に戻ることになりますし、「このクリーチャーが破壊された時」や「このクリーチャーをバトルゾーンに出した時」といった効果を持っていれば、それが発動されます。また、そのクリーチャーが「シールド・フォース」能力を持っていて、付けていたシールドがシールドゾーンを離れてしまった場合、場に戻った後で新しくシールドを選んで付けることができます。他にもいろいろ、独創的な使い道を探してみてください。",
+    "en": {
+     "value": "No. It can be used in various ways. For example, if you use it on a tapped creature, it will return to the battle zone untapped, and if it has an effect such as \"when this creature is destroyed\" or \"when you put this creature into the battle zone,\" that effect will trigger. Also, if that creature has a \"Shield Force\" ability and the shield it was attached to has left the shield zone, after it returns to the battle zone you can choose a new shield and attach it. Please try to find many other creative uses as well.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [],
+   "cites": null
+  }
+ ]
+}

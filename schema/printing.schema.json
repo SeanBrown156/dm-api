@@ -1,0 +1,143 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://duelsurfer.com/schema/v1/printing.schema.json",
+  "title": "Printing",
+  "description": "One physical (or digital) printing of a card: which set, which number, which rarity, which art, and the images we can link to.",
+  "type": "object",
+  "required": [
+    "id",
+    "game",
+    "card",
+    "set",
+    "number",
+    "lang",
+    "rarity",
+    "artist",
+    "flavor",
+    "images"
+  ],
+  "properties": {
+    "id": {
+      "description": "<set id>-<card number>, the number zero-padded to 3 digits when it is plain digits, e.g. dm25-sd1-001, dm-39-s3a. Unique within a game.",
+      "type": "string"
+    },
+    "game": {
+      "$ref": "common.schema.json#/$defs/game"
+    },
+    "card": {
+      "description": "Id of the card record.",
+      "type": "string"
+    },
+    "set": {
+      "description": "Id of the set record.",
+      "type": "string"
+    },
+    "number": {
+      "description": "As printed, e.g. 69/110, S3a/S5, 超34/超50. One number: a card printed under several numbers in one set has a printing for each. Still a comma-separated list for the few rows whose numbers name several cards rather than variants of one, such as an assembled card's parts. null for Play's cards, which have no numbers; their printing ids use the card's slug instead (dmpp-01-bolshack-dragon).",
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "variant": {
+      "description": "Which of a set's numbers for this card this printing is, as a key the printed number and a scan's file name both fold to: case, character width and the ㊙/秘 spellings folded, and the letter group sorted, so the set lists' T15F and the wiki's TF15 agree. A special full-art version adds a ☆ to its key (\"a|1☆\"), so scans named with ☆ place on it and plain ones on the normal printing. null where the row names only one number, or names several cards rather than variants of one.",
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "deck": {
+      "description": "Optional. Which deck of a multi-deck product this printing belongs to (CoroCoro Jokers and Nature Double Deck: SpDeck4 or SpDeck5), where its printed numbers repeat per deck so `number` alone cannot say. Read from the scan file names of the set's own printings via data/printing-deck-overrides.json, with its source; `number` is never changed. Absent for every other printing.",
+      "type": "string"
+    },
+    "lang": {
+      "$ref": "common.schema.json#/$defs/lang"
+    },
+    "rarity": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "rarity_code": {
+      "description": "OCG only: the official rarity code as Takara Tomy writes it (OR, SR, VR, R, U, C, DMR, KGM, MAS,...), for printings linked to a Takara Tomy card id (by image id, or by a card page naming the same card, set and number); another face or the foil of the same physical card, and a ㊙ printing, take that card's code. Where Takara Tomy gives nothing, the Duel Masters Wiki's rarity name gives the code when that name reliably means one code; source.credit says which route. value null: Takara Tomy lists the printing with no rarity (レアリティなし). rarity_code null: no code known. rarity keeps the wiki's rarity name.",
+      "type": [
+        "object",
+        "null"
+      ],
+      "required": [
+        "value",
+        "source"
+      ],
+      "properties": {
+        "value": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "source": {
+          "$ref": "common.schema.json#/$defs/source"
+        }
+      },
+      "additionalProperties": false
+    },
+    "artist": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "illustrator": {
+      "description": "The illustrator id (illustrators.json) for the artist credit, derived at build; null with no credit.",
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "flavor": {
+      "$ref": "common.schema.json#/$defs/localized"
+    },
+    "images": {
+      "type": "array",
+      "items": {
+        "$ref": "common.schema.json#/$defs/image"
+      }
+    },
+    "source": {
+      "description": "Where this printing came from, when that is not the card's own page (card.source): a set page whose Contents list names a printing the card page leaves out.",
+      "$ref": "common.schema.json#/$defs/source"
+    },
+    "face": {
+      "$ref": "common.schema.json#/$defs/printingFace"
+    },
+    "dmp": {
+      "description": "Play's only: DM Points, from Takara Tomy's official card list. generate is what this printing costs to make (生成, create_disp), dismantle what it gives back (分解, break_disp); null where the list shows '-' (can't be generated, or gives nothing). Written at build by the printing's official card id.",
+      "type": "object",
+      "required": [
+        "generate",
+        "dismantle",
+        "source"
+      ],
+      "properties": {
+        "generate": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "dismantle": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "source": {
+          "$ref": "common.schema.json#/$defs/source"
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}

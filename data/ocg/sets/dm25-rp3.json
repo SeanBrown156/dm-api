@@ -1,0 +1,928 @@
+{
+ "id": "dm25-rp3",
+ "game": "ocg",
+ "code": "DM25-RP3",
+ "name": {
+  "en": {
+   "value": "Jashin Versus Jioh ~Beyond the Time~",
+   "status": "community"
+  }
+ },
+ "kind": "expansion",
+ "source": {
+  "url": "https://duelmasters.fandom.com/wiki/DM25-RP3_Jashin_Versus_Jioh_~Beyond_the_Time~",
+  "revid": 690753,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-10-19"
+ },
+ "released": "2025-09-20",
+ "printings": [
+  {
+   "id": "dm25-rp3-td4",
+   "card": "ocg:x-revolver-dragon",
+   "number": "TD4/TD5",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm25-rp3-t1",
+   "card": "ocg:zero-hand",
+   "number": "T1/T10",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm25-rp3-t9",
+   "card": "ocg:water-clock-back-in-time",
+   "number": "T9/T10",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm25-rp3-sp4",
+   "card": "ocg:oniyose-s-jutsu",
+   "number": "SP4/SP5",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm25-rp3-tr5",
+   "card": "ocg:redgirazone-roaring-revolution",
+   "number": "TR5/TR9",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm25-rp3-sp5",
+   "card": "ocg:primal-giant",
+   "number": "SP5/SP5",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm25-rp3-td3",
+   "card": "ocg:ze-ro-darkness-king",
+   "number": "TD3/TD5",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm25-rp3-t8",
+   "card": "ocg:forbidden-sunrise-dawn-of-forbidden",
+   "number": "T8/T10",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm25-rp3-t7",
+   "card": "ocg:the-tripper-shadow-speed",
+   "number": "T7/T10",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm25-rp3-td2",
+   "card": "ocg:baiken-s-vision",
+   "number": "TD2/TD5",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm25-rp3-sp2",
+   "card": "ocg:white-swan",
+   "number": "SP2/SP5",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm25-rp3-t6",
+   "card": "ocg:the-heat-absolute-speed",
+   "number": "T6/T10",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm25-rp3-tr2",
+   "card": "ocg:bolshack-raider-assault-dragon-raid-entry",
+   "number": "TR2/TR9",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm25-rp3-tr7",
+   "card": "ocg:parrotta-sword-lupia",
+   "number": "TR7/TR9",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm25-rp3-tr6",
+   "card": "ocg:telesco-teles-forethought",
+   "number": "TR6/TR9",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm25-rp3-tr1",
+   "card": "ocg:5000vt-flying-v",
+   "number": "TR1/TR9",
+   "rarity": "Victory Rare"
+  },
+  {
+   "id": "dm25-rp3-sp1",
+   "card": "ocg:perfect-domination-elemental-galaxy-charger",
+   "number": "SP1/SP5",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm25-rp3-td5",
+   "card": "ocg:dragon-world-ryugenkyou",
+   "number": "TD5/TD5",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm25-rp3-t5",
+   "card": "ocg:venerack-f5",
+   "number": "T5/T10",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm25-rp3-td1",
+   "card": "ocg:dogiragon-royal-revolution",
+   "number": "TD1/TD5",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm25-rp3-tr9",
+   "card": "ocg:princess-party-bond-of-shiraha",
+   "number": "TR9/TR9",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm25-rp3-t2",
+   "card": "ocg:rock-pollon",
+   "number": "T2/T10",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm25-rp3-sp3",
+   "card": "ocg:dogiragon-dream-blue-dream-twin",
+   "number": "SP3/SP5",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm25-rp3-tr3",
+   "card": "ocg:bolmeteus-rainbow-dragon",
+   "number": "TR3/TR9",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm25-rp3-tr4",
+   "card": "ocg:bloodzone-noble-blood-invasion",
+   "number": "TR4/TR9",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm25-rp3-t3",
+   "card": "ocg:doppel-link",
+   "number": "T3/T10",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm25-rp3-t4",
+   "card": "ocg:split-link",
+   "number": "T4/T10",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm25-rp3-t10",
+   "card": "ocg:the-bat-roaring-blood-oni",
+   "number": "T10/T10",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm25-rp3-tr8",
+   "card": "ocg:royal-punisher-divine-punishment-elemental",
+   "number": "TR8/TR9",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm25-rp3-dm1",
+   "card": "ocg:redzone-roaring-heresy",
+   "number": "DM1/DM1",
+   "rarity": "Dream Rare"
+  },
+  {
+   "id": "dm25-rp3-dm1秘",
+   "card": "ocg:redzone-roaring-heresy",
+   "number": "DM1㊙/DM1",
+   "rarity": "Dream Rare"
+  },
+  {
+   "id": "dm25-rp3-or1",
+   "card": "ocg:arc-reality-complex",
+   "number": "OR1/OR1",
+   "rarity": "Over Rare"
+  },
+  {
+   "id": "dm25-rp3-秘1",
+   "card": "ocg:arc-reality-complex",
+   "number": "㊙1/㊙24",
+   "rarity": "Over Rare"
+  },
+  {
+   "id": "dm25-rp3-002",
+   "card": "ocg:the-eternal-saga",
+   "number": "2/77",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm25-rp3-044",
+   "card": "ocg:ja-turbo-3-lightning-sonic",
+   "number": "44/77",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm25-rp3-秘21",
+   "card": "ocg:ja-turbo-3-lightning-sonic",
+   "number": "㊙21/㊙24",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm25-rp3-s7",
+   "card": "ocg:drache-der-bande-haiku-duke",
+   "number": "S7/S11",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm25-rp3-秘8",
+   "card": "ocg:drache-der-bande-haiku-duke",
+   "number": "㊙8/㊙24",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm25-rp3-072",
+   "card": "ocg:danger-sense-don-t-stop-go-ahead-break-through",
+   "number": "72/77",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm25-rp3-037",
+   "card": "ocg:new-echo-whisper",
+   "number": "37/77",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm25-rp3-s6",
+   "card": "ocg:saga-in-zenaku",
+   "number": "S6/S11",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm25-rp3-秘7",
+   "card": "ocg:saga-in-zenaku",
+   "number": "㊙7/㊙24",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm25-rp3-003",
+   "card": "ocg:artificial-reality-charger",
+   "number": "3/77",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm25-rp3-秘13",
+   "card": "ocg:artificial-reality-charger",
+   "number": "㊙13/㊙24",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm25-rp3-075",
+   "card": "ocg:topghiggia-sonic-dash",
+   "number": "75/77",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm25-rp3-077",
+   "card": "ocg:danger-sense-this-way-ahead-there-is-redzone",
+   "number": "77/77",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm25-rp3-秘24",
+   "card": "ocg:danger-sense-this-way-ahead-there-is-redzone",
+   "number": "㊙24/㊙24",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm25-rp3-067",
+   "card": "ocg:danger-sense-heresy-roaring",
+   "number": "67/77",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm25-rp3-007",
+   "card": "ocg:atom-proton-lepton-neutron-quark-electron",
+   "number": "7/77",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm25-rp3-062",
+   "card": "ocg:god-omen-dominion",
+   "number": "62/77",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm25-rp3-秘23",
+   "card": "ocg:god-omen-dominion",
+   "number": "㊙23/㊙24",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm25-rp3-015",
+   "card": "ocg:leopol-sharrup",
+   "number": "15/77",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm25-rp3-秘16",
+   "card": "ocg:leopol-sharrup",
+   "number": "㊙16/㊙24",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm25-rp3-056",
+   "card": "ocg:fuusen-ninja-wind-holy-light",
+   "number": "56/77",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm25-rp3-060",
+   "card": "ocg:clear-guard",
+   "number": "60/77",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm25-rp3-066",
+   "card": "ocg:headless-trace",
+   "number": "66/77",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm25-rp3-071",
+   "card": "ocg:jatling-lightning-sonic",
+   "number": "71/77",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm25-rp3-076",
+   "card": "ocg:yogen-tulk-nineten",
+   "number": "76/77",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm25-rp3-005",
+   "card": "ocg:redzone-z-passionate-heresy",
+   "number": "5/77",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm25-rp3-秘14",
+   "card": "ocg:redzone-z-passionate-heresy",
+   "number": "㊙14/㊙24",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm25-rp3-021",
+   "card": "ocg:ja-verde-lightning-sonic",
+   "number": "21/77",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm25-rp3-秘18",
+   "card": "ocg:ja-verde-lightning-sonic",
+   "number": "㊙18/㊙24",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm25-rp3-027",
+   "card": "ocg:ja-red-lightning-sonic",
+   "number": "27/77",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm25-rp3-秘19",
+   "card": "ocg:ja-red-lightning-sonic",
+   "number": "㊙19/㊙24",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm25-rp3-s1",
+   "card": "ocg:chaosmantra-magic",
+   "number": "S1/S11",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm25-rp3-秘2",
+   "card": "ocg:chaosmantra-magic",
+   "number": "㊙2/㊙24",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm25-rp3-s3",
+   "card": "ocg:dangerous-jack-danger-abyss",
+   "number": "S3/S11",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm25-rp3-秘4",
+   "card": "ocg:dangerous-jack-danger-abyss",
+   "number": "㊙4/㊙24",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm25-rp3-s10",
+   "card": "ocg:dangerousith-wicked-fight",
+   "number": "S10/S11",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm25-rp3-秘11",
+   "card": "ocg:dangerousith-wicked-fight",
+   "number": "㊙11/㊙24",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm25-rp3-012",
+   "card": "ocg:elizabeth-not-included",
+   "number": "12/77",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm25-rp3-013",
+   "card": "ocg:elnagnir-darkness-joyful-sword",
+   "number": "13/77",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm25-rp3-016",
+   "card": "ocg:zun-do",
+   "number": "16/77",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm25-rp3-秘17",
+   "card": "ocg:zun-do",
+   "number": "㊙17/㊙24",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm25-rp3-035",
+   "card": "ocg:fuminagnir-darkness-enjoyable-sword",
+   "number": "35/77",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm25-rp3-041",
+   "card": "ocg:xenagnir-darkness-terror-sword",
+   "number": "41/77",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm25-rp3-046",
+   "card": "ocg:agenagnir-darkness-anger-sword",
+   "number": "46/77",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm25-rp3-051",
+   "card": "ocg:shinnagnir-darkness-sorrowful-sword",
+   "number": "51/77",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm25-rp3-068",
+   "card": "ocg:trash-train-demon-s-birth-devil",
+   "number": "68/77",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm25-rp3-029",
+   "card": "ocg:capital-faerie",
+   "number": "29/77",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm25-rp3-秘20",
+   "card": "ocg:capital-faerie",
+   "number": "㊙20/㊙24",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm25-rp3-001",
+   "card": "ocg:mansion-and-dragon-par-hills-third-dragon",
+   "number": "1/77",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm25-rp3-009",
+   "card": "ocg:black-xenarch-fearsome-overlord",
+   "number": "9/77",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm25-rp3-047",
+   "card": "ocg:nocturnal-flavnagnir",
+   "number": "47/77",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm25-rp3-025",
+   "card": "ocg:gigajiguapu",
+   "number": "25/77",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm25-rp3-s11",
+   "card": "ocg:dias-zeta-demon-s-birth-suppressor",
+   "number": "S11/S11",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm25-rp3-秘12",
+   "card": "ocg:dias-zeta-demon-s-birth-suppressor",
+   "number": "㊙12/㊙24",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm25-rp3-026",
+   "card": "ocg:rumble-demon-s-birth-sage",
+   "number": "26/77",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm25-rp3-018",
+   "card": "ocg:azafaust-demon-s-birth-overlord",
+   "number": "18/77",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm25-rp3-052",
+   "card": "ocg:xenotech-sword-launch",
+   "number": "52/77",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm25-rp3-s5",
+   "card": "ocg:kabuto-ninetynine",
+   "number": "S5/S11",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm25-rp3-秘6",
+   "card": "ocg:kabuto-ninetynine",
+   "number": "㊙6/㊙24",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm25-rp3-s9",
+   "card": "ocg:glenglassaugh-zerozeroone",
+   "number": "S9/S11",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm25-rp3-秘10",
+   "card": "ocg:glenglassaugh-zerozeroone",
+   "number": "㊙10/㊙24",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm25-rp3-006",
+   "card": "ocg:pandora-princess-prin",
+   "number": "6/77",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm25-rp3-008",
+   "card": "ocg:glenturret-zerozerotwo",
+   "number": "8/77",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm25-rp3-011",
+   "card": "ocg:perfect-ignition",
+   "number": "11/77",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm25-rp3-秘15",
+   "card": "ocg:perfect-ignition",
+   "number": "㊙15/㊙24",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm25-rp3-s8",
+   "card": "ocg:perfect-adventure",
+   "number": "S8/S11",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm25-rp3-秘9",
+   "card": "ocg:perfect-adventure",
+   "number": "㊙9/㊙24",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm25-rp3-010",
+   "card": "ocg:jerk-burst",
+   "number": "10/77",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm25-rp3-022",
+   "card": "ocg:unlimited-avaraldo",
+   "number": "22/77",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm25-rp3-s2",
+   "card": "ocg:lunatic-four",
+   "number": "S2/S11",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm25-rp3-秘3",
+   "card": "ocg:lunatic-four",
+   "number": "㊙3/㊙24",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm25-rp3-s4",
+   "card": "ocg:grateful-dead-evil-demon-s-birth",
+   "number": "S4/S11",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm25-rp3-秘5",
+   "card": "ocg:grateful-dead-evil-demon-s-birth",
+   "number": "㊙5/㊙24",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm25-rp3-004",
+   "card": "ocg:jazzygaist-wicked-quiet",
+   "number": "4/77",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm25-rp3-057",
+   "card": "ocg:xenofire-techno-swordsmanship",
+   "number": "57/77",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm25-rp3-秘22",
+   "card": "ocg:xenofire-techno-swordsmanship",
+   "number": "㊙22/㊙24",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm25-rp3-055",
+   "card": "ocg:xenogear-wing-3",
+   "number": "55/77",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm25-rp3-074",
+   "card": "ocg:aqua-rotation",
+   "number": "74/77",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm25-rp3-020",
+   "card": "ocg:dark-jios-black-demon-s-birth",
+   "number": "20/77",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm25-rp3-019",
+   "card": "ocg:infer-felt",
+   "number": "19/77",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm25-rp3-017",
+   "card": "ocg:jacker-lightning-sonic",
+   "number": "17/77",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm25-rp3-014",
+   "card": "ocg:i-am-matthias",
+   "number": "14/77",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm25-rp3-023",
+   "card": "ocg:golde-d-ramar",
+   "number": "23/77",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm25-rp3-024",
+   "card": "ocg:yagyuu-shinkage-eightnine",
+   "number": "24/77",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm25-rp3-073",
+   "card": "ocg:samba-samba-threeeight",
+   "number": "73/77",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm25-rp3-070",
+   "card": "ocg:xenogear-idaten-4",
+   "number": "70/77",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm25-rp3-069",
+   "card": "ocg:ponkichi-sekigan-twothreeone",
+   "number": "69/77",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm25-rp3-065",
+   "card": "ocg:egg-of-gryphis",
+   "number": "65/77",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm25-rp3-064",
+   "card": "ocg:re-doru",
+   "number": "64/77",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm25-rp3-063",
+   "card": "ocg:dark-mulder-wing-of-demon-s-birth",
+   "number": "63/77",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm25-rp3-061",
+   "card": "ocg:asagi-soul-cobalt",
+   "number": "61/77",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm25-rp3-059",
+   "card": "ocg:typhoon-finta",
+   "number": "59/77",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm25-rp3-058",
+   "card": "ocg:sampling-faerie",
+   "number": "58/77",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm25-rp3-054",
+   "card": "ocg:toataero-m1",
+   "number": "54/77",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm25-rp3-053",
+   "card": "ocg:shinolusion-h17",
+   "number": "53/77",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm25-rp3-050",
+   "card": "ocg:xenogear-fist-2",
+   "number": "50/77",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm25-rp3-049",
+   "card": "ocg:takasugi-giant-threethreeo",
+   "number": "49/77",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm25-rp3-048",
+   "card": "ocg:xenogear-inazuma-1",
+   "number": "48/77",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm25-rp3-045",
+   "card": "ocg:black-ganveet-wicked-soldier-of-demon-s-birth",
+   "number": "45/77",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm25-rp3-043",
+   "card": "ocg:dulanzames-war-demon-demon-s-birth",
+   "number": "43/77",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm25-rp3-042",
+   "card": "ocg:on-the-time",
+   "number": "42/77",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm25-rp3-040",
+   "card": "ocg:pitout-zero-heresy",
+   "number": "40/77",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm25-rp3-039",
+   "card": "ocg:dangerous-totoro",
+   "number": "39/77",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm25-rp3-038",
+   "card": "ocg:dangerous-gakuritche",
+   "number": "38/77",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm25-rp3-036",
+   "card": "ocg:old-limited-depth",
+   "number": "36/77",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm25-rp3-034",
+   "card": "ocg:bloody-shadow",
+   "number": "34/77",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm25-rp3-033",
+   "card": "ocg:de-baula-the-debaula",
+   "number": "33/77",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm25-rp3-030",
+   "card": "ocg:gate-of-gryphis",
+   "number": "30/77",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm25-rp3-028",
+   "card": "ocg:vivakl-a-tune",
+   "number": "28/77",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm25-rp3-032",
+   "card": "ocg:what-decreases-increases-coin-is-world-s-spinning-one",
+   "number": "32/77",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm25-rp3-031",
+   "card": "ocg:even-if-it-stops-i-ll-spin-it-by-force",
+   "number": "31/77",
+   "rarity": "Uncommon"
+  }
+ ],
+ "pack": {
+  "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/packs/ocg/dm25-rp3.webp",
+  "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/packs/ocg/thumbs/dm25-rp3.webp",
+  "width": 320,
+  "height": 625,
+  "rights": "third-party, hosted",
+  "credit": "Takara Tomy",
+  "source": {
+   "name": "Takara Tomy",
+   "page": "https://dm.takaratomy.co.jp/product/dm25rp3/",
+   "image": "https://dm.takaratomy.co.jp/wp-content/themes/dm2019/img/product/dm25rp3/thumb.png",
+   "title_ja": "DM25-RP3 デュエル・マスターズTCG 王道W 第3弾 邪神vs時皇 ～ビヨンド・ザ・タイム～",
+   "type_ja": "拡張パック",
+   "retrieved": "2026-11-17"
+  },
+  "wiki": {
+   "file": "DM25-RP3 pack.png",
+   "file_page": "https://duelmasters.fandom.com/wiki/File:DM25-RP3_pack.png",
+   "page": "https://duelmasters.fandom.com/wiki/DM25-RP3_Jashin_Versus_Jioh_~Beyond_the_Time~",
+   "revid": 690753,
+   "width": 320,
+   "height": 625,
+   "licence": null,
+   "mirrored": false
+  },
+  "cutout": "clean",
+  "shape": "pack",
+  "cutout_url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/packs/ocg/cutouts/dm25-rp3-aeeaa431.webp",
+  "cutout_thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/packs/ocg/cutouts/thumbs/dm25-rp3-aeeaa431.webp",
+  "bbox": [
+   0.0188,
+   0.0112,
+   0.9625,
+   0.9776
+  ]
+ },
+ "format": "booster",
+ "format_source": {
+  "basis": "publisher-type",
+  "note": "拡張パック",
+  "url": "https://dm.takaratomy.co.jp/product/dm25rp3/",
+  "retrieved": "2026-11-17"
+ }
+}

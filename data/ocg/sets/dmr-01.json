@@ -1,0 +1,945 @@
+{
+ "id": "dmr-01",
+ "game": "ocg",
+ "code": "DMR-01",
+ "name": {
+  "en": {
+   "value": "First Contact",
+   "status": "community"
+  }
+ },
+ "kind": "expansion",
+ "source": {
+  "url": "https://duelmasters.fandom.com/wiki/DMR-01_First_Contact",
+  "revid": 679606,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-10-19"
+ },
+ "released": "2011-06-25",
+ "printings": [
+  {
+   "id": "dmr-01-105",
+   "card": "ocg:idaten-kid",
+   "number": "105/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-01-105m",
+   "card": "ocg:idaten-kid",
+   "number": "105m/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-01-034",
+   "card": "ocg:hyperspatial-gaial-hole",
+   "number": "34/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-01-34m",
+   "card": "ocg:hyperspatial-gaial-hole",
+   "number": "34m/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-01-v2a",
+   "card": "ocg:gaial-kaiser",
+   "number": "V2a/V2",
+   "rarity": "Victory Rare"
+  },
+  {
+   "id": "dmr-01-095",
+   "card": "ocg:raging-apache-lizard",
+   "number": "95/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-01-95m",
+   "card": "ocg:raging-apache-lizard",
+   "number": "95m/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-01-s3",
+   "card": "ocg:cyber-n-world",
+   "number": "S3/S8",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dmr-01-056",
+   "card": "ocg:jenny-the-suicide-doll",
+   "number": "56/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-01-62a",
+   "card": "ocg:dragonic-pippi",
+   "number": "62a/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-01-62am",
+   "card": "ocg:dragonic-pippi",
+   "number": "62am/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-01-62a-110",
+   "card": "ocg:dragonic-pippi",
+   "number": "62a/110",
+   "rarity": "No Rarity"
+  },
+  {
+   "id": "dmr-01-049",
+   "card": "ocg:aqua-cascade",
+   "number": "49/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-01-081",
+   "card": "ocg:aqua-jet",
+   "number": "81/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-01-81m",
+   "card": "ocg:aqua-jet",
+   "number": "81m/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-01-001",
+   "card": "ocg:justius-lord-of-spirits",
+   "number": "1/110",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dmr-01-005",
+   "card": "ocg:zabi-epsilon-lord-of-demons",
+   "number": "5/110",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dmr-01-033",
+   "card": "ocg:super-flaming-hell-s-scrapper",
+   "number": "33/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-01-045",
+   "card": "ocg:hyperspatial-mother-hole",
+   "number": "45/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-01-45m",
+   "card": "ocg:hyperspatial-mother-hole",
+   "number": "45m/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-01-046",
+   "card": "ocg:majestic-thunder",
+   "number": "46/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-01-025",
+   "card": "ocg:kaman-kaman-hypnotic-sickle",
+   "number": "25/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-01-032",
+   "card": "ocg:dragon-flare-egg",
+   "number": "32/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-01-109",
+   "card": "ocg:jasmine-mist-faerie",
+   "number": "109/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-01-039",
+   "card": "ocg:terradragon-drapi",
+   "number": "39/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-01-s2",
+   "card": "ocg:shining-edge-light-divine-dragon",
+   "number": "S2/S8",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dmr-01-s1",
+   "card": "ocg:saint-maria-channeler-of-suns",
+   "number": "S1/S8",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dmr-01-s5",
+   "card": "ocg:necrodragon-zabi-cassiopeia",
+   "number": "S5/S8",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dmr-01-s7",
+   "card": "ocg:quattro-fang-super-gang-leader",
+   "number": "S7/S8",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dmr-01-s8",
+   "card": "ocg:gulliver-verdure-the-earth-breaker",
+   "number": "S8/S8",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dmr-01-61a",
+   "card": "ocg:gil-porrima-s-pliers",
+   "number": "61a/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-01-61a-110",
+   "card": "ocg:gil-porrima-s-pliers",
+   "number": "61a/110",
+   "rarity": "No Rarity"
+  },
+  {
+   "id": "dmr-01-54a",
+   "card": "ocg:zabi-porrima-marshmallow-doll",
+   "number": "54a/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-01-54a-110",
+   "card": "ocg:zabi-porrima-marshmallow-doll",
+   "number": "54a/110",
+   "rarity": "No Rarity"
+  },
+  {
+   "id": "dmr-01-54b",
+   "card": "ocg:don-marshmallow-hand-of-temptation",
+   "number": "54b/110, 61b/110",
+   "rarity": "No Rarity"
+  },
+  {
+   "id": "dmr-01-41a",
+   "card": "ocg:gaga-packun-io-enforcer",
+   "number": "41a/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-01-41a-110",
+   "card": "ocg:gaga-packun-io-enforcer",
+   "number": "41a/110",
+   "rarity": "No Rarity"
+  },
+  {
+   "id": "dmr-01-65a",
+   "card": "ocg:geo-the-man-earth-titan",
+   "number": "65a/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-01-65a-110",
+   "card": "ocg:geo-the-man-earth-titan",
+   "number": "65a/110",
+   "rarity": "No Rarity"
+  },
+  {
+   "id": "dmr-01-41b",
+   "card": "ocg:tearing-packunga-the-greedy",
+   "number": "41b/110, 65b/110",
+   "rarity": "No Rarity"
+  },
+  {
+   "id": "dmr-01-078",
+   "card": "ocg:logic-circle",
+   "number": "78/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-01-079",
+   "card": "ocg:deimos",
+   "number": "79/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-01-60a",
+   "card": "ocg:boost-crimson-lord",
+   "number": "60a/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-01-60am",
+   "card": "ocg:boost-crimson-lord",
+   "number": "60am/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-01-60a-110",
+   "card": "ocg:boost-crimson-lord",
+   "number": "60a/110",
+   "rarity": "No Rarity"
+  },
+  {
+   "id": "dmr-01-v2b",
+   "card": "ocg:gaial-king-dragon-raging-dragon-lord",
+   "number": "V2b/V2",
+   "rarity": "Victory Rare"
+  },
+  {
+   "id": "dmr-01-60b",
+   "card": "ocg:gaial-king-dragon-raging-dragon-lord",
+   "number": "60b/110, 62b/110",
+   "rarity": "No Rarity"
+  },
+  {
+   "id": "dmr-01-030",
+   "card": "ocg:mars-gil-hydra-the-explosive",
+   "number": "30/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-01-30m",
+   "card": "ocg:mars-gil-hydra-the-explosive",
+   "number": "30m/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-01-086",
+   "card": "ocg:hacking-search",
+   "number": "86/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-01-077",
+   "card": "ocg:double-defense",
+   "number": "77/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-01-074",
+   "card": "ocg:pure-lion",
+   "number": "74/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-01-076",
+   "card": "ocg:jetta-scar-guardian",
+   "number": "76/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-01-044",
+   "card": "ocg:handbell-sanctuary-vizier",
+   "number": "44/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-01-107",
+   "card": "ocg:alpaca-hammer",
+   "number": "107/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-01-080",
+   "card": "ocg:spell-cebu-parlock",
+   "number": "80/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-01-59a",
+   "card": "ocg:hydra-gilsaurus",
+   "number": "59a/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-01-59a-110",
+   "card": "ocg:hydra-gilsaurus",
+   "number": "59a/110",
+   "rarity": "No Rarity"
+  },
+  {
+   "id": "dmr-01-v1a",
+   "card": "ocg:gallows-cebu-kaiser",
+   "number": "V1a/V2",
+   "rarity": "Victory Rare"
+  },
+  {
+   "id": "dmr-01-v1b",
+   "card": "ocg:gallows-devil-dragon-dead-sea-dragon",
+   "number": "V1b/V2",
+   "rarity": "Victory Rare"
+  },
+  {
+   "id": "dmr-01-53b",
+   "card": "ocg:gallows-devil-dragon-dead-sea-dragon",
+   "number": "53b/110, 59b/110",
+   "rarity": "No Rarity"
+  },
+  {
+   "id": "dmr-01-s4",
+   "card": "ocg:zabi-mira-the-reviving-shaman",
+   "number": "S4/S8",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dmr-01-s6",
+   "card": "ocg:regulus-gil-dragon",
+   "number": "S6/S8",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dmr-01-002",
+   "card": "ocg:senju-seeker-of-thunder",
+   "number": "2/110",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dmr-01-003",
+   "card": "ocg:altair-cebu-crawler",
+   "number": "3/110",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dmr-01-004",
+   "card": "ocg:blue-mojito",
+   "number": "4/110",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dmr-01-006",
+   "card": "ocg:emerald-babel-lord-of-destruction",
+   "number": "6/110",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dmr-01-007",
+   "card": "ocg:überdragon-abare-mugen",
+   "number": "7/110",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dmr-01-110",
+   "card": "ocg:geo-bronze-magic",
+   "number": "110/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-01-052",
+   "card": "ocg:aquan-jr-s-delivery",
+   "number": "52/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-01-53a",
+   "card": "ocg:zabi-rigel-dragon-bone-keel",
+   "number": "53a/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-01-53am",
+   "card": "ocg:zabi-rigel-dragon-bone-keel",
+   "number": "53am/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-01-53a-110",
+   "card": "ocg:zabi-rigel-dragon-bone-keel",
+   "number": "53a/110",
+   "rarity": "No Rarity"
+  },
+  {
+   "id": "dmr-01-058",
+   "card": "ocg:super-hopeless-vortex",
+   "number": "58/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-01-024",
+   "card": "ocg:dark-zabi-megapa",
+   "number": "24/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-01-057",
+   "card": "ocg:roachin-the-strange-stinker",
+   "number": "57/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-01-084",
+   "card": "ocg:orbicular-helmet-the-spherical",
+   "number": "84/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-01-099",
+   "card": "ocg:scratch-the-reckless",
+   "number": "99/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-01-101",
+   "card": "ocg:gil-luyten-green-steel-claw",
+   "number": "101/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-01-103",
+   "card": "ocg:geo-deneb-gluttonous-faerie",
+   "number": "103/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-01-102",
+   "card": "ocg:gushatto-destroy",
+   "number": "102/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-01-075",
+   "card": "ocg:phal-pierro-apocalyptic-guardian",
+   "number": "75/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-01-108",
+   "card": "ocg:geo-coffee-kid",
+   "number": "108/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-01-106",
+   "card": "ocg:seven-star-ladybug",
+   "number": "106/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-01-072",
+   "card": "ocg:gaga-carina-lightstreams-elemental",
+   "number": "72/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-01-073",
+   "card": "ocg:gaga-theta-seeker-of-wisdom",
+   "number": "73/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-01-012",
+   "card": "ocg:elnath-gaga-enforcer-of-tectonic-shifts",
+   "number": "12/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-01-014",
+   "card": "ocg:gaga-naos-steel-cyclops",
+   "number": "14/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-01-038",
+   "card": "ocg:leone-horn-the-raiding",
+   "number": "38/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-01-055",
+   "card": "ocg:gitta-gita-guitar",
+   "number": "55/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-01-015",
+   "card": "ocg:merrianne-vizier-of-light",
+   "number": "15/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-01-088",
+   "card": "ocg:fuuma-zabi-volf",
+   "number": "88/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-01-028",
+   "card": "ocg:miracle-re-born",
+   "number": "28/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-01-28m",
+   "card": "ocg:miracle-re-born",
+   "number": "28m/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-01-023",
+   "card": "ocg:necrodragon-alexandross",
+   "number": "23/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-01-064",
+   "card": "ocg:powerful-beam",
+   "number": "64/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-01-085",
+   "card": "ocg:murian",
+   "number": "85/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-01-020",
+   "card": "ocg:lovely-heart",
+   "number": "20/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-01-20m",
+   "card": "ocg:lovely-heart",
+   "number": "20m/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-01-092",
+   "card": "ocg:bone-arm-the-ambusher",
+   "number": "92/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-01-050",
+   "card": "ocg:hyperspatial-gallows-hole",
+   "number": "50/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-01-104",
+   "card": "ocg:geo-baribari-miranda",
+   "number": "104/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-01-100",
+   "card": "ocg:fist-ace-the-meteoric",
+   "number": "100/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-01-051",
+   "card": "ocg:naruto-spiral",
+   "number": "51/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-01-070",
+   "card": "ocg:command-of-the-gang-leader",
+   "number": "70/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-01-048",
+   "card": "ocg:cebu-algol-electro-vanguard",
+   "number": "48/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-01-047",
+   "card": "ocg:atlas-garou-blue-divine-dragon",
+   "number": "47/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-01-063",
+   "card": "ocg:ike-ike-pippi",
+   "number": "63/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-01-042",
+   "card": "ocg:lullaby-channeler-of-suns",
+   "number": "42/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-01-040",
+   "card": "ocg:geo-bronze-miracle",
+   "number": "40/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-01-043",
+   "card": "ocg:gaga-shaula-understanding-elemental",
+   "number": "43/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-01-008",
+   "card": "ocg:blazing-boss-vals-kaiser",
+   "number": "8/110",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dmr-01-010",
+   "card": "ocg:geo-musha-giant",
+   "number": "10/110",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dmr-01-009",
+   "card": "ocg:great-hercules-giant-insect",
+   "number": "9/110",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dmr-01-021",
+   "card": "ocg:parlock-s-miracle-fever",
+   "number": "21/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-01-071",
+   "card": "ocg:lawall-lightshield-enforcer",
+   "number": "71/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-01-031",
+   "card": "ocg:nidogiri-dragon",
+   "number": "31/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-01-027",
+   "card": "ocg:heehaw-caterpillar-rider",
+   "number": "27/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-01-019",
+   "card": "ocg:aqua-attack",
+   "number": "19/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-01-013",
+   "card": "ocg:ral-sleeper-light-divine-dragon",
+   "number": "13/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-01-036",
+   "card": "ocg:terradragon-lightning-rhythm",
+   "number": "36/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-01-037",
+   "card": "ocg:punky-beanta",
+   "number": "37/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-01-087",
+   "card": "ocg:crusher-glove-the-pincer",
+   "number": "87/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-01-090",
+   "card": "ocg:kitarou-the-cursed-corpse",
+   "number": "90/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-01-90m",
+   "card": "ocg:kitarou-the-cursed-corpse",
+   "number": "90m/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-01-093",
+   "card": "ocg:darkness-yagijou",
+   "number": "93/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-01-097",
+   "card": "ocg:mach-5-swan-the-tempestous",
+   "number": "97/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-01-066",
+   "card": "ocg:gogo-kuwagatan",
+   "number": "66/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-01-029",
+   "card": "ocg:great-plume-the-erupting",
+   "number": "29/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-01-011",
+   "card": "ocg:riquet-lord-of-spirits",
+   "number": "11/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-01-016",
+   "card": "ocg:happiness-bell",
+   "number": "16/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-01-017",
+   "card": "ocg:patriot-ace-the-super-electric",
+   "number": "17/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-01-018",
+   "card": "ocg:luna-hedwig",
+   "number": "18/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-01-022",
+   "card": "ocg:onsen-invincible-time",
+   "number": "22/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-01-22m",
+   "card": "ocg:onsen-invincible-time",
+   "number": "22m/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-01-026",
+   "card": "ocg:zabi-demona-dead-sea-treasure",
+   "number": "26/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-01-035",
+   "card": "ocg:combine-totem",
+   "number": "35/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmr-01-067",
+   "card": "ocg:pes-daring-spirit-knight",
+   "number": "67/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-01-068",
+   "card": "ocg:biggreen-the-invoked",
+   "number": "68/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-01-069",
+   "card": "ocg:tricolor-boomerang",
+   "number": "69/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmr-01-094",
+   "card": "ocg:killer-kusari-gama",
+   "number": "94/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-01-098",
+   "card": "ocg:heavy-tank-the-incendiary",
+   "number": "98/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-01-091",
+   "card": "ocg:thunder-katyusha",
+   "number": "91/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-01-082",
+   "card": "ocg:cebu-sargas-bouzu",
+   "number": "82/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-01-083",
+   "card": "ocg:deepsea-familiar",
+   "number": "83/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-01-089",
+   "card": "ocg:zabi-gliese-flamethrower-treasure",
+   "number": "89/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmr-01-096",
+   "card": "ocg:gil-albireo-dragoon",
+   "number": "96/110",
+   "rarity": "Common"
+  }
+ ],
+ "pack": {
+  "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/packs/ocg/dmr-01.webp",
+  "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/packs/ocg/thumbs/dmr-01.webp",
+  "width": 230,
+  "height": 451,
+  "rights": "third-party, hosted",
+  "credit": "Takara Tomy",
+  "source": {
+   "name": "Takara Tomy",
+   "page": null,
+   "image": "https://dm.takaratomy.co.jp/wp-content/themes/dm2019/img/product/old/dmr01.jpg",
+   "title_ja": "DMR-01 デュエル・マスターズTCG エピソード1 拡張パック ファースト・コンタクト",
+   "type_ja": "拡張パック",
+   "retrieved": "2026-11-17"
+  },
+  "wiki": {
+   "file": "DMR-1 pack.jpg",
+   "file_page": "https://duelmasters.fandom.com/wiki/File:DMR-1_pack.jpg",
+   "page": "https://duelmasters.fandom.com/wiki/DMR-01_First_Contact",
+   "revid": 679606,
+   "width": 242,
+   "height": 500,
+   "licence": null,
+   "mirrored": false
+  },
+  "cutout": "clean",
+  "shape": "pack",
+  "cutout_url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/packs/ocg/cutouts/dmr-01-ee72750e.webp",
+  "cutout_thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/packs/ocg/cutouts/thumbs/dmr-01-ee72750e.webp",
+  "bbox": [
+   0,
+   0,
+   1,
+   1
+  ]
+ },
+ "format": "booster",
+ "format_source": {
+  "basis": "publisher-type",
+  "note": "拡張パック",
+  "retrieved": "2026-11-17"
+ }
+}

@@ -1,0 +1,990 @@
+{
+ "id": "ocg:paranormal-task-produce",
+ "game": "ocg",
+ "faces": [
+  {
+   "name": {
+    "ja": {
+     "value": "凄惨なる牙 パラノーマル",
+     "status": "official"
+    },
+    "en": {
+     "value": "Paranormal, Task Produce",
+     "status": "community"
+    }
+   },
+   "reading": "Tasuku Purode~yūsu Paranōmaru",
+   "ruby": "タスク・プロデュース パラノーマル",
+   "type": "Creature",
+   "civilizations": [
+    "Darkness"
+   ],
+   "cost": 7,
+   "power": "7000",
+   "mana": 1,
+   "races": [
+    "Outrage"
+   ],
+   "keywords": [
+    "Double Breaker",
+    "Shield Go"
+   ],
+   "text": {
+    "ja": {
+     "value": "■ W・ブレイカー\n\nシールド・ゴー （このクリーチャーが破壊された時、新しいシールドとして自分のシールドに表向きのまま加える。このクリーチャーが表向きでシールドゾーンを離れる時、かわりに自分の墓地に置く）\n\n■ このクリーチャーが自分のシールドゾーンに表向きであれば、バトルゾーンにある相手のクリーチャーすべてのパワーは－3000される。（パワー0以下のクリーチャーは破壊される）",
+     "status": "official"
+    },
+    "en": {
+     "value": "■ Double breaker\n\nShield Go (When this creature is destroyed, put it face up into your shield zone. When this creature is face up and would leave your shield zone, put it into your graveyard instead.)\n\n■ While this creature is face up in your shield zone, each of your opponent's creatures in the battle zone gets -3000 power. (A creature that has power 0 or less is destroyed.)",
+     "status": "community"
+    }
+   }
+  }
+ ],
+ "printings": [
+  {
+   "id": "dmr-10-013",
+   "game": "ocg",
+   "card": "ocg:paranormal-task-produce",
+   "set": "dmr-10",
+   "lang": "ja",
+   "rarity": "Rare",
+   "artist": "nejita",
+   "flavor": {},
+   "number": "13/55",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DMR-10/DMR10-013-English.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DMR-10/DMR10-013-English.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DMR-10/DMR10-013-English.webp",
+     "width": 1490,
+     "height": 2080,
+     "rights": "third-party, hosted",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "embeddable": true,
+     "printing": "dmr-10-013",
+     "art_crop": {
+      "box": [
+       0.11946309,
+       0.17021277,
+       0.80939597,
+       0.44003868
+      ],
+      "focal_point": [
+       0.52416107,
+       0.39023211
+      ],
+      "status": "default",
+      "source": "Wolfvane (English proxies)",
+      "frame": "round-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/137-DMR-10-Dead-Beat/Dmr10-13.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/137-DMR-10-Dead-Beat/Dmr10-13.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dmr-10-013",
+     "path": "137 DMR-10 Dead & Beat/Dmr10-13.png",
+     "art_crop": {
+      "box": [
+       0.11946309,
+       0.17021277,
+       0.80939597,
+       0.44003868
+      ],
+      "focal_point": [
+       0.52416107,
+       0.39023211
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "round-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmr10-013.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmr10-013.jpg",
+     "id": "dmr10-013",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.13076923,
+       0.15969163,
+       0.81076923,
+       0.46035242
+      ],
+      "focal_point": [
+       0.53615384,
+       0.38986784
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "round-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmr10/dmr10-013.webp",
+     "id": "dmr10-013",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "round-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/9/90/Dmr10-13.jpg/revision/latest",
+     "file": "dmr10-13.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dmr-10-013",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "round-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "R",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmr10-013",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DMR-10/DMR10-013-English.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DMR-10/DMR10-013-English.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DMR-10/DMR10-013-English.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "width": 1490,
+     "height": 2080
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmr10-013.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmr10-013.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "nejita"
+  },
+  {
+   "id": "dm23-ex1-036",
+   "game": "ocg",
+   "card": "ocg:paranormal-task-produce",
+   "set": "dm23-ex1",
+   "lang": "ja",
+   "rarity": "Rare",
+   "artist": "nejita",
+   "flavor": {},
+   "number": "36/84",
+   "variant": null,
+   "images": [
+    {
+     "kind": "generated-translation",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm23-ex1/full/dm23-ex1-036-fffca541.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm23-ex1/thumb/dm23-ex1-036-fffca541.webp",
+     "width": 1300,
+     "height": 1816,
+     "rights": "third-party, hosted",
+     "source": "Duel Surfer translation",
+     "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+     "embeddable": true,
+     "printing": "dm23-ex1-036",
+     "generated": {
+      "by": "duelsurfer-generated",
+      "method": "Duel Surfer: Japanese text removed, English set from DM API",
+      "date": "2026-12-28",
+      "from": null,
+      "fromNote": "Japanese card picture; no source address recorded",
+      "decision": "0066",
+      "issue": 362,
+      "text": [
+       {
+        "status": "community",
+        "sources": []
+       }
+      ],
+      "aiPlate": false,
+      "rightsNote": "Card art belongs to Takara Tomy, Wizards of the Coast and Shogakukan. English lettering by Duel Surfer. Taken down on request.",
+      "approvedBy": "Duel Surfer"
+     },
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm23-ex1/tile/dm23-ex1-036-fffca541.webp",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Surfer translation",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/376-DM23-EX1-Big-Thanksgiving-Victory-BEST/Dm23ex1-36.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/376-DM23-EX1-Big-Thanksgiving-Victory-BEST/Dm23ex1-36.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dm23-ex1-036",
+     "path": "376 DM23-EX1 Big Thanksgiving Victory BEST/Dm23ex1-36.png",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.17963497,
+       0.86040268,
+       0.39961575
+      ],
+      "focal_point": [
+       0.5,
+       0.37944285
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm23ex1-036.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm23ex1-036.jpg",
+     "id": "dm23ex1-036",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.07076923,
+       0.17951542,
+       0.86,
+       0.39977974
+      ],
+      "focal_point": [
+       0.50076923,
+       0.37940529
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "modern-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dm23ex1/dm23ex1-036.webp",
+     "id": "dm23ex1-036",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "modern-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/2/20/Dm23ex1-36.jpg/revision/latest",
+     "file": "dm23ex1-36.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dm23-ex1-036",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "R",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dm23ex1-036",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm23-ex1/full/dm23-ex1-036-fffca541.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm23-ex1/tile/dm23-ex1-036-fffca541.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm23-ex1/thumb/dm23-ex1-036-fffca541.webp",
+     "kind": "generated-translation",
+     "lang": "en",
+     "source": "Duel Surfer translation",
+     "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+     "width": 1300,
+     "height": 1816
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm23ex1-036.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm23ex1-036.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "nejita"
+  }
+ ],
+ "related": [],
+ "tags": [
+  "OCG",
+  "OCG Only",
+  "Decrease Power",
+  "Mass Removal",
+  "Static Decrease Power"
+ ],
+ "images": [
+  {
+   "kind": "official-scan",
+   "lang": "ja",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/2/20/Dm23ex1-36.jpg/revision/latest",
+   "file": "dm23ex1-36.jpg",
+   "width": 650,
+   "height": 908,
+   "rights": "third-party, linked",
+   "printing": "dm23-ex1-036",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Masters Wiki",
+    "frame": "modern-creature"
+   },
+   "orientation": "portrait"
+  }
+ ],
+ "source": {
+  "url": "https://duelmasters.fandom.com/wiki/Paranormal%2C_Task_Produce",
+  "revid": 645387,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26"
+ },
+ "frame_classification": {
+  "status": "draft",
+  "method": "card-type-and-printing-date-v1",
+  "types": [
+   "modern-creature",
+   "round-creature"
+  ],
+  "printings": {
+   "dmr-10-013": "round-creature",
+   "dm23-ex1-036": "modern-creature"
+  }
+ },
+ "layout": "portrait",
+ "layout_basis": "image",
+ "face": {
+  "img": {
+   "kind": "generated-translation",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm23-ex1/full/dm23-ex1-036-fffca541.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm23-ex1/thumb/dm23-ex1-036-fffca541.webp",
+   "width": 1300,
+   "height": 1816,
+   "rights": "third-party, hosted",
+   "source": "Duel Surfer translation",
+   "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+   "embeddable": true,
+   "printing": "dm23-ex1-036",
+   "generated": {
+    "by": "duelsurfer-generated",
+    "method": "Duel Surfer: Japanese text removed, English set from DM API",
+    "date": "2026-12-28",
+    "from": null,
+    "fromNote": "Japanese card picture; no source address recorded",
+    "decision": "0066",
+    "issue": 362,
+    "text": [
+     {
+      "status": "community",
+      "sources": []
+     }
+    ],
+    "aiPlate": false,
+    "rightsNote": "Card art belongs to Takara Tomy, Wizards of the Coast and Shogakukan. English lettering by Duel Surfer. Taken down on request.",
+    "approvedBy": "Duel Surfer"
+   },
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm23-ex1/tile/dm23-ex1-036-fffca541.webp",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Surfer translation",
+    "frame": "modern-creature"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "generated-translation",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm23-ex1/full/dm23-ex1-036-fffca541.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm23-ex1/thumb/dm23-ex1-036-fffca541.webp",
+   "width": 1300,
+   "height": 1816,
+   "rights": "third-party, hosted",
+   "source": "Duel Surfer translation",
+   "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+   "embeddable": true,
+   "printing": "dm23-ex1-036",
+   "generated": {
+    "by": "duelsurfer-generated",
+    "method": "Duel Surfer: Japanese text removed, English set from DM API",
+    "date": "2026-12-28",
+    "from": null,
+    "fromNote": "Japanese card picture; no source address recorded",
+    "decision": "0066",
+    "issue": 362,
+    "text": [
+     {
+      "status": "community",
+      "sources": []
+     }
+    ],
+    "aiPlate": false,
+    "rightsNote": "Card art belongs to Takara Tomy, Wizards of the Coast and Shogakukan. English lettering by Duel Surfer. Taken down on request.",
+    "approvedBy": "Duel Surfer"
+   },
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm23-ex1/tile/dm23-ex1-036-fffca541.webp",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Surfer translation",
+    "frame": "modern-creature"
+   },
+   "orientation": "portrait"
+  },
+  "ja": {
+   "kind": "official-scan",
+   "lang": "ja",
+   "host": "dm.takaratomy.co.jp",
+   "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm23ex1-036.jpg",
+   "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm23ex1-036.jpg",
+   "id": "dm23ex1-036",
+   "source": "Takara Tomy",
+   "credit": "Takara Tomy",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": [
+     0.07076923,
+     0.17951542,
+     0.86,
+     0.39977974
+    ],
+    "focal_point": [
+     0.50076923,
+     0.37940529
+    ],
+    "status": "default",
+    "source": "Takara Tomy",
+    "frame": "modern-creature"
+   }
+  },
+  "rarity": "Rare",
+  "foil": "none",
+  "lazy": false,
+  "printing": "dm23-ex1-036",
+  "jaPrinting": "dm23-ex1-036"
+ },
+ "rulings": [
+  {
+   "id": "48493",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/48493/",
+   "date": "2026-04-10",
+   "verdict": "no",
+   "role": "similar",
+   "answer_short": {
+    "value": "No. The Shield Trigger declaration is made before the broken shield moves to the hand, while the G Castle is still in the shield zone, so 《Bangokusatsu》 has not yet gained Shield Trigger.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "お互いの墓地にあるカード枚数の合計が12枚で、自分のシールドゾーンには、下にカードが２枚置かれている《神羅の銀月 ザ・ラムーン》がある状況です。\nこの《神羅の銀月 ザ・ラムーン》がブレイクされた際、下にあるカードの１枚が《卍月 ガ・リュザーク 卍 / 卍・獄・殺》だったのですが、《神羅の銀月 ザ・ラムーン》が墓地に置かれることで墓地のカード枚数の合計が13枚になるので、≪卍・獄・殺≫を「S・トリガー」で実行できますか？",
+    "en": {
+     "value": "The total number of cards in both players' graveyards is 12, and in my shield zone there is 《The Lamoon, Evolution Saga》 with 2 cards placed under it.\nWhen this 《The Lamoon, Evolution Saga》 is broken, one of the cards under it was 《Bangetsu 卍 Ga Ryuzark 卍 / Bangokusatsu》. Since 《The Lamoon, Evolution Saga》 is put into the graveyard, the total number of cards in the graveyards becomes 13, so can I cast 《Bangokusatsu》 with \"Shield Trigger\"?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "いいえ、≪卍・獄・殺≫は唱えられません。\n「S・トリガー」の使用宣言を行うのは、ブレイクされるシールドが手札に移動する前です。\nこの時点ではG城はまだシールドゾーンにあるため、≪卍・獄・殺≫は「S・トリガー」を得ていません。",
+    "en": {
+     "value": "No, 《Bangokusatsu》 cannot be cast.\nThe declaration to use \"Shield Trigger\" is made before the shield being broken moves to the hand.\nAt that point the G Castle is still in the shield zone, so 《Bangokusatsu》 has not gained \"Shield Trigger\".",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:the-lamoon-evolution-saga",
+    "ocg:bangetsu-卍-ga-ryuzark-卍-bangokusatsu"
+   ]
+  },
+  {
+   "id": "40894",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/40894/",
+   "date": "2022-02-18",
+   "verdict": null,
+   "role": "ref",
+   "answer_short": {
+    "value": "It is added to your hand, because after leaving the battle zone it is no longer the chosen creature, so it is treated as a normal broken shield.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "《アカシック・パラレル》の「出た時」の能力で、相手の「シールド・ゴー」を持つクリーチャーを選びました。この《アカシック・パラレル》が破壊された時、自分はその「シールド・ゴー」の能力で、破壊された《アカシック・パラレル》を自分の墓地からシールドゾーンに置きました。この状況で自分のシールドゾーンにある《アカシック・パラレル》がブレイクされる際、手札に加えますか？それとも「シールドゴー」の効果で墓地に置かれますか？",
+    "en": {
+     "value": "With the \"when it enters\" ability of 《Akashic Parallel》, I chose my opponent's creature that has \"Shield Go\". When this 《Akashic Parallel》 was destroyed, I used that \"Shield Go\" ability to put the destroyed 《Akashic Parallel》 from my graveyard into my shield zone. In this situation, when the 《Akashic Parallel》 in my shield zone is broken, is it added to my hand? Or is it put into the graveyard by the \"Shield Go\" effect?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "手札に加えます。一度バトルゾーンを離れた場合、選んだクリーチャーではなくなりますので、ブレイクされた《アカシック・パラレル》は通常通り手札に加えます。",
+    "en": {
+     "value": "It is added to your hand. Once it has left the battle zone, it is no longer the chosen creature, so the broken 《Akashic Parallel》 is added to your hand as normal.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:akashic-parallel",
+    "ocg:memotta-mysterious-being"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《アカシック・パラレル》",
+     "url": "https://dmwiki.net/%E3%80%8A%E3%82%A2%E3%82%AB%E3%82%B7%E3%83%83%E3%82%AF%E3%83%BB%E3%83%91%E3%83%A9%E3%83%AC%E3%83%AB%E3%80%8B",
+     "by": "citation"
+    }
+   ]
+  },
+  {
+   "id": "40671",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/40671/",
+   "date": "2021-12-17",
+   "verdict": "no",
+   "role": "ref",
+   "answer_short": {
+    "value": "No. A creature with \"Shield Go\" is put into the mana zone from the graveyard instead of the shield zone.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "相手のターン中、自分の《ディダノス ＜デスフェニ.Star＞》がバトルゾーンにいる状況で、相手の「シールド・ゴー」を持つクリーチャーが破壊された時、表向きにシールド化はできますか？",
+    "en": {
+     "value": "During the opponent's turn, with my 《Dydanos》 in the battle zone, when the opponent's creature with \"Shield Go\" is destroyed, can it be turned into a shield face up?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "いいえ、できません。「シールド・ゴー」を持つクリーチャーはシールドゾーンに置かれるかわりに、墓地からマナゾーンに置かれます。",
+    "en": {
+     "value": "No, it cannot. A creature with \"Shield Go\" is put into the mana zone from the graveyard instead of being put into the shield zone.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:dydanos-deathphoeni-star"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《ディダノス ＜デスフェニ.Star＞》",
+     "url": "https://dmwiki.net/%E3%80%8A%E3%83%87%E3%82%A3%E3%83%80%E3%83%8E%E3%82%B9+%EF%BC%9C%E3%83%87%E3%82%B9%E3%83%95%E3%82%A7%E3%83%8B.Star%EF%BC%9E%E3%80%8B",
+     "by": "citation"
+    }
+   ]
+  },
+  {
+   "id": "40456",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/40456/",
+   "date": "2021-10-22",
+   "verdict": null,
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "You choose: either put it into the graveyard with the Shield Go replacement effect, or leave it in the shield zone with 《Zaha Elha, Kyokugenku》's replacement effect, since the owner picks which of their own replacement effects applies.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "バトルゾーンに自分の《極幻空 ザハ・エルハ》と、表向きで自分のシールドゾーンに置かれた《凄惨なる牙 パラノーマル》があります。相手が《オールデリート》を唱えた場合、《凄惨なる牙 パラノーマル》はどうなりますか？",
+    "en": {
+     "value": "I have 《Zaha Elha, Kyokugenku》 in the battle zone and 《Paranormal, Task Produce》 placed face up in my shield zone. If my opponent casts 《All Delete》, what happens to 《Paranormal, Task Produce》?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "その場合、「シールド・ゴー」の置換効果で墓地に置くか、《極幻空 ザハ・エルハ》の置換効果でシールドゾーンに残すか選べます。同一プレイヤーの置換効果が複数存在する場合、そのどちらを適用するか、持ち主が選べます。",
+    "en": {
+     "value": "In that case, you can choose either to put it into the graveyard with the replacement effect of \"Shield Go\", or to leave it in the shield zone with the replacement effect of 《Zaha Elha, Kyokugenku》. If a single player has multiple replacement effects, its owner can choose which of them to apply.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:zaha-elha-kyokugenku",
+    "ocg:all-delete"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《極幻空 ザハ・エルハ》",
+     "url": "https://dmwiki.net/%E3%80%8A%E6%A5%B5%E5%B9%BB%E7%A9%BA+%E3%82%B6%E3%83%8F%E3%83%BB%E3%82%A8%E3%83%AB%E3%83%8F%E3%80%8B",
+     "by": "citation"
+    }
+   ]
+  },
+  {
+   "id": "39385",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/39385/",
+   "date": "2021-02-19",
+   "verdict": "yes",
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": 1,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "Yes, because the effect's condition is met by attempting the action, regardless of how it turned out.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "自分の《「修羅」の鬼 アシュラ天狗》の「出た時」の能力で、シールドゾーンから自分の《凄惨なる牙 パラノーマル》を手札に戻す際、「シールド・ゴー」によってそれを手札に加えるかわりに墓地に置きました。結果的に手札に加わったカードはありませんが、相手のクリーチャーを1体破壊できますか？",
+    "en": {
+     "value": "When my 《Ashuratengu, Oni of \"Shura\"》's \"when put into the battle zone\" ability returns my 《Paranormal, Task Produce》 from the shield zone to my hand, I put it into the graveyard with \"Shield Go\" instead of adding it to my hand. As a result no card was added to my hand, but can I still destroy 1 of my opponent's creatures?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "はい、相手のクリーチャーを1体破壊できます。\n効果の発動に「～したら」というような条件がある場合、その条件となる行為を試みたことで発動し、その行為が結果的にどうなったかを問いません。",
+    "en": {
+     "value": "Yes, you can destroy 1 of your opponent's creatures.\nWhen an effect has a condition such as \"if you do ...\", it is triggered by attempting the action that forms the condition, regardless of how that action ultimately turned out.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:ashuratengu-oni-of-shura"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《凄惨なる牙 パラノーマル》",
+     "url": "https://dmwiki.net/%E3%80%8A%E5%87%84%E6%83%A8%E3%81%AA%E3%82%8B%E7%89%99+%E3%83%91%E3%83%A9%E3%83%8E%E3%83%BC%E3%83%9E%E3%83%AB%E3%80%8B",
+     "by": "citation"
+    }
+   ]
+  },
+  {
+   "id": "39110",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/39110/",
+   "date": "2020-12-15",
+   "verdict": null,
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "The \"ignore\" ability of 《Siegstorz, Holy Plate Dragon》 takes priority, so its power is not reduced and it is not destroyed.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "相手のシールドゾーンに、《凄惨なる牙 パラノーマル》が4枚表向きで置かれています。自分は《聖板龍 ジークシュトルツ》をバトルゾーンに出しました。《凄惨なる牙 パラノーマル》4枚によるパワーマイナス12000と、《聖板龍 ジークシュトルツ》の「無視する」能力は、どちらが優先されますか？",
+    "en": {
+     "value": "Four 《Paranormal, Task Produce》 are placed face up in my opponent's shield zone. I put 《Siegstorz, Holy Plate Dragon》 into the battle zone. Which takes priority: the -12000 power from the four 《Paranormal, Task Produce》, or the \"ignore\" ability of 《Siegstorz, Holy Plate Dragon》?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "《聖板龍 ジークシュトルツ》の「無視する」能力が優先されます。その状況で《聖板龍 ジークシュトルツ》のパワーはマイナスされないので、破壊されません。\n（総合ルール　101.2）",
+    "en": {
+     "value": "The \"ignore\" ability of 《Siegstorz, Holy Plate Dragon》 takes priority. In that situation, the power of 《Siegstorz, Holy Plate Dragon》 is not reduced, so it is not destroyed.\n(Comprehensive Rules 101.2)",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:siegstorz-holy-plate-dragon"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《凄惨なる牙 パラノーマル》",
+     "url": "https://dmwiki.net/%E3%80%8A%E5%87%84%E6%83%A8%E3%81%AA%E3%82%8B%E7%89%99+%E3%83%91%E3%83%A9%E3%83%8E%E3%83%BC%E3%83%9E%E3%83%AB%E3%80%8B",
+     "by": "similarity"
+    }
+   ]
+  },
+  {
+   "id": "38636",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/38636/",
+   "date": "2020-07-17",
+   "verdict": "no",
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": 1,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "No. Replacement effects do not chain, so the Shield Go replacement puts it into the graveyard and the replacement effect of 《Zorro Star, Karma Archbishop》 cannot be applied.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "バトルゾーンに自分の《カルマ大司教 ゾロスター》がいます。相手のターン中、表向きで自分のシールドゾーンに置かれた《凄惨なる牙 パラノーマル》がブレイクされる時、「シールド・ゴー」によりかわりに墓地に置かれますが、それを《カルマ大司教 ゾロスター》の能力で手札に加えることはできますか？",
+    "en": {
+     "value": "I have my 《Zorro Star, Karma Archbishop》 in the battle zone. During my opponent's turn, when my 《Paranormal, Task Produce》, which was put face up into my shield zone, is about to be broken, it is put into the graveyard instead because of \"Shield Go\". Can I add it to my hand with the ability of 《Zorro Star, Karma Archbishop》?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "いいえ、「シールドゴー」の能力により、持ち主の墓地に置かれます。\n置換効果は連鎖しないので、《カルマ大司教 ゾロスター》による置換効果を適用することはできません。",
+    "en": {
+     "value": "No, it is put into its owner's graveyard by the \"Shield Go\" ability.\nReplacement effects do not chain, so the replacement effect from 《Zorro Star, Karma Archbishop》 cannot be applied.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:zorro-star-karma-archbishop"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《凄惨なる牙 パラノーマル》",
+     "url": "https://dmwiki.net/%E3%80%8A%E5%87%84%E6%83%A8%E3%81%AA%E3%82%8B%E7%89%99+%E3%83%91%E3%83%A9%E3%83%8E%E3%83%BC%E3%83%9E%E3%83%AB%E3%80%8B",
+     "by": "citation"
+    },
+    {
+     "source": "dmwiki",
+     "page": "《カルマ大司教 ゾロスター》",
+     "url": "https://dmwiki.net/%E3%80%8A%E3%82%AB%E3%83%AB%E3%83%9E%E5%A4%A7%E5%8F%B8%E6%95%99+%E3%82%BE%E3%83%AD%E3%82%B9%E3%82%BF%E3%83%BC%E3%80%8B",
+     "by": "citation"
+    }
+   ]
+  },
+  {
+   "id": "33612",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/33612/",
+   "date": "2020-06-26",
+   "verdict": "no",
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "No. The replacement effect of the Shield Go ability resolves before the card is added to the hand, so 《Paranormal, Task Produce》 is put into the graveyard.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "バトルゾーンに自分の「王宮の処罰者」がいる状況で、自分のシールドゾーンに表向きで置かれた《凄惨なる牙 パラノーマル》がブレイクされました。\nこの時、《凄惨なる牙 パラノーマル》は「S・トリガー」を得ているので、バトルゾーンに出せますか？",
+    "en": {
+     "value": "While I have a \"王宮の処罰者\" in the battle zone, a face-up 《Paranormal, Task Produce》 placed in my shield zone is broken. Since 《Paranormal, Task Produce》 has gained \"Shield Trigger\" at this time, can I put it into the battle zone?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "いいえ、バトルゾーンには出せず、墓地に置かれます。\n離れることが決定した時点で、手札に加える前に「シールド・ゴー」能力の置換効果が解決されます。\n（総合ルール　110.3d）",
+    "en": {
+     "value": "No, it cannot be put into the battle zone, and it is put into the graveyard.\nAt the point it is determined that it will leave, before it is added to the hand, the replacement effect of the \"Shield Go\" ability is resolved.\n(Comprehensive Rules 110.3d)",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《凄惨なる牙 パラノーマル》",
+     "url": "https://dmwiki.net/%E3%80%8A%E5%87%84%E6%83%A8%E3%81%AA%E3%82%8B%E7%89%99+%E3%83%91%E3%83%A9%E3%83%8E%E3%83%BC%E3%83%9E%E3%83%AB%E3%80%8B",
+     "by": "similarity"
+    }
+   ]
+  },
+  {
+   "id": "33517",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/33517/",
+   "date": "2020-05-22",
+   "verdict": "yes",
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": 1,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "Yes, it triggers, because it triggers whenever a new card is added to your shield zone, not only through abilities worded \"put into the shield zone\" like Galaxyshield.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "《「剛力の火砲」》の「自分のカードをシールドゾーンに置いた時」の能力は、《凄惨なる牙 パラノーマル》などが持つ「シールド・ゴー」でシールドゾーンにカードが追加された場合にも発動しますか？",
+    "en": {
+     "value": "Does the \"when you put a card of yours into the shield zone\" ability of 《Blazing Armstrong》 also trigger when a card is added to the shield zone by Shield Go, such as that of 《Paranormal, Task Produce》?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "はい、発動します。「ギャラクシールド」のような「シールドゾーンに置く」と書かれた能力に限らず、シールドゾーンに新たなカードが加えられた場合はいつでも発動することができます。",
+    "en": {
+     "value": "Yes, it triggers. It is not limited to abilities that say \"put into the shield zone,\" such as Galaxyshield; it can trigger any time a new card is added to the shield zone.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:blazing-armstrong"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《「剛力の火砲」》",
+     "url": "https://dmwiki.net/%E3%80%8A%E3%80%8C%E5%89%9B%E5%8A%9B%E3%81%AE%E7%81%AB%E7%A0%B2%E3%80%8D%E3%80%8B",
+     "by": "citation"
+    },
+    {
+     "source": "dmwiki",
+     "page": "《凄惨なる牙 パラノーマル》",
+     "url": "https://dmwiki.net/%E3%80%8A%E5%87%84%E6%83%A8%E3%81%AA%E3%82%8B%E7%89%99+%E3%83%91%E3%83%A9%E3%83%8E%E3%83%BC%E3%83%9E%E3%83%AB%E3%80%8B",
+     "by": "citation"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,342 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://duelsurfer.com/schema/v1/comprehensive-rules.schema.json",
+  "title": "Comprehensive Rules (総合ゲームルール)",
+  "description": "Takara Tomy's デュエル・マスターズ総合ゲームルール, extracted from the PDF: chapters > sections (100.) > rules (100.1.) > sub-rules (100.1a). Japanese as printed, the authority. title_en / text_en are Duel Surfer's unofficial machine translation, each tied to the Japanese it was made from by ja_hash. Credit Takara Tomy and link the PDF.",
+  "type": "object",
+  "required": [
+    "game",
+    "title_ja",
+    "version",
+    "updated",
+    "source",
+    "retrieved",
+    "note",
+    "chapters"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "subrule": {
+      "type": "object",
+      "required": [
+        "number",
+        "text_ja"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "number": {
+          "type": "string",
+          "pattern": "^\\d{3}\\.\\d+[a-z]+$"
+        },
+        "text_ja": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "text_en": {
+          "$ref": "#/$defs/en"
+        }
+      }
+    },
+    "rule": {
+      "type": "object",
+      "required": [
+        "number",
+        "title_ja",
+        "text_ja",
+        "subrules"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "number": {
+          "type": "string",
+          "pattern": "^\\d{3}\\.\\d+$"
+        },
+        "title_ja": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "text_ja": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "subrules": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/subrule"
+          }
+        },
+        "title_en": {
+          "$ref": "#/$defs/en"
+        },
+        "text_en": {
+          "$ref": "#/$defs/en"
+        }
+      }
+    },
+    "section": {
+      "type": "object",
+      "required": [
+        "number",
+        "title_ja",
+        "rules"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "number": {
+          "type": "string",
+          "pattern": "^\\d{3}$"
+        },
+        "title_ja": {
+          "type": "string"
+        },
+        "text_ja": {
+          "type": "string"
+        },
+        "rules": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/rule"
+          }
+        },
+        "title_en": {
+          "$ref": "#/$defs/en"
+        },
+        "text_en": {
+          "$ref": "#/$defs/en"
+        }
+      }
+    },
+    "en": {
+      "type": "object",
+      "description": "Unofficial machine English. ja_hash: first 16 hex of sha256 of the Japanese it translates (NFC); English whose hash no longer matches is dropped on import and translated again.",
+      "required": [
+        "value",
+        "status",
+        "model",
+        "date",
+        "ja_hash"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "value": {
+          "type": "string",
+          "minLength": 1
+        },
+        "status": {
+          "const": "machine"
+        },
+        "model": {
+          "type": "string"
+        },
+        "date": {
+          "type": "string",
+          "format": "date"
+        },
+        "ja_hash": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{16}$"
+        }
+      }
+    }
+  },
+  "properties": {
+    "game": {
+      "const": "ocg"
+    },
+    "title_ja": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "version": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "updated": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date"
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "title",
+        "url",
+        "page",
+        "credit",
+        "licence"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "title": {
+          "type": "string"
+        },
+        "url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "page": {
+          "type": "string",
+          "format": "uri"
+        },
+        "credit": {
+          "type": "string"
+        },
+        "licence": {
+          "type": "string"
+        }
+      }
+    },
+    "retrieved": {
+      "type": "string",
+      "format": "date"
+    },
+    "note": {
+      "type": "string"
+    },
+    "chapters": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "number",
+          "title_ja",
+          "sections"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "number": {
+            "type": "string",
+            "pattern": "^\\d$"
+          },
+          "title_ja": {
+            "type": "string"
+          },
+          "sections": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/section"
+            }
+          },
+          "title_en": {
+            "$ref": "#/$defs/en"
+          }
+        }
+      }
+    },
+    "note_en": {
+      "type": "string",
+      "description": "Says the English is an unofficial machine translation and the Japanese is the authority."
+    },
+    "translation": {
+      "type": "object",
+      "required": [
+        "status",
+        "model",
+        "date"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "status": {
+          "const": "machine"
+        },
+        "model": {
+          "type": "string"
+        },
+        "date": {
+          "type": "string",
+          "format": "date"
+        },
+        "terms": {
+          "type": "string"
+        },
+        "new_terms": {
+          "type": "array",
+          "description": "Rules words with no DM API English, as the translation reported them, with the sections that used each English.",
+          "items": {
+            "type": "object",
+            "required": [
+              "ja",
+              "en"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "ja": {
+                "type": "string"
+              },
+              "en": {
+                "type": "string"
+              },
+              "note": {
+                "type": "string"
+              },
+              "sections": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "section": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "unresolved": {
+          "type": "array",
+          "description": "Names and terms DM API could not settle, with what was done.",
+          "items": {
+            "type": "object",
+            "required": [
+              "ja",
+              "note"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "ja": {
+                "type": "string"
+              },
+              "note": {
+                "type": "string"
+              },
+              "section": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "coverage": {
+          "type": "object",
+          "required": [
+            "units",
+            "english"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "units": {
+              "type": "integer"
+            },
+            "english": {
+              "type": "integer"
+            }
+          }
+        },
+        "calibration": {
+          "type": "object",
+          "additionalProperties": true
+        }
+      }
+    }
+  }
+}

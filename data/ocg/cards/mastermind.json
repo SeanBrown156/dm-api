@@ -1,0 +1,791 @@
+{
+ "id": "ocg:mastermind",
+ "game": "ocg",
+ "faces": [
+  {
+   "name": {
+    "ja": {
+     "value": "「黒幕」",
+     "status": "official"
+    },
+    "en": {
+     "value": "\"Mastermind\"",
+     "status": "community"
+    }
+   },
+   "reading": "Kuromaku",
+   "type": "Creature",
+   "civilizations": [
+    "Darkness"
+   ],
+   "cost": 9,
+   "power": "12000+",
+   "mana": 1,
+   "races": [
+    "God Nova OMG",
+    "Oracle"
+   ],
+   "keywords": [
+    "Triple Breaker",
+    "Center God Link"
+   ],
+   "text": {
+    "ja": {
+     "value": "■ このクリーチャーが召喚によって出た時、相手は自身の手札をすべて捨てる。\n\n■ T・ブレイカー\n\n■ 中央G・リンク（このクリーチャーまたは自分の他のゴッドが出る時、自分の好きな数のゴッドからカードを1枚ずつリンクを外してもよい。その後、このクリーチャーを、「右G・リンク」または「左G・リンク」を持つゴッドにリンクしてもよい）\n\n■ このクリーチャーがカード3枚でリンクした時、このクリーチャーは各プレイヤーのシールドをすべてブレイクする。",
+     "status": "official"
+    },
+    "en": {
+     "value": "■ When you summon this creature, your opponent discards their hand.\n\n■ Triple breaker\n\n■ Center God Link (As you put a God, you may unlink any number of your Gods. Then you may link this creature to Gods that have \"Right God Link\" and/or \"Left God Link\".)\n\n■ When this creature is linked as 3 cards, it breaks all players' shields.",
+     "status": "community"
+    }
+   }
+  }
+ ],
+ "printings": [
+  {
+   "id": "dmr-11-s2",
+   "game": "ocg",
+   "card": "ocg:mastermind",
+   "set": "dmr-11",
+   "lang": "ja",
+   "rarity": "Super Rare",
+   "artist": "kawasumi",
+   "flavor": {},
+   "number": "S2/55",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DMR-11/DMR11-S02-English.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DMR-11/DMR11-S02-English.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DMR-11/DMR11-S02-English.webp",
+     "width": 1490,
+     "height": 2080,
+     "rights": "third-party, hosted",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "embeddable": true,
+     "printing": "dmr-11-s2",
+     "art_crop": {
+      "box": [
+       0.11946309,
+       0.17021277,
+       0.80939597,
+       0.44003868
+      ],
+      "focal_point": [
+       0.52416107,
+       0.39023211
+      ],
+      "status": "default",
+      "source": "Wolfvane (English proxies)",
+      "frame": "round-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/140-DMR-11-Ultra-V-Master/Dmr11-s2.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/140-DMR-11-Ultra-V-Master/Dmr11-s2.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dmr-11-s2",
+     "path": "140 DMR-11 Ultra V Master/Dmr11-s2.png",
+     "art_crop": {
+      "box": [
+       0.11946309,
+       0.17021277,
+       0.80939597,
+       0.44003868
+      ],
+      "focal_point": [
+       0.52416107,
+       0.39023211
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "round-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmr11-s02.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmr11-s02.jpg",
+     "id": "dmr11-s02",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.13076923,
+       0.15969163,
+       0.81076923,
+       0.46035242
+      ],
+      "focal_point": [
+       0.53615384,
+       0.38986784
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "round-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmr11/dmr11-s02.webp",
+     "id": "dmr11-s02",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "round-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/2/24/Dmr11-s2.jpg/revision/latest",
+     "file": "dmr11-s2.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dmr-11-s2",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "round-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "SR",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmr11-s02",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DMR-11/DMR11-S02-English.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DMR-11/DMR11-S02-English.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DMR-11/DMR11-S02-English.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "width": 1490,
+     "height": 2080
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmr11-s02.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmr11-s02.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "kawasumi"
+  },
+  {
+   "id": "dm22-ex2-s2",
+   "game": "ocg",
+   "card": "ocg:mastermind",
+   "set": "dm22-ex2",
+   "lang": "ja",
+   "rarity": "Super Rare",
+   "artist": "kawasumi",
+   "flavor": {},
+   "number": "S2/S15",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/362-DM22-EX2-Heroes-Darkside-Pack-The-Kirifudas-of-Darkness/Dm22ex2-s2.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/362-DM22-EX2-Heroes-Darkside-Pack-The-Kirifudas-of-Darkness/Dm22ex2-s2.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dm22-ex2-s2",
+     "path": "362 DM22-EX2 Heroes Darkside Pack - The Kirifudas of Darkness/Dm22ex2-s2.png",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.17963497,
+       0.86040268,
+       0.39961575
+      ],
+      "focal_point": [
+       0.5,
+       0.37944285
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm22ex2-S02.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm22ex2-S02.jpg",
+     "id": "dm22ex2-S02",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.07076923,
+       0.17951542,
+       0.86,
+       0.39977974
+      ],
+      "focal_point": [
+       0.50076923,
+       0.37940529
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "modern-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dm22ex2/dm22ex2-S02.webp",
+     "id": "dm22ex2-S02",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "modern-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/2/27/Dm22ex2-s2.jpg/revision/latest",
+     "file": "dm22ex2-s2.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dm22-ex2-s2",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "SR",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dm22ex2-S02",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/362-DM22-EX2-Heroes-Darkside-Pack-The-Kirifudas-of-Darkness/Dm22ex2-s2.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/362-DM22-EX2-Heroes-Darkside-Pack-The-Kirifudas-of-Darkness/Dm22ex2-s2.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "width": 745,
+     "height": 1041
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm22ex2-S02.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm22ex2-S02.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "kawasumi"
+  }
+ ],
+ "related": [
+  {
+   "id": "plays:mastermind",
+   "relation": "same-card",
+   "differs": [
+    "text",
+    "text-numbers"
+   ],
+   "verified": false
+  }
+ ],
+ "tags": [
+  "Triple Breaker",
+  "Center God Link",
+  "Card Discard",
+  "OCG",
+  "OCG Only",
+  "12000 Power Creatures",
+  "Shield Break",
+  "Self Shield Break",
+  "Come Into Play Trigger"
+ ],
+ "images": [
+  {
+   "kind": "official-scan",
+   "lang": "ja",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/2/27/Dm22ex2-s2.jpg/revision/latest",
+   "file": "dm22ex2-s2.jpg",
+   "width": 650,
+   "height": 908,
+   "rights": "third-party, linked",
+   "printing": "dm22-ex2-s2",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Masters Wiki",
+    "frame": "modern-creature"
+   },
+   "orientation": "portrait"
+  },
+  {
+   "kind": "artwork",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/1/10/Mastermind_artwork.jpg/revision/latest",
+   "file": "Mastermind artwork.jpg",
+   "width": 350,
+   "height": 476,
+   "rights": "third-party, linked",
+   "credit": "Artwork by Kawasumi",
+   "art_crop": {
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "focal_point": [
+     0.5,
+     0.5
+    ],
+    "status": "artwork",
+    "source": "Duel Masters Wiki",
+    "frame": "artwork"
+   },
+   "orientation": "portrait"
+  }
+ ],
+ "source": {
+  "url": "https://duelmasters.fandom.com/wiki/%22Mastermind%22",
+  "revid": 697905,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26"
+ },
+ "aliases": [
+  {
+   "value": "Mastermind",
+   "lang": "en",
+   "kind": "short"
+  }
+ ],
+ "frame_classification": {
+  "status": "draft",
+  "method": "card-type-and-printing-date-v1",
+  "types": [
+   "modern-creature",
+   "round-creature"
+  ],
+  "printings": {
+   "dmr-11-s2": "round-creature",
+   "dm22-ex2-s2": "modern-creature"
+  }
+ },
+ "layout": "portrait",
+ "layout_basis": "image",
+ "face": {
+  "img": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DMR-11/DMR11-S02-English.webp",
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DMR-11/DMR11-S02-English.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DMR-11/DMR11-S02-English.webp",
+   "width": 1490,
+   "height": 2080,
+   "rights": "third-party, hosted",
+   "source": "Wolfvane (English proxies)",
+   "credit": "Wolfvane",
+   "embeddable": true,
+   "printing": "dmr-11-s2",
+   "art_crop": {
+    "box": [
+     0.11946309,
+     0.17021277,
+     0.80939597,
+     0.44003868
+    ],
+    "focal_point": [
+     0.52416107,
+     0.39023211
+    ],
+    "status": "default",
+    "source": "Wolfvane (English proxies)",
+    "frame": "round-creature"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DMR-11/DMR11-S02-English.webp",
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DMR-11/DMR11-S02-English.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DMR-11/DMR11-S02-English.webp",
+   "width": 1490,
+   "height": 2080,
+   "rights": "third-party, hosted",
+   "source": "Wolfvane (English proxies)",
+   "credit": "Wolfvane",
+   "embeddable": true,
+   "printing": "dmr-11-s2",
+   "art_crop": {
+    "box": [
+     0.11946309,
+     0.17021277,
+     0.80939597,
+     0.44003868
+    ],
+    "focal_point": [
+     0.52416107,
+     0.39023211
+    ],
+    "status": "default",
+    "source": "Wolfvane (English proxies)",
+    "frame": "round-creature"
+   },
+   "orientation": "portrait"
+  },
+  "ja": {
+   "kind": "official-scan",
+   "lang": "ja",
+   "host": "dm.takaratomy.co.jp",
+   "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmr11-s02.jpg",
+   "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmr11-s02.jpg",
+   "id": "dmr11-s02",
+   "source": "Takara Tomy",
+   "credit": "Takara Tomy",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": [
+     0.13076923,
+     0.15969163,
+     0.81076923,
+     0.46035242
+    ],
+    "focal_point": [
+     0.53615384,
+     0.38986784
+    ],
+    "status": "default",
+    "source": "Takara Tomy",
+    "frame": "round-creature"
+   }
+  },
+  "rarity": "Super Rare",
+  "foil": "foil",
+  "lazy": false,
+  "printing": "dmr-11-s2",
+  "jaPrinting": "dmr-11-s2"
+ },
+ "rulings": [
+  {
+   "id": "44116",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/44116/",
+   "date": "2026-06-11",
+   "verdict": "no",
+   "role": "ref",
+   "answer_short": {
+    "value": "No. A \"when linked\" ability does not trigger when the creature comes into play, and the chosen God is simply put on the bottom of the deck.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "自分の《深淵の壊炉 マーダン=ロウ》の「シビルカウント３」で、相手の墓地にあるゴッド・クリーチャーを選びました。\nこのゴッドの持つ「リンクした時」の能力は使えますか？",
+    "en": {
+     "value": "With my 《Madan = Low, Abyssal Furnace》's \"Civil Count 3\", I chose a God creature in my opponent's graveyard.\nCan I use this God's \"when linked\" ability?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "いいえ、使えません。\n「リンクした時」の能力は、出た時にトリガーする能力ではありません。\n相手は選ばれたゴッドを山札の一番下に置いて、処理が終了します。",
+    "en": {
+     "value": "No, you cannot.\nA \"when linked\" ability is not an ability that triggers when the creature comes into play.\nYour opponent puts the chosen God on the bottom of their deck, and the processing ends.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:madan-low-abyssal-furnace",
+    "ocg:irongdan-ohmabuton-iron-disaster-reverse-dream",
+    "ocg:izana-crime-god",
+    "ocg:electraglide-fallen-left-god"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《深淵の壊炉 マーダン＝ロウ》",
+     "url": "https://dmwiki.net/%E3%80%8A%E6%B7%B1%E6%B7%B5%E3%81%AE%E5%A3%8A%E7%82%89+%E3%83%9E%E3%83%BC%E3%83%80%E3%83%B3%EF%BC%9D%E3%83%AD%E3%82%A6%E3%80%8B",
+     "by": "citation"
+    }
+   ]
+  },
+  {
+   "id": "43747",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/43747/",
+   "date": "2026-06-11",
+   "verdict": "yes",
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": 3,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "Yes, because the \"when linked\" ability does not trigger from a creature coming into play, so 《The=Killer Kinari, Doomsday Sutured King》 does not stop it.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "《「黒幕」》などが持つ「リンクした時」の能力は、相手の《終末縫合王 ザ=キラー・キーナリー》がいてもトリガーしますか？",
+    "en": {
+     "value": "Does an ability such as the one on 《\"Mastermind\"》 that says \"when linked\" trigger even if your opponent has 《The=Killer Kinari, Doomsday Sutured King》?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "はい、トリガーします。\n「リンクした時」の能力は出たことによってトリガーする能力ではないためです。\n例えば、《「黒幕」》自身を出す際に「中央G・リンク」で３枚リンクした状態で出した場合でも、その「カード３枚でリンクした時」の能力がトリガーし、効果を解決できます。",
+    "en": {
+     "value": "Yes, it triggers.\nThis is because the \"when linked\" ability is not an ability that triggers by something coming into play.\nFor example, even if you put 《\"Mastermind\"》 itself into the battle zone linked with 3 cards by Center God Link, its \"when linked with 3 cards\" ability triggers and you can resolve the effect.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:the-killer-kinari-doomsday-sutured-king"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《「黒幕」》",
+     "url": "https://dmwiki.net/%E3%80%8A%E3%80%8C%E9%BB%92%E5%B9%95%E3%80%8D%E3%80%8B",
+     "by": "citation"
+    },
+    {
+     "source": "dmwiki",
+     "page": "《終末縫合王 ザ＝キラー・キーナリー》",
+     "url": "https://dmwiki.net/%E3%80%8A%E7%B5%82%E6%9C%AB%E7%B8%AB%E5%90%88%E7%8E%8B+%E3%82%B6%EF%BC%9D%E3%82%AD%E3%83%A9%E3%83%BC%E3%83%BB%E3%82%AD%E3%83%BC%E3%83%8A%E3%83%AA%E3%83%BC%E3%80%8B",
+     "by": "citation"
+    }
+   ]
+  },
+  {
+   "id": "43752",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/43752/",
+   "date": "2023-09-08",
+   "verdict": "yes",
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": 2,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "Yes, all of them can be resolved: first unlink any number of Gods with the two Center God Link abilities, then choose all link destinations and link them simultaneously.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "自分のリンクしている《双魔左機 ミルク》《神人類 イズモ》と、リンクしている《「黒幕」》《悪魔右機 フリル》がバトルゾーンにいる状況です。\nこの状況で、自分が《聖霊左機 コットン》を出す際、《神人類 イズモ》と《「黒幕」》の「中央G・リンク」２つと、《悪魔右機 フリル》の「右G・リンク」をすべて解決できますか？\nまた、その際処理はどうなりますか？",
+    "en": {
+     "value": "I have a linked 《Milk, Twin Demon Left Machine》 and 《Izumo, Humanity God》, and a linked 《\"Mastermind\"》 and 《Frill, Demon Right Machine》 in the battle zone.\nIn this situation, when I put out 《Cotton, Elemental Left Machine》, can I resolve both of the \"Center God Link\" abilities of 《Izumo, Humanity God》 and 《\"Mastermind\"》 and the \"Right God Link\" of 《Frill, Demon Right Machine》?\nAlso, how is this processed in that case?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "はい、すべて解決できます。\nまず、《神人類 イズモ》と《「黒幕」》の「中央G・リンク」で、好きな数のゴッドのリンクを１枚ずつ外してください。その後、《神人類 イズモ》と《「黒幕」》と、出そうとしている《聖霊左機 コットン》のリンク先をすべて選び、同時にリンクします。",
+    "en": {
+     "value": "Yes, you can resolve all of them.\nFirst, with the \"Center God Link\" of 《Izumo, Humanity God》 and 《\"Mastermind\"》, unlink any number of Gods, one card at a time. After that, choose the link destinations for 《Izumo, Humanity God》, 《\"Mastermind\"》, and the 《Cotton, Elemental Left Machine》 you are about to put out, and link them all at the same time.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:milk-twin-demon-left-machine",
+    "ocg:izumo-humanity-god",
+    "ocg:frill-demon-right-machine",
+    "ocg:cotton-elemental-left-machine"
+   ]
+  },
+  {
+   "id": "42668",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/42668/",
+   "date": "2023-02-17",
+   "verdict": null,
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": 3,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "Each player breaks all their shields simultaneously, then abilities such as Shield Trigger and Strike Back are declared and resolved turn player first, then non-turn player.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "《「黒幕」》の「リンクした時」の能力は、どのように処理をしますか？",
+    "en": {
+     "value": "How is the \"when linked\" ability of 《\"Mastermind\"》 resolved?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "各プレイヤーは、すべてのシールドを同時にブレイクします。「S・トリガー」や「S・バック」など、宣言が必要な能力を使用する場合、まずターン・プレイヤーが宣言を行い、次に非ターン・プレイヤーが宣言を行います。すべてのプレイヤーの宣言が終わったら、ターン・プレイヤー、非ターン・プレイヤーの順番で宣言した能力の解決を行います。",
+    "en": {
+     "value": "Each player breaks all of their shields at the same time. If abilities that require declaration, such as \"Shield Trigger\" or \"Strike Back\", are to be used, the turn player declares first, then the non-turn player declares. Once all players have finished declaring, the declared abilities are resolved in the order of the turn player, then the non-turn player.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:dg-the-thing-made-by-man"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《「黒幕」》",
+     "url": "https://dmwiki.net/%E3%80%8A%E3%80%8C%E9%BB%92%E5%B9%95%E3%80%8D%E3%80%8B",
+     "by": "citation"
+    }
+   ]
+  },
+  {
+   "id": "42667",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/42667/",
+   "date": "2023-02-17",
+   "verdict": "no",
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": 0,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "No. Shield Trigger and Strike Back are resolved before other effects, so the summon-entry ability resolves only after all Shield Triggers from the broken shields are done.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "《「黒幕」》を召喚し、「リンクした時」の能力と「召喚によって出た時」の能力が同時にトリガーしました。「リンクした時」の能力から解決し、シールドをすべてブレイクした後、相手が「S・トリガー」を使う前に「召喚によって出た時」の能力を解決し、相手の手札をすべて捨てさせられますか？",
+    "en": {
+     "value": "You summoned 《\"Mastermind\"》, and its \"when linked\" ability and its \"when it enters the battle zone by being summoned\" ability triggered at the same time. Can you resolve the \"when linked\" ability first and break all the shields, then, before your opponent uses any \"Shield Trigger\", resolve the \"when it enters the battle zone by being summoned\" ability and make your opponent discard their entire hand?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "いいえ、できません。「S・トリガー」や「S・バック」は、他の効果より優先して解決されます。ですので、シールドをすべてブレイクした後、それにより待機した「S・トリガー」などの解決がすべて終わってから、「召喚によって出た時」の能力を解決します。\n（総合ルール　101.4a,101.4b）",
+    "en": {
+     "value": "No, you cannot. \"Shield Trigger\" and \"Strike Back\" abilities are resolved with priority over other effects. Therefore, after all the shields are broken, once everything that is waiting to be resolved as a result, such as \"Shield Trigger\" abilities, has finished resolving, you then resolve the \"when it enters the battle zone by being summoned\" ability.\n(Comprehensive Rules 101.4a, 101.4b)",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《「黒幕」》",
+     "url": "https://dmwiki.net/%E3%80%8A%E3%80%8C%E9%BB%92%E5%B9%95%E3%80%8D%E3%80%8B",
+     "by": "similarity"
+    }
+   ]
+  }
+ ]
+}

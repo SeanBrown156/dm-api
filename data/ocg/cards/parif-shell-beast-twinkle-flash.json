@@ -1,0 +1,400 @@
+{
+ "id": "ocg:parif-shell-beast-twinkle-flash",
+ "game": "ocg",
+ "faces": [
+  {
+   "name": {
+    "ja": {
+     "value": "貝獣 パリフ",
+     "status": "official"
+    },
+    "en": {
+     "value": "Parif, Shell Beast",
+     "status": "community"
+    }
+   },
+   "reading": null,
+   "type": "Creature",
+   "civilizations": [
+    "Water"
+   ],
+   "cost": 3,
+   "power": "3000",
+   "mana": 1,
+   "races": [
+    "Mutopia"
+   ],
+   "keywords": [
+    "Blocker"
+   ],
+   "text": {
+    "ja": {
+     "value": "ブロッカー（このクリーチャーをタップして、相手クリーチャーの攻撃先をこのクリーチャーに変更してもよい）\n\n■ このクリーチャーは攻撃できない。\n\n■ このクリーチャーが破壊される時、墓地に置くかわりに手札に戻す。",
+     "status": "official"
+    },
+    "en": {
+     "value": "Blocker (Whenever an opponent's creature attacks, you may tap this creature to stop the attack. Then the 2 creatures battle.)\n\n■ This creature can't attack.\n\n■ When this creature would be destroyed, return it to your hand instead.",
+     "status": "community"
+    }
+   }
+  },
+  {
+   "name": {
+    "ja": {
+     "value": "トゥインクル・フラッシュ",
+     "status": "official"
+    },
+    "en": {
+     "value": "Twinkle Flash",
+     "status": "community"
+    }
+   },
+   "reading": null,
+   "type": "Spell",
+   "civilizations": [
+    "Light"
+   ],
+   "cost": 3,
+   "power": null,
+   "mana": null,
+   "races": [],
+   "keywords": [],
+   "text": {
+    "ja": {
+     "value": "■ 自分の山札の上から1枚目を、裏向きにして、新しいシールドとして、自分のシールドゾーンに置く。",
+     "status": "official"
+    },
+    "en": {
+     "value": "■ Add the top card of your deck to your shields face down.",
+     "status": "community"
+    }
+   }
+  }
+ ],
+ "printings": [
+  {
+   "id": "dmrp-09-015",
+   "game": "ocg",
+   "card": "ocg:parif-shell-beast-twinkle-flash",
+   "set": "dmrp-09",
+   "lang": "ja",
+   "rarity": "Rare",
+   "artist": "KAWA102",
+   "flavor": {
+    "ja": {
+     "value": "トリックスの出現で、ムートピアは活動範囲の縮小を余儀なくされた。",
+     "status": "official"
+    },
+    "en": {
+     "value": "With the appearance of Tricks, Mutopia was forced to reduce its range of activity.",
+     "status": "community"
+    }
+   },
+   "number": "15/102",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/RP09/RP09-015a-Parif-Shell-Beast.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/RP09/RP09-015a-Parif-Shell-Beast.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/RP09/RP09-015a-Parif-Shell-Beast.webp",
+     "width": 1490,
+     "height": 2080,
+     "rights": "third-party, hosted",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "embeddable": true,
+     "printing": "dmrp-09-015",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.14038462,
+       0.86040268,
+       0.20961538
+      ],
+      "focal_point": [
+       0.5,
+       0.24519231
+      ],
+      "status": "default",
+      "source": "Wolfvane (English proxies)",
+      "frame": "twinpact"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/257-DMRP-09-New-Zone-Was-Born-Super-GR-and-Orega-Ora/Dmrp9-15.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/257-DMRP-09-New-Zone-Was-Born-Super-GR-and-Orega-Ora/Dmrp9-15.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dmrp-09-015",
+     "path": "257 DMRP-09 New Zone Was Born! Super GR and Orega Ora!!/Dmrp9-15.png",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.14038462,
+       0.86040268,
+       0.20961538
+      ],
+      "focal_point": [
+       0.5,
+       0.24519231
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "twinpact"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmrp09-015a.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmrp09-015a.jpg",
+     "id": "dmrp09-015",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.08,
+       0.14994487,
+       0.84,
+       0.19955899
+      ],
+      "focal_point": [
+       0.5,
+       0.24972437
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "twinpact"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmrp09/dmrp09-015.webp",
+     "id": "dmrp09-015",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "twinpact"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/b/b5/Dmrp9-15.jpg/revision/latest",
+     "file": "dmrp9-15.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dmrp-09-015",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "twinpact"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "R",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmrp09-015",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/RP09/RP09-015a-Parif-Shell-Beast.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/RP09/RP09-015a-Parif-Shell-Beast.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/RP09/RP09-015a-Parif-Shell-Beast.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "width": 1490,
+     "height": 2080
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmrp09-015a.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmrp09-015a.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "kawa102"
+  }
+ ],
+ "related": [],
+ "tags": [
+  "OCG",
+  "OCG Only",
+  "Multicolored",
+  "Destruction Substitution",
+  "Shield Addition",
+  "Self Bounce"
+ ],
+ "images": [
+  {
+   "kind": "official-scan",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/b/b5/Dmrp9-15.jpg/revision/latest",
+   "file": "dmrp9-15.jpg",
+   "width": 650,
+   "height": 908,
+   "rights": "third-party, linked",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Masters Wiki",
+    "frame": "twinpact"
+   },
+   "orientation": "portrait"
+  }
+ ],
+ "source": {
+  "url": "https://duelmasters.fandom.com/wiki/Parif%2C_Shell_Beast_%2F_Twinkle_Flash",
+  "revid": 645681,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26"
+ },
+ "frame_classification": {
+  "status": "draft",
+  "method": "card-type-and-printing-date-v1",
+  "types": [
+   "twinpact"
+  ],
+  "printings": {
+   "dmrp-09-015": "twinpact"
+  }
+ },
+ "layout": "portrait",
+ "layout_basis": "image",
+ "face": {
+  "img": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/RP09/RP09-015a-Parif-Shell-Beast.webp",
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/RP09/RP09-015a-Parif-Shell-Beast.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/RP09/RP09-015a-Parif-Shell-Beast.webp",
+   "width": 1490,
+   "height": 2080,
+   "rights": "third-party, hosted",
+   "source": "Wolfvane (English proxies)",
+   "credit": "Wolfvane",
+   "embeddable": true,
+   "printing": "dmrp-09-015",
+   "art_crop": {
+    "box": [
+     0.06979866,
+     0.14038462,
+     0.86040268,
+     0.20961538
+    ],
+    "focal_point": [
+     0.5,
+     0.24519231
+    ],
+    "status": "default",
+    "source": "Wolfvane (English proxies)",
+    "frame": "twinpact"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/RP09/RP09-015a-Parif-Shell-Beast.webp",
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/RP09/RP09-015a-Parif-Shell-Beast.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/RP09/RP09-015a-Parif-Shell-Beast.webp",
+   "width": 1490,
+   "height": 2080,
+   "rights": "third-party, hosted",
+   "source": "Wolfvane (English proxies)",
+   "credit": "Wolfvane",
+   "embeddable": true,
+   "printing": "dmrp-09-015",
+   "art_crop": {
+    "box": [
+     0.06979866,
+     0.14038462,
+     0.86040268,
+     0.20961538
+    ],
+    "focal_point": [
+     0.5,
+     0.24519231
+    ],
+    "status": "default",
+    "source": "Wolfvane (English proxies)",
+    "frame": "twinpact"
+   },
+   "orientation": "portrait"
+  },
+  "ja": {
+   "kind": "official-scan",
+   "lang": "ja",
+   "host": "dm.takaratomy.co.jp",
+   "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmrp09-015a.jpg",
+   "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmrp09-015a.jpg",
+   "id": "dmrp09-015",
+   "source": "Takara Tomy",
+   "credit": "Takara Tomy",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": [
+     0.08,
+     0.14994487,
+     0.84,
+     0.19955899
+    ],
+    "focal_point": [
+     0.5,
+     0.24972437
+    ],
+    "status": "default",
+    "source": "Takara Tomy",
+    "frame": "twinpact"
+   }
+  },
+  "rarity": "Rare",
+  "foil": "none",
+  "lazy": false,
+  "printing": "dmrp-09-015",
+  "jaPrinting": "dmrp-09-015"
+ }
+}

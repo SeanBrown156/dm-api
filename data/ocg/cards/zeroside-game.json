@@ -1,0 +1,423 @@
+{
+ "id": "ocg:zeroside-game",
+ "game": "ocg",
+ "faces": [
+  {
+   "name": {
+    "ja": {
+     "value": "零魔幻争",
+     "status": "official"
+    },
+    "en": {
+     "value": "Zeroside Game",
+     "status": "community"
+    }
+   },
+   "reading": null,
+   "ruby": "ゼロサイド・ゲーム",
+   "type": "Spell",
+   "civilizations": [
+    "Darkness"
+   ],
+   "cost": 3,
+   "power": null,
+   "mana": 1,
+   "races": [],
+   "keywords": [
+    "Shield Trigger"
+   ],
+   "text": {
+    "ja": {
+     "value": "S・トリガー（この呪文をシールドゾーンから手札に加える時、コストを支払わずにすぐ唱えてもよい）\n\n■ 相手のクリーチャーを1体選ぶ。このターン、そのクリーチャーのパワーを-2000する。バトルゾーンに自分のパワー6000以上のクリーチャーがあれば、このターン、選んだクリーチャーのパワーを-2000のかわりに-6000する。（パワー0以下のクリーチャーは破壊される）",
+     "status": "official"
+    },
+    "en": {
+     "value": "Shield trigger (When this spell is put into your hand from your shield zone, you may cast it immediately for no cost.)\n\n■ Choose one of your opponent's creatures. That creature gets -2000 power until the end of the turn. If you have a creature that has 6000 or more power in the battle zone, the chosen creature gets -6000 power instead. (A creature that has power 0 or less is destroyed.)",
+     "status": "community"
+    }
+   }
+  }
+ ],
+ "printings": [
+  {
+   "id": "dmrp-19-078",
+   "game": "ocg",
+   "card": "ocg:zeroside-game",
+   "set": "dmrp-19",
+   "lang": "ja",
+   "rarity": "Common",
+   "artist": "tokiti",
+   "flavor": {
+    "ja": {
+     "value": "降臨したロマノグリラ0世が魔弾をレクスターズに打ち込むと、レクスターズたちは闘争本能が刺激され、やがて互いに同士討ちを始めてしまった。",
+     "status": "official"
+    },
+    "en": {
+     "value": "As Romanogri-La the 0th descended and fired his magic bullets at the RexStars, their fighting instincts were ignited—eventually, they began turning on each other in battle.",
+     "status": "community"
+    }
+   },
+   "number": "78/95",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/RP19/RP19-078-Zeroside-Game.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/RP19/RP19-078-Zeroside-Game.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/RP19/RP19-078-Zeroside-Game.webp",
+     "width": 1490,
+     "height": 2080,
+     "rights": "third-party, hosted",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "embeddable": true,
+     "printing": "dmrp-19-078",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.22958694,
+       0.86040268,
+       0.36023055
+      ],
+      "focal_point": [
+       0.5,
+       0.40970221
+      ],
+      "status": "default",
+      "source": "Wolfvane (English proxies)",
+      "frame": "modern-spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/322-DMRP-19-Eternal-Premiums/Dmrp19-78.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/322-DMRP-19-Eternal-Premiums/Dmrp19-78.webp",
+     "width": 745,
+     "height": 1040,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dmrp-19-078",
+     "path": "322 DMRP-19 Eternal Premiums/Dmrp19-78.png",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.22958694,
+       0.86040268,
+       0.36023055
+      ],
+      "focal_point": [
+       0.5,
+       0.40970221
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "modern-spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmrp19-078.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmrp19-078.jpg",
+     "id": "dmrp19-078",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.07076923,
+       0.23017621,
+       0.86,
+       0.36013216
+      ],
+      "focal_point": [
+       0.50076923,
+       0.41024229
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "modern-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmrp19/dmrp19-078.webp",
+     "id": "dmrp19-078",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "modern-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/9/93/Dmrp19-78.jpg/revision/latest",
+     "file": "dmrp19-78.jpg",
+     "width": 650,
+     "height": 907,
+     "rights": "third-party, linked",
+     "printing": "dmrp-19-078",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "modern-spell"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "C",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmrp19-078",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/RP19/RP19-078-Zeroside-Game.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/RP19/RP19-078-Zeroside-Game.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/RP19/RP19-078-Zeroside-Game.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "width": 1490,
+     "height": 2080
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmrp19-078.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmrp19-078.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "tokiti"
+  }
+ ],
+ "related": [],
+ "tags": [
+  "OCG",
+  "OCG Only",
+  "Decrease Power"
+ ],
+ "images": [
+  {
+   "kind": "official-scan",
+   "lang": "ja",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/9/93/Dmrp19-78.jpg/revision/latest",
+   "file": "dmrp19-78.jpg",
+   "width": 650,
+   "height": 907,
+   "rights": "third-party, linked",
+   "printing": "dmrp-19-078",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Masters Wiki",
+    "frame": "modern-spell"
+   },
+   "orientation": "portrait"
+  }
+ ],
+ "source": {
+  "url": "https://duelmasters.fandom.com/wiki/Zeroside_Game",
+  "revid": 707061,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26"
+ },
+ "aliases": [
+  {
+   "value": "Zeroside",
+   "lang": "en",
+   "kind": "short"
+  }
+ ],
+ "frame_classification": {
+  "status": "draft",
+  "method": "card-type-and-printing-date-v1",
+  "types": [
+   "modern-spell"
+  ],
+  "printings": {
+   "dmrp-19-078": "modern-spell"
+  }
+ },
+ "layout": "portrait",
+ "layout_basis": "image",
+ "face": {
+  "img": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/RP19/RP19-078-Zeroside-Game.webp",
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/RP19/RP19-078-Zeroside-Game.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/RP19/RP19-078-Zeroside-Game.webp",
+   "width": 1490,
+   "height": 2080,
+   "rights": "third-party, hosted",
+   "source": "Wolfvane (English proxies)",
+   "credit": "Wolfvane",
+   "embeddable": true,
+   "printing": "dmrp-19-078",
+   "art_crop": {
+    "box": [
+     0.06979866,
+     0.22958694,
+     0.86040268,
+     0.36023055
+    ],
+    "focal_point": [
+     0.5,
+     0.40970221
+    ],
+    "status": "default",
+    "source": "Wolfvane (English proxies)",
+    "frame": "modern-spell"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/RP19/RP19-078-Zeroside-Game.webp",
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/RP19/RP19-078-Zeroside-Game.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/RP19/RP19-078-Zeroside-Game.webp",
+   "width": 1490,
+   "height": 2080,
+   "rights": "third-party, hosted",
+   "source": "Wolfvane (English proxies)",
+   "credit": "Wolfvane",
+   "embeddable": true,
+   "printing": "dmrp-19-078",
+   "art_crop": {
+    "box": [
+     0.06979866,
+     0.22958694,
+     0.86040268,
+     0.36023055
+    ],
+    "focal_point": [
+     0.5,
+     0.40970221
+    ],
+    "status": "default",
+    "source": "Wolfvane (English proxies)",
+    "frame": "modern-spell"
+   },
+   "orientation": "portrait"
+  },
+  "ja": {
+   "kind": "official-scan",
+   "lang": "ja",
+   "host": "dm.takaratomy.co.jp",
+   "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmrp19-078.jpg",
+   "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmrp19-078.jpg",
+   "id": "dmrp19-078",
+   "source": "Takara Tomy",
+   "credit": "Takara Tomy",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": [
+     0.07076923,
+     0.23017621,
+     0.86,
+     0.36013216
+    ],
+    "focal_point": [
+     0.50076923,
+     0.41024229
+    ],
+    "status": "default",
+    "source": "Takara Tomy",
+    "frame": "modern-spell"
+   }
+  },
+  "rarity": "Common",
+  "foil": "none",
+  "lazy": false,
+  "printing": "dmrp-19-078",
+  "jaPrinting": "dmrp-19-078"
+ },
+ "rulings": [
+  {
+   "id": "40238",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/40238/",
+   "date": "2021-09-24",
+   "verdict": null,
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "No, Escape can be used, but 《Liliang, Mysterious Light》 is still destroyed because its power stays 0 and it is destroyed by a state-based action.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "自分のパワー6000以上のクリーチャーがいる状況で、自分は《零魔幻争》を唱えました。効果で相手の《ナゾの光・リリアング》を選び、-2000するかわりに-6000しました。置換は連鎖しないので、相手の《ナゾの光・リリアング》は「エスケープ」の置換効果を適用できず破壊されますか？",
+    "en": {
+     "value": "While I have a creature with power 6000 or more, I cast 《Zeroside Game》. With its effect I chose my opponent's 《Liliang, Mysterious Light》 and gave it -6000 instead of -2000. Since replacement effects do not chain, will my opponent's 《Liliang, Mysterious Light》 be unable to apply its \"Escape\" replacement effect and be destroyed?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "結果的に破壊はされますが、「エスケープ」は使用できます。パワー０のクリーチャーは、パワーを０にした効果ではなく状況起因処理によって破壊されるので、この状況では置換の連鎖には該当しません。ただ、「エスケープ」を使用してもパワー０のままですので、結果的に《ナゾの光・リリアング》は破壊されます。",
+    "en": {
+     "value": "It ends up being destroyed, but \"Escape\" can be used. A creature with power 0 is destroyed by a state-based action, not by the effect that made its power 0, so this situation does not count as a chain of replacement effects. However, even if \"Escape\" is used, its power remains 0, so 《Liliang, Mysterious Light》 ends up being destroyed.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:liliang-mysterious-light"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《零魔幻争》",
+     "url": "https://dmwiki.net/%E3%80%8A%E9%9B%B6%E9%AD%94%E5%B9%BB%E4%BA%89%E3%80%8B",
+     "by": "citation"
+    }
+   ]
+  }
+ ]
+}

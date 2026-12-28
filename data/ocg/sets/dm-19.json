@@ -1,0 +1,794 @@
+{
+ "id": "dm-19",
+ "game": "ocg",
+ "code": "DM-19",
+ "name": {
+  "en": {
+   "value": "Spectacle Nova",
+   "status": "community"
+  }
+ },
+ "kind": "expansion",
+ "series": {
+  "S": {
+   "printed_total": 10,
+   "listed": 10
+  },
+  "main": {
+   "printed_total": 110,
+   "listed": 110
+  }
+ },
+ "card_pages": 120,
+ "source": {
+  "url": "https://duelmasters.fandom.com/wiki/DM-19_Spectacle_Nova",
+  "revid": 680691,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-10-18"
+ },
+ "released": "2006-06-24",
+ "printings": [
+  {
+   "id": "dm-19-s1",
+   "card": "ocg:supernova-venus-la-saint-mother",
+   "number": "S1/S10",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm-19-s2",
+   "card": "ocg:amshion-protection-elemental",
+   "number": "S2/S10",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm-19-s3",
+   "card": "ocg:supernova-mercury-gigablizzard",
+   "number": "S3/S10",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm-19-s4",
+   "card": "ocg:fantasy-heart",
+   "number": "S4/S10",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm-19-s5",
+   "card": "ocg:death-monarch-lord-of-demons",
+   "number": "S5/S10",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm-19-s6",
+   "card": "ocg:supernova-pluto-deathbringer",
+   "number": "S6/S10",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm-19-s7",
+   "card": "ocg:dragirias-explosive-dragonic-phoenix",
+   "number": "S7/S10",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm-19-s8",
+   "card": "ocg:omega-crisis-dragoon",
+   "number": "S8/S10",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm-19-s9",
+   "card": "ocg:general-kuwagatan",
+   "number": "S9/S10",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm-19-s10",
+   "card": "ocg:great-cactus",
+   "number": "S10/S10",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm-19-001",
+   "card": "ocg:fol-regaia-spiral-light-guardian",
+   "number": "1/110",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm-19-002",
+   "card": "ocg:arac-kai-bades-spirit-knight",
+   "number": "2/110",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm-19-003",
+   "card": "ocg:cyber-iron-man-senjuo",
+   "number": "3/110",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm-19-005",
+   "card": "ocg:fuuma-soul-avals",
+   "number": "5/110",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm-19-006",
+   "card": "ocg:ribengios-dragoon",
+   "number": "6/110",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm-19-007",
+   "card": "ocg:supernova-mars-disaster",
+   "number": "7/110",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm-19-008",
+   "card": "ocg:red-jackal-raider-of-the-north-sea",
+   "number": "8/110",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm-19-009",
+   "card": "ocg:supernova-jupiter-king-empire",
+   "number": "9/110",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm-19-010",
+   "card": "ocg:spirit-sateek-spirit-knight",
+   "number": "10/110",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm-19-011",
+   "card": "ocg:rafarm-spirit-knight",
+   "number": "11/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-19-012",
+   "card": "ocg:steel-armor-benkeroth",
+   "number": "12/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-19-013",
+   "card": "ocg:roam-spirit-knight",
+   "number": "13/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-19-014",
+   "card": "ocg:me-fusar-guardian-of-harmony",
+   "number": "14/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-19-015",
+   "card": "ocg:mardes-spirit-knight",
+   "number": "15/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-19-016",
+   "card": "ocg:solar-commune",
+   "number": "16/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-19-017",
+   "card": "ocg:balbas-lord-of-devils",
+   "number": "17/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-19-019",
+   "card": "ocg:fuuma-raberis",
+   "number": "19/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-19-020",
+   "card": "ocg:fuuma-danrimos",
+   "number": "20/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-19-021",
+   "card": "ocg:torpedo-robo-missile-ocean",
+   "number": "21/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-19-022",
+   "card": "ocg:shadowwave-cyclone",
+   "number": "22/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-19-023",
+   "card": "ocg:fuuma-garpuls",
+   "number": "23/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-19-024",
+   "card": "ocg:betrayal-dragoon",
+   "number": "24/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-19-025",
+   "card": "ocg:fuuma-garmagias",
+   "number": "25/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-19-026",
+   "card": "ocg:soul-vice-dragoon",
+   "number": "26/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-19-027",
+   "card": "ocg:inferno-gate",
+   "number": "27/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-19-028",
+   "card": "ocg:trap-commune",
+   "number": "28/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-19-029",
+   "card": "ocg:superhuman-mech-armor-valgett-iii",
+   "number": "29/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-19-030",
+   "card": "ocg:perionbris-dragoon",
+   "number": "30/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-19-031",
+   "card": "ocg:heatweb-dragoon",
+   "number": "31/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-19-032",
+   "card": "ocg:burning-ears-pitton",
+   "number": "32/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-19-033",
+   "card": "ocg:raptor-dragoon",
+   "number": "33/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-19-034",
+   "card": "ocg:jet-cyclone",
+   "number": "34/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-19-035",
+   "card": "ocg:god-bananan-great-veggie-king",
+   "number": "35/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-19-036",
+   "card": "ocg:radia-spirit-knight",
+   "number": "36/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-19-037",
+   "card": "ocg:amitoaki-explorer-of-adventure",
+   "number": "37/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-19-038",
+   "card": "ocg:sandal-spirit-knight",
+   "number": "38/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-19-039",
+   "card": "ocg:assault-champion",
+   "number": "39/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-19-040",
+   "card": "ocg:tribal-commune",
+   "number": "40/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-19-041",
+   "card": "ocg:farmahat-holy-emperor",
+   "number": "41/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-19-042",
+   "card": "ocg:cyber-robo-diecrusher",
+   "number": "42/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-19-043",
+   "card": "ocg:bal-bars-dust-light-guardian",
+   "number": "43/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-19-044",
+   "card": "ocg:rengston-spirit-knight",
+   "number": "44/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-19-045",
+   "card": "ocg:krista-guardian-of-the-valley",
+   "number": "45/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-19-046",
+   "card": "ocg:reverse-cyclone",
+   "number": "46/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-19-047",
+   "card": "ocg:fuuma-adorak",
+   "number": "47/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-19-048",
+   "card": "ocg:demomate-eridanus",
+   "number": "48/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-19-049",
+   "card": "ocg:fuuma-balzoo",
+   "number": "49/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-19-050",
+   "card": "ocg:grand-iron-man-silbusters",
+   "number": "50/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-19-051",
+   "card": "ocg:medical-alnair",
+   "number": "51/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-19-052",
+   "card": "ocg:hydro-commune",
+   "number": "52/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-19-053",
+   "card": "ocg:drazalk-prisoned-dragonic-phoenix",
+   "number": "53/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-19-054",
+   "card": "ocg:jet-punch-dragoon",
+   "number": "54/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-19-055",
+   "card": "ocg:nocturne-dragoon",
+   "number": "55/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-19-056",
+   "card": "ocg:fuuma-raum",
+   "number": "56/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-19-057",
+   "card": "ocg:snipe-alpheras",
+   "number": "57/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-19-058",
+   "card": "ocg:vise-cyclone",
+   "number": "58/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-19-059",
+   "card": "ocg:meden-sky-dancing-warrior",
+   "number": "59/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-19-060",
+   "card": "ocg:igars-dragoon",
+   "number": "60/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-19-061",
+   "card": "ocg:rinpao-king-of-speed-eating",
+   "number": "61/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-19-062",
+   "card": "ocg:honoo-the-brave-blow",
+   "number": "62/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-19-063",
+   "card": "ocg:oneshot-flame",
+   "number": "63/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-19-064",
+   "card": "ocg:crimson-commune",
+   "number": "64/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-19-065",
+   "card": "ocg:gallium-spirit-knight",
+   "number": "65/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-19-066",
+   "card": "ocg:ragmal-spirit-knight",
+   "number": "66/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-19-067",
+   "card": "ocg:cruz-taspol-spirit-knight",
+   "number": "67/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-19-068",
+   "card": "ocg:karate-carrot",
+   "number": "68/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-19-069",
+   "card": "ocg:charock-the-edacious",
+   "number": "69/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-19-070",
+   "card": "ocg:boltas-forest-of-knowledge",
+   "number": "70/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-19-071",
+   "card": "ocg:pulse-mars-electrostatic-guardian",
+   "number": "71/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-19-072",
+   "card": "ocg:aqua-holy",
+   "number": "72/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-19-073",
+   "card": "ocg:saiya-spirit-knight",
+   "number": "73/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-19-074",
+   "card": "ocg:rahars-spirit-knight",
+   "number": "74/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-19-075",
+   "card": "ocg:maria-necks-guardian-of-the-spirit-capital",
+   "number": "75/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-19-076",
+   "card": "ocg:jumbo-attacker-the-steel-ambassador",
+   "number": "76/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-19-077",
+   "card": "ocg:marix-spirit-knight",
+   "number": "77/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-19-078",
+   "card": "ocg:barrier-cyclone",
+   "number": "78/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-19-079",
+   "card": "ocg:fuuma-malcoshas",
+   "number": "79/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-19-080",
+   "card": "ocg:fuuma-zeres",
+   "number": "80/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-19-081",
+   "card": "ocg:aqua-screw",
+   "number": "81/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-19-082",
+   "card": "ocg:fuuma-sabanahal",
+   "number": "82/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-19-083",
+   "card": "ocg:bursting-arm-robo-return-ace",
+   "number": "83/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-19-084",
+   "card": "ocg:fuuma-folgarol",
+   "number": "84/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-19-085",
+   "card": "ocg:fuuma-webaris",
+   "number": "85/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-19-086",
+   "card": "ocg:brain-cyclone",
+   "number": "86/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-19-087",
+   "card": "ocg:hekisario-dragoon",
+   "number": "87/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-19-088",
+   "card": "ocg:fuuma-garabos",
+   "number": "88/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-19-089",
+   "card": "ocg:chilled-horn-dragoon",
+   "number": "89/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-19-090",
+   "card": "ocg:fuuma-samijal",
+   "number": "90/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-19-091",
+   "card": "ocg:sag-panel-of-eradication",
+   "number": "91/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-19-092",
+   "card": "ocg:storium-light-ray-doll",
+   "number": "92/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-19-093",
+   "card": "ocg:fuuma-erigoul",
+   "number": "93/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-19-094",
+   "card": "ocg:bloody-cyclone",
+   "number": "94/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-19-095",
+   "card": "ocg:headhunter-dragoon",
+   "number": "95/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-19-096",
+   "card": "ocg:blastball-dragoon",
+   "number": "96/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-19-097",
+   "card": "ocg:outlaw-pepper",
+   "number": "97/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-19-098",
+   "card": "ocg:shot-wheel-of-meizrazen",
+   "number": "98/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-19-099",
+   "card": "ocg:bagarn-passionate-soldier",
+   "number": "99/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-19-100",
+   "card": "ocg:geron-the-strong",
+   "number": "100/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-19-101",
+   "card": "ocg:suza-of-gale",
+   "number": "101/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-19-102",
+   "card": "ocg:gatling-cyclone",
+   "number": "102/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-19-103",
+   "card": "ocg:shushu-of-the-silver",
+   "number": "103/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-19-104",
+   "card": "ocg:bazion-spirit-knight",
+   "number": "104/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-19-105",
+   "card": "ocg:slice-onion",
+   "number": "105/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-19-106",
+   "card": "ocg:mask-do-cherry",
+   "number": "106/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-19-107",
+   "card": "ocg:ebard-zenom-tree-pulse-guardian",
+   "number": "107/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-19-108",
+   "card": "ocg:sirinz-spirit-knight",
+   "number": "108/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-19-109",
+   "card": "ocg:antarios-spirit-knight",
+   "number": "109/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-19-110",
+   "card": "ocg:faerie-cyclone",
+   "number": "110/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-19-018",
+   "card": "ocg:fuuma-bagantis",
+   "number": "18/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-19-004",
+   "card": "ocg:fuuma-neuro-marvas",
+   "number": "4/110",
+   "rarity": "Very Rare"
+  }
+ ],
+ "pack": {
+  "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/packs/ocg/dm-19.webp",
+  "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/packs/ocg/thumbs/dm-19.webp",
+  "width": 230,
+  "height": 475,
+  "rights": "third-party, hosted",
+  "credit": "Takara Tomy",
+  "source": {
+   "name": "Takara Tomy",
+   "page": null,
+   "image": "https://dm.takaratomy.co.jp/wp-content/themes/dm2019/img/product/old/dm19.jpg",
+   "title_ja": "DM-19 デュエル・マスターズ TCG 不死鳥編 拡張パック 第1弾（スペクタクル・ノヴァ）",
+   "type_ja": "拡張パック",
+   "retrieved": "2026-11-17"
+  },
+  "wiki": {
+   "file": "DM-19 pack.jpg",
+   "file_page": "https://duelmasters.fandom.com/wiki/File:DM-19_pack.jpg",
+   "page": "https://duelmasters.fandom.com/wiki/DM-19_Spectacle_Nova",
+   "revid": 680691,
+   "width": 230,
+   "height": 475,
+   "licence": null,
+   "mirrored": false
+  },
+  "cutout": "none",
+  "shape": "pack",
+  "cutout_url": null,
+  "cutout_thumb": null,
+  "bbox": [
+   0,
+   0,
+   1,
+   1
+  ]
+ },
+ "format": "booster",
+ "format_source": {
+  "basis": "publisher-type",
+  "note": "拡張パック",
+  "retrieved": "2026-11-17"
+ }
+}

@@ -1,0 +1,263 @@
+{
+ "id": "kaijudo:strobe-flash",
+ "game": "kaijudo",
+ "faces": [
+  {
+   "name": {
+    "en": {
+     "value": "Strobe Flash",
+     "status": "official"
+    }
+   },
+   "reading": null,
+   "type": "Spell",
+   "civilizations": [
+    "Light"
+   ],
+   "cost": 4,
+   "power": null,
+   "mana": null,
+   "races": [],
+   "keywords": [],
+   "text": {
+    "en": {
+     "value": "Tap up to 2 target enemy creatures.",
+     "status": "official"
+    }
+   }
+  }
+ ],
+ "printings": [
+  {
+   "id": "rise-of-the-duel-masters-029",
+   "game": "kaijudo",
+   "card": "kaijudo:strobe-flash",
+   "set": "rise-of-the-duel-masters",
+   "lang": "en",
+   "rarity": "Common",
+   "artist": "Hisanobu Kometani",
+   "flavor": {
+    "en": {
+     "value": "Gabe: \"Ray, did you see that?!\"\n Ray: \"No! I can't see anything!\"",
+     "status": "official"
+    }
+   },
+   "number": "29/165",
+   "variant": null,
+   "images": [
+    {
+     "kind": "official-en",
+     "lang": "en",
+     "host": "www.kaijudochannel.com",
+     "url": "http://www.kaijudochannel.com/images/cards/Strobe_Flash.png",
+     "width": 308,
+     "height": 430,
+     "source": "Kaijudo Channel",
+     "credit": "Kaijudo Channel",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.19155844,
+       0.25116279,
+       0.72077922,
+       0.33953488
+      ],
+      "focal_point": [
+       0.55194805,
+       0.42093023
+      ],
+      "status": "default",
+      "source": "Kaijudo Channel",
+      "frame": "spell"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "face": {
+    "en": {
+     "url": "http://www.kaijudochannel.com/images/cards/Strobe_Flash.png",
+     "kind": "official-en",
+     "lang": "en",
+     "source": "Kaijudo Channel",
+     "credit": "Kaijudo Channel",
+     "width": 308,
+     "height": 430
+    },
+    "ja": null
+   },
+   "illustrator": "hisanobu-kometani"
+  },
+  {
+   "id": "quest-for-the-gauntlet-028",
+   "game": "kaijudo",
+   "card": "kaijudo:strobe-flash",
+   "set": "quest-for-the-gauntlet",
+   "lang": "en",
+   "rarity": "Common",
+   "artist": "Clazroom",
+   "flavor": {
+    "en": {
+     "value": "\"You are base creatures fueled by chaos. You will be destroyed!\" Regent Sasha",
+     "status": "official"
+    }
+   },
+   "number": "28/160",
+   "variant": null,
+   "images": [
+    {
+     "kind": "official-en",
+     "lang": "en",
+     "source": "Kaijudo Wiki",
+     "host": "kaijudo.fandom.com",
+     "url": "https://static.wikia.nocookie.net/kaijudo/images/c/c4/Strobe_Flash_%2813GAU%29.png/revision/latest",
+     "file": "Strobe Flash (13GAU).png",
+     "width": 308,
+     "height": 430,
+     "rights": "third-party, linked",
+     "printing": "quest-for-the-gauntlet-028",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Kaijudo Wiki",
+      "frame": "spell"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "face": {
+    "en": {
+     "url": "https://static.wikia.nocookie.net/kaijudo/images/c/c4/Strobe_Flash_%2813GAU%29.png/revision/latest",
+     "kind": "official-en",
+     "lang": "en",
+     "source": "Kaijudo Wiki",
+     "width": 308,
+     "height": 430
+    },
+    "ja": null
+   },
+   "illustrator": "clazroom"
+  }
+ ],
+ "related": [
+  {
+   "id": "ocg:solar-ray",
+   "relation": "inspired-by",
+   "evidence": [
+    "trivia"
+   ],
+   "differs": [
+    "name",
+    "text",
+    "text-numbers",
+    "cost"
+   ],
+   "verified": false
+  }
+ ],
+ "tags": [
+  "Creature Tapper"
+ ],
+ "images": [
+  {
+   "kind": "official-en",
+   "lang": "en",
+   "source": "Kaijudo Wiki",
+   "host": "kaijudo.fandom.com",
+   "url": "https://static.wikia.nocookie.net/kaijudo/images/c/c4/Strobe_Flash_%2813GAU%29.png/revision/latest",
+   "file": "Strobe Flash (13GAU).png",
+   "width": 308,
+   "height": 430,
+   "rights": "third-party, linked",
+   "printing": "quest-for-the-gauntlet-028",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Kaijudo Wiki",
+    "frame": "spell"
+   },
+   "orientation": "portrait"
+  }
+ ],
+ "source": {
+  "url": "https://kaijudo.fandom.com/wiki/Strobe_Flash",
+  "revid": 50445,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26"
+ },
+ "aliases": [
+  {
+   "value": "Strobe",
+   "lang": "en",
+   "kind": "short"
+  },
+  {
+   "value": "Flash",
+   "lang": "en",
+   "kind": "short"
+  }
+ ],
+ "frame_classification": {
+  "status": "draft",
+  "method": "card-type-and-printing-date-v1",
+  "types": [
+   "spell"
+  ],
+  "printings": {
+   "rise-of-the-duel-masters-029": "spell",
+   "quest-for-the-gauntlet-028": "spell"
+  }
+ },
+ "layout": "portrait",
+ "layout_basis": "image",
+ "face": {
+  "img": {
+   "kind": "official-en",
+   "lang": "en",
+   "source": "Kaijudo Wiki",
+   "host": "kaijudo.fandom.com",
+   "url": "https://static.wikia.nocookie.net/kaijudo/images/c/c4/Strobe_Flash_%2813GAU%29.png/revision/latest",
+   "file": "Strobe Flash (13GAU).png",
+   "width": 308,
+   "height": 430,
+   "rights": "third-party, linked",
+   "printing": "quest-for-the-gauntlet-028",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Kaijudo Wiki",
+    "frame": "spell"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "official-en",
+   "lang": "en",
+   "source": "Kaijudo Wiki",
+   "host": "kaijudo.fandom.com",
+   "url": "https://static.wikia.nocookie.net/kaijudo/images/c/c4/Strobe_Flash_%2813GAU%29.png/revision/latest",
+   "file": "Strobe Flash (13GAU).png",
+   "width": 308,
+   "height": 430,
+   "rights": "third-party, linked",
+   "printing": "quest-for-the-gauntlet-028",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Kaijudo Wiki",
+    "frame": "spell"
+   },
+   "orientation": "portrait"
+  },
+  "ja": null,
+  "rarity": "Common",
+  "foil": "none",
+  "lazy": false,
+  "printing": "quest-for-the-gauntlet-028",
+  "jaPrinting": null
+ }
+}

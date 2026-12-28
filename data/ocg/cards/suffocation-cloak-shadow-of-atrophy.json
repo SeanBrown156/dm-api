@@ -1,0 +1,798 @@
+{
+ "id": "ocg:suffocation-cloak-shadow-of-atrophy",
+ "game": "ocg",
+ "faces": [
+  {
+   "name": {
+    "ja": {
+     "value": "萎縮の影チッソク・マント",
+     "status": "official"
+    },
+    "en": {
+     "value": "Suffocation Cloak, Shadow of Atrophy",
+     "status": "community"
+    }
+   },
+   "reading": null,
+   "type": "Creature",
+   "civilizations": [
+    "Darkness"
+   ],
+   "cost": 7,
+   "power": "3000",
+   "mana": 1,
+   "races": [
+    "Ghost"
+   ],
+   "keywords": [
+    "Shield Trigger"
+   ],
+   "text": {
+    "ja": {
+     "value": "S・トリガー（このクリーチャーをシールドゾーンから手札に加える時、コストを支払わずにすぐ召喚してもよい）\n\n■ このクリーチャーをバトルゾーンに出した時、バトルゾーンにある相手のクリーチャーを1体選ぶ。そのターン、そのクリーチャーのパワーは－3000される。（パワー0以下のクリーチャーは破壊される）",
+     "status": "official"
+    },
+    "en": {
+     "value": "Shield trigger (When this creature is put into your hand from your shield zone, you may summon it immediately for no cost.)\n\n■ When you put this creature into the battle zone, choose one of your opponent's creatures in the battle zone. That creature gets -3000 power until the end of the turn. (A creature that has power 0 or less is destroyed.)",
+     "status": "community"
+    }
+   }
+  }
+ ],
+ "printings": [
+  {
+   "id": "dmr-05-024",
+   "game": "ocg",
+   "card": "ocg:suffocation-cloak-shadow-of-atrophy",
+   "set": "dmr-05",
+   "lang": "ja",
+   "rarity": "Rare",
+   "artist": "Taro Yamazaki",
+   "flavor": {
+    "ja": {
+     "value": "S・トリガーはまだ攻撃が済んでいないクリーチャーを狙おう!",
+     "status": "official"
+    },
+    "en": {
+     "value": "\"Use Shield Trigger to aim at creatures that haven't attacked yet!\"",
+     "status": "community"
+    }
+   },
+   "number": "24/110",
+   "variant": "|24",
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/107-DMR-05-Golden-Age/Crops/eba29641-f083-461f-a8c1-b00d0859244e.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/107-DMR-05-Golden-Age/Crops/eba29641-f083-461f-a8c1-b00d0859244e.webp",
+     "width": 745,
+     "height": 1049,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dmr-05-024",
+     "path": "107 DMR-05 Golden Age/Crops/eba29641-f083-461f-a8c1-b00d0859244e.png",
+     "art_crop": {
+      "box": [
+       0.11946309,
+       0.17021277,
+       0.80939597,
+       0.44003868
+      ],
+      "focal_point": [
+       0.52416107,
+       0.39023211
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "round-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmr05-024.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmr05-024.jpg",
+     "id": "dmr05-024",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.13076923,
+       0.15969163,
+       0.81076923,
+       0.46035242
+      ],
+      "focal_point": [
+       0.53615384,
+       0.38986784
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "round-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmr05/dmr05-024.webp",
+     "id": "dmr05-024",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "round-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/2/21/Dmr5-24.jpg/revision/latest",
+     "file": "dmr5-24.jpg",
+     "width": 387,
+     "height": 544,
+     "rights": "third-party, linked",
+     "printing": "dmr-05-024",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "round-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "R",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmr05-024",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/107-DMR-05-Golden-Age/Crops/eba29641-f083-461f-a8c1-b00d0859244e.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/107-DMR-05-Golden-Age/Crops/eba29641-f083-461f-a8c1-b00d0859244e.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "width": 745,
+     "height": 1049
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmr05-024.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmr05-024.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "taro-yamazaki"
+  },
+  {
+   "id": "dmr-05-24m",
+   "game": "ocg",
+   "card": "ocg:suffocation-cloak-shadow-of-atrophy",
+   "set": "dmr-05",
+   "lang": "ja",
+   "rarity": "Rare",
+   "artist": "Taro Yamazaki",
+   "flavor": {
+    "ja": {
+     "value": "S・トリガーはまだ攻撃が済んでいないクリーチャーを狙おう!",
+     "status": "official"
+    },
+    "en": {
+     "value": "\"Use Shield Trigger to aim at creatures that haven't attacked yet!\"",
+     "status": "community"
+    }
+   },
+   "number": "24m/110",
+   "variant": "m|24",
+   "images": [
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/6/67/Dmr5-24m.jpg/revision/latest",
+     "file": "dmr5-24m.jpg",
+     "width": 387,
+     "height": 544,
+     "rights": "third-party, linked",
+     "credit": "(Mode Change Card)",
+     "printing": "dmr-05-24m",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "round-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "R",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmr05-024M",
+     "licence": "Publisher reference; card names, numbers and rarity labels only",
+     "retrieved": "2026-11-06",
+     "credit": "Takara Tomy card page, matched by name, set and number"
+    }
+   },
+   "face": {
+    "en": null,
+    "ja": {
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/6/67/Dmr5-24m.jpg/revision/latest",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "credit": "(Mode Change Card)",
+     "width": 387,
+     "height": 544
+    }
+   },
+   "illustrator": "taro-yamazaki"
+  },
+  {
+   "id": "dmd-22-006",
+   "game": "ocg",
+   "card": "ocg:suffocation-cloak-shadow-of-atrophy",
+   "set": "dmd-22",
+   "lang": "ja",
+   "rarity": "Rare",
+   "artist": "Taro Yamazaki",
+   "flavor": {},
+   "number": "6/12",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/169-DMD-22-Due-ma-Start-Deck-Destroyer-Darkness-Civilization/Dmd22-6.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/169-DMD-22-Due-ma-Start-Deck-Destroyer-Darkness-Civilization/Dmd22-6.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dmd-22-006",
+     "path": "169 DMD-22 Due-ma Start Deck - Destroyer Darkness Civilization/Dmd22-6.png",
+     "art_crop": {
+      "box": [
+       0.11946309,
+       0.17021277,
+       0.80939597,
+       0.44003868
+      ],
+      "focal_point": [
+       0.52416107,
+       0.39023211
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "round-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmd22-006.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmd22-006.jpg",
+     "id": "dmd22-006",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.13076923,
+       0.15969163,
+       0.81076923,
+       0.46035242
+      ],
+      "focal_point": [
+       0.53615384,
+       0.38986784
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "round-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmd22/dmd22-006.webp",
+     "id": "dmd22-006",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "round-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/2/25/Dmd22-6.jpg/revision/latest",
+     "file": "dmd22-6.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dmd-22-006",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "round-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "R",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmd22-006",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/169-DMD-22-Due-ma-Start-Deck-Destroyer-Darkness-Civilization/Dmd22-6.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/169-DMD-22-Due-ma-Start-Deck-Destroyer-Darkness-Civilization/Dmd22-6.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "width": 745,
+     "height": 1041
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmd22-006.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmd22-006.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "taro-yamazaki"
+  },
+  {
+   "id": "dmd-31-006",
+   "game": "ocg",
+   "card": "ocg:suffocation-cloak-shadow-of-atrophy",
+   "set": "dmd-31",
+   "lang": "ja",
+   "rarity": "Rare",
+   "artist": "Taro Yamazaki",
+   "flavor": {},
+   "number": "6/12",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/193-DMD-31-Field-Start-Deck-Basara-s-Forbidden/Dmd31-6.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/193-DMD-31-Field-Start-Deck-Basara-s-Forbidden/Dmd31-6.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dmd-31-006",
+     "path": "193 DMD-31 Field Start Deck - Basara's Forbidden/Dmd31-6.png",
+     "art_crop": {
+      "box": [
+       0.11946309,
+       0.17021277,
+       0.80939597,
+       0.44003868
+      ],
+      "focal_point": [
+       0.52416107,
+       0.39023211
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "round-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmd31-006.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmd31-006.jpg",
+     "id": "dmd31-006",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.13076923,
+       0.15969163,
+       0.81076923,
+       0.46035242
+      ],
+      "focal_point": [
+       0.53615384,
+       0.38986784
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "round-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmd31/dmd31-006.webp",
+     "id": "dmd31-006",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "round-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/a/ad/Dmd31-6.jpg/revision/latest",
+     "file": "dmd31-6.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dmd-31-006",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "round-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "R",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmd31-006",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/193-DMD-31-Field-Start-Deck-Basara-s-Forbidden/Dmd31-6.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/193-DMD-31-Field-Start-Deck-Basara-s-Forbidden/Dmd31-6.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "width": 745,
+     "height": 1041
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmd31-006.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmd31-006.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "taro-yamazaki"
+  },
+  {
+   "id": "welcome-onifuda-kingdom-deck-40-card-003",
+   "game": "ocg",
+   "card": "ocg:suffocation-cloak-shadow-of-atrophy",
+   "set": "welcome-onifuda-kingdom-deck-40-card",
+   "lang": "ja",
+   "rarity": "Rare",
+   "artist": "Taro Yamazaki",
+   "flavor": {},
+   "number": "3/11",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/282-Welcome-Onifuda-Kingdom-Deck-40-Card/SpDeck8-3.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/282-Welcome-Onifuda-Kingdom-Deck-40-Card/SpDeck8-3.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "welcome-onifuda-kingdom-deck-40-card-003",
+     "path": "282 Welcome! Onifuda Kingdom Deck 40 Card!!/SpDeck8-3.png",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.17963497,
+       0.86040268,
+       0.39961575
+      ],
+      "focal_point": [
+       0.5,
+       0.37944285
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/2/2d/SpDeck8-3.jpg/revision/latest",
+     "file": "SpDeck8-3.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "welcome-onifuda-kingdom-deck-40-card-003",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "R",
+    "source": {
+     "url": "https://duelmasters.fandom.com/wiki/Suffocation_Cloak%2C_Shadow_of_Atrophy",
+     "revid": 707039,
+     "licence": "CC-BY-SA",
+     "retrieved": "2026-12-26",
+     "credit": "Duel Masters Wiki rarity \"Rare\", read as R (4751 of 4782 printings with that rarity have R on Takara Tomy); Takara Tomy lists no code for this printing"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/282-Welcome-Onifuda-Kingdom-Deck-40-Card/SpDeck8-3.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/282-Welcome-Onifuda-Kingdom-Deck-40-Card/SpDeck8-3.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "width": 745,
+     "height": 1041
+    },
+    "ja": {
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/2/2d/SpDeck8-3.jpg/revision/latest",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "width": 650,
+     "height": 908
+    }
+   },
+   "illustrator": "taro-yamazaki"
+  }
+ ],
+ "related": [],
+ "tags": [
+  "Ghost",
+  "OCG",
+  "OCG Only",
+  "3000 Power Creatures",
+  "Decrease Power",
+  "Come Into Play Trigger"
+ ],
+ "images": [
+  {
+   "kind": "official-scan",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/2/2d/SpDeck8-3.jpg/revision/latest",
+   "file": "SpDeck8-3.jpg",
+   "width": 650,
+   "height": 908,
+   "rights": "third-party, linked",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Masters Wiki",
+    "frame": "unknown"
+   },
+   "orientation": "portrait"
+  }
+ ],
+ "source": {
+  "url": "https://duelmasters.fandom.com/wiki/Suffocation_Cloak%2C_Shadow_of_Atrophy",
+  "revid": 707039,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26"
+ },
+ "aliases": [
+  {
+   "value": "Suffocation Cloak",
+   "lang": "en",
+   "kind": "short"
+  },
+  {
+   "value": "Suffocation",
+   "lang": "en",
+   "kind": "short"
+  },
+  {
+   "value": "Cloak",
+   "lang": "en",
+   "kind": "short"
+  },
+  {
+   "value": "Atrophy",
+   "lang": "en",
+   "kind": "short"
+  }
+ ],
+ "frame_classification": {
+  "status": "draft",
+  "method": "card-type-and-printing-date-v1",
+  "types": [
+   "modern-creature",
+   "round-creature"
+  ],
+  "printings": {
+   "dmr-05-024": "round-creature",
+   "dmr-05-24m": "round-creature",
+   "dmd-22-006": "round-creature",
+   "dmd-31-006": "round-creature",
+   "welcome-onifuda-kingdom-deck-40-card-003": "modern-creature"
+  }
+ },
+ "layout": "portrait",
+ "layout_basis": "image",
+ "face": {
+  "img": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/282-Welcome-Onifuda-Kingdom-Deck-40-Card/SpDeck8-3.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/282-Welcome-Onifuda-Kingdom-Deck-40-Card/SpDeck8-3.webp",
+   "width": 745,
+   "height": 1041,
+   "rights": "third-party, hosted",
+   "source": "Lazy (Duel Online English scans)",
+   "credit": "Lazy (Duel Online English scans)",
+   "embeddable": true,
+   "printing": "welcome-onifuda-kingdom-deck-40-card-003",
+   "path": "282 Welcome! Onifuda Kingdom Deck 40 Card!!/SpDeck8-3.png",
+   "art_crop": {
+    "box": [
+     0.06979866,
+     0.17963497,
+     0.86040268,
+     0.39961575
+    ],
+    "focal_point": [
+     0.5,
+     0.37944285
+    ],
+    "status": "default",
+    "source": "Lazy (Duel Online English scans)",
+    "frame": "modern-creature"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/282-Welcome-Onifuda-Kingdom-Deck-40-Card/SpDeck8-3.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/282-Welcome-Onifuda-Kingdom-Deck-40-Card/SpDeck8-3.webp",
+   "width": 745,
+   "height": 1041,
+   "rights": "third-party, hosted",
+   "source": "Lazy (Duel Online English scans)",
+   "credit": "Lazy (Duel Online English scans)",
+   "embeddable": true,
+   "printing": "welcome-onifuda-kingdom-deck-40-card-003",
+   "path": "282 Welcome! Onifuda Kingdom Deck 40 Card!!/SpDeck8-3.png",
+   "art_crop": {
+    "box": [
+     0.06979866,
+     0.17963497,
+     0.86040268,
+     0.39961575
+    ],
+    "focal_point": [
+     0.5,
+     0.37944285
+    ],
+    "status": "default",
+    "source": "Lazy (Duel Online English scans)",
+    "frame": "modern-creature"
+   },
+   "orientation": "portrait"
+  },
+  "ja": {
+   "kind": "official-scan",
+   "lang": "ja",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/2/2d/SpDeck8-3.jpg/revision/latest",
+   "file": "SpDeck8-3.jpg",
+   "width": 650,
+   "height": 908,
+   "rights": "third-party, linked",
+   "printing": "welcome-onifuda-kingdom-deck-40-card-003",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Masters Wiki",
+    "frame": "modern-creature"
+   },
+   "orientation": "portrait"
+  },
+  "rarity": "Rare",
+  "foil": "none",
+  "lazy": true,
+  "printing": "welcome-onifuda-kingdom-deck-40-card-003",
+  "jaPrinting": "welcome-onifuda-kingdom-deck-40-card-003"
+ }
+}

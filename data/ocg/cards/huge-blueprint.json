@@ -1,0 +1,1540 @@
+{
+ "id": "ocg:huge-blueprint",
+ "game": "ocg",
+ "faces": [
+  {
+   "name": {
+    "ja": {
+     "value": "巨大設計図",
+     "status": "official"
+    },
+    "en": {
+     "value": "Huge Blueprint",
+     "status": "community"
+    }
+   },
+   "reading": null,
+   "type": "Spell",
+   "civilizations": [
+    "Nature"
+   ],
+   "cost": 2,
+   "power": null,
+   "mana": 1,
+   "races": [],
+   "keywords": [],
+   "text": {
+    "ja": {
+     "value": "■ 自分の山札の上から4枚を表向きにする。その中から、コスト7以上のクリーチャーをすべて手札に加え、残りを好きな順序で山札の下に置く。",
+     "status": "official"
+    },
+    "en": {
+     "value": "■ Reveal the top 4 cards of your deck. Put all creatures that cost 7 or more from the revealed cards into your hand, and put the rest on the bottom of your deck in any order.",
+     "status": "community"
+    }
+   }
+  }
+ ],
+ "printings": [
+  {
+   "id": "dmr-05-110",
+   "game": "ocg",
+   "card": "ocg:huge-blueprint",
+   "set": "dmr-05",
+   "lang": "ja",
+   "rarity": "Common",
+   "artist": "kou1",
+   "flavor": {
+    "ja": {
+     "value": "大喰いを呼ぶ儀式は簡単だ。大量の食事と、大量の食事、そして、大量の食事を用意すればいい。",
+     "status": "official"
+    },
+    "en": {
+     "value": "\"Calling forth a Great Devourer is a simple ritual. Just prepare a massive amount of food, a massive amount of food, and yet more massive amounts of food.\" —'Grimoire of Rituals': Volume 4, Page 67",
+     "status": "community"
+    }
+   },
+   "number": "110/110",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/107-DMR-05-Golden-Age/Crops/ff642f6a-12ce-47ad-b0a7-8e4d8922d3d1.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/107-DMR-05-Golden-Age/Crops/ff642f6a-12ce-47ad-b0a7-8e4d8922d3d1.webp",
+     "width": 745,
+     "height": 1035,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dmr-05-110",
+     "path": "107 DMR-05 Golden Age/Crops/ff642f6a-12ce-47ad-b0a7-8e4d8922d3d1.png",
+     "art_crop": {
+      "box": [
+       0.11946309,
+       0.23969319,
+       0.8,
+       0.37008629
+      ],
+      "focal_point": [
+       0.51946309,
+       0.42473633
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "round-spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmr05-110.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmr05-110.jpg",
+     "id": "dmr05-110",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.12,
+       0.23017621,
+       0.82,
+       0.37004405
+      ],
+      "focal_point": [
+       0.53,
+       0.41519823
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "round-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmr05/dmr05-110.webp",
+     "id": "dmr05-110",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "round-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/e/e6/Dmr5-110.jpg/revision/latest",
+     "file": "dmr5-110.jpg",
+     "width": 365,
+     "height": 507,
+     "rights": "third-party, linked",
+     "printing": "dmr-05-110",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "round-spell"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "C",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmr05-110",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/107-DMR-05-Golden-Age/Crops/ff642f6a-12ce-47ad-b0a7-8e4d8922d3d1.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/107-DMR-05-Golden-Age/Crops/ff642f6a-12ce-47ad-b0a7-8e4d8922d3d1.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "width": 745,
+     "height": 1035
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmr05-110.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmr05-110.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "kou1"
+  },
+  {
+   "id": "dmex-08-165",
+   "game": "ocg",
+   "card": "ocg:huge-blueprint",
+   "set": "dmex-08",
+   "lang": "ja",
+   "rarity": "Common",
+   "artist": "kou1",
+   "flavor": {
+    "ja": {
+     "value": "デュエマクイズ\nDMR-05 「エピソード2 ゴールデン・エイジ」に収録された《巨大設計図》のフレーバーテキストは、儀式大全の第何巻の何ページ?\n答え：第四巻の第67ページ（大喰いを呼ぶ儀式は簡単だ。大量の食事と、大量の食事、そして、大量の食事を用意すればいい。）",
+     "status": "official"
+    },
+    "en": {
+     "value": "Duel Masters Quiz Lv.14\nIn Episode 2: DMR-05 Golden Age, the flavor text of 'Huge Blueprint' refers to which volume and page of the 'Grimoire of Rituals'?\nAnswer: Volume 4, Page 67 (Calling forth a Great Devourer is a simple ritual. Just prepare a massive amount of food, a massive amount of food, and yet more massive amounts of food.)",
+     "status": "community"
+    }
+   },
+   "number": "165/???",
+   "variant": null,
+   "images": [
+    {
+     "kind": "generated-translation",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmex-08/full/dmex-08-165-b8629ead.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmex-08/thumb/dmex-08-165-b8629ead.webp",
+     "width": 1300,
+     "height": 1816,
+     "rights": "third-party, hosted",
+     "source": "Duel Surfer translation",
+     "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+     "embeddable": true,
+     "printing": "dmex-08-165",
+     "generated": {
+      "by": "duelsurfer-generated",
+      "method": "Duel Surfer: Japanese text removed, English set from DM API",
+      "date": "2026-12-26",
+      "from": null,
+      "fromNote": "Japanese card picture; no source address recorded",
+      "decision": "0066",
+      "issue": 362,
+      "text": [
+       {
+        "status": "community",
+        "sources": []
+       }
+      ],
+      "aiPlate": false,
+      "rightsNote": "Card art belongs to Takara Tomy, Wizards of the Coast and Shogakukan. English lettering by Duel Surfer. Taken down on request.",
+      "approvedBy": "Duel Surfer"
+     },
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmex-08/tile/dmex-08-165-b8629ead.webp",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Surfer translation",
+      "frame": "modern-spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/276-DMEX-08-Mysterious-Black-Box-Pack/Dmex8-165.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/276-DMEX-08-Mysterious-Black-Box-Pack/Dmex8-165.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dmex-08-165",
+     "path": "276 DMEX-08 Mysterious Black Box Pack/Dmex8-165.png",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.22958694,
+       0.86040268,
+       0.36023055
+      ],
+      "focal_point": [
+       0.5,
+       0.40970221
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "modern-spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmex08-165.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmex08-165.jpg",
+     "id": "dmex08-165",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.07076923,
+       0.23017621,
+       0.86,
+       0.36013216
+      ],
+      "focal_point": [
+       0.50076923,
+       0.41024229
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "modern-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmex08/dmex08-165.webp",
+     "id": "dmex08-165",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "modern-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/b/b1/Dmex8-165.jpg/revision/latest",
+     "file": "dmex8-165.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dmex-08-165",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "modern-spell"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "C",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmex08-165",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmex-08/full/dmex-08-165-b8629ead.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmex-08/tile/dmex-08-165-b8629ead.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmex-08/thumb/dmex-08-165-b8629ead.webp",
+     "kind": "generated-translation",
+     "lang": "en",
+     "source": "Duel Surfer translation",
+     "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+     "width": 1300,
+     "height": 1816
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmex08-165.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmex08-165.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "kou1"
+  },
+  {
+   "id": "dm22-ex1-超48",
+   "game": "ocg",
+   "card": "ocg:huge-blueprint",
+   "set": "dm22-ex1",
+   "lang": "ja",
+   "rarity": "Common",
+   "artist": "Hati",
+   "flavor": {
+    "ja": {
+     "value": "大きな目標に向けて計画を立てる。それがデュエキングを目指す者の心得。",
+     "status": "official"
+    },
+    "en": {
+     "value": "The key for those aiming to become a DueKing is to plan meticulously towards their ambitious goals.",
+     "status": "community"
+    }
+   },
+   "number": "超48/超50",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/353-DM22-EX1-Golden-Strategy-Dueking-MAX-2022/Dm22ex1-%E8%B6%8548.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/353-DM22-EX1-Golden-Strategy-Dueking-MAX-2022/Dm22ex1-%E8%B6%8548.webp",
+     "width": 745,
+     "height": 1040,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dm22-ex1-超48",
+     "path": "353 DM22-EX1 Golden Strategy!! Dueking MAX 2022/Dm22ex1-超48.png",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.22958694,
+       0.86040268,
+       0.36023055
+      ],
+      "focal_point": [
+       0.5,
+       0.40970221
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "modern-spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/4/4b/Dm22ex1-%E8%B6%8548.jpg/revision/latest",
+     "file": "dm22ex1-超48.jpg",
+     "width": 650,
+     "height": 907,
+     "rights": "third-party, linked",
+     "printing": "dm22-ex1-超48",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "modern-spell"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "C",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dm22ex1-Cho48",
+     "licence": "Publisher reference; card names, numbers and rarity labels only",
+     "retrieved": "2026-11-06",
+     "credit": "Takara Tomy card page, matched by name, set and number"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/353-DM22-EX1-Golden-Strategy-Dueking-MAX-2022/Dm22ex1-%E8%B6%8548.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/353-DM22-EX1-Golden-Strategy-Dueking-MAX-2022/Dm22ex1-%E8%B6%8548.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "width": 745,
+     "height": 1040
+    },
+    "ja": {
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/4/4b/Dm22ex1-%E8%B6%8548.jpg/revision/latest",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "width": 650,
+     "height": 907
+    }
+   },
+   "illustrator": "hati"
+  },
+  {
+   "id": "dm24-sd2-011",
+   "game": "ocg",
+   "card": "ocg:huge-blueprint",
+   "set": "dm24-sd2",
+   "lang": "ja",
+   "rarity": "Common",
+   "artist": "haisiro",
+   "flavor": {
+    "ja": {
+     "value": "こいつで大量に手に入れた大型ブロッカーをヘブンズ・ゲートで踏み倒しまくるのだ!",
+     "status": "official"
+    },
+    "en": {
+     "value": "With this, we'll crush the plethora of large blockers we've amassed with Heaven's Gate!",
+     "status": "community"
+    }
+   },
+   "number": "11/11",
+   "variant": null,
+   "images": [
+    {
+     "kind": "generated-translation",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm24-sd2/full/dm24-sd2-011-0843ff34.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm24-sd2/thumb/dm24-sd2-011-0843ff34.webp",
+     "width": 1300,
+     "height": 1816,
+     "rights": "third-party, hosted",
+     "source": "Duel Surfer translation",
+     "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+     "embeddable": true,
+     "printing": "dm24-sd2-011",
+     "generated": {
+      "by": "duelsurfer-generated",
+      "method": "Duel Surfer: Japanese text removed, English set from DM API",
+      "date": "2026-12-26",
+      "from": null,
+      "fromNote": "Japanese card picture; no source address recorded",
+      "decision": "0066",
+      "issue": 362,
+      "text": [
+       {
+        "status": "community",
+        "sources": []
+       }
+      ],
+      "aiPlate": false,
+      "rightsNote": "Card art belongs to Takara Tomy, Wizards of the Coast and Shogakukan. English lettering by Duel Surfer. Taken down on request.",
+      "approvedBy": "Duel Surfer"
+     },
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm24-sd2/tile/dm24-sd2-011-0843ff34.webp",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Surfer translation",
+      "frame": "modern-spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/399-DM24-SD2-Super-Strong-Deck-Royal-Road-of-Defense/Dm24sd2-11.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/399-DM24-SD2-Super-Strong-Deck-Royal-Road-of-Defense/Dm24sd2-11.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dm24-sd2-011",
+     "path": "399 DM24-SD2 Super Strong Deck - Royal Road of Defense/Dm24sd2-11.png",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.22958694,
+       0.86040268,
+       0.36023055
+      ],
+      "focal_point": [
+       0.5,
+       0.40970221
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "modern-spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm24sd2-011.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm24sd2-011.jpg",
+     "id": "dm24sd2-011",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.07076923,
+       0.23017621,
+       0.86,
+       0.36013216
+      ],
+      "focal_point": [
+       0.50076923,
+       0.41024229
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "modern-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dm24sd2/dm24sd2-011.webp",
+     "id": "dm24sd2-011",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "modern-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/3/33/Dm24sd2-11.jpg/revision/latest",
+     "file": "dm24sd2-11.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dm24-sd2-011",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "modern-spell"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "C",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dm24sd2-011",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm24-sd2/full/dm24-sd2-011-0843ff34.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm24-sd2/tile/dm24-sd2-011-0843ff34.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm24-sd2/thumb/dm24-sd2-011-0843ff34.webp",
+     "kind": "generated-translation",
+     "lang": "en",
+     "source": "Duel Surfer translation",
+     "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+     "width": 1300,
+     "height": 1816
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm24sd2-011.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm24sd2-011.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "haisiro"
+  },
+  {
+   "id": "dm26-sd1-t13",
+   "game": "ocg",
+   "card": "ocg:huge-blueprint",
+   "set": "dm26-sd1",
+   "lang": "ja",
+   "rarity": "Common",
+   "artist": "kou1",
+   "flavor": {
+    "ja": {
+     "value": "ブロッカーを踏み倒すには、踏み倒すクリーチャーが手札にないといけない！まずはこのカードで大量に手札を増やすところから始めよう。",
+     "status": "official"
+    },
+    "en": {
+     "value": "To cheat out blockers, the creatures you want to cheat out must be in your hand! Start by using this card to massively increase your hand size.",
+     "status": "community"
+    }
+   },
+   "number": "t13/13",
+   "variant": null,
+   "images": [
+    {
+     "kind": "generated-translation",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm26-sd1/full/dm26-sd1-t13-b33e2cbb.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm26-sd1/thumb/dm26-sd1-t13-b33e2cbb.webp",
+     "width": 1300,
+     "height": 1816,
+     "rights": "third-party, hosted",
+     "source": "Duel Surfer translation",
+     "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+     "embeddable": true,
+     "printing": "dm26-sd1-t13",
+     "generated": {
+      "by": "duelsurfer-generated",
+      "method": "Duel Surfer: Japanese text removed, English set from DM API",
+      "date": "2026-12-26",
+      "from": null,
+      "fromNote": "Japanese card picture; no source address recorded",
+      "decision": "0066",
+      "issue": 362,
+      "text": [
+       {
+        "status": "community",
+        "sources": []
+       }
+      ],
+      "aiPlate": false,
+      "rightsNote": "Card art belongs to Takara Tomy, Wizards of the Coast and Shogakukan. English lettering by Duel Surfer. Taken down on request.",
+      "approvedBy": "Duel Surfer"
+     },
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm26-sd1/tile/dm26-sd1-t13-b33e2cbb.webp",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Surfer translation",
+      "frame": "modern-spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/457-DM26-SD1-Doki-Doki-Tsuyoi-Decks-25-of-Royal-Roads/Dm26sd1t-13.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/457-DM26-SD1-Doki-Doki-Tsuyoi-Decks-25-of-Royal-Roads/Dm26sd1t-13.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dm26-sd1-t13",
+     "path": "457 DM26-SD1 Doki Doki Tsuyoi Decks - 25 of Royal Roads/Dm26sd1t-13.png",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.22958694,
+       0.86040268,
+       0.36023055
+      ],
+      "focal_point": [
+       0.5,
+       0.40970221
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "modern-spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm26sd1-t013.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm26sd1-t013.jpg",
+     "id": "dm26sd1-t013",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.07076923,
+       0.23017621,
+       0.86,
+       0.36013216
+      ],
+      "focal_point": [
+       0.50076923,
+       0.41024229
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "modern-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dm26sd1/dm26sd1-t013.webp",
+     "id": "dm26sd1-t013",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "modern-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/9/96/Dm26sd1t-13.jpg/revision/latest",
+     "file": "dm26sd1t-13.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dm26-sd1-t13",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "modern-spell"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "C",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dm26sd1-t013",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm26-sd1/full/dm26-sd1-t13-b33e2cbb.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm26-sd1/tile/dm26-sd1-t13-b33e2cbb.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm26-sd1/thumb/dm26-sd1-t13-b33e2cbb.webp",
+     "kind": "generated-translation",
+     "lang": "en",
+     "source": "Duel Surfer translation",
+     "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+     "width": 1300,
+     "height": 1816
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm26sd1-t013.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm26sd1-t013.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "kou1"
+  },
+  {
+   "id": "dm26-ex5-g19",
+   "game": "ocg",
+   "card": "ocg:huge-blueprint",
+   "set": "dm26-ex5",
+   "lang": "ja",
+   "rarity": "Common",
+   "artist": "Kotetsu Kinoshita",
+   "flavor": {
+    "ja": {
+     "value": "ぐるるる……怒ったかんね！  — チュリン",
+     "status": "official",
+     "source": {
+      "url": "https://dm.takaratomy.co.jp/card/detail/?id=dm26ex5-G019",
+      "licence": "Publisher reference; official Japanese flavour text",
+      "retrieved": "2026-11-16",
+      "credit": "Takara Tomy card page (official Japanese flavour)"
+     }
+    },
+    "en": {
+     "value": "\"Grrr... now I'm mad!\" — Churin",
+     "status": "duelsurfer",
+     "source": {
+      "url": "https://dm.takaratomy.co.jp/card/detail/?id=dm26ex5-G019",
+      "licence": "Duel Surfer translation of the official Japanese",
+      "retrieved": "2026-11-16",
+      "credit": "Duel Surfer translation"
+     }
+    }
+   },
+   "number": "G19/G20",
+   "variant": null,
+   "images": [
+    {
+     "kind": "generated-translation",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm26-ex5/full/dm26-ex5-g19-2e7f02d0.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm26-ex5/thumb/dm26-ex5-g19-2e7f02d0.webp",
+     "width": 1300,
+     "height": 1816,
+     "rights": "third-party, hosted",
+     "source": "Duel Surfer translation",
+     "credit": "Duel Surfer translation of the Takara Tomy card image; English text from DM API",
+     "embeddable": true,
+     "printing": "dm26-ex5-g19",
+     "generated": {
+      "by": "duelsurfer-generated",
+      "method": "OCG face engine: Japanese text removed, English set from DM API over a ChatGPT clean plate; edited by hand",
+      "engine": "0.16",
+      "date": "2026-12-27",
+      "from": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm26ex5-G019.jpg",
+      "decision": "0066",
+      "issue": 205,
+      "approvedBy": "Duel Surfer",
+      "text": [
+       {
+        "status": "community",
+        "sources": []
+       }
+      ],
+      "englishSource": [
+       "Duel Masters Wiki"
+      ],
+      "flavour": "our draft",
+      "aiPlate": true,
+      "rightsNote": "Card art belongs to Takara Tomy, Wizards of the Coast and Shogakukan. English lettering by Duel Surfer. Taken down on request."
+     },
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm26-ex5/tile/dm26-ex5-g19-2e7f02d0.webp",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Surfer translation",
+      "frame": "modern-spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm26ex5-G019.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm26ex5-G019.jpg",
+     "id": "dm26ex5-G019",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.07076923,
+       0.23017621,
+       0.86,
+       0.36013216
+      ],
+      "focal_point": [
+       0.50076923,
+       0.41024229
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "modern-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dm26ex5/dm26ex5-G019.webp",
+     "id": "dm26ex5-G019",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "modern-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/0/0c/Dm26ex5-g19.jpg/revision/latest",
+     "file": "dm26ex5-g19.jpg",
+     "width": 650,
+     "height": 909,
+     "rights": "third-party, linked",
+     "printing": "dm26-ex5-g19",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "modern-spell"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "C",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dm26ex5-G019",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm26-ex5/full/dm26-ex5-g19-2e7f02d0.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm26-ex5/tile/dm26-ex5-g19-2e7f02d0.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm26-ex5/thumb/dm26-ex5-g19-2e7f02d0.webp",
+     "kind": "generated-translation",
+     "lang": "en",
+     "source": "Duel Surfer translation",
+     "credit": "Duel Surfer translation of the Takara Tomy card image; English text from DM API",
+     "width": 1300,
+     "height": 1816
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm26ex5-G019.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm26ex5-G019.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "kotetsu-kinoshita"
+  },
+  {
+   "id": "promotional-p12-y25",
+   "game": "ocg",
+   "card": "ocg:huge-blueprint",
+   "set": "promotional",
+   "lang": "ja",
+   "rarity": "Common",
+   "artist": "kou1",
+   "flavor": {
+    "ja": {
+     "value": "その号令は、天界製の設計図。",
+     "status": "official"
+    },
+    "en": {
+     "value": "That command is a blueprint crafted in the heavens.",
+     "status": "community"
+    }
+   },
+   "number": "P12/Y25",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/331-Japanese-Promotional-Cards-Gallery-Year-21-25/Dm-p12-y25.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/331-Japanese-Promotional-Cards-Gallery-Year-21-25/Dm-p12-y25.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "promotional-p12-y25",
+     "path": "331 Japanese Promotional Cards Gallery (Year 21-25)/Dm-p12-y25.png",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "unknown"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/promoy25-012.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/promoy25-012.jpg",
+     "id": "promoy25-012",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Takara Tomy",
+      "frame": "unknown"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/promoy25/promoy25-012.webp",
+     "id": "promoy25-012",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "unknown"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/7/7d/Dm-p12-y25.jpg/revision/latest",
+     "file": "dm-p12-y25.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "promotional-p12-y25",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "unknown"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "C",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=promoy25-012",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/331-Japanese-Promotional-Cards-Gallery-Year-21-25/Dm-p12-y25.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/331-Japanese-Promotional-Cards-Gallery-Year-21-25/Dm-p12-y25.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "width": 745,
+     "height": 1041
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/promoy25-012.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/promoy25-012.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "kou1"
+  }
+ ],
+ "related": [
+  {
+   "id": "plays:huge-blueprint",
+   "relation": "same-card",
+   "differs": [
+    "text"
+   ],
+   "verified": true,
+   "check": {
+    "method": "read against the official Japanese",
+    "date": "2026-11-12"
+   },
+   "source": {
+    "url": "https://dm.takaratomy.co.jp/card/detail/?id=dm26ex5-G019",
+    "licence": "Publisher reference; card facts only; no redistribution licence asserted",
+    "retrieved": "2026-11-12",
+    "credit": "Takara Tomy / Wizards of the Coast"
+   }
+  }
+ ],
+ "tags": [
+  "OCG",
+  "OCG Only",
+  "Hand Addition"
+ ],
+ "images": [
+  {
+   "kind": "official-scan",
+   "lang": "ja",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/0/0c/Dm26ex5-g19.jpg/revision/latest",
+   "file": "dm26ex5-g19.jpg",
+   "width": 650,
+   "height": 909,
+   "rights": "third-party, linked",
+   "printing": "dm26-ex5-g19",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Masters Wiki",
+    "frame": "modern-spell"
+   },
+   "orientation": "portrait"
+  },
+  {
+   "kind": "artwork",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/3/3d/Huge_Blueprint_artwork.jpg/revision/latest",
+   "file": "Huge Blueprint artwork.jpg",
+   "width": 700,
+   "height": 617,
+   "rights": "third-party, linked",
+   "credit": "Artwork by Kou1",
+   "art_crop": {
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "focal_point": [
+     0.5,
+     0.5
+    ],
+    "status": "artwork",
+    "source": "Duel Masters Wiki",
+    "frame": "artwork"
+   },
+   "orientation": "landscape"
+  },
+  {
+   "kind": "artwork",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/5/50/Huge_Blueprint_DM24-SD2_artwork.jpg/revision/latest",
+   "file": "Huge Blueprint DM24-SD2 artwork.jpg",
+   "width": 1000,
+   "height": 800,
+   "rights": "third-party, linked",
+   "credit": "Artwork by Haisiro",
+   "art_crop": {
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "focal_point": [
+     0.5,
+     0.5
+    ],
+    "status": "artwork",
+    "source": "Duel Masters Wiki",
+    "frame": "artwork"
+   },
+   "orientation": "landscape"
+  },
+  {
+   "kind": "artwork",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/3/3f/Huge_Blueprint_promotional_artwork.jpg/revision/latest",
+   "file": "Huge Blueprint promotional artwork.jpg",
+   "width": 786,
+   "height": 1000,
+   "rights": "third-party, linked",
+   "credit": "Artwork by Hati",
+   "art_crop": {
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "focal_point": [
+     0.5,
+     0.5
+    ],
+    "status": "artwork",
+    "source": "Duel Masters Wiki",
+    "frame": "artwork"
+   },
+   "orientation": "portrait"
+  },
+  {
+   "kind": "artwork",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/artwork/generated/dm26-ex5-g19-9d70a8f4.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/artwork/generated/box/dm26-ex5-g19-9d70a8f4.webp",
+   "width": 1296,
+   "height": 1813,
+   "rights": "third-party, hosted",
+   "source": "Duel Surfer (generated)",
+   "credit": "Duel Surfer edit of the Takara Tomy card image (our generated version)",
+   "embeddable": true,
+   "printing": "dm26-ex5-g19",
+   "generated": {
+    "by": "duelsurfer-generated",
+    "method": "ChatGPT image edit of the Takara Tomy scan, furniture removed",
+    "date": "2026-11-16",
+    "from": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm26ex5-G019.jpg",
+    "original": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/artwork/generated/original/dm26-ex5-g19-de3e2ac9.png",
+    "originalSize": [
+     1061,
+     1483
+    ],
+    "decision": "0067",
+    "issue": 205,
+    "approvedBy": "Duel Surfer",
+    "rightsNote": "Card art belongs to Takara Tomy, Wizards of the Coast and Shogakukan. English lettering by Duel Surfer. Taken down on request.",
+    "qa": {
+     "inliers": 753,
+     "medianRes": 0.81,
+     "worstQuad": 1.03,
+     "ocrText": 0,
+     "edgeCrop": 0.0023,
+     "cropBox": [
+      1,
+      1,
+      1297,
+      1814
+     ],
+     "scanSize": [
+      1300,
+      1816
+     ]
+    }
+   }
+  }
+ ],
+ "source": {
+  "url": "https://duelmasters.fandom.com/wiki/Huge_Blueprint",
+  "revid": 715170,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26"
+ },
+ "frame_classification": {
+  "status": "draft",
+  "method": "card-type-and-printing-date-v1",
+  "types": [
+   "modern-spell",
+   "round-spell",
+   "unknown"
+  ],
+  "printings": {
+   "dmr-05-110": "round-spell",
+   "dmex-08-165": "modern-spell",
+   "dm22-ex1-超48": "modern-spell",
+   "dm24-sd2-011": "modern-spell",
+   "dm26-sd1-t13": "modern-spell",
+   "dm26-ex5-g19": "modern-spell",
+   "promotional-p12-y25": "unknown"
+  }
+ },
+ "layout": "portrait",
+ "layout_basis": "image",
+ "face": {
+  "img": {
+   "kind": "generated-translation",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm26-ex5/full/dm26-ex5-g19-2e7f02d0.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm26-ex5/thumb/dm26-ex5-g19-2e7f02d0.webp",
+   "width": 1300,
+   "height": 1816,
+   "rights": "third-party, hosted",
+   "source": "Duel Surfer translation",
+   "credit": "Duel Surfer translation of the Takara Tomy card image; English text from DM API",
+   "embeddable": true,
+   "printing": "dm26-ex5-g19",
+   "generated": {
+    "by": "duelsurfer-generated",
+    "method": "OCG face engine: Japanese text removed, English set from DM API over a ChatGPT clean plate; edited by hand",
+    "engine": "0.16",
+    "date": "2026-12-27",
+    "from": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm26ex5-G019.jpg",
+    "decision": "0066",
+    "issue": 205,
+    "approvedBy": "Duel Surfer",
+    "text": [
+     {
+      "status": "community",
+      "sources": []
+     }
+    ],
+    "englishSource": [
+     "Duel Masters Wiki"
+    ],
+    "flavour": "our draft",
+    "aiPlate": true,
+    "rightsNote": "Card art belongs to Takara Tomy, Wizards of the Coast and Shogakukan. English lettering by Duel Surfer. Taken down on request."
+   },
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm26-ex5/tile/dm26-ex5-g19-2e7f02d0.webp",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Surfer translation",
+    "frame": "modern-spell"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "generated-translation",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm26-ex5/full/dm26-ex5-g19-2e7f02d0.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm26-ex5/thumb/dm26-ex5-g19-2e7f02d0.webp",
+   "width": 1300,
+   "height": 1816,
+   "rights": "third-party, hosted",
+   "source": "Duel Surfer translation",
+   "credit": "Duel Surfer translation of the Takara Tomy card image; English text from DM API",
+   "embeddable": true,
+   "printing": "dm26-ex5-g19",
+   "generated": {
+    "by": "duelsurfer-generated",
+    "method": "OCG face engine: Japanese text removed, English set from DM API over a ChatGPT clean plate; edited by hand",
+    "engine": "0.16",
+    "date": "2026-12-27",
+    "from": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm26ex5-G019.jpg",
+    "decision": "0066",
+    "issue": 205,
+    "approvedBy": "Duel Surfer",
+    "text": [
+     {
+      "status": "community",
+      "sources": []
+     }
+    ],
+    "englishSource": [
+     "Duel Masters Wiki"
+    ],
+    "flavour": "our draft",
+    "aiPlate": true,
+    "rightsNote": "Card art belongs to Takara Tomy, Wizards of the Coast and Shogakukan. English lettering by Duel Surfer. Taken down on request."
+   },
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm26-ex5/tile/dm26-ex5-g19-2e7f02d0.webp",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Surfer translation",
+    "frame": "modern-spell"
+   },
+   "orientation": "portrait"
+  },
+  "ja": {
+   "kind": "official-scan",
+   "lang": "ja",
+   "host": "dm.takaratomy.co.jp",
+   "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm26ex5-G019.jpg",
+   "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm26ex5-G019.jpg",
+   "id": "dm26ex5-G019",
+   "source": "Takara Tomy",
+   "credit": "Takara Tomy",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": [
+     0.07076923,
+     0.23017621,
+     0.86,
+     0.36013216
+    ],
+    "focal_point": [
+     0.50076923,
+     0.41024229
+    ],
+    "status": "default",
+    "source": "Takara Tomy",
+    "frame": "modern-spell"
+   }
+  },
+  "rarity": "Common",
+  "foil": "none",
+  "lazy": false,
+  "printing": "dm26-ex5-g19",
+  "jaPrinting": "dm26-ex5-g19"
+ },
+ "rulings": [
+  {
+   "id": "42902",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/42902/",
+   "date": "2023-02-10",
+   "verdict": "no",
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "No. In Duel Party, only the name of the side being used is checked, and both spells are named 《Huge Blueprint》, so only one can be cast per turn.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "自分が《巨大設計図》を唱えたターン中に、自分は《超七極 Gio / 巨大設計図》の呪文側を唱えられますか？",
+    "en": {
+     "value": "If I cast 《Huge Blueprint》 during this turn, can I cast the spell side of 《Gio, Super Seven Extremes / Huge Blueprint》?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "いいえ、唱えられません。デュエパーティーにおいて、ツインパクトカードを使用する際、使う側の名前のみを参照して、このターンすでに使っているかどうかを判定します。\n《巨大設計図》と《超七極 Gio / 巨大設計図》の呪文側は同じ名前なので、片方を唱えていたら、そのターン中もう片方は唱えられません。（ルール　107.1a）",
+    "en": {
+     "value": "No, you cannot. In Duel Party, when using a twin pact card, whether it has already been used this turn is determined by referring only to the name of the side being used.\nThe spell side of 《Huge Blueprint》 and 《Gio, Super Seven Extremes / Huge Blueprint》 have the same name, so if you have cast one of them, you cannot cast the other during that turn. (Rule 107.1a)",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:gio-super-seven-extremes-huge-blueprint"
+   ]
+  }
+ ]
+}

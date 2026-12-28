@@ -1,0 +1,213 @@
+[
+ {
+  "id": "plays-nd",
+  "game": "plays",
+  "name": {
+   "en": "New Division",
+   "ja": "ニューディビジョン"
+  },
+  "status": "official-current",
+  "kind": "constructed",
+  "introduced": "2020-12-10",
+  "retired": null,
+  "pool": {
+   "rotating": true,
+   "note": "The 6 newest numbered regular packs and the EX packs of the same numbers, BASIC, and decks and special products for about a year until next year's equivalent; a reprint brings a card back (dm-api plays/new-division.json)."
+  },
+  "deck_size": {
+   "min": 40,
+   "max": 40
+  },
+  "copies": 4,
+  "zones": {
+   "hyperspatial_max": 8
+  },
+  "ban_list": "plays-dp",
+  "banned": [],
+  "limits": [],
+  "special_rules": [
+   "DP殿堂 (1 copy) applies.",
+   "Ranked play runs in monthly seasons."
+  ],
+  "checkable": true,
+  "sources": [
+   {
+    "url": "https://dmwiki.net/New%20Division",
+    "credit": "DM Wiki (facts only)"
+   },
+   {
+    "url": "https://duelmastersplays.fandom.com/wiki/New_Division",
+    "credit": "Duel Masters PLAY'S Wiki (Fandom), CC BY-SA"
+   },
+   {
+    "url": "https://kamigame.jp/%E3%83%87%E3%83%A5%E3%82%A8%E3%83%97%E3%83%AC/%E6%94%BB%E7%95%A5%E3%82%AC%E3%82%A4%E3%83%89/%E3%83%A9%E3%83%B3%E3%82%AF%E3%83%9E%E3%83%83%E3%83%81.html",
+    "credit": "Kamigame (ranked match guide)"
+   }
+  ],
+  "notes": "Play's deck building follows the paper rules (40 cards, at most 4 of a name); the official Play's site was not read directly for the numbers."
+ },
+ {
+  "id": "plays-ad",
+  "game": "plays",
+  "name": {
+   "en": "All Division",
+   "ja": "オールディビジョン"
+  },
+  "status": "official-current",
+  "kind": "constructed",
+  "introduced": "2020-12-10",
+  "retired": null,
+  "pool": {
+   "all": true,
+   "note": "Every Play's card, decks and prize cards included.",
+   "cards": 4424
+  },
+  "deck_size": {
+   "min": 40,
+   "max": 40
+  },
+  "copies": 4,
+  "zones": {
+   "hyperspatial_max": 8
+  },
+  "ban_list": "plays-ad",
+  "banned": [],
+  "limits": [],
+  "special_rules": [
+   "DP殿堂 and AD殿堂 (from 24 Aug 2023; 1 copy in All Division only) apply.",
+   "Before New Division began, the game's one format was this one."
+  ],
+  "checkable": true,
+  "sources": [
+   {
+    "url": "https://dmps.takaratomy.co.jp/news/835",
+    "credit": "Takara Tomy, Duel Masters Play's news"
+   },
+   {
+    "url": "https://duelmastersplays.fandom.com/wiki/All_Division",
+    "credit": "Duel Masters PLAY'S Wiki (Fandom), CC BY-SA"
+   },
+   {
+    "url": "https://dmwiki.net/DP%E6%AE%BF%E5%A0%82",
+    "credit": "DM Wiki (facts only)"
+   },
+   {
+    "url": "https://dmwiki.net/AD%E6%AE%BF%E5%A0%82",
+    "credit": "DM Wiki (facts only)"
+   }
+  ]
+ },
+ {
+  "id": "plays-sp-rule",
+  "game": "plays",
+  "name": {
+   "en": "SP Rule Match (event formats)",
+   "ja": "SPルールマッチ"
+  },
+  "status": "official-current",
+  "kind": "constructed",
+  "introduced": "2020-07-16",
+  "retired": null,
+  "pool": {
+   "note": "All Division with AD殿堂 off, changed per event; SP rules lend cards a player doesn't own."
+  },
+  "deck_size": null,
+  "copies": null,
+  "ban_list": null,
+  "banned": [],
+  "limits": [],
+  "special_rules": [
+   "Rotating limited-time rules, e.g. Start Charge 10 and Start Charge 5, single-civilization and two-colour deck events, Super Deck Duel, Highlander, Trial Division (the 20 most-used cards banned each time), Memorial Division (BASIC and DMPP-01 only), Legendary Division (yearly around December; lifts DP and AD殿堂 on named cards), UNDER VR MATCH, ヒラメキ・デュエル and Collab Deck Duel."
+  ],
+  "checkable": false,
+  "sources": [
+   {
+    "url": "https://dmwiki.net/SP%E3%83%AB%E3%83%BC%E3%83%AB",
+    "credit": "DM Wiki (dates and names; facts only)"
+   },
+   {
+    "url": "https://duelmastersplays.fandom.com/wiki/SP_Rule_Match",
+    "credit": "Duel Masters PLAY'S Wiki (Fandom), CC BY-SA"
+   }
+  ],
+  "notes": "A catalogue entry for Play's event formats, not one format.",
+  "rule_gaps": [
+   "Each event's deck rules: they change with the event."
+  ]
+ },
+ {
+  "id": "plays-quick-pick",
+  "game": "plays",
+  "name": {
+   "en": "Quick Pick",
+   "ja": "クイック・ピック"
+  },
+  "status": "official-current",
+  "kind": "limited",
+  "introduced": "2021-10-21",
+  "retired": null,
+  "pool": {
+   "note": "Cards offered during the pick."
+  },
+  "deck_size": {
+   "min": 30,
+   "max": 30
+  },
+  "copies": null,
+  "ban_list": "none",
+  "banned": [],
+  "limits": [],
+  "special_rules": [
+   "Pick one of three three-civilization combinations, then 15 rounds of one of three two-card bundles, for a 30-card deck; three rounds offer only S-Triggers."
+  ],
+  "checkable": false,
+  "unconfirmed": [
+   "Whether the mode is still offered."
+  ],
+  "sources": [
+   {
+    "url": "https://dmwiki.net/%E3%83%87%E3%83%A5%E3%82%A8%E3%83%AB%E3%83%BB%E3%83%9E%E3%82%B9%E3%82%BF%E3%83%BC%E3%82%BA+%E3%83%97%E3%83%AC%E3%82%A4%E3%82%B9",
+    "credit": "DM Wiki (facts only)"
+   }
+  ],
+  "notes": "Play's draft-style mode."
+ },
+ {
+  "id": "plays-classic-05",
+  "game": "plays",
+  "name": {
+   "en": "Play's Classic 05",
+   "ja": "デュエプレ版クラシック05"
+  },
+  "status": "community-active",
+  "kind": "constructed",
+  "introduced": "2022-06-16",
+  "retired": null,
+  "updated": "2025-07-24",
+  "pool": {
+   "note": "The Play's versions of cards first printed on paper from 2002 to 2005 (to DM-16: roughly BASIC to DMPP-06 and later Play's printings of older cards), with cards added on stated dates."
+  },
+  "deck_size": null,
+  "copies": null,
+  "ban_list": "own",
+  "banned": [],
+  "limits": [],
+  "special_rules": [
+   "A Play's remake that shares an ability with the paper original may stand in for it (not Spiral Slider), provisionally up to 5 kinds.",
+   "Restricted include バジュラズ・ソウル and 炎舞闘士サピエント・アーク (as in Classic 05); ダイヤモンド・ブリザード follows the DP殿堂 from 1 Apr 2025."
+  ],
+  "checkable": false,
+  "sources": [
+   {
+    "url": "https://note.com/luz_dmp/n/n8f45b395921c",
+    "credit": "ラズ (@luz_dmp), note, 16 Jun 2022, updated 24 Jul 2025",
+    "note": "Read 28 Oct 2026: the restricted list and the usable-card list are images only. The pool is BASIC to DMPP-06 plus later reprints of those cards."
+   }
+  ],
+  "notes": "A fan adaptation of Duema Classic 05 to Duel Masters Play's.",
+  "rule_gaps": [
+   "The full restricted list (posted as an image).",
+   "Deck size (not stated)."
+  ]
+ }
+]

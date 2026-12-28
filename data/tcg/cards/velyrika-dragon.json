@@ -1,0 +1,235 @@
+{
+ "id": "tcg:velyrika-dragon",
+ "game": "tcg",
+ "faces": [
+  {
+   "name": {
+    "ja": {
+     "value": "バルキリー・ドラゴン",
+     "status": "official"
+    },
+    "en": {
+     "value": "Velyrika Dragon",
+     "status": "official"
+    }
+   },
+   "reading": "Barukirī Doragon",
+   "type": "Creature",
+   "civilizations": [
+    "Fire"
+   ],
+   "cost": 7,
+   "power": "7000",
+   "mana": 1,
+   "races": [
+    "Armored Dragon"
+   ],
+   "keywords": [
+    "Double Breaker"
+   ],
+   "text": {
+    "ja": {
+     "value": "■ このクリーチャーをバトルゾーンに出した時、自分の山札を見る。その中からアーマード・ドラゴンを1体選び、相手に見せてから自分の手札に加えてもよい。その後、山札をシャッフルする。\n\n■ W・ブレイカー(このクリーチャーはシールドを2つブレイクする)",
+     "status": "official"
+    },
+    "en": {
+     "value": "■ When you put this creature into the battle zone, search your deck. You may take an Armored Dragon from your deck, show that Armored Dragon to your opponent, and put it into your hand. Then shuffle your deck.\n\n■ Double breaker (This creature breaks 2 shields.)",
+     "status": "official"
+    }
+   }
+  }
+ ],
+ "printings": [
+  {
+   "id": "promotional-l14-y2",
+   "game": "tcg",
+   "card": "tcg:velyrika-dragon",
+   "set": "promotional",
+   "lang": "en",
+   "rarity": null,
+   "artist": "Jason",
+   "flavor": {},
+   "number": "L14/Y2",
+   "variant": null,
+   "images": [
+    {
+     "kind": "official-en",
+     "lang": "en",
+     "host": "duelmastersarena.com",
+     "url": "https://duelmastersarena.com/art/9034.webp",
+     "width": 1000,
+     "height": 1410,
+     "source": "DM Arena",
+     "credit": "DM Arena",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.15963855,
+       0.15991471,
+       0.79016064,
+       0.43994314
+      ],
+      "focal_point": [
+       0.55471887,
+       0.37988628
+      ],
+      "status": "default",
+      "source": "DM Arena",
+      "frame": "creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-en",
+     "lang": "en",
+     "host": "trackmydm.com",
+     "url": "https://trackmydm.com/img/Velyrika_Dragon.webp",
+     "width": 400,
+     "height": 561,
+     "source": "TrackMyDM",
+     "credit": "TrackMyDM",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.16,
+       0.1598579,
+       0.78,
+       0.44049734
+      ],
+      "focal_point": [
+       0.55,
+       0.38010657
+      ],
+      "status": "default",
+      "source": "TrackMyDM",
+      "frame": "creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "face": {
+    "en": {
+     "url": "https://duelmastersarena.com/art/9034.webp",
+     "kind": "official-en",
+     "lang": "en",
+     "source": "DM Arena",
+     "credit": "DM Arena",
+     "width": 1000,
+     "height": 1410
+    },
+    "ja": null
+   },
+   "illustrator": "jason"
+  }
+ ],
+ "related": [
+  {
+   "id": "ocg:velyrika-dragon",
+   "relation": "same-card",
+   "differs": [],
+   "verified": true,
+   "check": {
+    "method": "stats and English text compared; Japanese vs English text compared for numbers, keywords and ability count; flagged cards and DM wiki Trivia notes read by a reviewer (data/versions.json same_card_check)",
+    "date": "2026-10-22"
+   }
+  }
+ ],
+ "tags": [
+  "TCG",
+  "OCG",
+  "Deck Search",
+  "Come Into Play Trigger"
+ ],
+ "images": [],
+ "source": {
+  "url": "https://duelmasters.fandom.com/wiki/Velyrika_Dragon",
+  "revid": 655920,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26"
+ },
+ "aliases": [
+  {
+   "value": "Velyrika",
+   "lang": "en",
+   "kind": "short"
+  }
+ ],
+ "frame_classification": {
+  "status": "draft",
+  "method": "card-type-and-printing-date-v1",
+  "types": [
+   "creature"
+  ],
+  "printings": {
+   "promotional-l14-y2": "creature"
+  }
+ },
+ "layout": "portrait",
+ "layout_basis": "default",
+ "face": {
+  "img": {
+   "kind": "official-en",
+   "lang": "en",
+   "host": "duelmastersarena.com",
+   "url": "https://duelmastersarena.com/art/9034.webp",
+   "width": 1000,
+   "height": 1410,
+   "source": "DM Arena",
+   "credit": "DM Arena",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": [
+     0.15963855,
+     0.15991471,
+     0.79016064,
+     0.43994314
+    ],
+    "focal_point": [
+     0.55471887,
+     0.37988628
+    ],
+    "status": "default",
+    "source": "DM Arena",
+    "frame": "creature"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "official-en",
+   "lang": "en",
+   "host": "duelmastersarena.com",
+   "url": "https://duelmastersarena.com/art/9034.webp",
+   "width": 1000,
+   "height": 1410,
+   "source": "DM Arena",
+   "credit": "DM Arena",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": [
+     0.15963855,
+     0.15991471,
+     0.79016064,
+     0.43994314
+    ],
+    "focal_point": [
+     0.55471887,
+     0.37988628
+    ],
+    "status": "default",
+    "source": "DM Arena",
+    "frame": "creature"
+   },
+   "orientation": "portrait"
+  },
+  "ja": null,
+  "rarity": null,
+  "foil": "none",
+  "lazy": false,
+  "printing": "promotional-l14-y2",
+  "jaPrinting": null
+ }
+}

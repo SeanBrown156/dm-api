@@ -1,0 +1,945 @@
+{
+ "id": "ocg:hide-and-seek",
+ "game": "ocg",
+ "faces": [
+  {
+   "name": {
+    "ja": {
+     "value": "陰謀と計略の手",
+     "status": "official"
+    },
+    "en": {
+     "value": "Hide and Seek",
+     "status": "official"
+    }
+   },
+   "reading": "Inbou to Keiryaku no Te",
+   "type": "Spell",
+   "civilizations": [
+    "Water",
+    "Darkness"
+   ],
+   "cost": 4,
+   "power": null,
+   "mana": 1,
+   "races": [],
+   "keywords": [],
+   "text": {
+    "ja": {
+     "value": "■ マナゾーンに置く時、このカードはタップして置く。\n\n■ バトルゾーンにある相手の、進化クリーチャーではないクリーチャーを1体選び、持ち主の手札に戻す。その後、相手の手札を1枚見ないで選び、捨てさせる。",
+     "status": "official"
+    },
+    "en": {
+     "value": "■ (This spell is put into your mana zone tapped.)\n\n■ Choose one of your opponent's non-evolution creatures in the battle zone and return it to his hand. Then he discards a card at random from his hand.",
+     "status": "community"
+    }
+   }
+  }
+ ],
+ "printings": [
+  {
+   "id": "dm-11-032",
+   "game": "ocg",
+   "card": "ocg:hide-and-seek",
+   "set": "dm-11",
+   "lang": "ja",
+   "rarity": "Uncommon",
+   "artist": "Koji Harada",
+   "flavor": {
+    "ja": {
+     "value": "この恐怖から、もう逃げられやしない。",
+     "status": "official"
+    },
+    "en": {
+     "value": "There is no more escape from this horror.",
+     "status": "community"
+    }
+   },
+   "number": "32/55",
+   "variant": null,
+   "images": [
+    {
+     "kind": "official-en",
+     "lang": "en",
+     "host": "duelmastersarena.com",
+     "url": "https://duelmastersarena.com/art/0838.webp",
+     "width": 1000,
+     "height": 1410,
+     "source": "DM Arena",
+     "credit": "DM Arena",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "printing": "dm-11-032",
+     "card": "tcg:hide-and-seek",
+     "twin": "dm-11-053",
+     "art_crop": {
+      "box": [
+       0.12,
+       0.2698987,
+       0.78,
+       0.34008683
+      ],
+      "focal_point": [
+       0.51,
+       0.43994212
+      ],
+      "status": "default",
+      "source": "DM Arena",
+      "frame": "spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DM-11/DM11-053-English.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DM-11/DM11-053-English.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DM-11/DM11-053-English.webp",
+     "width": 1490,
+     "height": 2080,
+     "rights": "third-party, hosted",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "embeddable": true,
+     "printing": "dm-11-032",
+     "art_crop": {
+      "box": [
+       0.135,
+       0.29,
+       0.72,
+       0.3
+      ],
+      "focal_point": [
+       0.495,
+       0.44
+      ],
+      "status": "default",
+      "source": "Wolfvane (English proxies)",
+      "frame": "old-spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/DM-11/Hide-and-Seek-jpg.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/DM-11/Hide-and-Seek-jpg.webp",
+     "width": 745,
+     "height": 1013,
+     "rights": "third-party, hosted",
+     "source": "Raz (English proxies, MakePlayingCards upscale by spectralpumpkin12)",
+     "credit": "Raz (English proxies, MakePlayingCards upscale by spectralpumpkin12)",
+     "embeddable": true,
+     "printing": "dm-11-032",
+     "path": "DM-11/Hide and Seek.jpg",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Raz (English proxies, MakePlayingCards upscale by spectralpumpkin12)",
+      "frame": "old-spell"
+     },
+     "trim": [
+      0.048,
+      0.0353,
+      0.90802,
+      0.92939
+     ],
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm11-032.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm11-032.jpg",
+     "id": "dm11-032",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.12,
+       0.27012128,
+       0.77076923,
+       0.33958104
+      ],
+      "focal_point": [
+       0.50538461,
+       0.4399118
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "old-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dm11/dm11-032.webp",
+     "id": "dm11-032",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "old-spell"
+     }
+    }
+   ],
+   "rarity_code": {
+    "value": "U",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dm11-032",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://duelmastersarena.com/art/0838.webp",
+     "kind": "official-en",
+     "lang": "en",
+     "source": "DM Arena",
+     "credit": "DM Arena",
+     "width": 1000,
+     "height": 1410
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm11-032.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm11-032.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "koji-harada"
+  },
+  {
+   "id": "dmc-34-033",
+   "game": "ocg",
+   "card": "ocg:hide-and-seek",
+   "set": "dmc-34",
+   "lang": "ja",
+   "rarity": "Uncommon",
+   "artist": "Koji Harada",
+   "flavor": {
+    "ja": {
+     "value": "この恐怖から、もう逃げられやしない。",
+     "status": "official"
+    },
+    "en": {
+     "value": "There is no more escape from this horror.",
+     "status": "community"
+    }
+   },
+   "number": "33/55",
+   "variant": null,
+   "images": [
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmc34-033.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmc34-033.jpg",
+     "id": "dmc34-033",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.12,
+       0.27012128,
+       0.77076923,
+       0.33958104
+      ],
+      "focal_point": [
+       0.50538461,
+       0.4399118
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "old-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmc34/dmc34-033.webp",
+     "id": "dmc34-033",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "old-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/9/9c/Dmc34-33.jpg/revision/latest",
+     "file": "dmc34-33.jpg",
+     "width": 650,
+     "height": 909,
+     "rights": "third-party, linked",
+     "printing": "dmc-34-033",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "old-spell"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "U",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmc34-033",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": null,
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmc34-033.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmc34-033.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "koji-harada"
+  },
+  {
+   "id": "dmd-24-028",
+   "game": "ocg",
+   "card": "ocg:hide-and-seek",
+   "set": "dmd-24",
+   "lang": "ja",
+   "rarity": "Uncommon",
+   "artist": "Koji Harada",
+   "flavor": {
+    "ja": {
+     "value": "背中に装備された主砲「フレア・メガブラスター」から打ち出される白き炎、それがボルメテウス・ホワイト・フレアだ。",
+     "status": "official"
+    },
+    "en": {
+     "value": "White flames from the main cannon 'Flare Mega Blaster' on his back, is the Bolmeteus White Flare.",
+     "status": "community"
+    }
+   },
+   "number": "28/37",
+   "variant": null,
+   "images": [
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmd24-028.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmd24-028.jpg",
+     "id": "dmd24-028",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.12,
+       0.23017621,
+       0.82,
+       0.37004405
+      ],
+      "focal_point": [
+       0.53,
+       0.41519823
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "round-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmd24/dmd24-028.webp",
+     "id": "dmd24-028",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "round-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/8/82/Dmd24-28.jpg/revision/latest",
+     "file": "dmd24-28.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dmd-24-028",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "round-spell"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "U",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmd24-028",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": null,
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmd24-028.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmd24-028.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "koji-harada"
+  },
+  {
+   "id": "promotional-p14-y3p70",
+   "game": "ocg",
+   "card": "ocg:hide-and-seek",
+   "set": "promotional",
+   "lang": "ja",
+   "rarity": "Uncommon",
+   "artist": "Koji Harada",
+   "flavor": {
+    "ja": {
+     "value": "良い戦士は死んだ戦士だけだ。",
+     "status": "official"
+    },
+    "en": {
+     "value": "A good warrior is a dead warrior.",
+     "status": "community"
+    }
+   },
+   "number": "P14/Y3",
+   "variant": "p|14",
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/001-Japanese-Promotional-Cards-Gallery-Year-1-5/Dm-p14-y3.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/001-Japanese-Promotional-Cards-Gallery-Year-1-5/Dm-p14-y3.webp",
+     "width": 745,
+     "height": 1043,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "promotional-p14-y3p70",
+     "path": "001 Japanese Promotional Cards Gallery (Year 1-5)/Dm-p14-y3.png",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "unknown"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/promoy3-014.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/promoy3-014.jpg",
+     "id": "promoy3-014",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Takara Tomy",
+      "frame": "unknown"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/promoy3/promoy3-014.webp",
+     "id": "promoy3-014",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "unknown"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/6/69/Dm-p14-y3.jpg/revision/latest",
+     "file": "dm-p14-y3.jpg",
+     "width": 400,
+     "height": 560,
+     "rights": "third-party, linked",
+     "printing": "promotional-p14-y3p70",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "unknown"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "U",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=promoy3-014",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/001-Japanese-Promotional-Cards-Gallery-Year-1-5/Dm-p14-y3.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/001-Japanese-Promotional-Cards-Gallery-Year-1-5/Dm-p14-y3.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "width": 745,
+     "height": 1043
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/promoy3-014.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/promoy3-014.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "koji-harada"
+  },
+  {
+   "id": "promotional-p70y9",
+   "game": "ocg",
+   "card": "ocg:hide-and-seek",
+   "set": "promotional",
+   "lang": "ja",
+   "rarity": "Uncommon",
+   "artist": "Koji Harada",
+   "flavor": {
+    "ja": {
+     "value": "その手は恐怖をあおる手。",
+     "status": "official"
+    },
+    "en": {
+     "value": "The hand is able to arouse fear.",
+     "status": "community"
+    }
+   },
+   "number": "P70/Y9",
+   "variant": "p|70",
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/037-Japanese-Promotional-Cards-Gallery-Year-6-10/Dm-p70-y9.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/037-Japanese-Promotional-Cards-Gallery-Year-6-10/Dm-p70-y9.webp",
+     "width": 745,
+     "height": 1043,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "promotional-p70y9",
+     "path": "037 Japanese Promotional Cards Gallery (Year 6-10)/Dm-p70-y9.png",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "unknown"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/078-Conquering-All-Challenges-Pack-Volume-4/Dm-p70-y9.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/078-Conquering-All-Challenges-Pack-Volume-4/Dm-p70-y9.webp",
+     "width": 745,
+     "height": 1043,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "promotional-p70y9",
+     "path": "078 Conquering All Challenges Pack - Volume 4/Dm-p70-y9.png",
+     "alternate": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "unknown"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/0/00/Dm-p70-y9.jpg/revision/latest",
+     "file": "dm-p70-y9.jpg",
+     "width": 400,
+     "height": 560,
+     "rights": "third-party, linked",
+     "printing": "promotional-p70y9",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "unknown"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "U",
+    "source": {
+     "url": "https://duelmasters.fandom.com/wiki/Hide_and_Seek",
+     "revid": 705748,
+     "licence": "CC-BY-SA",
+     "retrieved": "2026-12-26",
+     "credit": "Duel Masters Wiki rarity \"Uncommon\", read as U (4486 of 4532 printings with that rarity have U on Takara Tomy); Takara Tomy lists no code for this printing"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/037-Japanese-Promotional-Cards-Gallery-Year-6-10/Dm-p70-y9.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/037-Japanese-Promotional-Cards-Gallery-Year-6-10/Dm-p70-y9.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "width": 745,
+     "height": 1043
+    },
+    "ja": {
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/0/00/Dm-p70-y9.jpg/revision/latest",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "width": 400,
+     "height": 560
+    }
+   },
+   "illustrator": "koji-harada"
+  }
+ ],
+ "related": [
+  {
+   "id": "tcg:hide-and-seek",
+   "relation": "same-card",
+   "differs": [],
+   "verified": true,
+   "check": {
+    "method": "stats and English text compared; Japanese vs English text compared for numbers, keywords and ability count; flagged cards and DM wiki Trivia notes read by a reviewer (data/versions.json same_card_check)",
+    "date": "2026-10-22"
+   }
+  },
+  {
+   "id": "kaijudo:grip-of-despair",
+   "relation": "adapted",
+   "evidence": [
+    "art"
+   ],
+   "differs": [
+    "name",
+    "text",
+    "cost"
+   ],
+   "verified": false
+  },
+  {
+   "id": "plays:hide-and-seek",
+   "relation": "same-card",
+   "differs": [
+    "text"
+   ],
+   "verified": false
+  }
+ ],
+ "tags": [
+  "TCG",
+  "OCG",
+  "Bounce",
+  "Card Discard"
+ ],
+ "images": [],
+ "source": {
+  "url": "https://duelmasters.fandom.com/wiki/Hide_and_Seek",
+  "revid": 705748,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26"
+ },
+ "frame_classification": {
+  "status": "draft",
+  "method": "card-type-and-printing-date-v1",
+  "types": [
+   "old-spell",
+   "round-spell",
+   "unknown"
+  ],
+  "printings": {
+   "dm-11-032": "old-spell",
+   "dmc-34-033": "old-spell",
+   "dmd-24-028": "round-spell",
+   "promotional-p14-y3p70": "unknown",
+   "promotional-p70y9": "unknown"
+  }
+ },
+ "layout": "portrait",
+ "layout_basis": "default",
+ "face": {
+  "img": {
+   "kind": "official-en",
+   "lang": "en",
+   "host": "duelmastersarena.com",
+   "url": "https://duelmastersarena.com/art/0838.webp",
+   "width": 1000,
+   "height": 1410,
+   "source": "DM Arena",
+   "credit": "DM Arena",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "printing": "dm-11-032",
+   "card": "tcg:hide-and-seek",
+   "twin": "dm-11-053",
+   "art_crop": {
+    "box": [
+     0.12,
+     0.2698987,
+     0.78,
+     0.34008683
+    ],
+    "focal_point": [
+     0.51,
+     0.43994212
+    ],
+    "status": "default",
+    "source": "DM Arena",
+    "frame": "spell"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "official-en",
+   "lang": "en",
+   "host": "duelmastersarena.com",
+   "url": "https://duelmastersarena.com/art/0838.webp",
+   "width": 1000,
+   "height": 1410,
+   "source": "DM Arena",
+   "credit": "DM Arena",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "printing": "dm-11-032",
+   "card": "tcg:hide-and-seek",
+   "twin": "dm-11-053",
+   "art_crop": {
+    "box": [
+     0.12,
+     0.2698987,
+     0.78,
+     0.34008683
+    ],
+    "focal_point": [
+     0.51,
+     0.43994212
+    ],
+    "status": "default",
+    "source": "DM Arena",
+    "frame": "spell"
+   },
+   "orientation": "portrait"
+  },
+  "ja": {
+   "kind": "official-scan",
+   "lang": "ja",
+   "host": "dm.takaratomy.co.jp",
+   "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm11-032.jpg",
+   "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm11-032.jpg",
+   "id": "dm11-032",
+   "source": "Takara Tomy",
+   "credit": "Takara Tomy",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": [
+     0.12,
+     0.27012128,
+     0.77076923,
+     0.33958104
+    ],
+    "focal_point": [
+     0.50538461,
+     0.4399118
+    ],
+    "status": "default",
+    "source": "Takara Tomy",
+    "frame": "old-spell"
+   }
+  },
+  "rarity": "Uncommon",
+  "foil": "none",
+  "lazy": false,
+  "printing": "dm-11-032",
+  "jaPrinting": "dm-11-032"
+ },
+ "rulings": [
+  {
+   "id": "43768",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/43768/",
+   "date": "2023-09-08",
+   "verdict": "no",
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "No. Mega Last Burst cannot be used because the creature moved again, from the hand to the graveyard, after the ability triggered.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "自分の手札が１枚もない状況で、相手は《陰謀と計略の手》を唱えて自分の「メガ・ラスト・バースト」を持つクリーチャーを手札に戻しました。\n手札に戻したクリーチャーはそのまま捨てられて墓地に置かれますが、その後「メガ・ラスト・バースト」を使えますか？",
+    "en": {
+     "value": "I have no cards in my hand. My opponent cast 《Hide and Seek》 and returned my creature with \"Mega Last Burst\" to my hand.\nThe creature that was returned to my hand is discarded as it is and put into the graveyard, but can I use \"Mega Last Burst\" after that?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "いいえ、使えません。\n「メガ・ラスト・バースト」は、トリガーした時にあったゾーンから再度移動してしまった場合は使えません。今回の場合、手札に移動して能力がトリガーした後、墓地に再度移動してしまっているので、使えません。",
+    "en": {
+     "value": "No, you cannot.\n\"Mega Last Burst\" cannot be used if the card has moved again from the zone it was in when the ability triggered. In this case, the creature moved to the hand and the ability triggered, but it then moved again to the graveyard, so you cannot use it.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:pastel-dancing-music-love-mysterious-magical-prison-kinkirarin"
+   ]
+  },
+  {
+   "id": "43767",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/43767/",
+   "date": "2023-09-08",
+   "verdict": null,
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "The returned creature with Mega Last Burst stays face up in hand until the effect finishes, and the card is discarded at random from the hand including it; if that creature is discarded, its Mega Last Burst cannot be used.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "自分の手札が１枚だけの状況で、相手は《陰謀と計略の手》を唱えて自分の「メガ・ラスト・バースト」を持つクリーチャーを手札に戻しました。\n手札に戻した後、手札を捨てる処理はどうやって行いますか？",
+    "en": {
+     "value": "My hand is only 1 card, and my opponent cast 《Hide and Seek》 and returned my creature with \"Mega Last Burst\" to my hand. After it is returned to hand, how is the discarding of a card from hand carried out?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "手札に戻した「メガ・ラスト・バースト」を持つクリーチャーが同一のカードであることを示すためにも、手札に戻した「メガ・ラスト・バースト」を持つクリーチャーは効果の処理が終わるまで表向きにする必要があります。\n例えば≪踊戯音愛 パステル≫の「メガ・ラスト・バースト」がトリガーしている場合、≪踊戯音愛 パステル≫は手札で表向きにしたまま、相手は≪踊戯音愛 パステル≫を含めた自分の手札をランダムに１枚選び、捨てます。この際、表向きになっていた≪踊戯音愛 パステル≫が捨てられてしまった場合は≪踊戯音愛 パステル≫の「メガ・ラスト・バースト」は使えません。\n（競技イベント運営ルール　4.7）",
+    "en": {
+     "value": "To show that the creature with \"Mega Last Burst\" that was returned to hand is the same card, the creature with \"Mega Last Burst\" that was returned to hand must be face up until the effect has finished resolving.\nFor example, if the \"Mega Last Burst\" of ≪Pastel, Dancing Music Love≫ has triggered, ≪Pastel, Dancing Music Love≫ stays face up in the hand, and the opponent randomly chooses 1 card from their hand, including ≪Pastel, Dancing Music Love≫, and discards it. If the face-up ≪Pastel, Dancing Music Love≫ is discarded in this process, the \"Mega Last Burst\" of ≪Pastel, Dancing Music Love≫ cannot be used.\n(Competitive Event Operation Rules 4.7)",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:pastel-dancing-music-love-mysterious-magical-prison-kinkirarin",
+    "ocg:vamilia-barrel-maid-doll",
+    "ocg:synchro-faerie-dokidoki-spiral"
+   ]
+  }
+ ]
+}

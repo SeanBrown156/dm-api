@@ -1,0 +1,883 @@
+{
+ "id": "ocg:fever-nuts",
+ "game": "ocg",
+ "faces": [
+  {
+   "name": {
+    "ja": {
+     "value": "フィーバー・ナッツ",
+     "status": "official"
+    },
+    "en": {
+     "value": "Fever Nuts",
+     "status": "official"
+    }
+   },
+   "reading": "Fībā Nattsu",
+   "type": "Creature",
+   "civilizations": [
+    "Nature"
+   ],
+   "cost": 3,
+   "power": "1000",
+   "mana": 1,
+   "races": [
+    "Wild Veggies"
+   ],
+   "keywords": [],
+   "text": {
+    "ja": {
+     "value": "■ 各プレイヤーはクリーチャーを召喚する時、支払うコストが1少なくなる。ただし、コストが1の時は少なくならない。",
+     "status": "official"
+    },
+    "en": {
+     "value": "■ Your creatures and your opponent's creatures each cost up to 1 less to summon. They can't cost less than 1.",
+     "status": "community"
+    }
+   }
+  }
+ ],
+ "printings": [
+  {
+   "id": "dm-12-054",
+   "game": "ocg",
+   "card": "ocg:fever-nuts",
+   "set": "dm-12",
+   "lang": "ja",
+   "rarity": "Common",
+   "artist": "オシャレになりたい! ピーナッツくん",
+   "flavor": {
+    "ja": {
+     "value": "タオパブの森には、得体の知れない元気が漂っている。",
+     "status": "official"
+    },
+    "en": {
+     "value": "In the Taopub Forest, an inexplicable vitality drifts.",
+     "status": "community"
+    }
+   },
+   "number": "54/55",
+   "variant": null,
+   "images": [
+    {
+     "kind": "official-en",
+     "lang": "en",
+     "host": "duelmastersarena.com",
+     "url": "https://duelmastersarena.com/art/0899.webp",
+     "width": 1000,
+     "height": 1410,
+     "source": "DM Arena",
+     "credit": "DM Arena",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "printing": "dm-12-054",
+     "card": "tcg:fever-nuts",
+     "twin": "dm-12-054",
+     "art_crop": {
+      "box": [
+       0.15963855,
+       0.15991471,
+       0.79016064,
+       0.43994314
+      ],
+      "focal_point": [
+       0.55471887,
+       0.37988628
+      ],
+      "status": "default",
+      "source": "DM Arena",
+      "frame": "creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DM-12/DM12-054-English.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DM-12/DM12-054-English.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DM-12/DM12-054-English.webp",
+     "width": 1490,
+     "height": 2080,
+     "rights": "third-party, hosted",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "embeddable": true,
+     "printing": "dm-12-054",
+     "art_crop": {
+      "box": [
+       0.205,
+       0.195,
+       0.68,
+       0.39
+      ],
+      "focal_point": [
+       0.545,
+       0.39
+      ],
+      "status": "default",
+      "source": "Wolfvane (English proxies)",
+      "frame": "old-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/DM-12/Fever-Nuts-jpg.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/DM-12/Fever-Nuts-jpg.webp",
+     "width": 745,
+     "height": 1013,
+     "rights": "third-party, hosted",
+     "source": "Raz (English proxies, MakePlayingCards upscale by spectralpumpkin12)",
+     "credit": "Raz (English proxies, MakePlayingCards upscale by spectralpumpkin12)",
+     "embeddable": true,
+     "printing": "dm-12-054",
+     "path": "DM-12/Fever Nuts.jpg",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Raz (English proxies, MakePlayingCards upscale by spectralpumpkin12)",
+      "frame": "old-creature"
+     },
+     "trim": [
+      0.04659,
+      0.03822,
+      0.9095,
+      0.9285
+     ],
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm12-054.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm12-054.jpg",
+     "id": "dm12-054",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.2,
+       0.16979052,
+       0.74,
+       0.42998897
+      ],
+      "focal_point": [
+       0.57,
+       0.38478501
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "old-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dm12/dm12-054.webp",
+     "id": "dm12-054",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "old-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/a/a4/Dm12-54.jpg/revision/latest",
+     "file": "dm12-54.jpg",
+     "width": 650,
+     "height": 903,
+     "rights": "third-party, linked",
+     "printing": "dm-12-054",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "old-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "C",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dm12-054",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://duelmastersarena.com/art/0899.webp",
+     "kind": "official-en",
+     "lang": "en",
+     "source": "DM Arena",
+     "credit": "DM Arena",
+     "width": 1000,
+     "height": 1410
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm12-054.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm12-054.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "オシャレになりたい-ピーナッツくん"
+  },
+  {
+   "id": "dmex-08-245",
+   "game": "ocg",
+   "card": "ocg:fever-nuts",
+   "set": "dmex-08",
+   "lang": "ja",
+   "rarity": "Common",
+   "artist": "Ken Sugawara",
+   "flavor": {
+    "ja": {
+     "value": "オシャレになりたーい!",
+     "status": "official"
+    },
+    "en": {
+     "value": "\"I want to be stylish!\" ―Peanutkun",
+     "status": "community"
+    }
+   },
+   "number": "245/???",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/276-DMEX-08-Mysterious-Black-Box-Pack/Dmex8-245.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/276-DMEX-08-Mysterious-Black-Box-Pack/Dmex8-245.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dmex-08-245",
+     "path": "276 DMEX-08 Mysterious Black Box Pack/Dmex8-245.png",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.17963497,
+       0.86040268,
+       0.39961575
+      ],
+      "focal_point": [
+       0.5,
+       0.37944285
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmex08-245.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmex08-245.jpg",
+     "id": "dmex08-245",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.07076923,
+       0.17951542,
+       0.86,
+       0.39977974
+      ],
+      "focal_point": [
+       0.50076923,
+       0.37940529
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "modern-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmex08/dmex08-245.webp",
+     "id": "dmex08-245",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "modern-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/9/98/Dmex8-245.jpg/revision/latest",
+     "file": "Dmex8-245.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "credit": "(Peanuts-kun Collaboration)",
+     "printing": "dmex-08-245",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "C",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmex08-245",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/276-DMEX-08-Mysterious-Black-Box-Pack/Dmex8-245.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/276-DMEX-08-Mysterious-Black-Box-Pack/Dmex8-245.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "width": 745,
+     "height": 1041
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmex08-245.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmex08-245.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "ken-sugawara"
+  },
+  {
+   "id": "promotional-p26-y3",
+   "game": "ocg",
+   "card": "ocg:fever-nuts",
+   "set": "promotional",
+   "lang": "ja",
+   "rarity": "Common",
+   "artist": "Ken Sugawara",
+   "flavor": {
+    "ja": {
+     "value": "元気があれば、何でも出せる!",
+     "status": "official"
+    },
+    "en": {
+     "value": "If you have energy, you can achieve anything!",
+     "status": "community"
+    }
+   },
+   "number": "P26/Y3",
+   "variant": null,
+   "images": [
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/promoy3-026.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/promoy3-026.jpg",
+     "id": "promoy3-026",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Takara Tomy",
+      "frame": "unknown"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/promoy3/promoy3-026.webp",
+     "id": "promoy3-026",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "unknown"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/4/40/Dm-p26-y3.jpg/revision/latest",
+     "file": "dm-p26-y3.jpg",
+     "width": 318,
+     "height": 448,
+     "rights": "third-party, linked",
+     "printing": "promotional-p26-y3",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "unknown"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "C",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=promoy3-026",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": null,
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/promoy3-026.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/promoy3-026.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "ken-sugawara"
+  }
+ ],
+ "related": [
+  {
+   "id": "tcg:fever-nuts",
+   "relation": "same-card",
+   "differs": [],
+   "verified": true,
+   "check": {
+    "method": "stats and English text compared; Japanese vs English text compared for numbers, keywords and ability count; flagged cards and DM wiki Trivia notes read by a reviewer (data/versions.json same_card_check)",
+    "date": "2026-10-22"
+   }
+  }
+ ],
+ "tags": [
+  "TCG",
+  "OCG",
+  "Cost Reduction"
+ ],
+ "images": [],
+ "source": {
+  "url": "https://duelmasters.fandom.com/wiki/Fever_Nuts",
+  "revid": 657600,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26"
+ },
+ "frame_classification": {
+  "status": "draft",
+  "method": "card-type-and-printing-date-v1",
+  "types": [
+   "modern-creature",
+   "old-creature",
+   "unknown"
+  ],
+  "printings": {
+   "dm-12-054": "old-creature",
+   "dmex-08-245": "modern-creature",
+   "promotional-p26-y3": "unknown"
+  }
+ },
+ "layout": "portrait",
+ "layout_basis": "default",
+ "face": {
+  "img": {
+   "kind": "official-en",
+   "lang": "en",
+   "host": "duelmastersarena.com",
+   "url": "https://duelmastersarena.com/art/0899.webp",
+   "width": 1000,
+   "height": 1410,
+   "source": "DM Arena",
+   "credit": "DM Arena",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "printing": "dm-12-054",
+   "card": "tcg:fever-nuts",
+   "twin": "dm-12-054",
+   "art_crop": {
+    "box": [
+     0.15963855,
+     0.15991471,
+     0.79016064,
+     0.43994314
+    ],
+    "focal_point": [
+     0.55471887,
+     0.37988628
+    ],
+    "status": "default",
+    "source": "DM Arena",
+    "frame": "creature"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "official-en",
+   "lang": "en",
+   "host": "duelmastersarena.com",
+   "url": "https://duelmastersarena.com/art/0899.webp",
+   "width": 1000,
+   "height": 1410,
+   "source": "DM Arena",
+   "credit": "DM Arena",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "printing": "dm-12-054",
+   "card": "tcg:fever-nuts",
+   "twin": "dm-12-054",
+   "art_crop": {
+    "box": [
+     0.15963855,
+     0.15991471,
+     0.79016064,
+     0.43994314
+    ],
+    "focal_point": [
+     0.55471887,
+     0.37988628
+    ],
+    "status": "default",
+    "source": "DM Arena",
+    "frame": "creature"
+   },
+   "orientation": "portrait"
+  },
+  "ja": {
+   "kind": "official-scan",
+   "lang": "ja",
+   "host": "dm.takaratomy.co.jp",
+   "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm12-054.jpg",
+   "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm12-054.jpg",
+   "id": "dm12-054",
+   "source": "Takara Tomy",
+   "credit": "Takara Tomy",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": [
+     0.2,
+     0.16979052,
+     0.74,
+     0.42998897
+    ],
+    "focal_point": [
+     0.57,
+     0.38478501
+    ],
+    "status": "default",
+    "source": "Takara Tomy",
+    "frame": "old-creature"
+   }
+  },
+  "rarity": "Common",
+  "foil": "none",
+  "lazy": false,
+  "printing": "dm-12-054",
+  "jaPrinting": "dm-12-054"
+ },
+ "rulings": [
+  {
+   "id": "42517",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/42517/",
+   "date": "2022-12-16",
+   "verdict": "no",
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "No. This ability is unaffected by effects that increase or reduce summoning cost, so you still pay just 2 mana including Light.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "《レディゴ・カリゾミダーマ》の「自分がコスト４以下の、クリーチャーまたはタマシードを使う時」の能力は、《フィーバー・ナッツ》の召喚コストを少なくする能力や、《光霊姫アレフティナ》の自身の召喚コストを増やす能力の影響を受けますか？",
+    "en": {
+     "value": "Is the ability of 《Readygo Karizomidarma》, \"When you use a creature or Tamaseed with cost 4 or less,\" affected by the ability of 《Fever Nuts》 that reduces summoning cost, or the ability of 《Alephtina, Spiritual Princess》 that increases its own summoning cost?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "いいえ、この能力は、召喚コストを増減する能力の影響を受けません。《フィーバー・ナッツ》がいても光を含む２マナを支払う必要がありますし、シールドが５つあったとしても《光霊姫アレフティナ》を光を含む２マナのみを支払って召喚できます。",
+    "en": {
+     "value": "No, this ability is not affected by abilities that increase or reduce summoning cost. Even if 《Fever Nuts》 is present, you must pay 2 mana including Light, and even if you have 5 shields, you can summon 《Alephtina, Spiritual Princess》 by paying only 2 mana including Light.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:readygo-karizomidarma",
+    "ocg:alephtina-spiritual-princess"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《レディゴ・カリゾミダーマ》",
+     "url": "https://dmwiki.net/%E3%80%8A%E3%83%AC%E3%83%87%E3%82%A3%E3%82%B4%E3%83%BB%E3%82%AB%E3%83%AA%E3%82%BE%E3%83%9F%E3%83%80%E3%83%BC%E3%83%9E%E3%80%8B",
+     "by": "citation"
+    }
+   ]
+  },
+  {
+   "id": "41426",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/41426/",
+   "date": "2022-06-24",
+   "verdict": null,
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "The cost is not reduced for either player, because 《Diamond Star, Kiramekinosabato》 invalidates both 《Fever Nuts》 abilities, which reduce the opponent's summoning cost.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "自分の《煌ノ裁徒 ダイヤモン星》と《フィーバー・ナッツ》、相手の《フィーバー・ナッツ》がバトルゾーンにいる状況です。自分や相手がクリーチャーを召喚する時、支払うコストはどうなりますか？",
+    "en": {
+     "value": "My 《Diamond Star, Kiramekinosabato》 and 《Fever Nuts》, and my opponent's 《Fever Nuts》, are in the battle zone. What cost is paid when I or my opponent summons a creature?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "どちらのプレイヤーがクリーチャーを召喚する時も、支払うコストは少なくなりません。\n２体の《フィーバー・ナッツ》の能力はどちらも相手のクリーチャーの召喚コストを少なくしますので、《煌ノ裁徒 ダイヤモン星》の「相手のカードを使うコストを少なくする能力は無効になる」によって能力が無効になります。",
+    "en": {
+     "value": "When either player summons a creature, the cost paid is not reduced.\nThe abilities of both 《Fever Nuts》 reduce the summoning cost of the opponent's creatures, so they are made invalid by 《Diamond Star, Kiramekinosabato》's \"abilities that reduce the cost of using the opponent's cards are invalid.\"",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:diamond-star-kiramekinosabato"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《煌ノ裁徒 ダイヤモン星》",
+     "url": "https://dmwiki.net/%E3%80%8A%E7%85%8C%E3%83%8E%E8%A3%81%E5%BE%92+%E3%83%80%E3%82%A4%E3%83%A4%E3%83%A2%E3%83%B3%E6%98%9F%E3%80%8B",
+     "by": "citation"
+    }
+   ]
+  },
+  {
+   "id": "40378",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/40378/",
+   "date": "2021-10-22",
+   "verdict": "yes",
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "Yes, the cost is 1, because 《Fever Nuts》's cost-changing effect still applies to a card whose original cost is 0.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "《フィーバー・ナッツ》がバトルゾーンにいる状況で、《夢幻なる零龍》を召喚する場合、支払うマナコストは１ですか？",
+    "en": {
+     "value": "If 《Fever Nuts》 is in the battle zone and I summon 《Zeron Infinity》, is the mana cost I pay 1?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "はい、支払うコストは１です。元のコストが０であるカードを使用する場合でも、コストを軽減する効果は適用されます。\n《フィーバー・ナッツ》が適用されるので、コストを１支払う必要があります。",
+    "en": {
+     "value": "Yes, the cost you pay is 1. Even when you use a card whose original cost is 0, effects that change the cost still apply.\nSince 《Fever Nuts》 applies, you must pay a cost of 1.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:zeron-infinity",
+    "ocg:zombie-ponnosuke"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《フィーバー・ナッツ》",
+     "url": "https://dmwiki.net/%E3%80%8A%E3%83%95%E3%82%A3%E3%83%BC%E3%83%90%E3%83%BC%E3%83%BB%E3%83%8A%E3%83%83%E3%83%84%E3%80%8B",
+     "by": "citation"
+    },
+    {
+     "source": "dmwiki",
+     "page": "《夢幻なる零龍》",
+     "url": "https://dmwiki.net/%E3%80%8A%E5%A4%A2%E5%B9%BB%E3%81%AA%E3%82%8B%E9%9B%B6%E9%BE%8D%E3%80%8B",
+     "by": "citation"
+    },
+    {
+     "source": "dmwiki",
+     "page": "《ゾンビポンの助》",
+     "url": "https://dmwiki.net/%E3%80%8A%E3%82%BE%E3%83%B3%E3%83%93%E3%83%9D%E3%83%B3%E3%81%AE%E5%8A%A9%E3%80%8B",
+     "by": "citation"
+    }
+   ]
+  },
+  {
+   "id": "40377",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/40377/",
+   "date": "2021-10-22",
+   "verdict": "no",
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "No. Cost-reduction abilities like that of 《Fever Nuts》 don't apply when a creature is summoned by an effect without paying its cost.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "《フィーバー・ナッツ》がバトルゾーンにいる状況で、《流星のガイアッシュ・カイザー》を「相手のターンの終わりに」の能力で召喚する際、「コストは０以下にはならない。」の能力によりコストを１支払う必要はありますか？",
+    "en": {
+     "value": "While 《Fever Nuts》 is in the battle zone, when summoning 《Gaiash Kaiser, the Meteor》 with its \"at the end of your opponent's turn\" ability, do you have to pay 1 cost because of the \"cost can't be reduced below 0\" ability?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "いいえ、マナコストの支払いは必要ありません。《フィーバー・ナッツ》などが持つ召喚コストを少なくする能力は、効果でコストを支払わずに召喚する際には適用されません。",
+    "en": {
+     "value": "No, you do not need to pay any mana cost. Abilities such as 《Fever Nuts》's that reduce summoning cost do not apply when a creature is summoned by an effect without paying its cost.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:gaiash-kaiser-the-meteor"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《フィーバー・ナッツ》",
+     "url": "https://dmwiki.net/%E3%80%8A%E3%83%95%E3%82%A3%E3%83%BC%E3%83%90%E3%83%BC%E3%83%BB%E3%83%8A%E3%83%83%E3%83%84%E3%80%8B",
+     "by": "citation"
+    }
+   ]
+  },
+  {
+   "id": "33406",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/33406/",
+   "date": "2020-03-27",
+   "verdict": null,
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "The additional cost is added to the original cost first, and then the cost-reducing effect such as 《Fever Nuts》 is applied, because addition is done before subtraction.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "「バズレンダ」を持つクリーチャーを、追加コストを支払って召喚する時に、《フィーバー・ナッツ》のような召喚コストを少なくする効果があった場合、どうなりますか？",
+    "en": {
+     "value": "If a creature with \"Buzzrender\" is summoned by paying the additional cost, and there is an effect that reduces summon cost such as 《Fever Nuts》, what happens?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "その場合、元々のコストに追加コストを足した後、コストを少なくする効果を適用します。\nデュエル・マスターズのゲームで数字の増減が行われる場合、足す、引く、掛ける、割るの順番で行います。",
+    "en": {
+     "value": "In that case, the additional cost is added to the original cost, and then the effect that reduces the cost is applied.\nWhen numbers are increased or decreased in a Duel Masters game, the order is addition, subtraction, multiplication, then division.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": []
+  }
+ ]
+}

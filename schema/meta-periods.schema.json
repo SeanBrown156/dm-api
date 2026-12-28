@@ -1,0 +1,284 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://duelsurfer.com/schema/v1/meta-periods.schema.json",
+  "title": "Metagame periods",
+  "description": "Sourced release and regulation periods for the OCG and Play’s, and official English TCG release windows and community format snapshots. Mentions are source references, never archive counts or rankings.",
+  "type": "object",
+  "required": [
+    "source",
+    "periods"
+  ],
+  "properties": {
+    "source": {
+      "$ref": "common.schema.json#/$defs/source"
+    },
+    "periods": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "series",
+          "stream",
+          "kind",
+          "from",
+          "to",
+          "url",
+          "decks"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "name_ja": {
+            "description": "The section heading, e.g. DM24-RP1期(発売日 2024年4月13日).",
+            "type": "string"
+          },
+          "series": {
+            "description": "The series page it's on (王道篇, 逆札篇, …); null for a set dmwiki has no 環境 section for yet.",
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "stream": {
+            "description": "Official streams or independent TCG community rules timelines.",
+            "enum": [
+              "main",
+              "original",
+              "tcg-idc",
+              "tcg-dmf",
+              "tcg-singapore",
+              "tcg-earthp0w3r"
+            ]
+          },
+          "kind": {
+            "description": "release (a set's release), regulation (a Hall of Fame change) or month-range.",
+            "enum": [
+              "release",
+              "regulation",
+              "month-range",
+              "format-version"
+            ]
+          },
+          "set": {
+            "description": "The set whose release starts it (Play's).",
+            "type": "string"
+          },
+          "from": {
+            "type": "string",
+            "format": "date"
+          },
+          "to": {
+            "description": "The day before the stream's next period; null for the current one.",
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date"
+          },
+          "from_basis": {
+            "type": "string"
+          },
+          "regulation_date": {
+            "description": "The Hall of Fame list in force at from (regulations.json).",
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date"
+          },
+          "url": {
+            "description": "The dmwiki section; null with series.",
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "decks": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "archetype",
+                "mentions"
+              ],
+              "properties": {
+                "archetype": {
+                  "description": "An id in ocg/archetypes.",
+                  "type": "string"
+                },
+                "mentions": {
+                  "type": "integer"
+                },
+                "division": {
+                  "description": "Play's: the division the page names it in, where it splits them.",
+                  "enum": [
+                    "AD",
+                    "ND"
+                  ]
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "card_changes": {
+            "description": "Play's: card text changes and Hall of Fame moves in the period.",
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "card",
+                "name_ja",
+                "date",
+                "change"
+              ],
+              "properties": {
+                "card": {
+                  "type": "string"
+                },
+                "name_ja": {
+                  "type": "string"
+                },
+                "date": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "change": {
+                  "type": "string"
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "note": {
+            "type": "string"
+          },
+          "name_en": {
+            "type": "string"
+          },
+          "format_id": {
+            "type": "string"
+          },
+          "evidence": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "url",
+                "date",
+                "label",
+                "archetype_id",
+                "status",
+                "basis"
+              ],
+              "properties": {
+                "url": {
+                  "type": "string",
+                  "format": "uri"
+                },
+                "date": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "label": {
+                  "type": "string"
+                },
+                "archetype_id": {
+                  "type": "string"
+                },
+                "status": {
+                  "enum": [
+                    "draft"
+                  ]
+                },
+                "basis": {
+                  "type": "string"
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "reported_decks": {
+            "description": "Source report titles/deck labels, including labels that have no verified catalogue assignment. Does not imply a placing or rank.",
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "url",
+                "date",
+                "label"
+              ],
+              "properties": {
+                "url": {
+                  "type": "string",
+                  "format": "uri"
+                },
+                "date": {
+                  "type": "string"
+                },
+                "label": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "restrictions": {
+            "description": "Community snapshot only; copies 0 means banned. Canonical format rules remain authoritative.",
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "card",
+                "copies"
+              ],
+              "properties": {
+                "card": {
+                  "type": "string"
+                },
+                "copies": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 4
+                }
+              },
+              "additionalProperties": false
+            }
+          }
+        },
+        "additionalProperties": false,
+        "anyOf": [
+          {
+            "properties": {
+              "name_ja": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "name_ja"
+            ]
+          },
+          {
+            "properties": {
+              "name_en": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "name_en"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,4267 @@
+{
+ "id": "ocg:primal-giant",
+ "game": "ocg",
+ "faces": [
+  {
+   "name": {
+    "ja": {
+     "value": "とこしえの超人",
+     "status": "official"
+    },
+    "en": {
+     "value": "Primal Giant",
+     "status": "community"
+    }
+   },
+   "reading": null,
+   "ruby": "プライマル･ジャイアント",
+   "type": "Creature",
+   "civilizations": [
+    "Nature"
+   ],
+   "cost": 1,
+   "power": "4000",
+   "mana": 1,
+   "races": [
+    "Giant"
+   ],
+   "keywords": [
+    "Guard Strike"
+   ],
+   "text": {
+    "ja": {
+     "value": "G・ストライク（このクリーチャーを自分のシールドゾーンから手札に加える時、相手に見せ、相手のクリーチャーを1体選んでもよい。このターン、そのクリーチャーは攻撃できない）\n\n■ このクリーチャーは相手プレイヤーを攻撃できない。\n\n■ 相手が自身の手札以外からカードを出す時、かわりにマナゾーンに置く。",
+     "status": "official"
+    },
+    "en": {
+     "value": "Guard Strike (When you add this creature from your shield zone to your hand, you may reveal it to your opponent and choose one of your opponent's creatures. That creature can't attack this turn.)\n\n■ This creature can't attack players.\n\n■ Whenever your opponent would put a card from anywhere other than their hand, put it into its owner's mana zone instead.",
+     "status": "community"
+    }
+   }
+  }
+ ],
+ "printings": [
+  {
+   "id": "dmrp-17-025",
+   "game": "ocg",
+   "card": "ocg:primal-giant",
+   "set": "dmrp-17",
+   "lang": "ja",
+   "rarity": "Uncommon",
+   "artist": "otumami",
+   "flavor": {
+    "ja": {
+     "value": "振り下ろされた爪を刀で受け流したモモキング。咄嗟に反撃しようとするが、気づけばボルシャックの姿が炎の向こう側にいくつも見えていた。「炎の幻影。さて、本物の我を見破れるかな」それを聞くやいなや、モモキングは何と目を閉じた!",
+     "status": "official"
+    },
+    "en": {
+     "value": "Momoking parries the swung claws with his katana. He tries to counterattack, but he notices multiple Bolshacks on the opposing side of the fire. \"An illusion of fire. Well, can you see the real me?\" As soon as he hears that, Momoking closes his eyes!",
+     "status": "community"
+    }
+   },
+   "number": "25/95",
+   "variant": null,
+   "images": [
+    {
+     "kind": "generated-translation",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmrp-17/full/dmrp-17-025-5c8cc5b4.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmrp-17/thumb/dmrp-17-025-5c8cc5b4.webp",
+     "width": 1300,
+     "height": 1816,
+     "rights": "third-party, hosted",
+     "source": "Duel Surfer translation",
+     "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+     "embeddable": true,
+     "printing": "dmrp-17-025",
+     "generated": {
+      "by": "duelsurfer-generated",
+      "method": "Duel Surfer: Japanese text removed, English set from DM API",
+      "date": "2026-12-26",
+      "from": null,
+      "fromNote": "Japanese card picture; no source address recorded",
+      "decision": "0066",
+      "issue": 362,
+      "text": [
+       {
+        "status": "community",
+        "sources": []
+       }
+      ],
+      "aiPlate": false,
+      "rightsNote": "Card art belongs to Takara Tomy, Wizards of the Coast and Shogakukan. English lettering by Duel Surfer. Taken down on request.",
+      "approvedBy": "Duel Surfer"
+     },
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmrp-17/tile/dmrp-17-025-5c8cc5b4.webp",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Surfer translation",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/RP17/RP17-025-Primal-Giant.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/RP17/RP17-025-Primal-Giant.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/RP17/RP17-025-Primal-Giant.webp",
+     "width": 1490,
+     "height": 2080,
+     "rights": "third-party, hosted",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "embeddable": true,
+     "printing": "dmrp-17-025",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.17963497,
+       0.86040268,
+       0.39961575
+      ],
+      "focal_point": [
+       0.5,
+       0.37944285
+      ],
+      "status": "default",
+      "source": "Wolfvane (English proxies)",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/309-DMRP-17-RexStars-and-Dispector/Dmrp17-25.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/309-DMRP-17-RexStars-and-Dispector/Dmrp17-25.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dmrp-17-025",
+     "path": "309 DMRP-17 RexStars and Dispector/Dmrp17-25.png",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.17963497,
+       0.86040268,
+       0.39961575
+      ],
+      "focal_point": [
+       0.5,
+       0.37944285
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmrp17-025.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmrp17-025.jpg",
+     "id": "dmrp17-025",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.07076923,
+       0.17951542,
+       0.86,
+       0.39977974
+      ],
+      "focal_point": [
+       0.50076923,
+       0.37940529
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "modern-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmrp17/dmrp17-025.webp",
+     "id": "dmrp17-025",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "modern-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/8/8e/Dmrp17-25.jpg/revision/latest",
+     "file": "dmrp17-25.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dmrp-17-025",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "U",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmrp17-025",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmrp-17/full/dmrp-17-025-5c8cc5b4.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmrp-17/tile/dmrp-17-025-5c8cc5b4.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmrp-17/thumb/dmrp-17-025-5c8cc5b4.webp",
+     "kind": "generated-translation",
+     "lang": "en",
+     "source": "Duel Surfer translation",
+     "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+     "width": 1300,
+     "height": 1816
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmrp17-025.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmrp17-025.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "otumami"
+  },
+  {
+   "id": "dm22-rp1-tf15",
+   "game": "ocg",
+   "card": "ocg:primal-giant",
+   "set": "dm22-rp1",
+   "lang": "ja",
+   "rarity": "Uncommon",
+   "artist": "Gamazo",
+   "flavor": {},
+   "number": "TF15/TF20",
+   "variant": "ft|15",
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/350-DM22-RP1-Legendary-Jashin/Dm22rp1-tf15.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/350-DM22-RP1-Legendary-Jashin/Dm22rp1-tf15.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dm22-rp1-tf15",
+     "path": "350 DM22-RP1 Legendary Jashin/Dm22rp1-tf15.png",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.17963497,
+       0.86040268,
+       0.39961575
+      ],
+      "focal_point": [
+       0.5,
+       0.37944285
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/9/9f/Dm22rp1-tf15.jpg/revision/latest",
+     "file": "dm22rp1-tf15.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dm22-rp1-tf15",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "U",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dm22rp1-TF15",
+     "licence": "Publisher reference; card names, numbers and rarity labels only",
+     "retrieved": "2026-11-06",
+     "credit": "Takara Tomy card page, matched by name, set and number"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/350-DM22-RP1-Legendary-Jashin/Dm22rp1-tf15.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/350-DM22-RP1-Legendary-Jashin/Dm22rp1-tf15.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "width": 745,
+     "height": 1041
+    },
+    "ja": {
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/9/9f/Dm22rp1-tf15.jpg/revision/latest",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "width": 650,
+     "height": 908
+    }
+   },
+   "illustrator": "gamazo"
+  },
+  {
+   "id": "dm22-rp1-t15",
+   "game": "ocg",
+   "card": "ocg:primal-giant",
+   "set": "dm22-rp1",
+   "lang": "ja",
+   "rarity": "Uncommon",
+   "artist": "Gamazo",
+   "flavor": {},
+   "number": "T15/T20",
+   "variant": "t|15",
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/350-DM22-RP1-Legendary-Jashin/Dm22rp1-t15.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/350-DM22-RP1-Legendary-Jashin/Dm22rp1-t15.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dm22-rp1-t15",
+     "path": "350 DM22-RP1 Legendary Jashin/Dm22rp1-t15.png",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.17963497,
+       0.86040268,
+       0.39961575
+      ],
+      "focal_point": [
+       0.5,
+       0.37944285
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm22rp1-T15.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm22rp1-T15.jpg",
+     "id": "dm22rp1-T15",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.07076923,
+       0.17951542,
+       0.86,
+       0.39977974
+      ],
+      "focal_point": [
+       0.50076923,
+       0.37940529
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "modern-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dm22rp1/dm22rp1-T15.webp",
+     "id": "dm22rp1-T15",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "modern-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/8/8a/Dm22rp1-t15.jpg/revision/latest",
+     "file": "dm22rp1-t15.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dm22-rp1-t15",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "U",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dm22rp1-T15",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/350-DM22-RP1-Legendary-Jashin/Dm22rp1-t15.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/350-DM22-RP1-Legendary-Jashin/Dm22rp1-t15.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "width": 745,
+     "height": 1041
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm22rp1-T15.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm22rp1-T15.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "gamazo"
+  },
+  {
+   "id": "dm22-rp2-t15f",
+   "game": "ocg",
+   "card": "ocg:primal-giant",
+   "set": "dm22-rp2",
+   "lang": "ja",
+   "rarity": "Uncommon",
+   "artist": "champi",
+   "flavor": {
+    "ja": {
+     "value": "巨人の三つの目はとこしえの時代から超獣世界をにらみ続けている。",
+     "status": "official"
+    },
+    "en": {
+     "value": "The three eyes of the giant have been glaring at the world of super creatures since the eternal era.",
+     "status": "community"
+    }
+   },
+   "number": "T15F/TF20",
+   "variant": "ft|15",
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/355-DM22-RP2-Dragon-Emperor-of-Booming-Flame/Dm22rp2-tf15.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/355-DM22-RP2-Dragon-Emperor-of-Booming-Flame/Dm22rp2-tf15.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dm22-rp2-t15f",
+     "path": "355 DM22-RP2 Dragon Emperor of Booming Flame/Dm22rp2-tf15.png",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.17963497,
+       0.86040268,
+       0.39961575
+      ],
+      "focal_point": [
+       0.5,
+       0.37944285
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/f/f4/Dm22rp2-tf15.jpg/revision/latest",
+     "file": "dm22rp2-tf15.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dm22-rp2-t15f",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "U",
+    "source": {
+     "url": "https://duelmasters.fandom.com/wiki/Primal_Giant",
+     "revid": 717082,
+     "licence": "CC-BY-SA",
+     "retrieved": "2026-12-26",
+     "credit": "Duel Masters Wiki rarity \"Uncommon\", read as U (4486 of 4532 printings with that rarity have U on Takara Tomy); Takara Tomy lists no code for this printing"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/355-DM22-RP2-Dragon-Emperor-of-Booming-Flame/Dm22rp2-tf15.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/355-DM22-RP2-Dragon-Emperor-of-Booming-Flame/Dm22rp2-tf15.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "width": 745,
+     "height": 1041
+    },
+    "ja": {
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/f/f4/Dm22rp2-tf15.jpg/revision/latest",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "width": 650,
+     "height": 908
+    }
+   },
+   "illustrator": "champi"
+  },
+  {
+   "id": "dm22-rp2-t15",
+   "game": "ocg",
+   "card": "ocg:primal-giant",
+   "set": "dm22-rp2",
+   "lang": "ja",
+   "rarity": "Uncommon",
+   "artist": "champi",
+   "flavor": {
+    "ja": {
+     "value": "巨人の三つの目はとこしえの時代から超獣世界をにらみ続けている。",
+     "status": "official"
+    },
+    "en": {
+     "value": "The three eyes of the giant have been glaring at the world of super creatures since the eternal era.",
+     "status": "community"
+    }
+   },
+   "number": "T15/T20",
+   "variant": "t|15",
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/355-DM22-RP2-Dragon-Emperor-of-Booming-Flame/Dm22rp2-t15.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/355-DM22-RP2-Dragon-Emperor-of-Booming-Flame/Dm22rp2-t15.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dm22-rp2-t15",
+     "path": "355 DM22-RP2 Dragon Emperor of Booming Flame/Dm22rp2-t15.png",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.17963497,
+       0.86040268,
+       0.39961575
+      ],
+      "focal_point": [
+       0.5,
+       0.37944285
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm22rp2-T15.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm22rp2-T15.jpg",
+     "id": "dm22rp2-T15",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.07076923,
+       0.17951542,
+       0.86,
+       0.39977974
+      ],
+      "focal_point": [
+       0.50076923,
+       0.37940529
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "modern-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dm22rp2/dm22rp2-T15.webp",
+     "id": "dm22rp2-T15",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "modern-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/0/07/Dm22rp2-t15.jpg/revision/latest",
+     "file": "dm22rp2-t15.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dm22-rp2-t15",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "U",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dm22rp2-T15",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/355-DM22-RP2-Dragon-Emperor-of-Booming-Flame/Dm22rp2-t15.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/355-DM22-RP2-Dragon-Emperor-of-Booming-Flame/Dm22rp2-t15.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "width": 745,
+     "height": 1041
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm22rp2-T15.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm22rp2-T15.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "champi"
+  },
+  {
+   "id": "dm24-ex4-079",
+   "game": "ocg",
+   "card": "ocg:primal-giant",
+   "set": "dm24-ex4",
+   "lang": "ja",
+   "rarity": "Uncommon",
+   "artist": "Gamazo",
+   "flavor": {
+    "ja": {
+     "value": "アカシック・タレスが、超獣を使役できる存在の可能性に気が付いたことが、「フォージ計画」の始まりとなった。ーミスティ・レポート 第八十九章『フォージ計画について』より",
+     "status": "official"
+    },
+    "en": {
+     "value": "\"The moment Akashic Thales realized the possibility of an entity capable of commanding Super Creatures marked the beginning of the 'Forge Project'.\" —From Misty Report, Chapter 89: 'About the Forge Project'",
+     "status": "community"
+    }
+   },
+   "number": "79/100",
+   "variant": "|79",
+   "images": [
+    {
+     "kind": "generated-translation",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm24-ex4/full/dm24-ex4-079-6996b0af.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm24-ex4/thumb/dm24-ex4-079-6996b0af.webp",
+     "width": 1300,
+     "height": 1816,
+     "rights": "third-party, hosted",
+     "source": "Duel Surfer translation",
+     "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+     "embeddable": true,
+     "printing": "dm24-ex4-079",
+     "generated": {
+      "by": "duelsurfer-generated",
+      "method": "Duel Surfer: Japanese text removed, English set from DM API",
+      "date": "2026-12-26",
+      "from": null,
+      "fromNote": "Japanese card picture; no source address recorded",
+      "decision": "0066",
+      "issue": 362,
+      "text": [
+       {
+        "status": "community",
+        "sources": []
+       }
+      ],
+      "aiPlate": false,
+      "rightsNote": "Card art belongs to Takara Tomy, Wizards of the Coast and Shogakukan. English lettering by Duel Surfer. Taken down on request.",
+      "approvedBy": "Duel Surfer"
+     },
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm24-ex4/tile/dm24-ex4-079-6996b0af.webp",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Surfer translation",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/431-DM24-EX4-NIJISANJI-Collab-Masters-Virtual-Duelist/Dm24ex4-79.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/431-DM24-EX4-NIJISANJI-Collab-Masters-Virtual-Duelist/Dm24ex4-79.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dm24-ex4-079",
+     "path": "431 DM24-EX4 NIJISANJI Collab Masters - Virtual Duelist/Dm24ex4-79.png",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.17963497,
+       0.86040268,
+       0.39961575
+      ],
+      "focal_point": [
+       0.5,
+       0.37944285
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm24ex4-079.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm24ex4-079.jpg",
+     "id": "dm24ex4-079",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.07076923,
+       0.17951542,
+       0.86,
+       0.39977974
+      ],
+      "focal_point": [
+       0.50076923,
+       0.37940529
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "modern-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dm24ex4/dm24ex4-079.webp",
+     "id": "dm24ex4-079",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "modern-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/3/32/Dm24ex4-79.jpg/revision/latest",
+     "file": "dm24ex4-79.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dm24-ex4-079",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "U",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dm24ex4-079",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm24-ex4/full/dm24-ex4-079-6996b0af.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm24-ex4/tile/dm24-ex4-079-6996b0af.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm24-ex4/thumb/dm24-ex4-079-6996b0af.webp",
+     "kind": "generated-translation",
+     "lang": "en",
+     "source": "Duel Surfer translation",
+     "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+     "width": 1300,
+     "height": 1816
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm24ex4-079.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm24ex4-079.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "gamazo"
+  },
+  {
+   "id": "dm24-ex4-pr39",
+   "game": "ocg",
+   "card": "ocg:primal-giant",
+   "set": "dm24-ex4",
+   "lang": "ja",
+   "rarity": "Uncommon",
+   "artist": "Piotr Foksowicz",
+   "flavor": {
+    "ja": {
+     "value": "アカシック・タレスが、超獣を使役できる存在の可能性に気が付いたことが、「フォージ計画」の始まりとなった。ーミスティ・レポート 第八十九章『フォージ計画について』より",
+     "status": "official"
+    },
+    "en": {
+     "value": "\"The moment Akashic Thales realized the possibility of an entity capable of commanding Super Creatures marked the beginning of the 'Forge Project'.\" —From Misty Report, Chapter 89: 'About the Forge Project'",
+     "status": "community"
+    }
+   },
+   "number": "PR39/PR60",
+   "variant": "pr|39",
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/431-DM24-EX4-NIJISANJI-Collab-Masters-Virtual-Duelist/Dm24ex4-pr39.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/431-DM24-EX4-NIJISANJI-Collab-Masters-Virtual-Duelist/Dm24ex4-pr39.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dm24-ex4-pr39",
+     "path": "431 DM24-EX4 NIJISANJI Collab Masters - Virtual Duelist/Dm24ex4-pr39.png",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.17963497,
+       0.86040268,
+       0.39961575
+      ],
+      "focal_point": [
+       0.5,
+       0.37944285
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/c/c4/Dm24ex4-pr39.jpg/revision/latest",
+     "file": "dm24ex4-pr39.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dm24-ex4-pr39",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "U",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dm24ex4-PR039",
+     "licence": "Publisher reference; card names, numbers and rarity labels only",
+     "retrieved": "2026-11-06",
+     "credit": "Takara Tomy card page, matched by name, set and number"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/431-DM24-EX4-NIJISANJI-Collab-Masters-Virtual-Duelist/Dm24ex4-pr39.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/431-DM24-EX4-NIJISANJI-Collab-Masters-Virtual-Duelist/Dm24ex4-pr39.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "width": 745,
+     "height": 1041
+    },
+    "ja": {
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/c/c4/Dm24ex4-pr39.jpg/revision/latest",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "width": 650,
+     "height": 908
+    }
+   },
+   "illustrator": "piotr-foksowicz"
+  },
+  {
+   "id": "dm25-rp3-sp5",
+   "game": "ocg",
+   "card": "ocg:primal-giant",
+   "set": "dm25-rp3",
+   "lang": "ja",
+   "rarity": "Uncommon",
+   "artist": "champi",
+   "flavor": {},
+   "number": "SP5/SP5",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/445-DM25-RP3-Jashin-Versus-Jioh-Beyond-the-Time/Dm25rp3-sp5.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/445-DM25-RP3-Jashin-Versus-Jioh-Beyond-the-Time/Dm25rp3-sp5.webp",
+     "width": 745,
+     "height": 1042,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dm25-rp3-sp5",
+     "path": "445 DM25-RP3 Jashin Versus Jioh ~Beyond the Time~/Dm25rp3-sp5.png",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.17963497,
+       0.86040268,
+       0.39961575
+      ],
+      "focal_point": [
+       0.5,
+       0.37944285
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm25rp3-SP5.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm25rp3-SP5.jpg",
+     "id": "dm25rp3-SP5",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.07076923,
+       0.17951542,
+       0.86,
+       0.39977974
+      ],
+      "focal_point": [
+       0.50076923,
+       0.37940529
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "modern-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dm25rp3/dm25rp3-SP5.webp",
+     "id": "dm25rp3-SP5",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "modern-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/5/53/Dm25rp3-sp5.jpg/revision/latest",
+     "file": "dm25rp3-sp5.jpg",
+     "width": 650,
+     "height": 909,
+     "rights": "third-party, linked",
+     "printing": "dm25-rp3-sp5",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "U",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dm25rp3-SP5",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/445-DM25-RP3-Jashin-Versus-Jioh-Beyond-the-Time/Dm25rp3-sp5.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/445-DM25-RP3-Jashin-Versus-Jioh-Beyond-the-Time/Dm25rp3-sp5.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "width": 745,
+     "height": 1042
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm25rp3-SP5.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm25rp3-SP5.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "champi"
+  },
+  {
+   "id": "dm26-sd1-q13",
+   "game": "ocg",
+   "card": "ocg:primal-giant",
+   "set": "dm26-sd1",
+   "lang": "ja",
+   "rarity": "Uncommon",
+   "artist": "otumami",
+   "flavor": {
+    "ja": {
+     "value": "巨大ジャイアントが出るまでの時間を稼ぐのがとこしえの超人やキャディの役割。相手がやりたいことを妨害して、その隙にゴルファンタジスタで制圧するのだ!",
+     "status": "official"
+    },
+    "en": {
+     "value": "Primal Giant and Caddy buy time until the Giant comes out. They disrupt what your opponent wants to do, giving you the opening to take control with Golfantista!",
+     "status": "community"
+    }
+   },
+   "number": "q13/14",
+   "variant": "q|13",
+   "images": [
+    {
+     "kind": "generated-translation",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm26-sd1/full/dm26-sd1-q13-a06d890e.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm26-sd1/thumb/dm26-sd1-q13-a06d890e.webp",
+     "width": 1300,
+     "height": 1816,
+     "rights": "third-party, hosted",
+     "source": "Duel Surfer translation",
+     "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+     "embeddable": true,
+     "printing": "dm26-sd1-q13",
+     "generated": {
+      "by": "duelsurfer-generated",
+      "method": "Duel Surfer: Japanese text removed, English set from DM API",
+      "date": "2026-12-26",
+      "from": null,
+      "fromNote": "Japanese card picture; no source address recorded",
+      "decision": "0066",
+      "issue": 362,
+      "text": [
+       {
+        "status": "community",
+        "sources": []
+       }
+      ],
+      "aiPlate": false,
+      "rightsNote": "Card art belongs to Takara Tomy, Wizards of the Coast and Shogakukan. English lettering by Duel Surfer. Taken down on request.",
+      "approvedBy": "Duel Surfer"
+     },
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm26-sd1/tile/dm26-sd1-q13-a06d890e.webp",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Surfer translation",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/457-DM26-SD1-Doki-Doki-Tsuyoi-Decks-25-of-Royal-Roads/Dm26sd1q-13.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/457-DM26-SD1-Doki-Doki-Tsuyoi-Decks-25-of-Royal-Roads/Dm26sd1q-13.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dm26-sd1-q13",
+     "path": "457 DM26-SD1 Doki Doki Tsuyoi Decks - 25 of Royal Roads/Dm26sd1q-13.png",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.17963497,
+       0.86040268,
+       0.39961575
+      ],
+      "focal_point": [
+       0.5,
+       0.37944285
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm26sd1-q013.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm26sd1-q013.jpg",
+     "id": "dm26sd1-q013",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.07076923,
+       0.17951542,
+       0.86,
+       0.39977974
+      ],
+      "focal_point": [
+       0.50076923,
+       0.37940529
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "modern-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dm26sd1/dm26sd1-q013.webp",
+     "id": "dm26sd1-q013",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "modern-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/4/48/Dm26sd1q-13.jpg/revision/latest",
+     "file": "dm26sd1q-13.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dm26-sd1-q13",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "U",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dm26sd1-q013",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm26-sd1/full/dm26-sd1-q13-a06d890e.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm26-sd1/tile/dm26-sd1-q13-a06d890e.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm26-sd1/thumb/dm26-sd1-q13-a06d890e.webp",
+     "kind": "generated-translation",
+     "lang": "en",
+     "source": "Duel Surfer translation",
+     "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+     "width": 1300,
+     "height": 1816
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm26sd1-q013.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm26sd1-q013.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "otumami"
+  },
+  {
+   "id": "dm26-sd1-v11",
+   "game": "ocg",
+   "card": "ocg:primal-giant",
+   "set": "dm26-sd1",
+   "lang": "ja",
+   "rarity": "Uncommon",
+   "artist": "otumami",
+   "flavor": {
+    "ja": {
+     "value": "1マナのカードだけじゃなく、マナをアンタップしたり、自分でマナを生み出せるカードも手札を減らすのに大活躍だ!",
+     "status": "official"
+    },
+    "en": {
+     "value": "Not just the 1-mana cards, but cards that untap mana or generate your own mana are also great for reducing your hand size!",
+     "status": "community"
+    }
+   },
+   "number": "v11/12",
+   "variant": "v|11",
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/457-DM26-SD1-Doki-Doki-Tsuyoi-Decks-25-of-Royal-Roads/Dm26sd1v-11.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/457-DM26-SD1-Doki-Doki-Tsuyoi-Decks-25-of-Royal-Roads/Dm26sd1v-11.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dm26-sd1-v11",
+     "path": "457 DM26-SD1 Doki Doki Tsuyoi Decks - 25 of Royal Roads/Dm26sd1v-11.png",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.17963497,
+       0.86040268,
+       0.39961575
+      ],
+      "focal_point": [
+       0.5,
+       0.37944285
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/7/78/Dm26sd1v-11.jpg/revision/latest",
+     "file": "dm26sd1v-11.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dm26-sd1-v11",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "U",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dm26sd1-v011",
+     "licence": "Publisher reference; card names, numbers and rarity labels only",
+     "retrieved": "2026-11-06",
+     "credit": "Takara Tomy card page, matched by name, set and number"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/457-DM26-SD1-Doki-Doki-Tsuyoi-Decks-25-of-Royal-Roads/Dm26sd1v-11.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/457-DM26-SD1-Doki-Doki-Tsuyoi-Decks-25-of-Royal-Roads/Dm26sd1v-11.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "width": 745,
+     "height": 1041
+    },
+    "ja": {
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/7/78/Dm26sd1v-11.jpg/revision/latest",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "width": 650,
+     "height": 908
+    }
+   },
+   "illustrator": "otumami"
+  },
+  {
+   "id": "dm26-sd1-y9",
+   "game": "ocg",
+   "card": "ocg:primal-giant",
+   "set": "dm26-sd1",
+   "lang": "ja",
+   "rarity": "Uncommon",
+   "artist": "otumami",
+   "flavor": {
+    "ja": {
+     "value": "G・ストライクは貴重な防御手段! 相手のまだ攻撃していないクリーチャーを選んで攻撃を止めて、次のターンに反撃するのだ!!",
+     "status": "official"
+    },
+    "en": {
+     "value": "Guard Strike is a valuable defensive tool! Choose an opponent's creature that hasn't attacked yet, stop its attack, and counterattack on your next turn!!",
+     "status": "community"
+    }
+   },
+   "number": "y9/11",
+   "variant": "y|9",
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/457-DM26-SD1-Doki-Doki-Tsuyoi-Decks-25-of-Royal-Roads/Dm26sd1y-9.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/457-DM26-SD1-Doki-Doki-Tsuyoi-Decks-25-of-Royal-Roads/Dm26sd1y-9.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dm26-sd1-y9",
+     "path": "457 DM26-SD1 Doki Doki Tsuyoi Decks - 25 of Royal Roads/Dm26sd1y-9.png",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.17963497,
+       0.86040268,
+       0.39961575
+      ],
+      "focal_point": [
+       0.5,
+       0.37944285
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/c/cd/Dm26sd1y-9.jpg/revision/latest",
+     "file": "dm26sd1y-9.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dm26-sd1-y9",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "U",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dm26sd1-y009",
+     "licence": "Publisher reference; card names, numbers and rarity labels only",
+     "retrieved": "2026-11-06",
+     "credit": "Takara Tomy card page, matched by name, set and number"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/457-DM26-SD1-Doki-Doki-Tsuyoi-Decks-25-of-Royal-Roads/Dm26sd1y-9.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/457-DM26-SD1-Doki-Doki-Tsuyoi-Decks-25-of-Royal-Roads/Dm26sd1y-9.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "width": 745,
+     "height": 1041
+    },
+    "ja": {
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/c/cd/Dm26sd1y-9.jpg/revision/latest",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "width": 650,
+     "height": 908
+    }
+   },
+   "illustrator": "otumami"
+  },
+  {
+   "id": "dmart絆-1-fabulous-art-kizuna-duema-x-magic-the-gathering-invitation-to-dominaria-007",
+   "game": "ocg",
+   "card": "ocg:primal-giant",
+   "set": "dmart絆-1-fabulous-art-kizuna-duema-x-magic-the-gathering-invitation-to-dominaria",
+   "lang": "ja",
+   "rarity": "Uncommon",
+   "artist": "otumami",
+   "flavor": {
+    "ja": {
+     "value": "岩肌の苔を落としたなら、爪を剥いで贖いとする。",
+     "status": "official"
+    },
+    "en": {
+     "value": "\"If you knock the moss off the rock surface, tear off your fingernails as atonement.\" ―The punishment of Primal Giant for intruders",
+     "status": "community"
+    }
+   },
+   "number": "7/7",
+   "variant": null,
+   "images": [
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/d/d3/Dmart%E7%B5%861-7.png/revision/latest",
+     "file": "dmart絆1-7.png",
+     "width": 448,
+     "height": 625,
+     "rights": "third-party, linked",
+     "printing": "dmart絆-1-fabulous-art-kizuna-duema-x-magic-the-gathering-invitation-to-dominaria-007",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "U",
+    "source": {
+     "url": "https://duelmasters.fandom.com/wiki/Primal_Giant",
+     "revid": 717082,
+     "licence": "CC-BY-SA",
+     "retrieved": "2026-12-26",
+     "credit": "Duel Masters Wiki rarity \"Uncommon\", read as U (4486 of 4532 printings with that rarity have U on Takara Tomy); Takara Tomy lists no code for this printing"
+    }
+   },
+   "face": {
+    "en": null,
+    "ja": {
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/d/d3/Dmart%E7%B5%861-7.png/revision/latest",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "width": 448,
+     "height": 625
+    }
+   },
+   "illustrator": "otumami"
+  },
+  {
+   "id": "promotional-p14-y20p78",
+   "game": "ocg",
+   "card": "ocg:primal-giant",
+   "set": "promotional",
+   "lang": "ja",
+   "rarity": "Uncommon",
+   "artist": "otumami",
+   "flavor": {
+    "ja": {
+     "value": "超獣世界の歴史をめぐる戦いに勝利するのは、「新世界」への移行を企むヴォルゼオス・バラモルドか!?",
+     "status": "official"
+    },
+    "en": {
+     "value": "\"Will the one who seeks to transition to the 'New World' Volzeos Balamord, emerge victorious in the battle over the history of the Super Creature World?!\"",
+     "status": "community"
+    }
+   },
+   "number": "P14/Y20",
+   "variant": "p|14",
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/213-Japanese-Promotional-Cards-Gallery-Year-16-20/Dm-p14-y20.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/213-Japanese-Promotional-Cards-Gallery-Year-16-20/Dm-p14-y20.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "promotional-p14-y20p78",
+     "path": "213 Japanese Promotional Cards Gallery (Year 16-20)/Dm-p14-y20.png",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "unknown"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/promoy20-014.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/promoy20-014.jpg",
+     "id": "promoy20-014",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Takara Tomy",
+      "frame": "unknown"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/promoy20/promoy20-014.webp",
+     "id": "promoy20-014",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "unknown"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/e/ec/Dm-p14-y20.jpg/revision/latest",
+     "file": "dm-p14-y20.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "promotional-p14-y20p78",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "unknown"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "U",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=promoy20-014",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/213-Japanese-Promotional-Cards-Gallery-Year-16-20/Dm-p14-y20.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/213-Japanese-Promotional-Cards-Gallery-Year-16-20/Dm-p14-y20.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "width": 745,
+     "height": 1041
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/promoy20-014.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/promoy20-014.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "otumami"
+  },
+  {
+   "id": "promotional-p78y20",
+   "game": "ocg",
+   "card": "ocg:primal-giant",
+   "set": "promotional",
+   "lang": "ja",
+   "rarity": "Uncommon",
+   "artist": "otumami",
+   "flavor": {
+    "ja": {
+     "value": "伸ばした腕は歴史をも超え、遥か彼方の不正を撃つ!",
+     "status": "official"
+    },
+    "en": {
+     "value": "\"The outstretched arm surpasses even history, striking down injustice from afar!\"",
+     "status": "community"
+    }
+   },
+   "number": "P78/Y20",
+   "variant": "p|78",
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/213-Japanese-Promotional-Cards-Gallery-Year-16-20/Dm-p78-y20.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/213-Japanese-Promotional-Cards-Gallery-Year-16-20/Dm-p78-y20.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "promotional-p78y20",
+     "path": "213 Japanese Promotional Cards Gallery (Year 16-20)/Dm-p78-y20.png",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "unknown"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/3/35/Dm-p78-y20.jpg/revision/latest",
+     "file": "dm-p78-y20.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "promotional-p78y20",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "unknown"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "U",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=promoy20-078",
+     "licence": "Publisher reference; card names, numbers and rarity labels only",
+     "retrieved": "2026-11-06",
+     "credit": "Takara Tomy card page, matched by name, set and number"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/213-Japanese-Promotional-Cards-Gallery-Year-16-20/Dm-p78-y20.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/213-Japanese-Promotional-Cards-Gallery-Year-16-20/Dm-p78-y20.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "width": 745,
+     "height": 1041
+    },
+    "ja": {
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/3/35/Dm-p78-y20.jpg/revision/latest",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "width": 650,
+     "height": 908
+    }
+   },
+   "illustrator": "otumami"
+  },
+  {
+   "id": "promotional-p31y23",
+   "game": "ocg",
+   "card": "ocg:primal-giant",
+   "set": "promotional",
+   "lang": "ja",
+   "rarity": "Uncommon",
+   "artist": "otumami",
+   "flavor": {
+    "ja": {
+     "value": "とこしえからの変わらぬ強さを君に!",
+     "status": "official"
+    },
+    "en": {
+     "value": "\"Granting you the unchanging strength from eternity!\"",
+     "status": "community"
+    }
+   },
+   "number": "P31/Y23",
+   "variant": "p|31",
+   "images": [
+    {
+     "kind": "generated-translation",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/promotional/full/promotional-p31y23-b16a6d05.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/promotional/thumb/promotional-p31y23-b16a6d05.webp",
+     "width": 1300,
+     "height": 1816,
+     "rights": "third-party, hosted",
+     "source": "Duel Surfer translation",
+     "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+     "embeddable": true,
+     "printing": "promotional-p31y23",
+     "generated": {
+      "by": "duelsurfer-generated",
+      "method": "Duel Surfer: Japanese text removed, English set from DM API",
+      "date": "2026-12-26",
+      "from": null,
+      "fromNote": "Japanese card picture; no source address recorded",
+      "decision": "0066",
+      "issue": 362,
+      "text": [
+       {
+        "status": "community",
+        "sources": []
+       }
+      ],
+      "aiPlate": false,
+      "rightsNote": "Card art belongs to Takara Tomy, Wizards of the Coast and Shogakukan. English lettering by Duel Surfer. Taken down on request.",
+      "approvedBy": "Duel Surfer"
+     },
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/promotional/tile/promotional-p31y23-b16a6d05.webp",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Surfer translation",
+      "frame": "unknown"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/331-Japanese-Promotional-Cards-Gallery-Year-21-25/Dm-p31-y23.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/331-Japanese-Promotional-Cards-Gallery-Year-21-25/Dm-p31-y23.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "promotional-p31y23",
+     "path": "331 Japanese Promotional Cards Gallery (Year 21-25)/Dm-p31-y23.png",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "unknown"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/408-1-BOX-Thank-You-Pack-DM24-RP2/Dm-p31-y23.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/408-1-BOX-Thank-You-Pack-DM24-RP2/Dm-p31-y23.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "promotional-p31y23",
+     "path": "408 1 BOX Thank You Pack (DM24-RP2)/Dm-p31-y23.png",
+     "alternate": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "unknown"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/promoy23-031.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/promoy23-031.jpg",
+     "id": "promoy23-031",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Takara Tomy",
+      "frame": "unknown"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/promoy23/promoy23-031.webp",
+     "id": "promoy23-031",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "unknown"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/4/45/Dm-p31-y23.jpg/revision/latest",
+     "file": "dm-p31-y23.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "promotional-p31y23",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "unknown"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "U",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=promoy23-031",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/promotional/full/promotional-p31y23-b16a6d05.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/promotional/tile/promotional-p31y23-b16a6d05.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/promotional/thumb/promotional-p31y23-b16a6d05.webp",
+     "kind": "generated-translation",
+     "lang": "en",
+     "source": "Duel Surfer translation",
+     "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+     "width": 1300,
+     "height": 1816
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/promoy23-031.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/promoy23-031.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "otumami"
+  },
+  {
+   "id": "promotional-p102y25",
+   "game": "ocg",
+   "card": "ocg:primal-giant",
+   "set": "promotional",
+   "lang": "ja",
+   "rarity": "Uncommon",
+   "artist": "otumami",
+   "flavor": {
+    "ja": {
+     "value": "その邪悪に出会ったとき、すべての決闘者が震えた。",
+     "status": "official"
+    }
+   },
+   "number": "P102/Y25",
+   "variant": "p|102",
+   "images": [],
+   "rarity_code": {
+    "value": "U",
+    "source": {
+     "url": "https://duelmasters.fandom.com/wiki/Primal_Giant",
+     "revid": 717082,
+     "licence": "CC-BY-SA",
+     "retrieved": "2026-12-26",
+     "credit": "Duel Masters Wiki rarity \"Uncommon\", read as U (4486 of 4532 printings with that rarity have U on Takara Tomy); Takara Tomy lists no code for this printing"
+    }
+   },
+   "face": {
+    "en": null,
+    "ja": null
+   },
+   "illustrator": "otumami"
+  }
+ ],
+ "related": [],
+ "tags": [
+  "OCG",
+  "OCG Only",
+  "Anywhere",
+  "Mana Feed",
+  "Anti-For No Cost",
+  "Landing Replacement Effect"
+ ],
+ "images": [
+  {
+   "kind": "official-scan",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/d/d3/Dmart%E7%B5%861-7.png/revision/latest",
+   "file": "dmart絆1-7.png",
+   "width": 448,
+   "height": 625,
+   "rights": "third-party, linked",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Masters Wiki",
+    "frame": "unknown"
+   },
+   "orientation": "portrait"
+  },
+  {
+   "kind": "artwork",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/6/6e/Primal_Giant_artwork.jpg/revision/latest",
+   "file": "Primal Giant artwork.jpg",
+   "width": 898,
+   "height": 964,
+   "rights": "third-party, linked",
+   "credit": "Artwork by Otumami",
+   "art_crop": {
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "focal_point": [
+     0.5,
+     0.5
+    ],
+    "status": "artwork",
+    "source": "Duel Masters Wiki",
+    "frame": "artwork"
+   },
+   "orientation": "portrait"
+  },
+  {
+   "kind": "artwork",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/4/4a/Primal_Giant_DM24-EX4_artwork.jpg/revision/latest",
+   "file": "Primal Giant DM24-EX4 artwork.jpg",
+   "width": 1000,
+   "height": 1004,
+   "rights": "third-party, linked",
+   "credit": "Artwork by Gamazo",
+   "art_crop": {
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "focal_point": [
+     0.5,
+     0.5
+    ],
+    "status": "artwork",
+    "source": "Duel Masters Wiki",
+    "frame": "artwork"
+   },
+   "orientation": "portrait"
+  },
+  {
+   "kind": "artwork",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/8/80/Primal_Giant_%28DMART%29_artwork.jpg/revision/latest",
+   "file": "Primal Giant (DMART) artwork.jpg",
+   "width": 640,
+   "height": 571,
+   "rights": "third-party, linked",
+   "credit": "Artwork by Piotr Foksowicz",
+   "art_crop": {
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "focal_point": [
+     0.5,
+     0.5
+    ],
+    "status": "artwork",
+    "source": "Duel Masters Wiki",
+    "frame": "artwork"
+   },
+   "orientation": "landscape"
+  }
+ ],
+ "source": {
+  "url": "https://duelmasters.fandom.com/wiki/Primal_Giant",
+  "revid": 717082,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26"
+ },
+ "aliases": [
+  {
+   "value": "とっとこしえ太郎",
+   "lang": "ja",
+   "source": {
+    "url": "https://dmwiki.net/%E4%BF%97%E7%A7%B0%E4%B8%80%E8%A6%A7",
+    "revid": null,
+    "licence": "none stated; nicknames only, no text copied",
+    "retrieved": "2026-12-26",
+    "credit": "デュエル・マスターズ Wiki (dmwiki.net) contributors"
+   }
+  }
+ ],
+ "frame_classification": {
+  "status": "draft",
+  "method": "card-type-and-printing-date-v1",
+  "types": [
+   "modern-creature",
+   "unknown"
+  ],
+  "printings": {
+   "dmrp-17-025": "modern-creature",
+   "dm22-rp1-tf15": "modern-creature",
+   "dm22-rp1-t15": "modern-creature",
+   "dm22-rp2-t15f": "modern-creature",
+   "dm22-rp2-t15": "modern-creature",
+   "dm24-ex4-079": "modern-creature",
+   "dm24-ex4-pr39": "modern-creature",
+   "dm25-rp3-sp5": "modern-creature",
+   "dm26-sd1-q13": "modern-creature",
+   "dm26-sd1-v11": "modern-creature",
+   "dm26-sd1-y9": "modern-creature",
+   "dmart絆-1-fabulous-art-kizuna-duema-x-magic-the-gathering-invitation-to-dominaria-007": "modern-creature",
+   "promotional-p14-y20p78": "unknown",
+   "promotional-p78y20": "unknown",
+   "promotional-p31y23": "unknown",
+   "promotional-p102y25": "unknown"
+  }
+ },
+ "layout": "portrait",
+ "layout_basis": "image",
+ "face": {
+  "img": {
+   "kind": "generated-translation",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm24-ex4/full/dm24-ex4-079-6996b0af.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm24-ex4/thumb/dm24-ex4-079-6996b0af.webp",
+   "width": 1300,
+   "height": 1816,
+   "rights": "third-party, hosted",
+   "source": "Duel Surfer translation",
+   "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+   "embeddable": true,
+   "printing": "dm24-ex4-079",
+   "generated": {
+    "by": "duelsurfer-generated",
+    "method": "Duel Surfer: Japanese text removed, English set from DM API",
+    "date": "2026-12-26",
+    "from": null,
+    "fromNote": "Japanese card picture; no source address recorded",
+    "decision": "0066",
+    "issue": 362,
+    "text": [
+     {
+      "status": "community",
+      "sources": []
+     }
+    ],
+    "aiPlate": false,
+    "rightsNote": "Card art belongs to Takara Tomy, Wizards of the Coast and Shogakukan. English lettering by Duel Surfer. Taken down on request.",
+    "approvedBy": "Duel Surfer"
+   },
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm24-ex4/tile/dm24-ex4-079-6996b0af.webp",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Surfer translation",
+    "frame": "modern-creature"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "generated-translation",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm24-ex4/full/dm24-ex4-079-6996b0af.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm24-ex4/thumb/dm24-ex4-079-6996b0af.webp",
+   "width": 1300,
+   "height": 1816,
+   "rights": "third-party, hosted",
+   "source": "Duel Surfer translation",
+   "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+   "embeddable": true,
+   "printing": "dm24-ex4-079",
+   "generated": {
+    "by": "duelsurfer-generated",
+    "method": "Duel Surfer: Japanese text removed, English set from DM API",
+    "date": "2026-12-26",
+    "from": null,
+    "fromNote": "Japanese card picture; no source address recorded",
+    "decision": "0066",
+    "issue": 362,
+    "text": [
+     {
+      "status": "community",
+      "sources": []
+     }
+    ],
+    "aiPlate": false,
+    "rightsNote": "Card art belongs to Takara Tomy, Wizards of the Coast and Shogakukan. English lettering by Duel Surfer. Taken down on request.",
+    "approvedBy": "Duel Surfer"
+   },
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm24-ex4/tile/dm24-ex4-079-6996b0af.webp",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Surfer translation",
+    "frame": "modern-creature"
+   },
+   "orientation": "portrait"
+  },
+  "ja": {
+   "kind": "official-scan",
+   "lang": "ja",
+   "host": "dm.takaratomy.co.jp",
+   "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm26sd1-q013.jpg",
+   "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm26sd1-q013.jpg",
+   "id": "dm26sd1-q013",
+   "source": "Takara Tomy",
+   "credit": "Takara Tomy",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": [
+     0.07076923,
+     0.17951542,
+     0.86,
+     0.39977974
+    ],
+    "focal_point": [
+     0.50076923,
+     0.37940529
+    ],
+    "status": "default",
+    "source": "Takara Tomy",
+    "frame": "modern-creature"
+   }
+  },
+  "rarity": "Uncommon",
+  "foil": "none",
+  "lazy": false,
+  "printing": "dm24-ex4-079",
+  "jaPrinting": "dm26-sd1-q13"
+ },
+ "rulings": [
+  {
+   "id": "49422",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/49422/",
+   "date": "2026-09-18",
+   "verdict": "no",
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": 2,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "No. 《Spiner, Shock Doctor》 never entered the battle zone, so its Super Shield Trigger ability granted by 《Seven's Gate Zadan, Demon King》 did not trigger.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "《七王を統べる者 魔王ザダン》の「出た時または攻撃する時」の能力で、自分の墓地から《撃髄医 スパイナー》を召喚する際、相手の《とこしえの超人》の置換効果「相手が自身の手札以外からカードを出す時、かわりにマナゾーンに置く」によって、出すかわりにマナゾーンに置きました。\nこの場合でも、その「スーパー・S・トリガー」能力(このクリーチャーが出た時、コスト４以下のクリーチャーを好きな数、自分の墓地から出す)だけ使えますか？",
+    "en": {
+     "value": "When 《Seven's Gate Zadan, Demon King》's \"when this creature enters the battle zone or attacks\" ability summons 《Spiner, Shock Doctor》 from your graveyard, the opponent's 《Primal Giant》 replacement effect \"When your opponent puts a card into the battle zone from somewhere other than their hand, put it into the mana zone instead\" put it into the mana zone instead of putting it into the battle zone.\nEven in this case, can you still use only its \"Super Shield Trigger\" ability (when this creature enters the battle zone, put any number of creatures with cost 4 or less from your graveyard into the battle zone)?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "いいえ、使えません。\n墓地から実行した《撃髄医 スパイナー》がバトルゾーンに出ていないため、《七王を統べる者 魔王ザダン》の能力で与えられていた「スーパー・S・トリガー」能力もトリガーしていません。",
+    "en": {
+     "value": "No, you cannot.\nBecause the 《Spiner, Shock Doctor》 that was to be put from the graveyard did not enter the battle zone, the \"Super Shield Trigger\" ability granted by 《Seven's Gate Zadan, Demon King》's ability did not trigger either.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:seven-s-gate-zadan-demon-king",
+    "ocg:spiner-shock-doctor",
+    "ocg:gyaia-ground-seal-dragon"
+   ]
+  },
+  {
+   "id": "49237",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/49237/",
+   "date": "2026-08-07",
+   "verdict": "yes",
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": 2,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "Yes, because the God was not actually put into the battle zone due to the replacement effect, you can draw 2 cards.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "自分は《野望の決闘》を唱えました。\n相手のクリーチャーを破壊して、墓地からゴッドをバトルゾーンに出す際、相手の《とこしえの超人》の「相手が自身の手札以外からカードを出す時、かわりにマナゾーンに置く」の置換効果によって、そのゴッドをバトルゾーンのかわりにマナゾーンに置きました。\nこの際、自分は「こうして出さなければ」の効果で、カードを２枚引けますか？",
+    "en": {
+     "value": "I cast 《Charisma of Ambition》.\nI destroyed my opponent's creature, and when putting a God from my graveyard into the battle zone, the replacement effect of my opponent's 《Primal Giant》, \"When your opponent puts a card from anywhere other than their hand, put it into the mana zone instead,\" put that God into the mana zone instead of the battle zone.\nIn this case, can I draw 2 cards with the \"If you don't put one this way\" effect?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "はい、実際にゴッドが出ていないため、カードを２枚引けます。\n「相手のクリーチャーを１体選び、破壊する。その選んだクリーチャーよりコストが小さいゴッドを１つ、自分の墓地から出してもよい」の効果処理を行い、ゴッドを出さないことにした場合や、ゴッドが出せなかった場合、「こうして出さなければ、カードを２枚引いてもよい」の効果でカードを２枚引けます。\n出そうとしたゴッドが、置換効果により結果として出なかった場合も同様です。",
+    "en": {
+     "value": "Yes. Since the God was not actually put into the battle zone, you can draw 2 cards.\nWhen you resolve the effect \"Choose 1 of your opponent's creatures and destroy it. You may put 1 God with a cost less than the chosen creature from your graveyard into the battle zone,\" if you decide not to put a God, or if you couldn't put a God, you can draw 2 cards with the effect \"If you don't put one this way, you may draw 2 cards.\"\nThe same applies when the God you tried to put ended up not being put because of a replacement effect.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:charisma-of-ambition"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《野望の決闘》",
+     "url": "https://dmwiki.net/%E3%80%8A%E9%87%8E%E6%9C%9B%E3%81%AE%E6%B1%BA%E9%97%98%E3%80%8B",
+     "by": "citation"
+    }
+   ]
+  },
+  {
+   "id": "48940",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/48940/",
+   "date": "2026-06-12",
+   "verdict": "yes",
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": 2,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "Yes. The summon from 《Victoryname Shuramaru》 is itself a replacement effect, and a second replacement effect from 《Primal Giant》 cannot be applied to that event.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "相手の《とこしえの超人》がバトルゾーンにいる状況です。\n自分の《熱血の名 修羅丸》の「パワー・ガチンコ・ジャッジ」でクリーチャーを召喚する際、この効果は置換効果なので、《とこしえの超人》の「かわりにマナゾーンに置く」効果の影響を受けずに出せますか？",
+    "en": {
+     "value": "The opponent's 《Primal Giant》 is in the battle zone. When I summon a creature with the \"Power Gachinko Judge\" of my 《Victoryname Shuramaru》, is this effect a replacement effect, so that it can be put out without being affected by the \"put it into the mana zone instead\" effect of 《Primal Giant》?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "はい、《とこしえの超人》の効果の影響を受けずに召喚し、出すことができます。\n《熱血の名 修羅丸》は「パワー・ガチンコ・ジャッジ」でクリーチャーを表向きにして勝った時、置換効果によってそのクリーチャーを山札の下に置くかわりに召喚します。\n置換効果を適用したイベントに対し、さらに別の置換効果は適用できないため、《とこしえの超人》の置換効果は適用できません。\n（総合ルール 101.5.）",
+    "en": {
+     "value": "Yes, it is summoned and put out without being affected by the effect of 《Primal Giant》.\nWhen 《Victoryname Shuramaru》 turns a creature face up with the \"Power Gachinko Judge\" and wins, it summons that creature instead of putting it on the bottom of the deck, through a replacement effect.\nAnother replacement effect cannot be applied to an event to which a replacement effect has already been applied, so the replacement effect of 《Primal Giant》 cannot be applied.\n(Comprehensive Rules 101.5.)",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:victoryname-shuramaru",
+    "ocg:gyaia-ground-seal-dragon",
+    "ocg:zorro-a-start-zenith-of-karma"
+   ]
+  },
+  {
+   "id": "48927",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/48927/",
+   "date": "2026-06-12",
+   "verdict": null,
+   "role": "similar",
+   "answer_short": {
+    "value": "The creature is put into the mana zone instead by the 《Gyaia, Ground Seal Dragon》 replacement effect, so the effect of putting a seal does nothing because no creature entered the battle zone.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "相手の《地封龍 ギャイア》がバトルゾーンにいる状況です。\n《不明な不透明 メモッタ》の「召喚によって出た時」の能力で、墓地から《天災 デドダム》のような「このクリーチャーが出た時」で始まる能力を持つクリーチャーを出す際、《地封龍 ギャイア》の「相手の「このクリーチャーが出た時」で始まる能力を持つクリーチャーが出る時」の置換効果はどうなりますか？",
+    "en": {
+     "value": "The opponent's 《Gyaia, Ground Seal Dragon》 is in the battle zone. When you use the \"when put into the battle zone by summoning\" ability of 《Memotta, Invincible Invisible》 to put a creature that has an ability starting with \"when this creature is put into the battle zone\", such as 《Deddam, Disaster》, from your graveyard, what happens with the replacement effect of 《Gyaia, Ground Seal Dragon》 that applies \"when your opponent's creature that has an ability starting with \"when this creature is put into the battle zone\" would be put into the battle zone\"?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "出そうとしたクリーチャーは《地封龍 ギャイア》の置換効果によってかわりにマナゾーンに置かれます。クリーチャーが出ないので、封印を付ける効果は何もしません。",
+    "en": {
+     "value": "The creature you tried to put into the battle zone is put into the mana zone instead, due to the replacement effect of 《Gyaia, Ground Seal Dragon》. Since no creature is put into the battle zone, the effect of putting a seal does nothing.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:gyaia-ground-seal-dragon",
+    "ocg:memotta-invincible-invisible",
+    "ocg:deddam-disaster"
+   ]
+  },
+  {
+   "id": "48915",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/48915/",
+   "date": "2026-06-12",
+   "verdict": null,
+   "role": "ref",
+   "answer_short": {
+    "value": "The opponent (owner of 《Zorro A Start, Zenith of \"Karma\"》) decides the order, regardless of the order in which the creatures were put into the hyperspatial zone.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "前の自分のターンに、相手の《「業流」の頂 ゾロ・ア・スタート》の置換効果で自分のクリーチャー２体が出るかわりに超次元ゾーンに置かれました。\n次の自分のターンのはじめに、この２体のクリーチャーを超次元ゾーンから出す順番はどうなりますか？",
+    "en": {
+     "value": "During my previous turn, two of my creatures were put into the hyperspatial zone instead of entering play, due to the replacement effect of my opponent's 《Zorro A Start, Zenith of \"Karma\"》.\nAt the start of my next turn, in what order are these two creatures put out from the hyperspatial zone?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "２体のクリーチャーを出す順番は《「業流」の頂 ゾロ・ア・スタート》の持ち主である相手が決めます。\nなお、この際、相手は超次元ゾーンに置かれた順番に関係なく出す順番を決められます。\n例えば、自分が前のターンに《天災 デドダム》を最初に超次元ゾーンに置き、次に《とこしえの超人》を置いていた場合でも、相手は《とこしえの超人》を先、《天災 デドダム》を後という順番で出せます。",
+    "en": {
+     "value": "The opponent, who is the owner of 《Zorro A Start, Zenith of \"Karma\"》, decides the order in which the two creatures are put out.\nIn this case, the opponent can decide the order regardless of the order in which they were put into the hyperspatial zone.\nFor example, even if on the previous turn you first put 《Deddam, Disaster》 into the hyperspatial zone and then put 《Primal Giant》, the opponent can put out 《Primal Giant》 first and 《Deddam, Disaster》 second.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:zorro-a-start-zenith-of-karma",
+    "ocg:deddam-disaster"
+   ]
+  },
+  {
+   "id": "48914",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/48914/",
+   "date": "2026-06-12",
+   "verdict": null,
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "Your creature is put into the mana zone instead by 《Primal Giant》, because the Zorro A Start delayed triggered ability is not a replacement effect, so other replacement effects still apply.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "相手の《「業流」の頂 ゾロ・ア・スタート》と《とこしえの超人》がバトルゾーンにいる状況です。\n自分は手札からクリーチャーを出し、《「業流」の頂 ゾロ・ア・スタート》の置換効果でかわりに超次元ゾーンに置きました。\n次の自分のターンのはじめに超次元ゾーンに置いたクリーチャーをバトルゾーンに出す際、処理はどうなりますか？",
+    "en": {
+     "value": "Your opponent has 《Zorro A Start, Zenith of \"Karma\"》 and 《Primal Giant》 in the battle zone.\nYou put a creature from your hand into the battle zone, and because of the replacement effect of 《Zorro A Start, Zenith of \"Karma\"》, it is put into the hyperspatial zone instead.\nAt the start of your next turn, when you put that creature from the hyperspatial zone into the battle zone, how is this resolved?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "超次元ゾーンから出す自分のクリーチャーは、相手の《とこしえの超人》の置換効果でかわりにマナゾーンに置かれます。\n《「業流」の頂 ゾロ・ア・スタート》の「次の相手のターンのはじめに、相手はそのクリーチャーを超次元ゾーンから出す」は遅延誘発型能力であり、この部分は置換効果として扱われません。\nそのため、この効果で超次元ゾーンからクリーチャーを出す際に、別の置換効果があればそれが適用されます。",
+    "en": {
+     "value": "Your creature that would come out of the hyperspatial zone is put into the mana zone instead, by the replacement effect of your opponent's 《Primal Giant》.\nThe part of 《Zorro A Start, Zenith of \"Karma\"》 that says \"at the start of the opponent's next turn, the opponent puts that creature from the hyperspatial zone into the battle zone\" is a delayed triggered ability, and this part is not treated as a replacement effect.\nTherefore, when a creature is put from the hyperspatial zone by this effect, any other replacement effect that exists will apply.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:zorro-a-start-zenith-of-karma"
+   ]
+  },
+  {
+   "id": "43348",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/43348/",
+   "date": "2026-06-11",
+   "verdict": null,
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "It enters the battle zone unaffected by 《Primal Giant》, because a replacement effect cannot be applied again to an event already modified by one (Fullcourse Giant's Mechraid).",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "相手の《とこしえの超人》がバトルゾーンにいる状況です。\n自分の《振舞の超人》の「このクリーチャーとのバトルによって相手クリーチャーが破壊される時、かわりに」の置換効果で「ジャイアント・メクレイド８」して、クリーチャーを召喚したりタマシードを使う場合、どうなりますか？",
+    "en": {
+     "value": "The opponent's 《Primal Giant》 is in the battle zone. If my 《Fullcourse Giant》 uses its replacement effect \"When an opponent's creature would be destroyed as a result of a battle with this creature, instead\" to perform \"Giant Mechraid 8\", and I summon a creature or cast a Tamaseed, what happens?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "「ジャイアント・メクレイド８」で実行したクリーチャーやタマシードは《とこしえの超人》の置換効果の影響を受けずにバトルゾーンに出ます。\n《振舞の超人》は置換効果によって「メクレイド」を行うため、その効果で召喚するクリーチャーや実行するタマシードも、置換効果によって実行され、バトルゾーンに出ます。\n置換効果を適用したイベントに対し、さらに別の置換効果は適用できないため、《とこしえの超人》の置換効果は適用できません。\n（総合ルール 101.5.）",
+    "en": {
+     "value": "The creature or Tamaseed put into play with \"Giant Mechraid 8\" enters the battle zone without being affected by the replacement effect of 《Primal Giant》.\n《Fullcourse Giant》 performs \"Mechraid\" through a replacement effect, so the creature it summons or the Tamaseed it uses through that effect is also put into play through the replacement effect and enters the battle zone.\nBecause another replacement effect cannot be applied to an event to which a replacement effect has already been applied, the replacement effect of 《Primal Giant》 cannot be applied.\n(Comprehensive Rules 101.5.)",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:fullcourse-giant"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《振舞の超人》",
+     "url": "https://dmwiki.net/%E3%80%8A%E6%8C%AF%E8%88%9E%E3%81%AE%E8%B6%85%E4%BA%BA%E3%80%8B",
+     "by": "similarity"
+    }
+   ]
+  },
+  {
+   "id": "48739",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/48739/",
+   "date": "2026-05-15",
+   "verdict": null,
+   "role": "ref",
+   "answer_short": {
+    "value": "No. The attacking creature is 《Redzone Formula, Overlordless Invasion》 on top, and its effect stops the opponent from using Guard Strike.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-09"
+   },
+   "q": {
+    "ja": "自分の《カチコミ入道 <バトライ.鬼>》が攻撃する時、《超神羅星アポロヌス・ドラゲリオン》と《覇帝なき侵略 レッドゾーンF》の「侵略」の使用宣言をしました。\n先に《超神羅星アポロヌス・ドラゲリオン》を《カチコミ入道 <バトライ.鬼>》の上に置いた後、その上に《覇帝なき侵略 レッドゾーンF》を重ね、その後《超神羅星アポロヌス・ドラゲリオン》の「メテオバーン」で相手のシールドをすべてブレイクしました。\nこの際、相手は「メテオバーン」によるブレイクで手札に加えたシールドの「Ｇ・ストライク」を使えますか？",
+    "en": {
+     "value": "When my 《Kachikomi Nyudo》 attacks, I declared the use of \"Invasion\" for both 《Super Enlightened Nova Apollonus Dragerion》 and 《Redzone Formula, Overlordless Invasion》.\nI first put 《Super Enlightened Nova Apollonus Dragerion》 on top of 《Kachikomi Nyudo》, then put 《Redzone Formula, Overlordless Invasion》 on top of it, and after that I broke all of my opponent's shields with the \"Meteorburn\" of 《Super Enlightened Nova Apollonus Dragerion》.\nIn this case, can my opponent use \"Guard Strike\" on the shields that were added to their hand by the break from \"Meteorburn\"?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-09"
+    }
+   },
+   "a": {
+    "ja": "相手は「G・ストライク」の使用宣言ができず、効果も使えません。\n《超神羅星アポロヌス・ドラゲリオン》の効果で相手のシールドをブレイクしていますが、攻撃中なのは一番上に置かれている《覇帝なき侵略 レッドゾーンF》です。\nそのため、《覇帝なき侵略 レッドゾーンF》の効果で相手は「G・ストライク」を使えません。",
+    "en": {
+     "value": "The opponent cannot declare the use of \"Guard Strike\" and cannot use its effect.\nThe shields are being broken by the effect of 《Super Enlightened Nova Apollonus Dragerion》, but the creature that is attacking is 《Redzone Formula, Overlordless Invasion》, which is placed on top.\nTherefore, because of the effect of 《Redzone Formula, Overlordless Invasion》, the opponent cannot use \"Guard Strike\".",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-09"
+    }
+   },
+   "cards": [
+    "ocg:kachikomi-nyudo-batorai-ogre",
+    "ocg:super-enlightened-nova-apollonus-dragerion",
+    "ocg:redzone-formula-overlordless-invasion"
+   ]
+  },
+  {
+   "id": "47904",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/47904/",
+   "date": "2025-12-19",
+   "verdict": "no",
+   "role": "ref",
+   "answer_short": {
+    "value": "No. Super Soul Cross only ignores abilities that stop the creature that has them from attacking, and those two abilities do not do that.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "《コアラ大佐の虹勲章》の「超魂X」能力には「自分のクリーチャーが持つ、攻撃できない能力を無視する」とありますが、この能力で自分の《ボン・キゴマイム / ♪やせ蛙 ラッキーナンバー ここにあり》の「相手のクリーチャーが出た時」の能力や、自分の《爆藍月 スケルハンター》の「相手のクリーチャーは、出たターン、攻撃できない」も無視されてしまいますか？",
+    "en": {
+     "value": "The 《Colonel Koala's Medallion》 \"Super Soul Cross\" ability says \"Ignore the abilities your creatures have that prevent them from attacking.\" Does this ability also ignore the \"when an opponent's creature enters the battle zone\" ability of your 《Bon Kigomime / ♪ A Thin Frog, Lucky Number is Here》, or the \"Your opponent's creatures can't attack on the turn they enter the battle zone\" ability of your 《Skelhunter, Violent Blue Moon》?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "いいえ、無視されません。\nこの能力で無視されるのは、自分のクリーチャーが持つ、そのクリーチャー自身が攻撃できなくなる能力のみです。\n例えば《とこしえの超人》の「このクリーチャーは、相手プレイヤーを攻撃できない」や、《クイーン&かぼちゃうちゃう》の「このクリーチャーは攻撃できない」が当てはまります。",
+    "en": {
+     "value": "No, they are not ignored.\nThe only abilities ignored by this ability are the ones your creatures have that make that creature itself unable to attack.\nFor example, 《Primal Giant》's \"This creature can't attack players\" and 《Queen and Kabochauchau》's \"This creature can't attack\" apply.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:colonel-koala-s-medallion",
+    "ocg:bon-kigomime-a-thin-frog-lucky-number-is-here",
+    "ocg:skelhunter-violent-blue-moon",
+    "ocg:elbollom-happy-night-of-happiness",
+    "ocg:queen-and-kabochauchau"
+   ]
+  },
+  {
+   "id": "47679",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/47679/",
+   "date": "2025-11-14",
+   "verdict": "yes",
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "Yes. Abilities that trigger at the same time can be resolved in any order, regardless of the order written in the text.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "相手の《とこしえの超人》がバトルゾーンにいる状況です。\n自分の《響命龍覇 リンクウッド＆ヒビキ》の「出た時」の能力で、先に「カードを１枚引く。その後、自分の手札の枚数以下のコストを持つ相手のエレメントを１つ選び、破壊してもよい」の効果を使って《とこしえの超人》を破壊してから「コスト４以下のドラグハート・ウエポンを１つ、自分の超次元ゾーンから出し、このクリーチャーに装備する」の効果を使えますか？",
+    "en": {
+     "value": "The opponent's 《Primal Giant》 is in the battle zone. Using the \"when this creature enters the battle zone\" ability of my 《Linkwood and Hibiki, Synchro Dragon Ruler》, can I first use the effect \"Draw a card. Then you may choose one of your opponent's elements whose cost is equal to or less than the number of cards in your hand and destroy it\" to destroy 《Primal Giant》, and then use the effect \"Put a Dragheart Weapon with cost 4 or less from your hyperspatial zone into the battle zone and equip it to this creature\"?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "はい、使えます。\nクリーチャーの「出た時」の能力は、同時にトリガーして待機します。\n待機した能力は、テキストに書かれた順番に関わらず好きな順番で解決できます。",
+    "en": {
+     "value": "Yes, you can.\nA creature's \"when this creature enters the battle zone\" abilities trigger simultaneously and wait.\nWaiting abilities can be resolved in any order you like, regardless of the order written in the text.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:linkwood-and-hibiki-synchro-dragon-ruler"
+   ]
+  },
+  {
+   "id": "47056",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/47056/",
+   "date": "2025-08-08",
+   "verdict": null,
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "《Mars Singularity, Love Galaxy》 goes to your mana zone and the 3 cards stay on top of your deck in order, because 《Primal Giant》 only replaces the card entering the battle zone.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "自分の「ハイパー化」している《ハッター・ルピア》と、相手の《とこしえの超人》がバトルゾーンにいる状況です。\n《ハッター・ルピア》が攻撃する時、「ファイアー・バード・メクレイド５」によって《愛銀河マーズ・シンギュラリティ》を「デッキ進化GV」で山札から召喚する際、《愛銀河マーズ・シンギュラリティ》と下に重ねる３枚はどうなりますか？",
+    "en": {
+     "value": "I have a Hyperified 《Hatter Lupia》, and my opponent has 《Primal Giant》 in the battle zone. When 《Hatter Lupia》 attacks, I summon 《Mars Singularity, Love Galaxy》 from my deck with \"Fire Bird Mechraid 5\" using Deck Evolution GV. What happens to 《Mars Singularity, Love Galaxy》 and the 3 cards that would be placed under it?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "《愛銀河マーズ・シンギュラリティ》は自分のマナゾーンに置かれ、下に重ねるはずだった３枚は、元の順番のまま山札の上にとどまります。\n《とこしえの超人》の効果はバトルゾーンに出ようとするカードのみをかわりにマナゾーンに置くため、その下に重ねるはずだったカードは元あったゾーンにとどまります。",
+    "en": {
+     "value": "《Mars Singularity, Love Galaxy》 is put into my mana zone, and the 3 cards that were to be placed under it stay on top of my deck in their original order.\nThe effect of 《Primal Giant》 only puts the card that would enter the battle zone into the mana zone instead, so the cards that were to be placed under it stay in the zone they were in.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:hatter-lupia",
+    "ocg:mars-singularity-love-galaxy"
+   ]
+  },
+  {
+   "id": "47052",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/47052/",
+   "date": "2025-08-08",
+   "verdict": null,
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "All of the opponent's creatures with less power than 《Bolshack Dream Dragon》 are destroyed, because \"that creature\" refers to the creature you tried to put out, whether or not it actually came into play.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "相手の《とこしえの超人》がいる状況で、自分は《ボルシャック・セブンス / インビンシブル・サンバースト》の呪文側を唱えました。\nマナゾーンから《ボルシャック・ドリーム・ドラゴン》を出そうとして、《とこしえの超人》の効果によってかわりにマナゾーンにとどまったのですが、この場合「そのクリーチャーよりパワーが小さい相手のクリーチャーをすべて破壊する」効果はどうなりますか？",
+    "en": {
+     "value": "While my opponent has 《Primal Giant》, I cast the spell side of 《Bolshack Seventh / Invincible Sunburst》. I tried to put 《Bolshack Dream Dragon》 from my mana zone into the battle zone, but because of the effect of 《Primal Giant》 it stayed in the mana zone instead. In this case, what happens with the effect \"destroy all your opponent's creatures that have less power than that creature\"?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "出そうとしたクリーチャーが実際に出なかったとしても、それよりパワーが小さい相手のクリーチャーをすべて破壊します。\n質問の状況の場合、《ボルシャック・ドリーム・ドラゴン》よりパワーが小さい相手のクリーチャーをすべて破壊します。\nテキストにある「そのクリーチャー」とは、出そうとしたクリーチャーを指すため、そのクリーチャーが実際に出たかどうかは関係ありません。",
+    "en": {
+     "value": "Even if the creature you tried to put into the battle zone did not actually come into play, you destroy all of your opponent's creatures that have less power than it.\nIn the situation in the question, you destroy all of your opponent's creatures that have less power than 《Bolshack Dream Dragon》.\n\"That creature\" in the text refers to the creature you tried to put into the battle zone, so it does not matter whether that creature actually came into play.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:bolshack-seventh-invincible-sunburst",
+    "ocg:bolshack-dream-dragon",
+    "ocg:aple-young-great-elder"
+   ]
+  },
+  {
+   "id": "46820",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/46820/",
+   "date": "2025-06-20",
+   "verdict": "no",
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "No. You cannot try to summon while summoning is impossible, so you cannot pay just the cost of 《Primal Giant》 to get the mana effect.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "相手の《ポッピ・冠・ラッキー》がバトルゾーンにいる状況で、自分は《チアスカーレット アカネ》の「自分のターン中、ジャイアントを１体、自分のマナゾーンから召喚してもよい。そうしたら、自分の山札の上から１枚目をマナゾーンに置く」の能力を使えますか？\n例えば、マナゾーンから《とこしえの超人》を召喚しようとして１コスト支払うことで、「そうしたら、自分の山札の上から１枚目をマナゾーンに置く」の効果だけ使えますか？",
+    "en": {
+     "value": "While my opponent has 《Poppi Crown Lucky》 in the battle zone, can I use 《Akane, Cheer Scarlet》's ability \"During your turn, you may summon a Giant from your mana zone. If you do, put the top card of your deck into your mana zone\"?\nFor example, can I try to summon 《Primal Giant》 from my mana zone, pay 1 cost, and thereby use only the effect \"If you do, put the top card of your deck into your mana zone\"?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "いいえ、この状況では《チアスカーレット アカネ》の能力は使えません。\n召喚できない状況では、召喚しようとすることができません。\nそのため、例のように《とこしえの超人》の召喚コストだけ支払って「自分の山札の上から１枚目をマナゾーンに置く」の効果を使うこともできません。",
+    "en": {
+     "value": "No, you cannot use 《Akane, Cheer Scarlet》's ability in this situation.\nIn a situation where you cannot summon, you cannot try to summon.\nTherefore, as in the example, you also cannot pay only the summoning cost of 《Primal Giant》 and use the effect \"put the top card of your deck into your mana zone\".",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:poppi-crown-lucky",
+    "ocg:akane-cheer-scarlet"
+   ]
+  },
+  {
+   "id": "45571",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/45571/",
+   "date": "2024-10-18",
+   "verdict": "yes",
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": 0,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "Yes. 《Kl'avia Tune》 can't be chosen only by abilities that trigger in the battle zone, and Guard Strike on 《Primal Giant》 triggers outside the battle zone.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "自分は、シールドゾーンから手札に加える《とこしえの超人》の「G・ストライク」を使って、相手の《Kl’avia Tune》を選べますか？",
+    "en": {
+     "value": "Can I choose my opponent's 《Kl'avia Tune》 with the \"Guard Strike\" of my 《Primal Giant》 that I add from the shield zone to my hand?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "はい、選べます。\n《Kl’avia Tune》の能力は、バトルゾーンでトリガーしたエレメントの能力で選ばれなくなります。\n「G・ストライク」はバトルゾーン以外でトリガーする能力ですので、《Kl’avia Tune》を選べます。",
+    "en": {
+     "value": "Yes, you can.\nThe ability of 《Kl'avia Tune》 makes it unable to be chosen by abilities of elements that trigger in the battle zone.\nSince \"Guard Strike\" is an ability that triggers outside the battle zone, you can choose 《Kl'avia Tune》.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:kl-avia-tune"
+   ]
+  },
+  {
+   "id": "44595",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/44595/",
+   "date": "2024-02-16",
+   "verdict": "yes",
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "Yes. The Crystal Arms 4 effect is a replacement effect, and an event that has already been replaced is not replaced again, so those opposing creatures' replacement effects don't apply.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "《「我が名はツラトゥストラ！」》の「水晶武装４」には「かわりにコスト８以下のクリーチャーを１体、自分の墓地から出す」と書かれています。\nかわりに出すという効果なので、相手の《とこしえの超人》や《赤い稲妻 テスタ・ロッサ》がいてもこの効果で墓地からクリーチャーを出せますか？",
+    "en": {
+     "value": "The \"Crystal Arms 4\" of 《\"My name is Zurathustra!\"》 says \"instead, put a creature with cost 8 or less from your graveyard into the battle zone.\" Since it is an effect that puts a creature \"instead,\" can I still put a creature from my graveyard with this effect even if my opponent has 《Primal Giant》 or 《Testa Rossa, Survival Star》?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "はい、相手の《とこしえの超人》や《赤い稲妻 テスタ・ロッサ》がいても、この効果で墓地からクリーチャーをバトルゾーンに出せます。\n《「我が名はツラトゥストラ！」》の「水晶武装４」は置換効果で、「コスト３以下のクリーチャーを１体、自分の墓地から出す」というイベントを「コスト８以下のクリーチャーを１体、自分の墓地から出す」というイベントに置換しています。一度置換されたイベントは再度置換されないので、これに対して《とこしえの超人》や《赤い稲妻 テスタ・ロッサ》の置換効果は適用されません。\n（総合ルール　101.5.）",
+    "en": {
+     "value": "Yes, even if your opponent has 《Primal Giant》 or 《Testa Rossa, Survival Star》, you can put a creature from your graveyard into the battle zone with this effect.\nThe \"Crystal Arms 4\" of 《\"My name is Zurathustra!\"》 is a replacement effect that replaces the event \"put a creature with cost 3 or less from your graveyard into the battle zone\" with the event \"put a creature with cost 8 or less from your graveyard into the battle zone.\" An event that has been replaced once is not replaced again, so the replacement effects of 《Primal Giant》 and 《Testa Rossa, Survival Star》 do not apply to it.\n(Comprehensive Rules 101.5.)",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:my-name-is-zurathustra",
+    "ocg:testa-rossa-survival-star"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《「我が名はツラトゥストラ！」》",
+     "url": "https://dmwiki.net/%E3%80%8A%E3%80%8C%E6%88%91%E3%81%8C%E5%90%8D%E3%81%AF%E3%83%84%E3%83%A9%E3%83%88%E3%82%A5%E3%82%B9%E3%83%88%E3%83%A9%EF%BC%81%E3%80%8D%E3%80%8B",
+     "by": "similarity"
+    }
+   ]
+  },
+  {
+   "id": "44589",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/44589/",
+   "date": "2024-02-16",
+   "verdict": "yes",
+   "role": "similar",
+   "answer_short": {
+    "value": "Yes. 《Kiramaru, Great Miracle》's replacement effect puts the creature into the battle zone, and replacement effects do not chain, so 《VAN Beethoven, Zenith of \"Shura\"》's effect does not apply.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "相手の《「修羅」の頂 VAN・ベートーベン》がバトルゾーンにいる状況です。\n自分の《超絶奇跡 鬼羅丸》の「ガチンコ・ジャッジ」で勝ったドラゴンやコマンドのクリーチャーは、山札の下に置くかわりに出せますか？",
+    "en": {
+     "value": "Your opponent has 《VAN Beethoven, Zenith of \"Shura\"》 in the battle zone.\nWhen a Dragon or Command creature wins your 《Kiramaru, Great Miracle》's \"Gachinko Judge\", can you put it into the battle zone instead of putting it on the bottom of your deck?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "はい、出せます。\n《超絶奇跡 鬼羅丸》は「ガチンコ・ジャッジ」でクリーチャーを見せて勝った時、置換効果によってそのクリーチャーを山札の下に置くかわりにバトルゾーンに出します。\n置換効果は連鎖しないため、これによってクリーチャーが出る際に《「修羅」の頂 VAN・ベートーベン》の置換効果は適用されません。\n（総合ルール 101.5.）",
+    "en": {
+     "value": "Yes, you can.\nWhen 《Kiramaru, Great Miracle》 reveals a creature and wins \"Gachinko Judge\", its replacement effect puts that creature into the battle zone instead of putting it on the bottom of the deck.\nReplacement effects do not chain, so the replacement effect of 《VAN Beethoven, Zenith of \"Shura\"》 does not apply when the creature enters the battle zone this way.\n(Comprehensive Rules 101.5.)",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:van-beethoven-zenith-of-shura",
+    "ocg:kiramaru-great-miracle"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《超絶奇跡 鬼羅丸》",
+     "url": "https://dmwiki.net/%E3%80%8A%E8%B6%85%E7%B5%B6%E5%A5%87%E8%B7%A1+%E9%AC%BC%E7%BE%85%E4%B8%B8%E3%80%8B",
+     "by": "similarity"
+    }
+   ]
+  },
+  {
+   "id": "44313",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/44313/",
+   "date": "2024-01-18",
+   "verdict": null,
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "You can still put the top card of your deck face up under 《DARK MATERIAL COMPLEX》, because a card put under a card in the battle zone is not considered to have entered or been put into the battle zone, so 《Primal Giant》 and 《Kareiko's Shadow》 do not affect it.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "自分の《DARK MATERIAL COMPLEX》の「他のクリーチャーが離れた時」の能力で、山札のカードをこのクリーチャーの下に置こうとした際、相手の《とこしえの超人》や《カレイコの黒像》があったらどうなりますか？",
+    "en": {
+     "value": "When my 《DARK MATERIAL COMPLEX》's \"when another creature leaves\" ability tries to put a card from my deck under this creature, what happens if my opponent has 《Primal Giant》 or 《Kareiko's Shadow》?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "その場合でも、「他のクリーチャーが離れた時」の能力で山札の上から1枚目を表向きにして《DARK MATERIAL COMPLEX》の下に置けます。\nバトルゾーンにあるカードの下にカードを置いた場合、そのカードはバトルゾーンに出たことにも、バトルゾーンに置かれたことにもなりません。\nそのため、この能力は《とこしえの超人》や《カレイコの黒像》の効果の影響を受けません。",
+    "en": {
+     "value": "Even in that case, the \"when another creature leaves\" ability lets you put the top card of your deck face up under 《DARK MATERIAL COMPLEX》.\nWhen a card is put under a card in the battle zone, that card is not considered to have entered the battle zone, nor to have been put into the battle zone.\nTherefore, this ability is not affected by the effects of 《Primal Giant》 or 《Kareiko's Shadow》.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:dark-material-complex",
+    "ocg:kareiko-s-shadow",
+    "ocg:arc-reality-complex"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《DARK MATERIAL COMPLEX》",
+     "url": "https://dmwiki.net/%E3%80%8ADARK+MATERIAL+COMPLEX%E3%80%8B",
+     "by": "citation"
+    },
+    {
+     "source": "dmwiki",
+     "page": "《カレイコの黒像》",
+     "url": "https://dmwiki.net/%E3%80%8A%E3%82%AB%E3%83%AC%E3%82%A4%E3%82%B3%E3%81%AE%E9%BB%92%E5%83%8F%E3%80%8B",
+     "by": "citation"
+    }
+   ]
+  },
+  {
+   "id": "44195",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/44195/",
+   "date": "2023-12-15",
+   "verdict": "no",
+   "role": "ref",
+   "answer_short": {
+    "value": "No. 《Codefake Nemesis》 cannot be chosen by the effects of cost 5 or less cards that triggered in any zone, which includes their Guard Strike.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "コスト５以下のクリーチャーや、コスト５以下の呪文の「G・ストライク」で、相手の《偽りの嘘 ネメシス》を選べますか？",
+    "en": {
+     "value": "Can the \"Guard Strike\" of a creature with cost 5 or less, or of a spell with cost 5 or less, choose your opponent's 《Codefake Nemesis》?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "いいえ、選べません。《偽りの嘘 ネメシス》は、すべてのゾーンでトリガーしたコスト５以下のカードの効果で選ばれません。",
+    "en": {
+     "value": "No, it cannot. 《Codefake Nemesis》 cannot be chosen by the effects of cards with cost 5 or less that triggered in any zone.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:codefake-nemesis",
+    "ocg:faerie-re-life",
+    "ocg:sixfall-par-turkey-sixth-dragon"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《偽りの嘘 ネメシス》",
+     "url": "https://dmwiki.net/%E3%80%8A%E5%81%BD%E3%82%8A%E3%81%AE%E5%98%98+%E3%83%8D%E3%83%A1%E3%82%B7%E3%82%B9%E3%80%8B",
+     "by": "citation"
+    }
+   ]
+  },
+  {
+   "id": "44107",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/44107/",
+   "date": "2023-11-17",
+   "verdict": "no",
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "No. The God did not actually enter the battle zone because of the replacement effect, so you cannot link with it and cannot summon the God creature that would have linked with it.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "相手の《とこしえの超人》がバトルゾーンにいる状況です。\n自分が《ゴッド・ゲート》を唱えて山札から《極限龍神ヘヴィ》を出す際、かわりにマナゾーンに置きました。\n自分は《極限龍神メタル》を手札から召喚できますか？",
+    "en": {
+     "value": "Your opponent has 《Primal Giant》 in the battle zone.\nWhen you cast 《God Gate》 and tried to put 《Heavy, Extreme Dragon God》 from your deck into the battle zone, it was put into the mana zone instead.\nCan you summon 《Metal, Extreme Dragon God》 from your hand?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "いいえ、召喚できません。《ゴッド・ゲート》で出そうとしたゴッドが置換効果などでバトルゾーンに出なかった場合、そのゴッドと実際にリンクすることができないため、バトルゾーンに出ていればリンクできたゴッド・クリーチャーも召喚できません。",
+    "en": {
+     "value": "No, you cannot summon it. If the God that you tried to put out with 《God Gate》 does not enter the battle zone because of a replacement effect or similar, you cannot actually link with that God, so you also cannot summon the God creature that could have linked with it had it entered the battle zone.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:god-gate",
+    "ocg:heavy-extreme-dragon-god",
+    "ocg:metal-extreme-dragon-god"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《ゴッド・ゲート》",
+     "url": "https://dmwiki.net/%E3%80%8A%E3%82%B4%E3%83%83%E3%83%89%E3%83%BB%E3%82%B2%E3%83%BC%E3%83%88%E3%80%8B",
+     "by": "citation"
+    }
+   ]
+  },
+  {
+   "id": "43342",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/43342/",
+   "date": "2023-06-23",
+   "verdict": null,
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "Only 《Mad Romanov, the Wicked God》 goes to the mana zone because of the opponent's 《Primal Giant》 replacement effect; the 3 face-up cards all go to the graveyard, then 《Saga, God of Despair》 goes to the graveyard.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "相手の《とこしえの超人》がバトルゾーンにいる状況です。\n自分は《絶望神サガ》の効果で墓地から《邪神M・ロマノフ》を出そうとし、「Mデッキ進化」によって自分の山札の上から３枚を表向きにしました。表向きにした３枚の中にクリーチャーがあったのですが、処理はどうなりますか？",
+    "en": {
+     "value": "The opponent's 《Primal Giant》 is in the battle zone.\nI try to put 《Mad Romanov, the Wicked God》 from my graveyard into the battle zone with the effect of 《Saga, God of Despair》, and I turned the top 3 cards of my deck face up with \"M Deck Evolution\". There was a creature among the 3 cards turned face up. How is this resolved?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "相手の《とこしえの超人》の置換効果によって《邪神M・ロマノフ》のみがマナゾーンに置かれ、表向きにした３枚はすべて墓地に置きます。\nその後、《絶望神サガ》を墓地に置きます。",
+    "en": {
+     "value": "Due to the replacement effect of the opponent's 《Primal Giant》, only 《Mad Romanov, the Wicked God》 is put into the mana zone, and all 3 cards turned face up are put into the graveyard.\nAfter that, put 《Saga, God of Despair》 into the graveyard.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:saga-god-of-despair",
+    "ocg:mad-romanov-the-wicked-god"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《邪神M・ロマノフ》",
+     "url": "https://dmwiki.net/%E3%80%8A%E9%82%AA%E7%A5%9EM%E3%83%BB%E3%83%AD%E3%83%9E%E3%83%8E%E3%83%95%E3%80%8B",
+     "by": "citation"
+    },
+    {
+     "source": "dmwiki",
+     "page": "《とこしえの超人》",
+     "url": "https://dmwiki.net/%E3%80%8A%E3%81%A8%E3%81%93%E3%81%97%E3%81%88%E3%81%AE%E8%B6%85%E4%BA%BA%E3%80%8B",
+     "by": "citation"
+    }
+   ]
+  },
+  {
+   "id": "43341",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/43341/",
+   "date": "2023-06-23",
+   "verdict": "yes",
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "Yes. The ability triggers even without 3 Water cards in the mana zone, and on resolution you can return a creature if you then have 3 Water cards.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "自分のマナゾーンに水のカードが２枚あり、相手の《とこしえの超人》がバトルゾーンにいる状況で、自分は《絶望神サガ》Aの「出た時」の能力でカードを１枚引き《疾封怒闘 キューブリック》を捨て、墓地から《絶望神サガ》Bを出そうとして《とこしえの超人》の置換効果によってかわりにマナゾーンに置きました。\nこの場合、《疾封怒闘 キューブリック》の「このクリーチャーがどこからでも自分の墓地に置かれた時」の能力でクリーチャーを１体手札に戻せますか？",
+    "en": {
+     "value": "Suppose I have 2 Water cards in my mana zone and my opponent has 《Primal Giant》 in the battle zone. I use the \"when this creature enters the battle zone\" ability of my 《Saga, God of Despair》 A to draw a card and discard 《Kubrick, Spiral Accelerator》, then try to put 《Saga, God of Despair》 B from my graveyard onto the battle zone, but 《Primal Giant》's replacement effect puts it into the mana zone instead. In this case, can I return a creature to my hand with the \"when this creature is put into your graveyard from anywhere\" ability of 《Kubrick, Spiral Accelerator》?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "はい、手札に戻せます。\n《疾封怒闘 キューブリック》の「このクリーチャーがどこからでも自分の墓地に置かれた時」の能力は、自分のマナゾーンに水のカードが３枚無くてもトリガーします。その後、実際に解決する際に、水のカードが３枚あれば、クリーチャーを手札に戻せます。\n（総合ルール　603.4）",
+    "en": {
+     "value": "Yes, you can return it to your hand.\nThe \"when this creature is put into your graveyard from anywhere\" ability of 《Kubrick, Spiral Accelerator》 triggers even if you do not have 3 Water cards in your mana zone. Then, when it actually resolves, if you have 3 Water cards, you can return a creature to your hand.\n(Comprehensive Rules 603.4)",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:saga-god-of-despair",
+    "ocg:kubrick-spiral-accelerator"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《疾封怒闘 キューブリック》",
+     "url": "https://dmwiki.net/%E3%80%8A%E7%96%BE%E5%B0%81%E6%80%92%E9%97%98+%E3%82%AD%E3%83%A5%E3%83%BC%E3%83%96%E3%83%AA%E3%83%83%E3%82%AF%E3%80%8B",
+     "by": "similarity"
+    }
+   ]
+  },
+  {
+   "id": "43293",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/43293/",
+   "date": "2023-06-09",
+   "verdict": "no",
+   "role": "ref",
+   "answer_short": {
+    "value": "No. A \"can't attack\" effect takes priority over a \"can attack\" effect, and this effect does not let a creature that originally can't attack attack.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "自分は《勝熱と弾丸と自由の決断》を唱えて、「このターン、自分のクリーチャー１体は相手プレイヤーを攻撃できる」を選びました。\n「このクリーチャーは、相手プレイヤーを攻撃できない」や「このクリーチャーは攻撃できない」を能力に持つクリーチャーを効果で選んだ場合、そのクリーチャーは相手プレイヤーを攻撃できますか？",
+    "en": {
+     "value": "I cast 《Perfect Jokers》 and chose \"This turn, one of your creatures can attack your opponent.\" If I choose with the effect a creature that has \"This creature can't attack players\" or \"This creature can't attack\" in its abilities, can that creature attack the opponent?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "いいえ、攻撃できません。この効果は、元々攻撃できないクリーチャーが攻撃できるようになる効果ではありません。「攻撃できる」という効果と「攻撃できない」という効果が同時にある場合、「攻撃できない」という効果が優先されます。\n（総合ルール　101.2.）",
+    "en": {
+     "value": "No, it can't attack. This effect does not make a creature that originally can't attack able to attack. When there are both an effect that says \"can attack\" and an effect that says \"can't attack\" at the same time, the \"can't attack\" effect takes priority.\n(Comprehensive Rules 101.2.)",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:perfect-jokers",
+    "ocg:icing-faerie-giant-impact"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《勝熱と弾丸と自由の決断》",
+     "url": "https://dmwiki.net/%E3%80%8A%E5%8B%9D%E7%86%B1%E3%81%A8%E5%BC%BE%E4%B8%B8%E3%81%A8%E8%87%AA%E7%94%B1%E3%81%AE%E6%B1%BA%E6%96%AD%E3%80%8B",
+     "by": "similarity"
+    }
+   ]
+  },
+  {
+   "id": "42847",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/42847/",
+   "date": "2023-03-17",
+   "verdict": "yes",
+   "role": "similar",
+   "answer_short": {
+    "value": "Yes, 《Saga, God of Despair》 A is destroyed, because the effects after \"if you do\" still resolve even when the creature you tried to put out ends up not being put into the battle zone.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "相手の 《赤い稲妻 テスタ・ロッサ》がいる状況で自分は《絶望神サガ》Aを出し、「出た時」の能力でカードを１枚引き、手札を１枚捨てました。その後、墓地にある《絶望神サガ》Bを出そうとした際、《赤い稲妻 テスタ・ロッサ》の置換効果によってかわりに墓地に残ったのですが、この場合でも《絶望神サガ》Aは破壊されますか？",
+    "en": {
+     "value": "With my opponent's 《Testa Rossa, Survival Star》 in play, I put out 《Saga, God of Despair》 A, and with its \"when you put this creature into the battle zone\" ability I drew a card and discarded a card from my hand. Then, when I tried to put 《Saga, God of Despair》 B from my graveyard into the battle zone, it stayed in the graveyard instead because of the replacement effect of 《Testa Rossa, Survival Star》. Even in this case, is 《Saga, God of Despair》 A destroyed?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "はい、破壊されます。出そうとしたクリーチャーが結果的に出なかった場合でも、「そうしたら」以降の効果は解決されます。",
+    "en": {
+     "value": "Yes, it is destroyed. Even if the creature you tried to put into the battle zone ends up not being put there, the effects after \"if you do\" are still resolved.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:testa-rossa-survival-star",
+    "ocg:saga-god-of-despair",
+    "ocg:stratobag-dimension-type-infinite-storage"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《絶望神サガ》",
+     "url": "https://dmwiki.net/%E3%80%8A%E7%B5%B6%E6%9C%9B%E7%A5%9E%E3%82%B5%E3%82%AC%E3%80%8B",
+     "by": "citation"
+    }
+   ]
+  },
+  {
+   "id": "42530",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/42530/",
+   "date": "2022-12-16",
+   "verdict": null,
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "《Gar Raganzark》 still enters the battle zone with 4 cards under it, because cards placed under a card do not count as entering the battle zone, so 《Primal Giant》 does not stop it.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "バトルゾーンに相手の《とこしえの超人》がいる状況で、自分の《ガル・ラガンザーク》を「夢幻無月の門」で手札からバトルゾーンに出そうとした場合、どうなりますか？",
+    "en": {
+     "value": "If my opponent has 《Primal Giant》 in the battle zone and I try to put my 《Gar Raganzark》 from my hand into the battle zone with \"Dream Mugen Gate of Moonless Night\", what happens?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "《とこしえの超人》がいたとしても、《ガル・ラガンザーク》は下にカードが４枚置かれた状態でバトルゾーンに出ます。\nカードの下にカードを置いても、そのカードはバトルゾーンに出たことになりません。ですので、《とこしえの超人》がいても手札から《ガル・ラガンザーク》を召喚できます。",
+    "en": {
+     "value": "Even if 《Primal Giant》 is there, 《Gar Raganzark》 comes into the battle zone with 4 cards placed under it.\nEven if you place cards under a card, those cards are not considered to have come into the battle zone. Therefore, even with 《Primal Giant》 there, you can summon 《Gar Raganzark》 from your hand.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:gar-raganzark",
+    "ocg:supernova-doom-dragerion"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《とこしえの超人》",
+     "url": "https://dmwiki.net/%E3%80%8A%E3%81%A8%E3%81%93%E3%81%97%E3%81%88%E3%81%AE%E8%B6%85%E4%BA%BA%E3%80%8B",
+     "by": "citation"
+    }
+   ]
+  },
+  {
+   "id": "42527",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/42527/",
+   "date": "2022-12-16",
+   "verdict": "yes",
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "Yes, because when several replacement effects apply to one event and the same player has them, that player chooses which one applies.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "バトルゾーンに自分の《ベイB セガーレ》と《とこしえの超人》がいる状況で、相手は墓地から《暗黒鎧 ザロスト》を出そうとしました。相手のマナが２マナしかないので、《ベイB セガーレ》と《とこしえの超人》両方の置換効果が適用できる状況なのですが、どちらを適用するかは自分が決められますか？",
+    "en": {
+     "value": "I have 《Segare, Bei B》 and 《Primal Giant》 in the battle zone, and my opponent tries to put 《The Lost, Dark Armor》 out from their graveyard. Because my opponent has only 2 mana, the replacement effects of both 《Segare, Bei B》 and 《Primal Giant》 can be applied. Can I decide which one is applied?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "はい、《ベイB セガーレ》と《とこしえの超人》の持ち主が決められます。\n１つのイベントに適用される置換効果が複数あり、それを持つプレイヤーが同じ場合、そのプレイヤーがどちらを適用するか決めます。適用されなかった方の置換効果は何もしません。\n（総合ルール　609.8.）",
+    "en": {
+     "value": "Yes, the owner of 《Segare, Bei B》 and 《Primal Giant》 decides.\nIf multiple replacement effects apply to a single event and the player who has them is the same, that player decides which one to apply. The replacement effect that was not applied does nothing.\n(Comprehensive Rules 609.8.)",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:segare-bei-b",
+    "ocg:the-lost-dark-armor"
+   ]
+  },
+  {
+   "id": "40627",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/40627/",
+   "date": "2021-12-17",
+   "verdict": "no",
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "No. Replacement effects do not chain, so the creature put from the graveyard stays in the battle zone instead of going to the mana zone.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "自分の山札が０枚で、自分の《不死鳥縫合 ブラック・ビッグバン》と相手の《とこしえの超人》がバトルゾーンにいる状況です。「自分がカードを引く時、自分の山札が０枚なら、かわりにクリーチャーを１体、墓地から出してもよい。」の置換効果で墓地からバトルゾーンに出すクリーチャーは、《とこしえの超人》の置換効果でマナゾーンに置きますか？",
+    "en": {
+     "value": "My deck has 0 cards, and my 《Black Bigbang, Sutured Phoenix》 and my opponent's 《Primal Giant》 are in the battle zone. When I would draw a card while my deck has 0 cards, I may instead put a creature from my graveyard into the battle zone, per the replacement effect \"When you would draw a card, if your deck has 0 cards, you may instead put a creature from your graveyard into the battle zone.\" Is the creature put into the battle zone from the graveyard by that replacement effect put into the mana zone instead, by the replacement effect of 《Primal Giant》?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "いいえ、マナゾーンに置かれません。置換効果は連鎖しないので、墓地から出すクリーチャーは、マナゾーンに置かれません。",
+    "en": {
+     "value": "No, it is not put into the mana zone. Replacement effects do not chain, so the creature put from the graveyard is not put into the mana zone.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:black-bigbang-sutured-phoenix"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《不死鳥縫合 ブラック・ビッグバン》",
+     "url": "https://dmwiki.net/%E3%80%8A%E4%B8%8D%E6%AD%BB%E9%B3%A5%E7%B8%AB%E5%90%88+%E3%83%96%E3%83%A9%E3%83%83%E3%82%AF%E3%83%BB%E3%83%93%E3%83%83%E3%82%B0%E3%83%90%E3%83%B3%E3%80%8B",
+     "by": "citation"
+    }
+   ]
+  },
+  {
+   "id": "40615",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/40615/",
+   "date": "2021-12-17",
+   "verdict": "no",
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "No. 《Primal Giant》's replacement effect puts all 3 King Cells into the mana zone instead.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "相手の《とこしえの超人》がバトルゾーンにいます。自分のマナゾーンに《新世界王の権威》と《新世界王の思想》があり、手札に《新世界王の闘気》がある状況です。合体させ、コストを支払って≪Volzeos-Balamord≫を召喚し、バトルゾーンに出せますか？",
+    "en": {
+     "value": "Your opponent has 《Primal Giant》 in the battle zone. You have 《New World King's Authority》 and 《New World King's Thoughts》 in your mana zone and 《New World King's Fighting Spirit》 in your hand. Can you combine them, pay the cost, and summon ≪Volzeos Balamord≫ to put it into the battle zone?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "いいえ、出せません。《とこしえの超人》の置換効果により、キング・セルは３枚とも、マナゾーンに置かれます。",
+    "en": {
+     "value": "No, you cannot. Because of the replacement effect of 《Primal Giant》, all 3 King Cells are put into the mana zone.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:new-world-king-s-authority",
+    "ocg:new-world-king-s-thoughts",
+    "ocg:new-world-king-s-fighting-spirit"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《とこしえの超人》",
+     "url": "https://dmwiki.net/%E3%80%8A%E3%81%A8%E3%81%93%E3%81%97%E3%81%88%E3%81%AE%E8%B6%85%E4%BA%BA%E3%80%8B",
+     "by": "citation"
+    },
+    {
+     "source": "dmwiki",
+     "page": "《Volzeos-Balamord》",
+     "url": "https://dmwiki.net/%E3%80%8AVolzeos-Balamord%E3%80%8B",
+     "by": "citation"
+    }
+   ]
+  },
+  {
+   "id": "40598",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/40598/",
+   "date": "2021-12-17",
+   "verdict": "yes",
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": 0,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "Yes. The ability of 《Genmu Emperor, Infinite Dragon》 only ignores abilities of creatures in the battle zone, so Guard Strike is not ignored.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "相手の《∞龍 ゲンムエンペラー》がいる状況で、自分は《とこしえの超人》の「G・ストライク」を使えますか？",
+    "en": {
+     "value": "While my opponent has 《Genmu Emperor, Infinite Dragon》, can I use the \"Guard Strike\" of 《Primal Giant》?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "はい、使えます。《∞龍 ゲンムエンペラー》の能力はバトルゾーンにいるクリーチャーの能力のみを無視します。「G・ストライク」は無視されないので、相手のクリーチャーを1体選び、そのクリーチャーを攻撃させなくすることができます。",
+    "en": {
+     "value": "Yes, you can. The ability of 《Genmu Emperor, Infinite Dragon》 only ignores the abilities of creatures in the battle zone. \"Guard Strike\" is not ignored, so you can choose 1 of your opponent's creatures and make it unable to attack.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:genmu-emperor-infinite-dragon",
+    "ocg:momomugen-electrofused-trump-card"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《∞龍 ゲンムエンペラー》",
+     "url": "https://dmwiki.net/%E3%80%8A%E2%88%9E%E9%BE%8D+%E3%82%B2%E3%83%B3%E3%83%A0%E3%82%A8%E3%83%B3%E3%83%9A%E3%83%A9%E3%83%BC%E3%80%8B",
+     "by": "citation"
+    },
+    {
+     "source": "dmwiki",
+     "page": "《とこしえの超人》",
+     "url": "https://dmwiki.net/%E3%80%8A%E3%81%A8%E3%81%93%E3%81%97%E3%81%88%E3%81%AE%E8%B6%85%E4%BA%BA%E3%80%8B",
+     "by": "citation"
+    }
+   ]
+  },
+  {
+   "id": "40450",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/40450/",
+   "date": "2021-10-22",
+   "verdict": null,
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "Nothing triggers: the seals go to the mana zone and you draw a card, but Seal and Forbidden Liberate does not trigger because no seals were removed from the card.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "相手の《とこしえの超人》がバトルゾーンにいる状況で自分の《禁断 ～解放せしX～》をバトルゾーンに出した場合、どうなりますか？",
+    "en": {
+     "value": "If my 《Forbidden ~The Released X~》 enters the battle zone while my opponent has 《Primal Giant》 in the battle zone, what happens?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "《禁断 ～解放せしX～》に付く封印はすべてマナゾーンに置き、その後、カードを１枚引きます。「禁断解放」はこの鼓動に付いている封印がなくなった時にのみトリガーするので、今回の場合はトリガーしません。",
+    "en": {
+     "value": "All the seals that would be put on 《Forbidden ~The Released X~》 are put into the mana zone instead, and then you draw 1 card. \"Forbidden Liberate\" triggers only when the seals on this Forbidden Heartbeat (鼓動) are removed, so in this case it does not trigger.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:forbidden-the-released-x",
+    "ocg:forbidden-sunrise-dawn-of-forbidden"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《FORBIDDEN SUNRISE ～禁断の夜明け～》",
+     "url": "https://dmwiki.net/%E3%80%8AFORBIDDEN+SUNRISE+%EF%BD%9E%E7%A6%81%E6%96%AD%E3%81%AE%E5%A4%9C%E6%98%8E%E3%81%91%EF%BD%9E%E3%80%8B",
+     "by": "citation"
+    },
+    {
+     "source": "dmwiki",
+     "page": "《禁断 ～解放せしX～》",
+     "url": "https://dmwiki.net/%E3%80%8A%E7%A6%81%E6%96%AD+%EF%BD%9E%E8%A7%A3%E6%94%BE%E3%81%9B%E3%81%97X%EF%BD%9E%E3%80%8B",
+     "by": "citation"
+    },
+    {
+     "source": "dmwiki",
+     "page": "《とこしえの超人》",
+     "url": "https://dmwiki.net/%E3%80%8A%E3%81%A8%E3%81%93%E3%81%97%E3%81%88%E3%81%AE%E8%B6%85%E4%BA%BA%E3%80%8B",
+     "by": "citation"
+    }
+   ]
+  },
+  {
+   "id": "40448",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/40448/",
+   "date": "2021-10-22",
+   "verdict": null,
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "The opponent chooses which of the two replacement effects (《Primal Giant》 or 《Duema Ogre! Kikuchi, Assistant Instructor》) applies to the \"when you put this\" effect, because both belong to that player.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "相手の《とこしえの超人》と《デュエマの鬼！キクチ師範代》がバトルゾーンにいる状況で《禁断 ～解放せしX～》をバトルゾーンに出した場合、どうなりますか？",
+    "en": {
+     "value": "If I put 《Forbidden ~The Released X~》 into the battle zone while my opponent has 《Primal Giant》 and 《Duema Ogre! Kikuchi, Assistant Instructor》 in the battle zone, what happens?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "《禁断 ～解放せしX～》の「出した時」の効果に対して《とこしえの超人》と《デュエマの鬼！キクチ師範代》のどちらの置換効果を適用するか、相手プレイヤーが選びます。同一プレイヤーの置換効果が複数存在する場合、そのどちらを適用するかはそのプレイヤーが選べます。\n（総合ルール　101.5b）",
+    "en": {
+     "value": "The opponent player chooses which replacement effect to apply to the \"when you put this\" effect of 《Forbidden ~The Released X~》: that of 《Primal Giant》 or that of 《Duema Ogre! Kikuchi, Assistant Instructor》. When there are multiple replacement effects belonging to the same player, that player chooses which of them to apply.\n(Comprehensive Rules 101.5b)",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:duema-ogre-kikuchi-assistant-instructor",
+    "ocg:forbidden-the-released-x",
+    "ocg:forbidden-sunrise-dawn-of-forbidden"
+   ]
+  },
+  {
+   "id": "40407",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/40407/",
+   "date": "2021-10-22",
+   "verdict": "yes",
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "Yes, because it is cast in the battle zone and comes out from there, so it does not change zones and the replacement effect of 《Primal Giant》 does not apply.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "相手の《とこしえの超人》と、下に《スゴ腕プロジューサー / りんご娘はさんにんっ娘》がある自分の《不夜城艦 クランヴィア》がバトルゾーンにいる状況です。この状況で《不夜城艦 クランヴィア》が攻撃し、≪りんご娘はさんにんっ娘≫を唱えた場合、≪スゴ腕プロジューサー≫はバトルゾーンに出ますか？",
+    "en": {
+     "value": "Suppose your opponent has 《Primal Giant》 in the battle zone, and you have 《Clanvia, Night Castle Ship》 in the battle zone with 《Great-Armed Projuicer / Apple Juice Girls are Triple Girls》 underneath it. In this situation, if 《Clanvia, Night Castle Ship》 attacks and you cast ≪Apple Juice Girls are Triple Girls≫, will ≪Great-Armed Projuicer≫ come into the battle zone?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "はい、バトルゾーンに出ます。バトルゾーンで唱えて、そこから出るのでゾーンを移動したことにならず、《とこしえの超人》の置換効果は適用されません。また、≪スゴ腕プロジューサー≫の「出た時」の能力もトリガーしません。",
+    "en": {
+     "value": "Yes, it comes into the battle zone. Because it is cast in the battle zone and comes out from there, it does not move between zones, so the replacement effect of 《Primal Giant》 does not apply. Also, the \"when put into the battle zone\" ability of ≪Great-Armed Projuicer≫ does not trigger.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:great-armed-projuicer-apple-juice-girls-are-triple-girls",
+    "ocg:clanvia-night-castle-ship",
+    "ocg:q-q-qx-final-burial-five-sense-down"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《不夜城艦 クランヴィア》",
+     "url": "https://dmwiki.net/%E3%80%8A%E4%B8%8D%E5%A4%9C%E5%9F%8E%E8%89%A6+%E3%82%AF%E3%83%A9%E3%83%B3%E3%83%B4%E3%82%A3%E3%82%A2%E3%80%8B",
+     "by": "citation"
+    },
+    {
+     "source": "dmwiki",
+     "page": "《スゴ腕プロジューサー／りんご娘はさんにんっ娘》",
+     "url": "https://dmwiki.net/%E3%80%8A%E3%82%B9%E3%82%B4%E8%85%95%E3%83%97%E3%83%AD%E3%82%B8%E3%83%A5%E3%83%BC%E3%82%B5%E3%83%BC%EF%BC%8F%E3%82%8A%E3%82%93%E3%81%94%E5%A8%98%E3%81%AF%E3%81%95%E3%82%93%E3%81%AB%E3%82%93%E3%81%A3%E5%A8%98%E3%80%8B",
+     "by": "citation"
+    },
+    {
+     "source": "dmwiki",
+     "page": "《とこしえの超人》",
+     "url": "https://dmwiki.net/%E3%80%8A%E3%81%A8%E3%81%93%E3%81%97%E3%81%88%E3%81%AE%E8%B6%85%E4%BA%BA%E3%80%8B",
+     "by": "citation"
+    },
+    {
+     "source": "dmwiki",
+     "page": "《Q.Q.QX.／終葬 5.S.D.》",
+     "url": "https://dmwiki.net/%E3%80%8AQ.Q.QX.%EF%BC%8F%E7%B5%82%E8%91%AC+5.S.D.%E3%80%8B",
+     "by": "citation"
+    },
+    {
+     "source": "dmwiki",
+     "page": "《超神星ジュピター・キングエンパイア》",
+     "url": "https://dmwiki.net/%E3%80%8A%E8%B6%85%E7%A5%9E%E6%98%9F%E3%82%B8%E3%83%A5%E3%83%94%E3%82%BF%E3%83%BC%E3%83%BB%E3%82%AD%E3%83%B3%E3%82%B0%E3%82%A8%E3%83%B3%E3%83%91%E3%82%A4%E3%82%A2%E3%80%8B",
+     "by": "citation"
+    }
+   ]
+  },
+  {
+   "id": "40204",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/40204/",
+   "date": "2021-09-24",
+   "verdict": "yes",
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "Yes. Putting a card under a card does not count as putting it into the battle zone, so 《Primal Giant》 does not stop it.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "相手の《とこしえの超人》がバトルゾーンにいる状況です。自分の《禁断英雄 モモキングダムX》の「出た時」の能力や「自分の他のレクスターズが出た時」の能力で、山札からカードを《禁断英雄 モモキングダムX》の下に置けますか？",
+    "en": {
+     "value": "The opponent's 《Primal Giant》 is in the battle zone. Can I put cards from my deck under my 《Momokingdam X, Forbidden Hero》 with its \"when this creature enters the battle zone\" ability or its \"when another of your Rexstars enters the battle zone\" ability?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "はい、置けます。カードの下にカードを置いても、出したことにはなりません。",
+    "en": {
+     "value": "Yes, you can. Putting a card under a card does not count as putting it into the battle zone.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:momokingdam-x-forbidden-hero"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《とこしえの超人》",
+     "url": "https://dmwiki.net/%E3%80%8A%E3%81%A8%E3%81%93%E3%81%97%E3%81%88%E3%81%AE%E8%B6%85%E4%BA%BA%E3%80%8B",
+     "by": "citation"
+    }
+   ]
+  },
+  {
+   "id": "39947",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/39947/",
+   "date": "2021-07-16",
+   "verdict": null,
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "Only 《Gar Raganzark》 goes to the mana zone, and the 4 cards to be placed underneath stay in their original zones.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "相手の《とこしえの超人》がバトルゾーンにいる状況で、自分の《ガル・ラガンザーク》を「夢幻無月の門」で墓地からバトルゾーンに出す際、下に重ねる４枚はどうなりますか？",
+    "en": {
+     "value": "When the opponent's 《Primal Giant》 is in the battle zone and I put my 《Gar Raganzark》 from the graveyard into the battle zone with \"Mugen Gate of Moonless Night\", what happens to the 4 cards that are placed underneath?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "《ガル・ラガンザーク》のみがマナゾーンに置かれ、下に重ねる４枚は、元あったゾーンに残ります。",
+    "en": {
+     "value": "Only 《Gar Raganzark》 is put into the mana zone, and the 4 cards that are placed underneath remain in the zone they were originally in.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:gar-raganzark"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《ガル・ラガンザーク》",
+     "url": "https://dmwiki.net/%E3%80%8A%E3%82%AC%E3%83%AB%E3%83%BB%E3%83%A9%E3%82%AC%E3%83%B3%E3%82%B6%E3%83%BC%E3%82%AF%E3%80%8B",
+     "by": "citation"
+    },
+    {
+     "source": "dmwiki",
+     "page": "《とこしえの超人》",
+     "url": "https://dmwiki.net/%E3%80%8A%E3%81%A8%E3%81%93%E3%81%97%E3%81%88%E3%81%AE%E8%B6%85%E4%BA%BA%E3%80%8B",
+     "by": "citation"
+    }
+   ]
+  },
+  {
+   "id": "39788",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/39788/",
+   "date": "2021-05-21",
+   "verdict": "yes",
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "Yes, because the seal is put on it instead of it leaving, and a replacement effect applies only once per event, so the replacement effect of 《Primal Giant》 does not apply.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "自分の《Dの禁断 ドキンダムエリア》と相手の《とこしえの超人》がバトルゾーンにいる状況で、自分のクリーチャーがバトルゾーンを離れる際、そのクリーチャーに封印は付きますか？",
+    "en": {
+     "value": "When my 《Dokindam Area, Forbidden of D》 and my opponent's 《Primal Giant》 are in the battle zone, and one of my creatures would leave the battle zone, will a seal be put on that creature?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "はい、封印が付きます。離れるかわりに封印が付きますので、置換効果は１つのイベントに１回しか適用されず《とこしえの超人》の置換効果は適用されません。",
+    "en": {
+     "value": "Yes, a seal will be put on it. Since the seal is put on it instead of it leaving, a replacement effect can only be applied once per event, so the replacement effect of 《Primal Giant》 is not applied.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:dokindam-area-forbidden-of-d"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《とこしえの超人》",
+     "url": "https://dmwiki.net/%E3%80%8A%E3%81%A8%E3%81%93%E3%81%97%E3%81%88%E3%81%AE%E8%B6%85%E4%BA%BA%E3%80%8B",
+     "by": "citation"
+    }
+   ]
+  },
+  {
+   "id": "39679",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/39679/",
+   "date": "2021-04-16",
+   "verdict": "no",
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "No. Shield Trigger is used from the hand, so the replacement does not apply.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "相手の《とこしえの超人》がバトルゾーンにいる状況です。自分が「S・トリガー」でクリーチャーをバトルゾーンに出す時、かわりにマナゾーンに置かれますか？",
+    "en": {
+     "value": "Your opponent has 《Primal Giant》 in the battle zone. When you put a creature into the battle zone with \"Shield Trigger\", is it put into the mana zone instead?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "いいえ、置かれません。「S・トリガー」は手札から使います。",
+    "en": {
+     "value": "No, it is not. \"Shield Trigger\" is used from the hand.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《とこしえの超人》",
+     "url": "https://dmwiki.net/%E3%80%8A%E3%81%A8%E3%81%93%E3%81%97%E3%81%88%E3%81%AE%E8%B6%85%E4%BA%BA%E3%80%8B",
+     "by": "citation"
+    }
+   ]
+  },
+  {
+   "id": "39678",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/39678/",
+   "date": "2021-04-16",
+   "verdict": "yes",
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "Yes, because putting a card under an Evolution creature does not count as putting it into the battle zone, so 《Primal Giant》 does not stop it.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "相手の《とこしえの超人》がバトルゾーンにいる状況で、自分は《時空工兵タイムチェンジャー》を使って、山札から進化クリーチャーの下にカードを重ねられますか？",
+    "en": {
+     "value": "While my opponent's 《Primal Giant》 is in the battle zone, can I use 《Time Changer, Space-Time Engineer》 to put cards from my deck under an Evolution creature?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "はい、重ねられます。\nカードの下にカードを置いても、そのカードはバトルゾーンに出たことになりません。ですので、《とこしえの超人》がいても問題なく進化クリーチャーの下にカードを重ねられます。",
+    "en": {
+     "value": "Yes, you can.\nPutting a card under another card does not count as that card having been put into the battle zone. Therefore, even with 《Primal Giant》 there, you can put cards under an Evolution creature without any problem.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:time-changer-space-time-engineer"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《とこしえの超人》",
+     "url": "https://dmwiki.net/%E3%80%8A%E3%81%A8%E3%81%93%E3%81%97%E3%81%88%E3%81%AE%E8%B6%85%E4%BA%BA%E3%80%8B",
+     "by": "citation"
+    }
+   ]
+  },
+  {
+   "id": "39677",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/39677/",
+   "date": "2021-04-16",
+   "verdict": "yes",
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "Yes, because the replacement effect of 《Primal Giant》 does not apply when putting a card under another card.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "相手の《とこしえの超人》がバトルゾーンにいる状況で、自分は墓地から唱えた魔導具呪文を《卍 新世壊 卍》の下に置けますか？",
+    "en": {
+     "value": "While my opponent has 《Primal Giant》 in the battle zone, can I put a Gate of Moonless Night spell that I cast from my graveyard under 《卍 Grand Zero 卍》?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "はい、置くことができます。カードの下にカードを置く行為では《とこしえの超人》の置換効果は適用されません。",
+    "en": {
+     "value": "Yes, you can put it there. The replacement effect of 《Primal Giant》 does not apply to the action of putting a card under a card.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:卍-grand-zero-卍"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《とこしえの超人》",
+     "url": "https://dmwiki.net/%E3%80%8A%E3%81%A8%E3%81%93%E3%81%97%E3%81%88%E3%81%AE%E8%B6%85%E4%BA%BA%E3%80%8B",
+     "by": "citation"
+    }
+   ]
+  },
+  {
+   "id": "39676",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/39676/",
+   "date": "2021-04-16",
+   "verdict": "no",
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "No. Placing a seal counts as putting a card into the battle zone, so it goes to the mana zone instead.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "相手の《とこしえの超人》がバトルゾーンにいる状況で、自分のクリーチャーに封印は付きますか？",
+    "en": {
+     "value": "While my opponent's 《Primal Giant》 is in the battle zone, can a seal be put on my creature?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "いいえ、バトルゾーンにあるカードの上に置くことは、カードを出すことですので、かわりにマナゾーンに置きます。",
+    "en": {
+     "value": "No. Placing a card on top of a card in the battle zone counts as putting a card into the battle zone, so it is put into the mana zone instead.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《とこしえの超人》",
+     "url": "https://dmwiki.net/%E3%80%8A%E3%81%A8%E3%81%93%E3%81%97%E3%81%88%E3%81%AE%E8%B6%85%E4%BA%BA%E3%80%8B",
+     "by": "citation"
+    }
+   ]
+  },
+  {
+   "id": "39675",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/39675/",
+   "date": "2021-04-16",
+   "verdict": null,
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "It enters the battle zone with the chosen Darkness creature from the graveyard underneath, because placing a card under another card does not count as entering the battle zone, so 《Primal Giant》 does not stop Graveyard Evolution.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "相手の《とこしえの超人》がバトルゾーンにいる状況で、自分は手札から《死神術士デスマーチ》を召喚しました。「墓地進化」により、墓地から下にクリーチャーを重ねて出す必要がありますが、どうなりますか？",
+    "en": {
+     "value": "While my opponent has 《Primal Giant》 in the battle zone, I summon 《Death March, Reaper Puppeteer》 from my hand. \"Graveyard Evolution\" requires putting it on top of a creature from the graveyard, so what happens?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "墓地から選んだ闇のクリーチャーを下に重ねた状態で《死神術士デスマーチ》はバトルゾーンに出ます。\nカードの下にカードを置いても、そのカードはバトルゾーンに出たことになりません。ですので、《とこしえの超人》がいても問題なく「墓地進化」することができます。",
+    "en": {
+     "value": "《Death March, Reaper Puppeteer》 enters the battle zone with the Darkness creature you chose from your graveyard placed underneath it.\nPlacing a card underneath a card does not count as that card entering the battle zone. Therefore, you can use \"Graveyard Evolution\" without any problem even if 《Primal Giant》 is there.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:death-march-reaper-puppeteer"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《とこしえの超人》",
+     "url": "https://dmwiki.net/%E3%80%8A%E3%81%A8%E3%81%93%E3%81%97%E3%81%88%E3%81%AE%E8%B6%85%E4%BA%BA%E3%80%8B",
+     "by": "citation"
+    }
+   ]
+  },
+  {
+   "id": "39639",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/39639/",
+   "date": "2021-04-16",
+   "verdict": "yes",
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": 0,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "Yes, because Guard Strike triggers outside the battle zone, and the protection on 《Momoking, Jonetsu Hero》 only applies to abilities of creatures that triggered in the battle zone.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "《とこしえの超人》のような単色クリーチャーの「G・ストライク」で《勝熱英雄 モモキング》を選べますか？",
+    "en": {
+     "value": "Can the \"Guard Strike\" of a single-civilization creature such as 《Primal Giant》 choose 《Momoking, Jonetsu Hero》?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "はい、選べます。《勝熱英雄 モモキング》が持つ「多色以外のクリーチャーの能力で選ばれない」は、バトルゾーンでトリガーしたクリーチャーの能力でのみ選ばれなくなる能力です。\n「G・ストライク」はバトルゾーン以外でトリガーする能力ですので、《勝熱英雄 モモキング》を選ぶこともできます。",
+    "en": {
+     "value": "Yes, it can.\nThe ability of 《Momoking, Jonetsu Hero》, \"can't be chosen by the abilities of non-multicolored creatures,\" only prevents it from being chosen by abilities of creatures that triggered in the battle zone.\nSince \"Guard Strike\" is an ability that triggers outside the battle zone, it can also choose 《Momoking, Jonetsu Hero》.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:momoking-jonetsu-hero"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《勝熱英雄 モモキング》",
+     "url": "https://dmwiki.net/%E3%80%8A%E5%8B%9D%E7%86%B1%E8%8B%B1%E9%9B%84+%E3%83%A2%E3%83%A2%E3%82%AD%E3%83%B3%E3%82%B0%E3%80%8B",
+     "by": "citation"
+    },
+    {
+     "source": "dmwiki",
+     "page": "《とこしえの超人》",
+     "url": "https://dmwiki.net/%E3%80%8A%E3%81%A8%E3%81%93%E3%81%97%E3%81%88%E3%81%AE%E8%B6%85%E4%BA%BA%E3%80%8B",
+     "by": "citation"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,201 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://duelsurfer.com/schema/v1/rulings-dmwiki.schema.json",
+  "title": "Official Q&A quoted on dmwiki.net",
+  "description": "The 公式Q＆A quotations on dmwiki.net card pages, kept apart from Takara Tomy's own records. cites links a quotation to the official entry it came from; one with no cites is an older ruling the official pages no longer carry. Credit dmwiki.net and link each page.",
+  "type": "object",
+  "required": [
+    "game",
+    "source",
+    "note",
+    "retrieved",
+    "coverage",
+    "entries"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "game": {
+      "const": "ocg"
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "title",
+        "url",
+        "credit",
+        "licence"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "title": {
+          "type": "string"
+        },
+        "url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "credit": {
+          "type": "string"
+        },
+        "licence": {
+          "type": "string"
+        }
+      }
+    },
+    "note": {
+      "type": "string"
+    },
+    "retrieved": {
+      "type": "string",
+      "format": "date"
+    },
+    "coverage": {
+      "type": "object"
+    },
+    "entries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "card",
+          "page",
+          "url",
+          "q",
+          "a",
+          "verdict",
+          "date",
+          "cites",
+          "official",
+          "topic",
+          "about",
+          "answer_short",
+          "cards",
+          "duplicate_of",
+          "duplicate_by",
+          "possible_duplicate_of",
+          "similarity",
+          "superseded_by",
+          "retrieved"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^dmwiki:"
+          },
+          "card": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "^ocg:"
+          },
+          "page": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "q": {
+            "$ref": "rulings.schema.json#/$defs/text"
+          },
+          "a": {
+            "$ref": "rulings.schema.json#/$defs/text"
+          },
+          "verdict": {
+            "enum": [
+              "yes",
+              "no",
+              null
+            ]
+          },
+          "date": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date"
+          },
+          "cites": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "^\\d+$"
+          },
+          "official": {
+            "type": "boolean"
+          },
+          "topic": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "The heading the quotation sits under on the page (e.g. 3つ目の能力について)."
+          },
+          "about": {
+            "$ref": "rulings.schema.json#/$defs/about"
+          },
+          "answer_short": {
+            "$ref": "rulings.schema.json#/$defs/answerShort"
+          },
+          "cards": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^ocg:"
+            },
+            "description": "Every card this quotation is shown on (its page's card, plus pages repeating it)."
+          },
+          "duplicate_of": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "The record this quotation is folded into: an official id, or the dmwiki id kept for a repeat. Not shown when set."
+          },
+          "duplicate_by": {
+            "enum": [
+              "citation",
+              "similarity",
+              "same text",
+              null
+            ]
+          },
+          "possible_duplicate_of": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "^\\d+$",
+            "description": "A grey-zone match with an official entry; still shown."
+          },
+          "similarity": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": 0,
+            "maximum": 1
+          },
+          "superseded_by": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "A more recent ruling on the same question (Takara Tomy on equal or unknown dates). Hidden, kept."
+          },
+          "translation": {
+            "$ref": "rulings.schema.json#/$defs/translation"
+          },
+          "retrieved": {
+            "type": "string",
+            "format": "date"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,975 @@
+{
+ "id": "ocg:magnum-fast-attack-puppet",
+ "game": "ocg",
+ "faces": [
+  {
+   "name": {
+    "ja": {
+     "value": "早撃人形マグナム",
+     "status": "official"
+    },
+    "en": {
+     "value": "Magnum, Fast Attack Puppet",
+     "status": "community"
+    }
+   },
+   "reading": null,
+   "type": "Creature",
+   "civilizations": [
+    "Fire"
+   ],
+   "cost": 4,
+   "power": "3000",
+   "mana": 1,
+   "races": [
+    "Death Puppet",
+    "Alien"
+   ],
+   "keywords": [
+    "Speed Attacker"
+   ],
+   "text": {
+    "ja": {
+     "value": "■ スピードアタッカー（このクリーチャーは召喚酔いしない）\n\n■ いずれかのプレイヤーが、マナゾーンのカードをタップせずにクリーチャーをバトルゾーンに出した時、そのクリーチャーを破壊する。",
+     "status": "official"
+    },
+    "en": {
+     "value": "■ Speed attacker (This creature doesn't get summoning sickness.)\n\n■ Whenever a player puts a creature into the battle zone without tapping cards in their mana zone, destroy that creature.",
+     "status": "community"
+    }
+   }
+  }
+ ],
+ "printings": [
+  {
+   "id": "dmr-07-030",
+   "game": "ocg",
+   "card": "ocg:magnum-fast-attack-puppet",
+   "set": "dmr-07",
+   "lang": "ja",
+   "rarity": "Uncommon",
+   "artist": "Taro Yamazaki",
+   "flavor": {
+    "ja": {
+     "value": "同じマグナムでも早撃ちならオレ様だぜ!",
+     "status": "official"
+    },
+    "en": {
+     "value": "\"Although we're both Magnum I'm the one with the faster attack!\" ─Magnum, Fast Attack Puppet",
+     "status": "community"
+    }
+   },
+   "number": "30/55",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DMR-07/DMR07-030-English.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DMR-07/DMR07-030-English.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DMR-07/DMR07-030-English.webp",
+     "width": 1490,
+     "height": 2080,
+     "rights": "third-party, hosted",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "embeddable": true,
+     "printing": "dmr-07-030",
+     "art_crop": {
+      "box": [
+       0.11946309,
+       0.17021277,
+       0.80939597,
+       0.44003868
+      ],
+      "focal_point": [
+       0.52416107,
+       0.39023211
+      ],
+      "status": "default",
+      "source": "Wolfvane (English proxies)",
+      "frame": "round-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmr07-030.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmr07-030.jpg",
+     "id": "dmr07-030",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.13076923,
+       0.15969163,
+       0.81076923,
+       0.46035242
+      ],
+      "focal_point": [
+       0.53615384,
+       0.38986784
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "round-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmr07/dmr07-030.webp",
+     "id": "dmr07-030",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "round-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/7/7a/Dmr7-30.jpg/revision/latest",
+     "file": "dmr7-30.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dmr-07-030",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "round-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "U",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmr07-030",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DMR-07/DMR07-030-English.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DMR-07/DMR07-030-English.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DMR-07/DMR07-030-English.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "width": 1490,
+     "height": 2080
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmr07-030.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmr07-030.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "taro-yamazaki"
+  },
+  {
+   "id": "dmx-22-b36",
+   "game": "ocg",
+   "card": "ocg:magnum-fast-attack-puppet",
+   "set": "dmx-22",
+   "lang": "ja",
+   "rarity": "Uncommon",
+   "artist": "こしたてつひろ",
+   "flavor": {
+    "ja": {
+     "value": "いけ!マグナムトルネード!",
+     "status": "official"
+    },
+    "en": {
+     "value": "\"Go! Magnum Tornado!\" ─Go Seiba",
+     "status": "community"
+    }
+   },
+   "number": "b36/???",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/187-DMX-22-Super-Black-Box-Pack/Dmx22b-36.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/187-DMX-22-Super-Black-Box-Pack/Dmx22b-36.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dmx-22-b36",
+     "path": "187 DMX-22 Super Black Box Pack/Dmx22b-36.png",
+     "art_crop": {
+      "box": [
+       0.11946309,
+       0.17021277,
+       0.80939597,
+       0.44003868
+      ],
+      "focal_point": [
+       0.52416107,
+       0.39023211
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "round-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmx22b-036.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmx22b-036.jpg",
+     "id": "dmx22b-036",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.13076923,
+       0.15969163,
+       0.81076923,
+       0.46035242
+      ],
+      "focal_point": [
+       0.53615384,
+       0.38986784
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "round-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmx22b/dmx22b-036.webp",
+     "id": "dmx22b-036",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "round-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/7/70/Dmx22b-36.jpg/revision/latest",
+     "file": "Dmx22b-36.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dmx-22-b36",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "round-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "U",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmx22b-036",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/187-DMX-22-Super-Black-Box-Pack/Dmx22b-36.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/187-DMX-22-Super-Black-Box-Pack/Dmx22b-36.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "width": 745,
+     "height": 1041
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmx22b-036.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmx22b-036.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "こしたてつひろ"
+  },
+  {
+   "id": "dmsp-01-033",
+   "game": "ocg",
+   "card": "ocg:magnum-fast-attack-puppet",
+   "set": "dmsp-01",
+   "lang": "ja",
+   "rarity": "Uncommon",
+   "artist": "Taro Yamazaki",
+   "flavor": {
+    "ja": {
+     "value": "小型を並べるビートジョッキーだからこそ、 タダ出しのウラ技でデカブツを出されるとキツイ!  コイツで相手のタダ出しを防ごう!",
+     "status": "official"
+    },
+    "en": {
+     "value": "\"Because I'm a beat jockey who arranges small ones, it's tough when a big one is played using a free play trick! Let's use this to prevent the opponent's free play!\"",
+     "status": "community"
+    }
+   },
+   "number": "33/48",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/222-DMSP-01-Fancy-Grandy-JoeDeckie-BOX-_/Dmsp1-33.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/222-DMSP-01-Fancy-Grandy-JoeDeckie-BOX-_/Dmsp1-33.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dmsp-01-033",
+     "path": "222 DMSP-01 Fancy! Grandy!! JoeDeckie BOX!!_/Dmsp1-33.png",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.17963497,
+       0.86040268,
+       0.39961575
+      ],
+      "focal_point": [
+       0.5,
+       0.37944285
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/117-DMR-07-Golden-Dragon/Crops/dff246da-b05e-46f7-9dea-605841ec3374.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/117-DMR-07-Golden-Dragon/Crops/dff246da-b05e-46f7-9dea-605841ec3374.webp",
+     "width": 745,
+     "height": 1035,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dmsp-01-033",
+     "path": "117 DMR-07 Golden Dragon/Crops/dff246da-b05e-46f7-9dea-605841ec3374.png",
+     "alternate": true,
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.17963497,
+       0.86040268,
+       0.39961575
+      ],
+      "focal_point": [
+       0.5,
+       0.37944285
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmsp01-033.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmsp01-033.jpg",
+     "id": "dmsp01-033",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.07076923,
+       0.17951542,
+       0.86,
+       0.39977974
+      ],
+      "focal_point": [
+       0.50076923,
+       0.37940529
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "modern-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmsp01/dmsp01-033.webp",
+     "id": "dmsp01-033",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "modern-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/0/06/Dmsp1-33.jpg/revision/latest",
+     "file": "Dmsp1-33.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dmsp-01-033",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "U",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmsp01-033",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/222-DMSP-01-Fancy-Grandy-JoeDeckie-BOX-_/Dmsp1-33.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/222-DMSP-01-Fancy-Grandy-JoeDeckie-BOX-_/Dmsp1-33.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "width": 745,
+     "height": 1041
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmsp01-033.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmsp01-033.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "taro-yamazaki"
+  },
+  {
+   "id": "promotional-p60-y12",
+   "game": "ocg",
+   "card": "ocg:magnum-fast-attack-puppet",
+   "set": "promotional",
+   "lang": "ja",
+   "rarity": "Uncommon",
+   "artist": "Taro Yamazaki",
+   "flavor": {
+    "ja": {
+     "value": "下手な鉄砲も数撃ちゃあたる？ 違うぜ、数撃っても百発百中だぜ!",
+     "status": "official"
+    },
+    "en": {
+     "value": "Is it true that even a poorly aimed shot will hit if you fire enough? No, it's different—no matter how many shots, it's always a perfect hit!",
+     "status": "community"
+    }
+   },
+   "number": "P60/Y12",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/100-Japanese-Promotional-Cards-Gallery-Year-11-15/Dm-p60-y12.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/100-Japanese-Promotional-Cards-Gallery-Year-11-15/Dm-p60-y12.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "promotional-p60-y12",
+     "path": "100 Japanese Promotional Cards Gallery (Year 11-15)/Dm-p60-y12.png",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "unknown"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/promoy12-060.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/promoy12-060.jpg",
+     "id": "promoy12-060",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Takara Tomy",
+      "frame": "unknown"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/promoy12/promoy12-060.webp",
+     "id": "promoy12-060",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "unknown"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/9/9f/Dm-p60-y12.jpg/revision/latest",
+     "file": "dm-p60-y12.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "promotional-p60-y12",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "unknown"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "U",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=promoy12-060",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/100-Japanese-Promotional-Cards-Gallery-Year-11-15/Dm-p60-y12.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/100-Japanese-Promotional-Cards-Gallery-Year-11-15/Dm-p60-y12.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "width": 745,
+     "height": 1041
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/promoy12-060.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/promoy12-060.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "taro-yamazaki"
+  }
+ ],
+ "related": [
+  {
+   "id": "plays:magnum-fast-attack-puppet",
+   "relation": "same-card",
+   "differs": [
+    "text"
+   ],
+   "verified": false
+  }
+ ],
+ "tags": [
+  "OCG",
+  "OCG Only",
+  "Anti-For No Cost",
+  "Fixed Removal",
+  "Self Removal"
+ ],
+ "images": [
+  {
+   "kind": "official-scan",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/0/06/Dmsp1-33.jpg/revision/latest",
+   "file": "dmsp1-33.jpg",
+   "width": 650,
+   "height": 908,
+   "rights": "third-party, linked",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Masters Wiki",
+    "frame": "unknown"
+   },
+   "orientation": "portrait"
+  }
+ ],
+ "source": {
+  "url": "https://duelmasters.fandom.com/wiki/Magnum%2C_Fast_Attack_Puppet",
+  "revid": 651469,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26"
+ },
+ "frame_classification": {
+  "status": "draft",
+  "method": "card-type-and-printing-date-v1",
+  "types": [
+   "modern-creature",
+   "round-creature",
+   "unknown"
+  ],
+  "printings": {
+   "dmr-07-030": "round-creature",
+   "dmx-22-b36": "round-creature",
+   "dmsp-01-033": "modern-creature",
+   "promotional-p60-y12": "unknown"
+  }
+ },
+ "layout": "portrait",
+ "layout_basis": "image",
+ "face": {
+  "img": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DMR-07/DMR07-030-English.webp",
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DMR-07/DMR07-030-English.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DMR-07/DMR07-030-English.webp",
+   "width": 1490,
+   "height": 2080,
+   "rights": "third-party, hosted",
+   "source": "Wolfvane (English proxies)",
+   "credit": "Wolfvane",
+   "embeddable": true,
+   "printing": "dmr-07-030",
+   "art_crop": {
+    "box": [
+     0.11946309,
+     0.17021277,
+     0.80939597,
+     0.44003868
+    ],
+    "focal_point": [
+     0.52416107,
+     0.39023211
+    ],
+    "status": "default",
+    "source": "Wolfvane (English proxies)",
+    "frame": "round-creature"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DMR-07/DMR07-030-English.webp",
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DMR-07/DMR07-030-English.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DMR-07/DMR07-030-English.webp",
+   "width": 1490,
+   "height": 2080,
+   "rights": "third-party, hosted",
+   "source": "Wolfvane (English proxies)",
+   "credit": "Wolfvane",
+   "embeddable": true,
+   "printing": "dmr-07-030",
+   "art_crop": {
+    "box": [
+     0.11946309,
+     0.17021277,
+     0.80939597,
+     0.44003868
+    ],
+    "focal_point": [
+     0.52416107,
+     0.39023211
+    ],
+    "status": "default",
+    "source": "Wolfvane (English proxies)",
+    "frame": "round-creature"
+   },
+   "orientation": "portrait"
+  },
+  "ja": {
+   "kind": "official-scan",
+   "lang": "ja",
+   "host": "dm.takaratomy.co.jp",
+   "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmr07-030.jpg",
+   "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmr07-030.jpg",
+   "id": "dmr07-030",
+   "source": "Takara Tomy",
+   "credit": "Takara Tomy",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": [
+     0.13076923,
+     0.15969163,
+     0.81076923,
+     0.46035242
+    ],
+    "focal_point": [
+     0.53615384,
+     0.38986784
+    ],
+    "status": "default",
+    "source": "Takara Tomy",
+    "frame": "round-creature"
+   }
+  },
+  "rarity": "Uncommon",
+  "foil": "none",
+  "lazy": false,
+  "printing": "dmr-07-030",
+  "jaPrinting": "dmr-07-030"
+ },
+ "rulings": [
+  {
+   "id": "48117",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/48117/",
+   "date": "2026-02-13",
+   "verdict": "yes",
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": 1,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "Yes. Even though 《Rosia, Final Dragon Ruler》 is no longer in the battle zone, 《Boaroaxe, Evil Tomahawk》 can still be put into the battle zone and its enter ability can be used, though it then goes to the graveyard and returns to the psychic zone.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "相手の《早撃人形マグナム》が自分を攻撃し、自分は《最終龍覇 ロージア》を「S・トリガー」でバトルゾーンに出しました。《早撃人形マグナム》の「いずれかのプレイヤーが、マナゾーンのカードをタップせずにクリーチャーをバトルゾーンに出した時」の能力が先に解決し、自分は《最終龍覇 ロージア》を破壊しましたが、その後、《最終龍覇 ロージア》の「出た時」の能力で《邪帝斧 ボアロアックス》を超次元ゾーンからバトルゾーンに出せますか？",
+    "en": {
+     "value": "My opponent's 《Magnum, Fast Attack Puppet》 attacks me, and I put 《Rosia, Final Dragon Ruler》 into the battle zone with \"Shield Trigger\". The ability of 《Magnum, Fast Attack Puppet》, \"Whenever any player puts a creature into the battle zone without tapping cards in their mana zone,\" resolves first, and I destroy 《Rosia, Final Dragon Ruler》. After that, can I put 《Boaroaxe, Evil Tomahawk》 from the psychic zone into the battle zone with the \"when this creature enters\" ability of 《Rosia, Final Dragon Ruler》?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "はい、バトルゾーンに出せます。《最終龍覇 ロージア》がバトルゾーンにいないので、《邪帝斧 ボアロアックス》は出てすぐに墓地に置かれ、その後超次元ゾーンに戻りますが、その「出した時」の能力は使えます。",
+    "en": {
+     "value": "Yes, you can put it into the battle zone. Since 《Rosia, Final Dragon Ruler》 is not in the battle zone, 《Boaroaxe, Evil Tomahawk》 is put into the graveyard as soon as it enters and then returns to the psychic zone, but its \"when you put this creature\" ability can be used.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:rosia-final-dragon-ruler",
+    "ocg:boaroaxe-evil-tomahawk"
+   ]
+  },
+  {
+   "id": "dmwiki:boaroaxe-evil-tomahawk:40403",
+   "source": "dmwiki",
+   "url": "https://dmwiki.net/%E3%80%8A%E9%82%AA%E5%B8%9D%E6%96%A7+%E3%83%9C%E3%82%A2%E3%83%AD%E3%82%A2%E3%83%83%E3%82%AF%E3%82%B9%E3%80%8B",
+   "date": null,
+   "verdict": "yes",
+   "role": "about",
+   "at": null,
+   "answer_short": {
+    "value": "Yes, 《Boaroaxe, Evil Tomahawk》 can still be put into the battle zone, and although it goes back to the psychic zone immediately because 《Rosia, Final Dragon Ruler》 has left the battle zone, its enter ability can be used.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "相手の《早撃人形マグナム》が自分を攻撃し、自分は《最終龍覇 ロージア》を「S・トリガー」でバトルゾーンに出しました。《早撃人形マグナム》の「いずれかのプレイヤーが、マナゾーンのカードをタップせずにクリーチャーをバトルゾーンに出した時」の能力が先に解決し、自分は《最終龍覇 ロージア》を破壊しましたが、その後、《最終龍覇 ロージア》の「出た時」の能力で《邪帝斧 ボアロアックス》を超次元ゾーンからバトルゾーンに出せますか？",
+    "en": {
+     "value": "The opponent's 《Magnum, Fast Attack Puppet》 attacks me, and I put 《Rosia, Final Dragon Ruler》 into the battle zone with \"Shield Trigger\". The ability of 《Magnum, Fast Attack Puppet》, \"Whenever any player puts a creature into the battle zone without tapping cards in their mana zone,\" resolves first, and I destroy 《Rosia, Final Dragon Ruler》. After that, can I put 《Boaroaxe, Evil Tomahawk》 from the psychic zone into the battle zone with the \"when it enters\" ability of 《Rosia, Final Dragon Ruler》?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "はい、バトルゾーンに出せます。《最終龍覇 ロージア》がバトルゾーンにいないので、《邪帝斧 ボアロアックス》は出た後、即座に超次元ゾーンに置かれますが、その「出した時」の能力は使えます。",
+    "en": {
+     "value": "Yes, you can put it into the battle zone. Since 《Rosia, Final Dragon Ruler》 is not in the battle zone, 《Boaroaxe, Evil Tomahawk》 is immediately put into the psychic zone after it enters, but its \"when you put it\" ability can be used.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:boaroaxe-evil-tomahawk",
+    "ocg:rosia-final-dragon-ruler"
+   ],
+   "cites": "40403"
+  },
+  {
+   "id": "dmwiki:magnum-fast-attack-puppet:n2",
+   "source": "dmwiki",
+   "url": "https://dmwiki.net/%E3%80%8A%E6%97%A9%E6%92%83%E4%BA%BA%E5%BD%A2%E3%83%9E%E3%82%B0%E3%83%8A%E3%83%A0%E3%80%8B",
+   "date": null,
+   "verdict": "yes",
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "Yes, it is not destroyed, because 《Nirangidora, Megakai》 is attached first and puts 《Magnum, Fast Attack Puppet》 into the mana zone before the creature evolves into 《Redzone Neo, Supersonic》.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "相手の《早撃人形マグナム》がいる状況で、自分はオレガ・オーラが2枚付いたコスト3以上の火のGRクリーチャーで相手プレイヤーを攻撃する時に、《ωχ ニランギドラ》の誘発型能力の宣言と《超音速 レッドゾーンNeo》の「侵略」宣言をしました。《ωχ ニランギドラ》の効果で《早撃人形マグナム》をマナゾーンに置いた後、《超音速 レッドゾーンNeo》に進化した場合、《超音速 レッドゾーンNeo》は《早撃人形マグナム》の効果で破壊されませんか？",
+    "en": {
+     "value": "While my opponent has 《Magnum, Fast Attack Puppet》, I attack the opponent player with a Fire GR creature with cost 3 or more that has 2 Orega Aura attached, and I declare the triggered ability of 《Nirangidora, Megakai》 and the \"Invasion\" of 《Redzone Neo, Supersonic》. If, after putting 《Magnum, Fast Attack Puppet》 into the mana zone with the effect of 《Nirangidora, Megakai》, it evolves into 《Redzone Neo, Supersonic》, will 《Redzone Neo, Supersonic》 not be destroyed by the effect of 《Magnum, Fast Attack Puppet》?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "はい、破壊されません。先に《ωχ ニランギドラ》を付け、相手の《早撃人形マグナム》をマナゾーンに置いた後、《超音速 レッドゾーンNeo》に進化する順番であれば、その《超音速 レッドゾーンNeo》は破壊されません。",
+    "en": {
+     "value": "Yes, it will not be destroyed. If the order is that 《Nirangidora, Megakai》 is attached first, the opponent's 《Magnum, Fast Attack Puppet》 is put into the mana zone, and then it evolves into 《Redzone Neo, Supersonic》, that 《Redzone Neo, Supersonic》 will not be destroyed.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:nirangidora-megakai"
+   ],
+   "cites": null
+  },
+  {
+   "id": "dmwiki:magnum-fast-attack-puppet:n1",
+   "source": "dmwiki",
+   "url": "https://dmwiki.net/%E3%80%8A%E6%97%A9%E6%92%83%E4%BA%BA%E5%BD%A2%E3%83%9E%E3%82%B0%E3%83%8A%E3%83%A0%E3%80%8B",
+   "date": null,
+   "verdict": null,
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "A creature put into the battle zone without tapping mana cards, such as by Shield Trigger or a spell or creature effect, is destroyed when it enters.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "《早撃人形マグナム》の能力がよくわかりません。",
+    "en": {
+     "value": "I don't really understand the ability of 《Magnum, Fast Attack Puppet》.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "「S・トリガー」や、呪文の効果やクリーチャー能力によってバトルゾーンに直接出る場合など、マナゾーンのカードをタップしなくても、クリーチャーをバトルゾーンに出せる方法はいくつかあります。そのような方法でクリーチャーがバトルゾーンに出た時、そのクリーチャーを破壊します。",
+    "en": {
+     "value": "There are several ways to put a creature into the battle zone without tapping cards in the mana zone, such as \"Shield Trigger\", or putting it directly into the battle zone by a spell's effect or a creature's ability. When a creature comes into the battle zone by such a method, destroy that creature.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [],
+   "cites": null
+  }
+ ]
+}

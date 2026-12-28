@@ -1,0 +1,848 @@
+{
+ "game": "ocg",
+ "list_date": "2026-08-10",
+ "source": {
+  "url": "https://dm.takaratomy.co.jp/rule/regulation/",
+  "revid": null,
+  "licence": "Publisher reference; card names only",
+  "retrieved": "2026-12-26",
+  "credit": "Takara Tomy / Wizards of the Coast"
+ },
+ "official_source": "https://dm.takaratomy.co.jp/rule/regulation/",
+ "deck_size": 40,
+ "premium_hall_of_fame": [
+  {
+   "card": "ocg:aqua-patrol",
+   "name": "Aqua Patrol",
+   "name_ja": "アクア・パトロール"
+  },
+  {
+   "card": "ocg:aqua-melge",
+   "name": "Aqua Melge",
+   "name_ja": "アクア・メルゲ"
+  },
+  {
+   "card": "ocg:amaterasu-founder-of-the-blue-wolves",
+   "name": "Amaterasu, Founder of the Blue Wolves",
+   "name_ja": "蒼狼の始祖アマテラス"
+  },
+  {
+   "card": "ocg:immediate-wow-my-opponent-s-attack-stopped-too-much-click",
+   "name": "【Immediate】Wow...my opponent's attack stopped too much..? 【Click】",
+   "name_ja": "【今すぐ】うわっ…相手の攻撃止めすぎ…？【クリック】"
+  },
+  {
+   "card": "ocg:inferno-gate",
+   "name": "Inferno Gate",
+   "name_ja": "インフェルノ・ゲート"
+  },
+  {
+   "card": "ocg:demon-wolf-betrayal-moonlight-castle",
+   "name": "Demon Wolf, Betrayal Moonlight Castle",
+   "name_ja": "裏切りの魔狼月下城"
+  },
+  {
+   "card": "ocg:volg-thunder",
+   "name": "Volg Thunder",
+   "name_ja": "ヴォルグ・サンダー",
+   "sides": [
+    "ocg:volg-tiger-thunder-beast"
+   ]
+  },
+  {
+   "card": "ocg:curse-totem",
+   "name": "Curse Totem",
+   "name_ja": "呪紋の化身"
+  },
+  {
+   "card": "ocg:joe-star-of-hope",
+   "name": "Joe Star of Hope",
+   "name_ja": "希望のジョー星"
+  },
+  {
+   "card": "ocg:emergency-premium-hall-of-fame",
+   "name": "Emergency Premium Hall of Fame",
+   "name_ja": "緊急プレミアム殿堂"
+  },
+  {
+   "card": "ocg:king-alcadeias-holy-gaia",
+   "name": "King Alcadeias, Holy Gaia",
+   "name_ja": "聖鎧亜キング・アルカディアス"
+  },
+  {
+   "card": "ocg:trial-of-god",
+   "name": "Trial of God",
+   "name_ja": "神の試練"
+  },
+  {
+   "card": "ocg:giovanni-the-10th-thunder-mecha-king",
+   "name": "Giovanni the 10th, Thunder Mecha King",
+   "name_ja": "天雷王機ジョバンニX世"
+  },
+  {
+   "card": "ocg:shocking-dantal",
+   "name": "Shocking Dantal",
+   "name_ja": "蝕王の晩餐"
+  },
+  {
+   "card": "ocg:skeleton-vice",
+   "name": "Skeleton Vice",
+   "name_ja": "スケルトン・バイス"
+  },
+  {
+   "card": "ocg:soul-advantage",
+   "name": "Soul Advantage",
+   "name_ja": "ソウル・アドバンテージ"
+  },
+  {
+   "card": "ocg:der-zen-mondo-with-a-signature-move-strongest-are-the-traces-of-a-dream",
+   "name": "der'Zen Mondo / ♪ With a Signature Move, Strongest are the Traces of a Dream",
+   "name_ja": "der'Zen Mondo / ♪必殺で つわものどもが 夢の跡"
+  },
+  {
+   "card": "ocg:dandy-nasuo",
+   "name": "Dandy Nasuo",
+   "name_ja": "ダンディ・ナスオ"
+  },
+  {
+   "card": "ocg:tutanmekhanen",
+   "name": "Tutanmekhanen",
+   "name_ja": "ツタンメカーネン"
+  },
+  {
+   "card": "ocg:deis-magician-ranger-of-gaia",
+   "name": "Deis Magician, Ranger of Gaia",
+   "name_ja": "鎧亜戦隊ディス・マジシャン"
+  },
+  {
+   "card": "ocg:deal-mechanic-today-s-lucky-number",
+   "name": "Deal, Mechanic / 「Today's Lucky Number!」",
+   "name_ja": "機術士ディール / 「本日のラッキーナンバー！」"
+  },
+  {
+   "card": "ocg:soulswap",
+   "name": "Soulswap",
+   "name_ja": "母なる大地"
+  },
+  {
+   "card": "ocg:crest-of-mother",
+   "name": "Crest of Mother",
+   "name_ja": "母なる紋章"
+  },
+  {
+   "card": "ocg:perfect-nature",
+   "name": "Perfect Nature",
+   "name_ja": "生命と大地と轟破の決断"
+  },
+  {
+   "card": "ocg:balupialesk-thunderflame-soaring-armor",
+   "name": "Balupialesk, Thunderflame Soaring Armor",
+   "name_ja": "雷炎翔鎧バルピアレスク"
+  },
+  {
+   "card": "ocg:surprise-illusion",
+   "name": "Surprise Illusion",
+   "name_ja": "ビックリ・イリュージョン"
+  },
+  {
+   "card": "ocg:hirameki-program",
+   "name": "Hirameki Program",
+   "name_ja": "ヒラメキ・プログラム"
+  },
+  {
+   "card": "ocg:faerie-gift",
+   "name": "Faerie Gift",
+   "name_ja": "フェアリー・ギフト"
+  },
+  {
+   "card": "ocg:force-again",
+   "name": "Force Again",
+   "name_ja": "フォース・アゲイン"
+  },
+  {
+   "card": "ocg:future-slash",
+   "name": "Future Slash",
+   "name_ja": "フューチャー・スラッシュ"
+  },
+  {
+   "card": "ocg:transmogrify",
+   "name": "Transmogrify",
+   "name_ja": "転生プログラム"
+  },
+  {
+   "card": "ocg:jack-bei-b",
+   "name": "Jack, Bei B",
+   "name_ja": "ベイB ジャック"
+  },
+  {
+   "card": "ocg:heaven-s-force",
+   "name": "Heaven's Force",
+   "name_ja": "ヘブンズ・フォース"
+  },
+  {
+   "card": "ocg:hell-slash",
+   "name": "Hell Slash",
+   "name_ja": "ヘル・スラッシュ"
+  },
+  {
+   "card": "ocg:bombazar-dragon-of-destiny",
+   "name": "Bombazar, Dragon of Destiny",
+   "name_ja": "無双竜機ボルバルザーク"
+  },
+  {
+   "card": "ocg:marigold-third",
+   "name": "Marigold Third",
+   "name_ja": "マリゴルドⅢ"
+  },
+  {
+   "card": "ocg:unidentified-objective",
+   "name": "Unidentified Objective",
+   "name_ja": "目的不明の作戦"
+  },
+  {
+   "card": "ocg:tei-nishiki-yomiji",
+   "name": "Tei-Nishiki, Yomiji",
+   "name_ja": "ヨミジ 丁-二式"
+  },
+  {
+   "card": "ocg:rafululu-sound-faerie",
+   "name": "Rafululu, Sound Faerie",
+   "name_ja": "音精 ラフルル"
+  },
+  {
+   "card": "ocg:rarity-resistance",
+   "name": "Rarity Resistance",
+   "name_ja": "レアリティ・レジスタンス"
+  },
+  {
+   "card": "ocg:slash-charger",
+   "name": "Slash Charger",
+   "name_ja": "ロスト・チャージャー"
+  }
+ ],
+ "hall_of_fame": [
+  {
+   "card": "ocg:super-enlightened-nova-apollonus-dragerion",
+   "name": "Super Enlightened Nova Apollonus Dragerion",
+   "name_ja": "超神羅星アポロヌス・ドラゲリオン"
+  },
+  {
+   "card": "ocg:alice-s-assault-interview",
+   "name": "Alice's Assault Interview",
+   "name_ja": "アリスの突撃インタビュー"
+  },
+  {
+   "card": "ocg:underkane-fearless-monster",
+   "name": "Underkane, Fearless Monster",
+   "name_ja": "不敵怪人アンダケイン"
+  },
+  {
+   "card": "ocg:iwashin-one-man-army",
+   "name": "Iwashin, One Man Army",
+   "name_ja": "一なる部隊 イワシン"
+  },
+  {
+   "card": "ocg:infinity-dragon",
+   "name": "Infinity Dragon",
+   "name_ja": "インフィニティ・ドラゴン"
+  },
+  {
+   "card": "ocg:emeral",
+   "name": "Emeral",
+   "name_ja": "エメラル"
+  },
+  {
+   "card": "ocg:emperor-kiriko",
+   "name": "Emperor Kiriko",
+   "name_ja": "エンペラー・キリコ"
+  },
+  {
+   "card": "ocg:waking-up-miss-mei",
+   "name": "Waking Up Miss Mei",
+   "name_ja": "お目覚めメイ様"
+  },
+  {
+   "card": "ocg:orochi-of-the-hidden-blade",
+   "name": "Orochi of the Hidden Blade",
+   "name_ja": "斬隠オロチ"
+  },
+  {
+   "card": "ocg:submarine-fortress-lair",
+   "name": "Submarine Fortress Lair",
+   "name_ja": "海底鬼面城"
+  },
+  {
+   "card": "ocg:colorful-dance",
+   "name": "Colorful Dance",
+   "name_ja": "カラフル・ダンス"
+  },
+  {
+   "card": "ocg:kariyadone-magic-library-hermit-circle",
+   "name": "Kariyadone, Magic Library / Hermit Circle",
+   "name_ja": "魔導管理室 カリヤドネ / ハーミット・サークル"
+  },
+  {
+   "card": "ocg:gar-raganzark",
+   "name": "Gar Raganzark",
+   "name_ja": "ガル・ラガンザーク"
+  },
+  {
+   "card": "ocg:galek-shadow-of-reversal",
+   "name": "Galek, Shadow of Reversal",
+   "name_ja": "逆転の影ガレック"
+  },
+  {
+   "card": "ocg:gyasuka-the-malicious-madman",
+   "name": "Gyasuka, the Malicious Madman",
+   "name_ja": "怨念怪人ギャスカ"
+  },
+  {
+   "card": "ocg:kubrick-spiral-accelerator",
+   "name": "Kubrick, Spiral Accelerator",
+   "name_ja": "疾封怒闘 キューブリック"
+  },
+  {
+   "card": "ocg:rapid-reincarnation",
+   "name": "Rapid Reincarnation",
+   "name_ja": "緊急再誕"
+  },
+  {
+   "card": "ocg:dark-material-complex",
+   "name": "DARK MATERIAL COMPLEX",
+   "name_ja": "DARK MATERIAL COMPLEX"
+  },
+  {
+   "card": "ocg:gourmet-giant",
+   "name": "Gourmet Giant",
+   "name_ja": "樹食の超人"
+  },
+  {
+   "card": "ocg:goemonkey-snake-handed-boss",
+   "name": "Goemonkey! Snake-Handed Boss",
+   "name_ja": "蛇手の親分ゴエモンキー！"
+  },
+  {
+   "card": "ocg:gogogo-brand",
+   "name": "Gogogo Brand",
+   "name_ja": "“轟轟轟”ブランド"
+  },
+  {
+   "card": "ocg:cyber-i-choice",
+   "name": "Cyber I Choice",
+   "name_ja": "サイバー・I・チョイス"
+  },
+  {
+   "card": "ocg:shrine-of-rebirth",
+   "name": "Shrine of Rebirth",
+   "name_ja": "再誕の社"
+  },
+  {
+   "card": "ocg:saga-god-of-despair",
+   "name": "Saga, God of Despair",
+   "name_ja": "絶望神サガ"
+  },
+  {
+   "card": "ocg:sagrada-familia-vizier-of-instant-seal",
+   "name": "Sagrada Familia, Vizier of Instant Seal",
+   "name_ja": "瞬封の使徒サグラダ・ファミリア"
+  },
+  {
+   "card": "ocg:the-lost-dark-armor",
+   "name": "The Lost, Dark Armor",
+   "name_ja": "暗黒鎧 ザロスト"
+  },
+  {
+   "card": "ocg:sanmadd-s-rank-tribe",
+   "name": "Sanmadd, S-Rank Tribe",
+   "name_ja": "S級原始 サンマッド"
+  },
+  {
+   "card": "ocg:gio-super-seven-extremes-huge-blueprint",
+   "name": "Gio, Super Seven Extremes / Huge Blueprint",
+   "name_ja": "超七極 Gio / 巨大設計図"
+  },
+  {
+   "card": "ocg:rainbow-gate",
+   "name": "Rainbow Gate",
+   "name_ja": "次元の霊峰"
+  },
+  {
+   "card": "ocg:jagaist-wicked-quiet",
+   "name": "Jagaist, Wicked Quiet",
+   "name_ja": "邪幽 ジャガイスト"
+  },
+  {
+   "card": "ocg:jhot-gun-joragon",
+   "name": "Jhot Gun Joragon",
+   "name_ja": "ジョット・ガン・ジョラゴン"
+  },
+  {
+   "card": "ocg:streaming-shaper",
+   "name": "Streaming Shaper",
+   "name_ja": "ストリーミング・シェイパー"
+  },
+  {
+   "card": "ocg:siren-concerto",
+   "name": "Siren Concerto",
+   "name_ja": "セイレーン・コンチェルト"
+  },
+  {
+   "card": "ocg:saint-castle-garde-first-floor",
+   "name": "Saint Castle, Garde First Floor",
+   "name_ja": "我竜塔第一層 セイント・キャッスル"
+  },
+  {
+   "card": "ocg:ze-ro-darkness-king",
+   "name": "Ze-ro, Darkness King",
+   "name_ja": "闇王ゼーロ"
+  },
+  {
+   "card": "ocg:zeni-szark-zenith-of-moonless",
+   "name": "Zeni Szark $, Zenith of \"Moonless\"",
+   "name_ja": "「無月」の頂 ＄スザーク＄"
+  },
+  {
+   "card": "ocg:zombie-ponnosuke",
+   "name": "Zombie Ponnosuke",
+   "name_ja": "ゾンビポンの助"
+  },
+  {
+   "card": "ocg:paranormal-task-produce",
+   "name": "Paranormal, Task Produce",
+   "name_ja": "凄惨なる牙 パラノーマル"
+  },
+  {
+   "card": "ocg:darth-sith-k-dark-armor",
+   "name": "Darth Sith K, Dark Armor",
+   "name_ja": "暗黒鎧 ダースシスK"
+  },
+  {
+   "card": "ocg:deis-optimus-the-invincible",
+   "name": "Deis Optimus, the Invincible",
+   "name_ja": "常勝ディス・オプティマス"
+  },
+  {
+   "card": "ocg:ghastly-drain",
+   "name": "Ghastly Drain",
+   "name_ja": "デビル・ドレーン"
+  },
+  {
+   "card": "ocg:dogiragon-buster-blue-leader",
+   "name": "Dogiragon Buster, Blue Leader",
+   "name_ja": "蒼き団長 ドギラゴン剣"
+  },
+  {
+   "card": "ocg:megatoon-dokkandeiya",
+   "name": "MEGATOON Dokkandeiya",
+   "name_ja": "MEGATOON・ドッカンデイヤー"
+  },
+  {
+   "card": "ocg:dragment-innovation",
+   "name": "Dragment Innovation",
+   "name_ja": "龍素知新"
+  },
+  {
+   "card": "ocg:spark-chemist-shadow-of-whim",
+   "name": "Spark Chemist, Shadow of Whim",
+   "name_ja": "困惑の影トラブル・アルケミスト"
+  },
+  {
+   "card": "ocg:drache-der-bande-haiku-duke",
+   "name": "Drache der'Bande, Haiku Duke",
+   "name_ja": "俳句爵 Drache der’Bande"
+  },
+  {
+   "card": "ocg:drill-squall",
+   "name": "Drill Squall",
+   "name_ja": "ドリル・スコール"
+  },
+  {
+   "card": "ocg:dreaming-moon-knife-sanctuary-of-the-mother",
+   "name": "Dreaming Moon Knife / Sanctuary of the Mother",
+   "name_ja": "幻緑の双月 / 母なる星域"
+  },
+  {
+   "card": "ocg:gekasenkai-do-ryumizu",
+   "name": "Gekasenkai Do Ryumizu",
+   "name_ja": "月下旋壊 ド・リュミーズ"
+  },
+  {
+   "card": "ocg:dolmarks-the-shadow-warrior",
+   "name": "Dolmarks, the Shadow Warrior",
+   "name_ja": "腐敗勇騎ドルマークス"
+  },
+  {
+   "card": "ocg:bakuonsooo-8th-hybrid-summit",
+   "name": "BAKUONSOOO 8th, Hybrid Summit",
+   "name_ja": "頂上混成 BAKUONSOOO8th"
+  },
+  {
+   "card": "ocg:batorai-edge-blazing-sword",
+   "name": "Batorai Edge, Blazing Sword",
+   "name_ja": "爆熱剣 バトライ刃",
+   "sides": [
+    "ocg:batorai-keep-blazing-castle",
+    "ocg:batorai-bushin-blazing-deluxe"
+   ]
+  },
+  {
+   "card": "ocg:parasrapt-revinvakind",
+   "name": "Parasrapt, Revinvakind",
+   "name_ja": "侵革目 パラスラプト"
+  },
+  {
+   "card": "ocg:ballcadeia-nex-lord-of-demon-dragons",
+   "name": "Ballcadeia NEX, Lord of Demon Dragons",
+   "name_ja": "竜魔神王バルカディア・NEX"
+  },
+  {
+   "card": "ocg:baron-gouyama",
+   "name": "Baron Gouyama",
+   "name_ja": "バロン・ゴーヤマ"
+  },
+  {
+   "card": "ocg:hydro-hurricane",
+   "name": "Hydro Hurricane",
+   "name_ja": "ハイドロ・ハリケーン"
+  },
+  {
+   "card": "ocg:überdragon-bajula",
+   "name": "Überdragon Bajula",
+   "name_ja": "超竜バジュラ"
+  },
+  {
+   "card": "ocg:babelginus-demonic-dragon",
+   "name": "Babelginus, Demonic Dragon",
+   "name_ja": "魔龍バベルギヌス"
+  },
+  {
+   "card": "ocg:hayabusamaru-lightfang-ninja",
+   "name": "Hayabusamaru, Lightfang Ninja",
+   "name_ja": "光牙忍ハヤブサマル"
+  },
+  {
+   "card": "ocg:perfect-fire",
+   "name": "Perfect Fire",
+   "name_ja": "瞬閃と疾駆と双撃の決断"
+  },
+  {
+   "card": "ocg:necrodragon-bryzenaga",
+   "name": "Necrodragon Bryzenaga",
+   "name_ja": "黒神龍ブライゼナーガ"
+  },
+  {
+   "card": "ocg:black-psycho-revenge",
+   "name": "Black Psycho, Revenge",
+   "name_ja": "復讐 ブラックサイコ"
+  },
+  {
+   "card": "ocg:black-xenarch-reaper-tyrant",
+   "name": "Black XENARCH, Reaper Tyrant",
+   "name_ja": "死神覇王 ブラックXENARCH"
+  },
+  {
+   "card": "ocg:boaroaxe-evil-tomahawk",
+   "name": "Boaroaxe, Evil Tomahawk",
+   "name_ja": "邪帝斧 ボアロアックス",
+   "sides": [
+    "ocg:boaropagos-evil-emperor-ruins",
+    "ocg:verokiboaros-ga-ga-ga"
+   ]
+  },
+  {
+   "card": "ocg:violent-dragon-alarm",
+   "name": "Violent Dragon Alarm",
+   "name_ja": "暴龍警報"
+  },
+  {
+   "card": "ocg:hogan-blaster",
+   "name": "Hogan Blaster",
+   "name_ja": "ホーガン・ブラスター"
+  },
+  {
+   "card": "ocg:positron-sign",
+   "name": "Positron Sign",
+   "name_ja": "ポジトロン・サイン"
+  },
+  {
+   "card": "ocg:holyend-destiny-dragon-armored-now-or-never",
+   "name": "Holyend, Destiny Dragon Armored / Now or Never",
+   "name_ja": "天命龍装 ホーリーエンド / ナウ・オア・ネバー"
+  },
+  {
+   "card": "ocg:mercury-starforge-love-galaxy",
+   "name": "Mercury Starforge, Love Galaxy",
+   "name_ja": "愛銀河マーキュリー・スターフォージ"
+  },
+  {
+   "card": "ocg:magnum-shortshot",
+   "name": "Magnum, Shortshot",
+   "name_ja": "単騎連射 マグナム"
+  },
+  {
+   "card": "ocg:marshall-queen",
+   "name": "Marshall Queen",
+   "name_ja": "マーシャル・クイーン"
+  },
+  {
+   "card": "ocg:upheaval",
+   "name": "Upheaval",
+   "name_ja": "魔天降臨"
+  },
+  {
+   "card": "ocg:nariel-the-oracle",
+   "name": "Nariel, the Oracle",
+   "name_ja": "予言者マリエル"
+  },
+  {
+   "card": "ocg:mystery-hippo",
+   "name": "Mystery Hippo",
+   "name_ja": "陰陽の舞"
+  },
+  {
+   "card": "ocg:bakuooon-mizzail",
+   "name": "BAKUOOON Mizzail",
+   "name_ja": "BAKUOOON・ミッツァイル"
+  },
+  {
+   "card": "ocg:the-door-of-miracle-and-mystery",
+   "name": "The Door of Miracle and Mystery",
+   "name_ja": "ミラクルとミステリーの扉"
+  },
+  {
+   "card": "ocg:doremi-24-miracle-1",
+   "name": "Doremi 24, Miracle 1",
+   "name_ja": "ミラクル１ ドレミ24"
+  },
+  {
+   "card": "ocg:miradante-twelve-time-pope",
+   "name": "Miradante Twelve, Time Pope",
+   "name_ja": "時の法皇 ミラダンテXII"
+  },
+  {
+   "card": "ocg:milzam-miracles-elemental",
+   "name": "Milzam, Miracles Elemental",
+   "name_ja": "奇跡の精霊ミルザム"
+  },
+  {
+   "card": "ocg:mega-manalock-dragon",
+   "name": "Mega Manalock Dragon",
+   "name_ja": "メガ・マナロック・ドラゴン"
+  },
+  {
+   "card": "ocg:memento-guardian-shrine-prison-court-of-d",
+   "name": "Memento Guardian Shrine, Prison Court of D",
+   "name_ja": "Dの牢閣 メメント守神宮"
+  },
+  {
+   "card": "ocg:morse-grave-robber-doll",
+   "name": "Morse, Grave Robber Doll",
+   "name_ja": "盗掘人形モールス"
+  },
+  {
+   "card": "ocg:cosmic-darts",
+   "name": "Cosmic Darts",
+   "name_ja": "ラッキー・ダーツ"
+  },
+  {
+   "card": "ocg:redzone-z-passionate-invasion",
+   "name": "Redzone Z, Passionate Invasion",
+   "name_ja": "熱き侵略 レッドゾーンZ"
+  },
+  {
+   "card": "ocg:redzone-buster-roaring-awakened",
+   "name": "Redzone Buster, Roaring Awakened",
+   "name_ja": "轟く覚醒 レッドゾーン・バスター / 蒼き覚醒 ドギラゴンX",
+   "sides": [
+    "ocg:dogiragon-x-blue-awakened"
+   ]
+  },
+  {
+   "card": "ocg:levia-s-rune",
+   "name": "Levia's Rune",
+   "name_ja": "レヴィヤの地版"
+  }
+ ],
+ "duo_premium_hall_of_fame": [
+  [
+   {
+    "card": "ocg:momokingdam-x-forbidden-hero",
+    "name": "Momokingdam X, Forbidden Hero",
+    "name_ja": "禁断英雄 モモキングダムX"
+   },
+   {
+    "card": "ocg:momoking-jo-future-king-dragon",
+    "name": "Momoking JO, Future King Dragon",
+    "name_ja": "未来王龍 モモキングJO"
+   }
+  ]
+ ],
+ "prohibited": [
+  {
+   "card": "ocg:galberius-dragon",
+   "name": "Galberius Dragon",
+   "note": "Galberius Dragon (the P24/Y2 version, as it has a red back; the DMX-22 version of this card is legal)"
+  },
+  {
+   "card": null,
+   "name": null,
+   "note": "Non-Japanese language cards (or Forbidden Characters)."
+  },
+  {
+   "card": null,
+   "name": "Jumbo Card",
+   "note": "Jumbo Cards that are not placed in the Hyperspatial Zone."
+  },
+  {
+   "card": null,
+   "name": "Holiday Card",
+   "note": "Holiday Cards (Except for Treasure Cruise in DMX-22)"
+  },
+  {
+   "card": null,
+   "name": "Dangerous Card",
+   "note": "Dangerous Card"
+  },
+  {
+   "card": "ocg:joecard",
+   "name": "Joecard",
+   "note": "Joecard"
+  }
+ ],
+ "tournament_restricted": [
+  {
+   "card": "ocg:come-on-victory",
+   "name": "Come On Victory",
+   "note": "Come On Victory"
+  },
+  {
+   "card": "ocg:come-on-legend",
+   "name": "Come On Legend",
+   "note": "Come On Legend"
+  },
+  {
+   "card": "ocg:treasure-cruise",
+   "name": "Treasure Cruise",
+   "note": "Treasure Cruise (DMX-22)"
+  },
+  {
+   "card": "ocg:pack-e-the-super-electromagnetic",
+   "name": "Pack E, the Super Electromagnetic",
+   "note": "Pack E, the Super Electromagnetic"
+  },
+  {
+   "card": "ocg:duema-land-rainbow-dream",
+   "name": "Duema Land ~Rainbow Dream~",
+   "note": "Duema Land ~Rainbow Dream~ / Duema Land ~Night Parade~"
+  },
+  {
+   "card": "ocg:narrataro-explosive-passion",
+   "name": "Narrataro, Explosive Passion",
+   "note": "Narrataro, Explosive Passion"
+  },
+  {
+   "card": "ocg:egoist-climax-of-me",
+   "name": "Egoist, Climax of \"Me\"",
+   "note": "Egoist, Climax of \"Me\""
+  },
+  {
+   "card": "ocg:rockman-exe-katta",
+   "name": "Rockman EXE & Katta",
+   "note": "Rockman EXE & Katta"
+  },
+  {
+   "card": "ocg:rarity-resistance",
+   "name": "Rarity Resistance",
+   "note": "Rarity Resistance"
+  },
+  {
+   "card": "ocg:dangerous-grandpa",
+   "name": "Dangerous Grandpa",
+   "note": "Dangerous Grandpa"
+  },
+  {
+   "card": "ocg:grandpa-tentatively-named-the-brave",
+   "name": "Grandpa, (Tentatively Named) the Brave",
+   "note": "Grandpa, (Tentatively Named) the Brave"
+  },
+  {
+   "card": null,
+   "name": null,
+   "note": "Also, the effects of Gacha Figures are prohibited in most tournaments."
+  },
+  {
+   "card": "ocg:kushala-daora-steel-dragon",
+   "name": "Kushala Daora, Steel Dragon",
+   "note": "Kushala Daora, Steel Dragon"
+  },
+  {
+   "card": "ocg:mitzy-guardian-of-development-department",
+   "name": "Mitzy, Guardian of Development Department",
+   "note": "Mitzy, Guardian of Development Department"
+  },
+  {
+   "card": "ocg:überdragon-fighbird",
+   "name": "Überdragon Fighbird",
+   "note": "Überdragon Fighbird"
+  },
+  {
+   "card": "ocg:duel-jacker-shou-the-hot-blooded-commentator",
+   "name": "Duel Jacker Shou, the Hot-Blooded Commentator",
+   "note": "Duel Jacker Shou, the Hot-Blooded Commentator"
+  },
+  {
+   "card": "ocg:duel-jacker-shou-super-live",
+   "name": "Duel Jacker Shou, Super Live",
+   "note": "Duel Jacker Shou, Super Live"
+  }
+ ],
+ "released": [
+  {
+   "card": "ocg:dorgan-churis",
+   "name": "Dorgan Churis",
+   "name_ja": "“龍装”チュリス"
+  },
+  {
+   "card": "ocg:vv-8-forbidden-machine",
+   "name": "VV-8, Forbidden Machine",
+   "name_ja": "禁断機関 VV-8"
+  },
+  {
+   "card": "ocg:galamuta-matchless-fear-lord",
+   "name": "Galamuta, Matchless Fear Lord",
+   "name_ja": "無双恐皇ガラムタ"
+  },
+  {
+   "card": "ocg:earth-ripper-talon-of-rage",
+   "name": "Earth Ripper, Talon of Rage",
+   "name_ja": "大勇者「鎖風車」"
+  },
+  {
+   "card": "ocg:inferno-sign",
+   "name": "Inferno Sign",
+   "name_ja": "インフェルノ・サイン"
+  },
+  {
+   "card": "ocg:aragoto-musubi",
+   "name": "Aragoto Musubi",
+   "name_ja": "アラゴト・ムスビ"
+  },
+  {
+   "card": "ocg:mad-romanov-the-wicked-god",
+   "name": "Mad Romanov, the Wicked God",
+   "name_ja": "邪神M・ロマノフ"
+  },
+  {
+   "card": "ocg:cloned-nightmare",
+   "name": "Cloned Nightmare",
+   "name_ja": "クローン・バイス"
+  }
+ ],
+ "wiki_source": {
+  "url": "https://duelmasters.fandom.com/wiki/Hall_of_Fame",
+  "revid": 710899,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26",
+  "note": "prohibited and tournament_restricted come from the wiki"
+ }
+}

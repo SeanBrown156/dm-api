@@ -1,0 +1,115 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://duelsurfer.com/schema/v1/regulations.schema.json",
+  "title": "Regulation history",
+  "description": "Every Japanese Hall of Fame list that has been in force, oldest first, replayed from data/regulation-history.json by import-regulations.mjs. Each list applies from its date until the next.",
+  "type": "object",
+  "required": [
+    "game",
+    "lists"
+  ],
+  "properties": {
+    "game": {
+      "const": "ocg"
+    },
+    "note": {
+      "type": "string"
+    },
+    "lists": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "date",
+          "until",
+          "premium_hall_of_fame",
+          "hall_of_fame",
+          "duo_premium_hall_of_fame",
+          "hyperspatial_duo_premium_hall_of_fame",
+          "changes",
+          "sources"
+        ],
+        "properties": {
+          "date": {
+            "description": "The date this list took effect.",
+            "type": "string",
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+          },
+          "until": {
+            "description": "The date the next list took effect; null for the current list.",
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "premium_hall_of_fame": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/entry"
+            }
+          },
+          "hall_of_fame": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/entry"
+            }
+          },
+          "duo_premium_hall_of_fame": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/entry"
+              }
+            }
+          },
+          "hyperspatial_duo_premium_hall_of_fame": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/entry"
+              }
+            }
+          },
+          "changes": {
+            "description": "What this date changed: cards added to each list, released, pairs added or lifted.",
+            "type": "object"
+          },
+          "notes": {
+            "type": "string"
+          },
+          "sources": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "entry": {
+      "type": "object",
+      "required": [
+        "card",
+        "name_ja"
+      ],
+      "properties": {
+        "card": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "name_ja": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

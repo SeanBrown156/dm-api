@@ -1,0 +1,603 @@
+{
+ "id": "invasion-earth",
+ "game": "kaijudo",
+ "code": "Invasion Earth",
+ "name": {
+  "en": {
+   "value": "Invasion Earth",
+   "status": "official"
+  }
+ },
+ "kind": "expansion",
+ "source": {
+  "url": "https://kaijudo.fandom.com/wiki/Invasion_Earth",
+  "revid": 59750,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-10-19"
+ },
+ "released": "2013-11-08",
+ "printings": [
+  {
+   "id": "invasion-earth-008",
+   "card": "kaijudo:aqua-trickster",
+   "number": "8/80",
+   "rarity": "Common"
+  },
+  {
+   "id": "invasion-earth-037",
+   "card": "kaijudo:fallen-keeper",
+   "number": "37/80",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "invasion-earth-063",
+   "card": "kaijudo:bronze-arm-renegade",
+   "number": "63/80",
+   "rarity": "Common"
+  },
+  {
+   "id": "invasion-earth-020",
+   "card": "kaijudo:vile-malvictus",
+   "number": "20/80",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "invasion-earth-s7",
+   "card": "kaijudo:major-ao",
+   "number": "S7/S10",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "invasion-earth-s9",
+   "card": "kaijudo:general-charzon",
+   "number": "S9/S10",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "invasion-earth-013",
+   "card": "kaijudo:seneschal-choten-s-lieutenant",
+   "number": "13/80",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "invasion-earth-s4",
+   "card": "kaijudo:napalmeon-the-conquering",
+   "number": "S4/S10",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "invasion-earth-s2",
+   "card": "kaijudo:warbringer-poseidon",
+   "number": "S2/S10",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "invasion-earth-s5",
+   "card": "kaijudo:almighty-colossus",
+   "number": "S5/S10",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "invasion-earth-080",
+   "card": "kaijudo:victory-gunner",
+   "number": "80/80",
+   "rarity": "Rare"
+  },
+  {
+   "id": "invasion-earth-032",
+   "card": "kaijudo:mark-of-almighty-colossus",
+   "number": "32/80",
+   "rarity": "Rare"
+  },
+  {
+   "id": "invasion-earth-048",
+   "card": "kaijudo:volcano-dervish",
+   "number": "48/80",
+   "rarity": "Rare"
+  },
+  {
+   "id": "invasion-earth-s1",
+   "card": "kaijudo:cassiopeia-starborn",
+   "number": "S1/S10",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "invasion-earth-s10",
+   "card": "kaijudo:tatsurion-the-brawler",
+   "number": "S10/S10",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "invasion-earth-035",
+   "card": "kaijudo:tusked-shouter",
+   "number": "35/80",
+   "rarity": "Rare"
+  },
+  {
+   "id": "invasion-earth-038",
+   "card": "kaijudo:luminar-unleashed",
+   "number": "38/80",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "invasion-earth-026",
+   "card": "kaijudo:galsaur",
+   "number": "26/80",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "invasion-earth-059",
+   "card": "kaijudo:blitz-commando",
+   "number": "59/80",
+   "rarity": "Rare"
+  },
+  {
+   "id": "invasion-earth-041",
+   "card": "kaijudo:corvus-dragon",
+   "number": "41/80",
+   "rarity": "Rare"
+  },
+  {
+   "id": "invasion-earth-s3",
+   "card": "kaijudo:megaria-the-deceiver",
+   "number": "S3/S10",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "invasion-earth-034",
+   "card": "kaijudo:tricky-turnip",
+   "number": "34/80",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "invasion-earth-004",
+   "card": "kaijudo:haven-s-elite",
+   "number": "4/80",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "invasion-earth-057",
+   "card": "kaijudo:the-reviled",
+   "number": "57/80",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "invasion-earth-044",
+   "card": "kaijudo:panic-and-disorder",
+   "number": "44/80",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "invasion-earth-040",
+   "card": "kaijudo:skyvolt-mech",
+   "number": "40/80",
+   "rarity": "Common"
+  },
+  {
+   "id": "invasion-earth-072",
+   "card": "kaijudo:cackling-fiend",
+   "number": "72/80",
+   "rarity": "Common"
+  },
+  {
+   "id": "invasion-earth-036",
+   "card": "kaijudo:choten-s-stalker-sphere",
+   "number": "36/80",
+   "rarity": "Common"
+  },
+  {
+   "id": "invasion-earth-s6",
+   "card": "kaijudo:dark-seer-jurlon",
+   "number": "S6/S10",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "invasion-earth-s8",
+   "card": "kaijudo:elder-titan-auralia",
+   "number": "S8/S10",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "invasion-earth-065",
+   "card": "kaijudo:tainted-quartz",
+   "number": "65/80",
+   "rarity": "Common"
+  },
+  {
+   "id": "invasion-earth-002",
+   "card": "kaijudo:detain",
+   "number": "2/80",
+   "rarity": "Common"
+  },
+  {
+   "id": "invasion-earth-005",
+   "card": "kaijudo:ion-cruiser",
+   "number": "5/80",
+   "rarity": "Common"
+  },
+  {
+   "id": "invasion-earth-019",
+   "card": "kaijudo:spinning-terror",
+   "number": "19/80",
+   "rarity": "Rare"
+  },
+  {
+   "id": "invasion-earth-015",
+   "card": "kaijudo:chimera-predator",
+   "number": "15/80",
+   "rarity": "Common"
+  },
+  {
+   "id": "invasion-earth-058",
+   "card": "kaijudo:ballistic-skyterror",
+   "number": "58/80",
+   "rarity": "Common"
+  },
+  {
+   "id": "invasion-earth-056",
+   "card": "kaijudo:sabotage-worm",
+   "number": "56/80",
+   "rarity": "Common"
+  },
+  {
+   "id": "invasion-earth-054",
+   "card": "kaijudo:essence-shade",
+   "number": "54/80",
+   "rarity": "Common"
+  },
+  {
+   "id": "invasion-earth-022",
+   "card": "kaijudo:aerial-bombardment",
+   "number": "22/80",
+   "rarity": "Rare"
+  },
+  {
+   "id": "invasion-earth-001",
+   "card": "kaijudo:arc-ward",
+   "number": "1/80",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "invasion-earth-042",
+   "card": "kaijudo:lamp-lighter",
+   "number": "42/80",
+   "rarity": "Common"
+  },
+  {
+   "id": "invasion-earth-027",
+   "card": "kaijudo:manic-mechanic",
+   "number": "27/80",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "invasion-earth-031",
+   "card": "kaijudo:defiant-shaman",
+   "number": "31/80",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "invasion-earth-029",
+   "card": "kaijudo:broadsword-butterfly",
+   "number": "29/80",
+   "rarity": "Common"
+  },
+  {
+   "id": "invasion-earth-030",
+   "card": "kaijudo:cultivate",
+   "number": "30/80",
+   "rarity": "Common"
+  },
+  {
+   "id": "invasion-earth-006",
+   "card": "kaijudo:sunmote-field",
+   "number": "6/80",
+   "rarity": "Rare"
+  },
+  {
+   "id": "invasion-earth-024",
+   "card": "kaijudo:drakon-upstart",
+   "number": "24/80",
+   "rarity": "Common"
+  },
+  {
+   "id": "invasion-earth-007",
+   "card": "kaijudo:sunwhip-sentry",
+   "number": "7/80",
+   "rarity": "Rare"
+  },
+  {
+   "id": "invasion-earth-025",
+   "card": "kaijudo:flame-fangs",
+   "number": "25/80",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "invasion-earth-003",
+   "card": "kaijudo:graviton-generator",
+   "number": "3/80",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "invasion-earth-047",
+   "card": "kaijudo:dawnblaze-patrol",
+   "number": "47/80",
+   "rarity": "Common"
+  },
+  {
+   "id": "invasion-earth-045",
+   "card": "kaijudo:bodyguard-vorg",
+   "number": "45/80",
+   "rarity": "Common"
+  },
+  {
+   "id": "invasion-earth-009",
+   "card": "kaijudo:engulf",
+   "number": "9/80",
+   "rarity": "Common"
+  },
+  {
+   "id": "invasion-earth-017",
+   "card": "kaijudo:sickly-larva",
+   "number": "17/80",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "invasion-earth-018",
+   "card": "kaijudo:snake-trap",
+   "number": "18/80",
+   "rarity": "Common"
+  },
+  {
+   "id": "invasion-earth-010",
+   "card": "kaijudo:guardian-rusalka",
+   "number": "10/80",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "invasion-earth-011",
+   "card": "kaijudo:king-barnacle",
+   "number": "11/80",
+   "rarity": "Rare"
+  },
+  {
+   "id": "invasion-earth-076",
+   "card": "kaijudo:skulking-cypress",
+   "number": "76/80",
+   "rarity": "Common"
+  },
+  {
+   "id": "invasion-earth-012",
+   "card": "kaijudo:morphing-pod",
+   "number": "12/80",
+   "rarity": "Rare"
+  },
+  {
+   "id": "invasion-earth-021",
+   "card": "kaijudo:wandering-brain-eater",
+   "number": "21/80",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "invasion-earth-014",
+   "card": "kaijudo:veil-slip",
+   "number": "14/80",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "invasion-earth-016",
+   "card": "kaijudo:ravenous-web-leg",
+   "number": "16/80",
+   "rarity": "Rare"
+  },
+  {
+   "id": "invasion-earth-023",
+   "card": "kaijudo:blastforge-marauder",
+   "number": "23/80",
+   "rarity": "Rare"
+  },
+  {
+   "id": "invasion-earth-028",
+   "card": "kaijudo:ricochet-shot",
+   "number": "28/80",
+   "rarity": "Common"
+  },
+  {
+   "id": "invasion-earth-033",
+   "card": "kaijudo:nurturing-hive",
+   "number": "33/80",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "invasion-earth-039",
+   "card": "kaijudo:reverberate",
+   "number": "39/80",
+   "rarity": "Rare"
+  },
+  {
+   "id": "invasion-earth-067",
+   "card": "kaijudo:boom-skull",
+   "number": "67/80",
+   "rarity": "Common"
+  },
+  {
+   "id": "invasion-earth-071",
+   "card": "kaijudo:xt-4-brutefist",
+   "number": "71/80",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "invasion-earth-066",
+   "card": "kaijudo:telanar-the-stormer",
+   "number": "66/80",
+   "rarity": "Rare"
+  },
+  {
+   "id": "invasion-earth-055",
+   "card": "kaijudo:fate-s-hand",
+   "number": "55/80",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "invasion-earth-043",
+   "card": "kaijudo:mad-watcher",
+   "number": "43/80",
+   "rarity": "Common"
+  },
+  {
+   "id": "invasion-earth-077",
+   "card": "kaijudo:armored-sentinel",
+   "number": "77/80",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "invasion-earth-078",
+   "card": "kaijudo:corporal-pepper",
+   "number": "78/80",
+   "rarity": "Common"
+  },
+  {
+   "id": "invasion-earth-079",
+   "card": "kaijudo:emblazoned-giant",
+   "number": "79/80",
+   "rarity": "Common"
+  },
+  {
+   "id": "invasion-earth-049",
+   "card": "kaijudo:beam-bloom",
+   "number": "49/80",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "invasion-earth-062",
+   "card": "kaijudo:bad-apple",
+   "number": "62/80",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "invasion-earth-051",
+   "card": "kaijudo:hunter-sphere",
+   "number": "51/80",
+   "rarity": "Common"
+  },
+  {
+   "id": "invasion-earth-050",
+   "card": "kaijudo:chief-toko",
+   "number": "50/80",
+   "rarity": "Rare"
+  },
+  {
+   "id": "invasion-earth-046",
+   "card": "kaijudo:crash-and-burn",
+   "number": "46/80",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "invasion-earth-052",
+   "card": "kaijudo:stratus-beetle",
+   "number": "52/80",
+   "rarity": "Common"
+  },
+  {
+   "id": "invasion-earth-053",
+   "card": "kaijudo:emergency-protocol",
+   "number": "53/80",
+   "rarity": "Rare"
+  },
+  {
+   "id": "invasion-earth-060",
+   "card": "kaijudo:cyber-trooper",
+   "number": "60/80",
+   "rarity": "Common"
+  },
+  {
+   "id": "invasion-earth-061",
+   "card": "kaijudo:frantic-blast",
+   "number": "61/80",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "invasion-earth-063-080",
+   "card": "kaijudo:crystal-pulse",
+   "number": "63/80",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "invasion-earth-064",
+   "card": "kaijudo:looming-devourer",
+   "number": "64/80",
+   "rarity": "Rare"
+  },
+  {
+   "id": "invasion-earth-070",
+   "card": "kaijudo:lava-tube-crawler",
+   "number": "70/80",
+   "rarity": "Common"
+  },
+  {
+   "id": "invasion-earth-069",
+   "card": "kaijudo:infernal-taskmaster",
+   "number": "69/80",
+   "rarity": "Rare"
+  },
+  {
+   "id": "invasion-earth-068",
+   "card": "kaijudo:flamespine-ravager",
+   "number": "68/80",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "invasion-earth-073",
+   "card": "kaijudo:fearfeather-the-scavenger",
+   "number": "73/80",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "invasion-earth-075",
+   "card": "kaijudo:shadow-strike",
+   "number": "75/80",
+   "rarity": "Uncommon"
+  }
+ ],
+ "pack": {
+  "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/packs/kaijudo/invasion-earth-fc5b16f2.webp",
+  "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/packs/kaijudo/thumbs/invasion-earth-fc5b16f2.webp",
+  "width": 280,
+  "height": 480,
+  "rights": "third-party, hosted",
+  "credit": "Wizards of the Coast",
+  "source": {
+   "name": "Kaijudo Wiki",
+   "page": "https://kaijudo.fandom.com/wiki/File:Invasion_Earth_booster_pack.png",
+   "image": "https://static.wikia.nocookie.net/kaijudo/images/2/26/Invasion_Earth_booster_pack.png/revision/latest?cb=20130904203810",
+   "file": "Invasion Earth booster pack.png",
+   "mirrored_by": "Duel Surfer",
+   "retrieved": "2026-11-17"
+  },
+  "wiki": {
+   "file": "Invasion Earth booster pack.png",
+   "file_page": "https://kaijudo.fandom.com/wiki/File:Invasion_Earth_booster_pack.png",
+   "page": "https://kaijudo.fandom.com/wiki/Invasion_Earth",
+   "revid": 59750,
+   "width": 280,
+   "height": 480,
+   "licence": null,
+   "mirrored": true
+  },
+  "cutout": "clean",
+  "shape": "pack",
+  "bbox": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "cutout_url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/packs/kaijudo/cutouts/invasion-earth-b9807b81.webp",
+  "cutout_thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/packs/kaijudo/cutouts/thumbs/invasion-earth-b9807b81.webp"
+ },
+ "format": "booster",
+ "format_source": {
+  "basis": "wiki-set-type",
+  "note": "expansion",
+  "url": "https://kaijudo.fandom.com/wiki/Invasion_Earth"
+ }
+}

@@ -1,0 +1,271 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://duelsurfer.com/schema/v1/keywords.schema.json",
+  "title": "Keywords",
+  "description": "Keyword and ability-word definitions, read by the website and DM Agent. Definitions are short summaries; a card's own text and its rulings always win.",
+  "type": "object",
+  "required": [
+    "version",
+    "note",
+    "attribution",
+    "sources",
+    "guide",
+    "unsourced",
+    "keywords"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "source": {
+      "type": "object",
+      "required": [
+        "title",
+        "url",
+        "licence"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "title": {
+          "type": "string"
+        },
+        "url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "licence": {
+          "type": "string"
+        }
+      }
+    }
+  },
+  "properties": {
+    "version": {
+      "type": "string"
+    },
+    "note": {
+      "type": "string"
+    },
+    "attribution": {
+      "type": "object",
+      "required": [
+        "text",
+        "licence",
+        "licence_url",
+        "share_alike"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "text": {
+          "type": "string"
+        },
+        "licence": {
+          "type": "string"
+        },
+        "licence_url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "share_alike": {
+          "type": "string"
+        }
+      }
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/source"
+      }
+    },
+    "guide": {
+      "description": "What DM Agent's keywords guide prints around the entries.",
+      "type": "object",
+      "required": [
+        "intro",
+        "eras",
+        "era_notes"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "intro": {
+          "type": "string"
+        },
+        "eras": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "era_notes": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "unsourced": {
+      "description": "Keywords on cards with no sourced text yet. They render as plain text; nothing is invented for them.",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "name",
+          "games",
+          "occurrences",
+          "note"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "games": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "occurrences": {
+            "type": "integer"
+          },
+          "note": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "keywords": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "kind",
+          "names",
+          "definition",
+          "games",
+          "era",
+          "source"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9-]+$"
+          },
+          "kind": {
+            "enum": [
+              "keyword",
+              "ability-word",
+              "term"
+            ]
+          },
+          "names": {
+            "description": "Every spelling, by language, the first being the usual one. A face's keywords value resolves through these and the pattern.",
+            "type": "object",
+            "required": [
+              "en",
+              "ja"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "en": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "ja": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "pattern": {
+            "description": "Regular expressions, per language, for a name that carries a parameter: Power Attacker +2000, Water Stealth, Abyss Mechraid 5.",
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "en": {
+                "type": "string"
+              },
+              "ja": {
+                "type": "string"
+              }
+            }
+          },
+          "definition": {
+            "type": "object",
+            "required": [
+              "en"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "en": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          },
+          "notes": {
+            "description": "Longer explanation for the guide, not the definition sheet.",
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "games": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "enum": [
+                "ocg",
+                "tcg",
+                "plays",
+                "kaijudo"
+              ]
+            }
+          },
+          "era": {
+            "description": "The guide section it sits in; null lists it under other keywords.",
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "match": {
+            "description": "How rules text links it. Absent: wherever the name appears. declared: only on faces listing it. pattern: only through its pattern. none: never.",
+            "enum": [
+              "declared",
+              "pattern",
+              "none"
+            ]
+          },
+          "label": {
+            "description": "The guide's heading, when it isn't name (Japanese name).",
+            "type": "string"
+          },
+          "source": {
+            "$ref": "#/$defs/source"
+          },
+          "rules_ref": {
+            "description": "The 総合ゲームルール numbers that define this keyword (comprehensive-rules.json): a section or rule titled with its name, or a rule that opens by defining it. Filled by import-comprehensive-rules.mjs.",
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^\\d{3}(\\.\\d+[a-z]*)?$"
+            }
+          },
+          "rulings": {
+            "description": "Official Q&A ids (rulings.json) whose question is about this keyword, newest first. Added by the build, not kept in the data file.",
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

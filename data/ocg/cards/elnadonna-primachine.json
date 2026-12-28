@@ -1,0 +1,972 @@
+{
+ "id": "ocg:elnadonna-primachine",
+ "game": "ocg",
+ "faces": [
+  {
+   "name": {
+    "ja": {
+     "value": "星姫械 エルナドンナ",
+     "status": "official"
+    },
+    "en": {
+     "value": "Elnadonna, Primachine",
+     "status": "community"
+    }
+   },
+   "reading": null,
+   "ruby": "プリマシーン エルナドンナ",
+   "type": "Creature",
+   "civilizations": [
+    "Light"
+   ],
+   "cost": 2,
+   "power": "2500",
+   "mana": 1,
+   "races": [
+    "Mecha Del Stella"
+   ],
+   "keywords": [
+    "Blocker"
+   ],
+   "text": {
+    "ja": {
+     "value": "ブロッカー\n\n■ 各ターンに一度、自分の他のクリーチャーが離れる時、かわりに自分のシールドを1つ手札に加えてもよい。ただし、その「S・トリガー」は使えない。",
+     "status": "official"
+    },
+    "en": {
+     "value": "Blocker\n\n■ Once per turn, whenever one of your other creatures would leave, you may put one of your shields into your hand instead. You can't use the \"shield trigger\" ability of that shield.",
+     "status": "community"
+    }
+   },
+   "textSources": {
+    "en": [
+     {
+      "url": "https://duelmasters.fandom.com/wiki/Elnadonna%2C_Primachine",
+      "revid": 649882,
+      "licence": "CC-BY-SA",
+      "retrieved": "2026-12-26"
+     }
+    ]
+   }
+  }
+ ],
+ "printings": [
+  {
+   "id": "dm23-rp4-012",
+   "game": "ocg",
+   "card": "ocg:elnadonna-primachine",
+   "set": "dm23-rp4",
+   "lang": "ja",
+   "rarity": "Rare",
+   "artist": "KOUSAKU",
+   "flavor": {
+    "ja": {
+     "value": "ゴルギーニ・エン・ゲルスは、天使の力に目覚めた一族を率いてCOMPLEXの元へと向かう。自身が封印したジャシンに今度は協力するために。",
+     "status": "official"
+    },
+    "en": {
+     "value": "Gorghini En Gels leads his family, who have awakened to the power of angels, to the COMPLEX. This time he wants to cooperate with Jashin, who he sealed away.",
+     "status": "community"
+    }
+   },
+   "number": "12/74",
+   "variant": null,
+   "images": [
+    {
+     "kind": "generated-translation",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm23-rp4/full/dm23-rp4-012-418cb6d8.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm23-rp4/thumb/dm23-rp4-012-418cb6d8.webp",
+     "width": 1300,
+     "height": 1816,
+     "rights": "third-party, hosted",
+     "source": "Duel Surfer translation",
+     "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+     "embeddable": true,
+     "printing": "dm23-rp4-012",
+     "generated": {
+      "by": "duelsurfer-generated",
+      "method": "Duel Surfer: Japanese text removed, English set from DM API",
+      "date": "2026-12-28",
+      "from": null,
+      "fromNote": "Japanese card picture; no source address recorded",
+      "decision": "0066",
+      "issue": 362,
+      "text": [
+       {
+        "status": "community",
+        "sources": [
+         "https://duelmasters.fandom.com/wiki/Elnadonna%2C_Primachine"
+        ]
+       }
+      ],
+      "aiPlate": false,
+      "rightsNote": "Card art belongs to Takara Tomy, Wizards of the Coast and Shogakukan. English lettering by Duel Surfer. Taken down on request.",
+      "approvedBy": "Duel Surfer"
+     },
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm23-rp4/tile/dm23-rp4-012-418cb6d8.webp",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Surfer translation",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/387-DM23-RP4-Dragon-Emperor-God-Bakuterasu/Dm23rp4-12.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/387-DM23-RP4-Dragon-Emperor-God-Bakuterasu/Dm23rp4-12.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dm23-rp4-012",
+     "path": "387 DM23-RP4 Dragon Emperor God Bakuterasu/Dm23rp4-12.png",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.17963497,
+       0.86040268,
+       0.39961575
+      ],
+      "focal_point": [
+       0.5,
+       0.37944285
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm23rp4-012.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm23rp4-012.jpg",
+     "id": "dm23rp4-012",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.07076923,
+       0.17951542,
+       0.86,
+       0.39977974
+      ],
+      "focal_point": [
+       0.50076923,
+       0.37940529
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "modern-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dm23rp4/dm23rp4-012.webp",
+     "id": "dm23rp4-012",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "modern-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/4/46/Dm23rp4-12.jpg/revision/latest",
+     "file": "dm23rp4-12.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dm23-rp4-012",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "R",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dm23rp4-012",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm23-rp4/full/dm23-rp4-012-418cb6d8.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm23-rp4/tile/dm23-rp4-012-418cb6d8.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm23-rp4/thumb/dm23-rp4-012-418cb6d8.webp",
+     "kind": "generated-translation",
+     "lang": "en",
+     "source": "Duel Surfer translation",
+     "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+     "width": 1300,
+     "height": 1816
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm23rp4-012.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm23rp4-012.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "kousaku"
+  },
+  {
+   "id": "dm23-rp4x-012",
+   "game": "ocg",
+   "card": "ocg:elnadonna-primachine",
+   "set": "dm23-rp4x",
+   "lang": "ja",
+   "rarity": "Rare",
+   "artist": "NOMISAKI",
+   "flavor": {
+    "ja": {
+     "value": "ゴルギーニ・エン・ゲルスは、天使の力に目覚めた一族を率いてCOMPLEXの元へと向かう。自身が封印したジャシンに今度は協力するために。",
+     "status": "official"
+    },
+    "en": {
+     "value": "Gorghini En Gels leads his family, who have awakened to the power of angels, to the COMPLEX. This time he wants to cooperate with Jashin, who he sealed away.",
+     "status": "community"
+    }
+   },
+   "number": "12/74",
+   "variant": null,
+   "images": [
+    {
+     "kind": "generated-translation",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm23-rp4x/full/dm23-rp4x-012-c9dc02e3.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm23-rp4x/thumb/dm23-rp4x-012-c9dc02e3.webp",
+     "width": 1300,
+     "height": 1816,
+     "rights": "third-party, hosted",
+     "source": "Duel Surfer translation",
+     "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+     "embeddable": true,
+     "printing": "dm23-rp4x-012",
+     "generated": {
+      "by": "duelsurfer-generated",
+      "method": "Duel Surfer: Japanese text removed, English set from DM API",
+      "date": "2026-12-28",
+      "from": null,
+      "fromNote": "Japanese card picture; no source address recorded",
+      "decision": "0066",
+      "issue": 362,
+      "text": [
+       {
+        "status": "community",
+        "sources": [
+         "https://duelmasters.fandom.com/wiki/Elnadonna%2C_Primachine"
+        ]
+       }
+      ],
+      "aiPlate": false,
+      "rightsNote": "Card art belongs to Takara Tomy, Wizards of the Coast and Shogakukan. English lettering by Duel Surfer. Taken down on request.",
+      "approvedBy": "Duel Surfer"
+     },
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm23-rp4x/tile/dm23-rp4x-012-c9dc02e3.webp",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Surfer translation",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/23RP4/23RP4-012-Elnadonna-Primachine.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/23RP4/23RP4-012-Elnadonna-Primachine.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/23RP4/23RP4-012-Elnadonna-Primachine.webp",
+     "width": 1490,
+     "height": 2080,
+     "rights": "third-party, hosted",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "embeddable": true,
+     "printing": "dm23-rp4x-012",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.17963497,
+       0.86040268,
+       0.39961575
+      ],
+      "focal_point": [
+       0.5,
+       0.37944285
+      ],
+      "status": "default",
+      "source": "Wolfvane (English proxies)",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/388-DM23-RP4X-Dragon-Emperor-God-Bakuterasu-Adrenaline-Pack/Dm23rp4x-12.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/388-DM23-RP4X-Dragon-Emperor-God-Bakuterasu-Adrenaline-Pack/Dm23rp4x-12.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dm23-rp4x-012",
+     "path": "388 DM23-RP4X Dragon Emperor God Bakuterasu - Adrenaline Pack/Dm23rp4x-12.png",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.17963497,
+       0.86040268,
+       0.39961575
+      ],
+      "focal_point": [
+       0.5,
+       0.37944285
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm23rp4x-012.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm23rp4x-012.jpg",
+     "id": "dm23rp4x-012",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.07076923,
+       0.17951542,
+       0.86,
+       0.39977974
+      ],
+      "focal_point": [
+       0.50076923,
+       0.37940529
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "modern-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dm23rp4x/dm23rp4x-012.webp",
+     "id": "dm23rp4x-012",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "modern-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/b/b5/Dm23rp4x-12.jpg/revision/latest",
+     "file": "dm23rp4x-12.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dm23-rp4x-012",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "R",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dm23rp4x-012",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm23-rp4x/full/dm23-rp4x-012-c9dc02e3.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm23-rp4x/tile/dm23-rp4x-012-c9dc02e3.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm23-rp4x/thumb/dm23-rp4x-012-c9dc02e3.webp",
+     "kind": "generated-translation",
+     "lang": "en",
+     "source": "Duel Surfer translation",
+     "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+     "width": 1300,
+     "height": 1816
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm23rp4x-012.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm23rp4x-012.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "nomisaki"
+  },
+  {
+   "id": "dm24-ex4-042",
+   "game": "ocg",
+   "card": "ocg:elnadonna-primachine",
+   "set": "dm24-ex4",
+   "lang": "ja",
+   "rarity": null,
+   "artist": "KOUSAKU",
+   "flavor": {
+    "ja": {
+     "value": "超獣を使役する才能を持つ者が空白のカードに触れることで現れる具現化超獣の性質については、呼び出した本人の内心の影響を強く受けるようだ。ーミスティ・レポート 第八十九章『フォージ計画について』より",
+     "status": "official"
+    },
+    "en": {
+     "value": "\"The nature of the manifested Super Creatures that appear when someone with the talent to command them touches a blank card seems to be strongly influenced by the inner feelings of the summoner.\" —From Misty Report, Chapter 89: 'About the Forge Project'",
+     "status": "community"
+    }
+   },
+   "number": "42/100",
+   "variant": "|42",
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/431-DM24-EX4-NIJISANJI-Collab-Masters-Virtual-Duelist/Dm24ex4-42.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/431-DM24-EX4-NIJISANJI-Collab-Masters-Virtual-Duelist/Dm24ex4-42.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dm24-ex4-042",
+     "path": "431 DM24-EX4 NIJISANJI Collab Masters - Virtual Duelist/Dm24ex4-42.png",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.17963497,
+       0.86040268,
+       0.39961575
+      ],
+      "focal_point": [
+       0.5,
+       0.37944285
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm24ex4-042.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm24ex4-042.jpg",
+     "id": "dm24ex4-042",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.07076923,
+       0.17951542,
+       0.86,
+       0.39977974
+      ],
+      "focal_point": [
+       0.50076923,
+       0.37940529
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "modern-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dm24ex4/dm24ex4-042.webp",
+     "id": "dm24ex4-042",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "modern-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/2/2e/Dm24ex4-42.jpg/revision/latest",
+     "file": "dm24ex4-42.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dm24-ex4-042",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "R",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dm24ex4-042",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/431-DM24-EX4-NIJISANJI-Collab-Masters-Virtual-Duelist/Dm24ex4-42.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/431-DM24-EX4-NIJISANJI-Collab-Masters-Virtual-Duelist/Dm24ex4-42.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "width": 745,
+     "height": 1041
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm24ex4-042.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm24ex4-042.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "kousaku"
+  },
+  {
+   "id": "dm24-ex4-pr2",
+   "game": "ocg",
+   "card": "ocg:elnadonna-primachine",
+   "set": "dm24-ex4",
+   "lang": "ja",
+   "rarity": null,
+   "artist": "KOUSAKU",
+   "flavor": {
+    "ja": {
+     "value": "超獣を使役する才能を持つ者が空白のカードに触れることで現れる具現化超獣の性質については、呼び出した本人の内心の影響を強く受けるようだ。ーミスティ・レポート 第八十九章『フォージ計画について』より",
+     "status": "official"
+    },
+    "en": {
+     "value": "\"The nature of the manifested Super Creatures that appear when someone with the talent to command them touches a blank card seems to be strongly influenced by the inner feelings of the summoner.\" —From Misty Report, Chapter 89: 'About the Forge Project'",
+     "status": "community"
+    }
+   },
+   "number": "PR2/PR60",
+   "variant": "pr|2",
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/431-DM24-EX4-NIJISANJI-Collab-Masters-Virtual-Duelist/Dm24ex4-pr2.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/431-DM24-EX4-NIJISANJI-Collab-Masters-Virtual-Duelist/Dm24ex4-pr2.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dm24-ex4-pr2",
+     "path": "431 DM24-EX4 NIJISANJI Collab Masters - Virtual Duelist/Dm24ex4-pr2.png",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.17963497,
+       0.86040268,
+       0.39961575
+      ],
+      "focal_point": [
+       0.5,
+       0.37944285
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/c/ce/Dm24ex4-pr2.jpg/revision/latest",
+     "file": "dm24ex4-pr2.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dm24-ex4-pr2",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "R",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dm24ex4-PR002",
+     "licence": "Publisher reference; card names, numbers and rarity labels only",
+     "retrieved": "2026-11-06",
+     "credit": "Takara Tomy card page, matched by name, set and number"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/431-DM24-EX4-NIJISANJI-Collab-Masters-Virtual-Duelist/Dm24ex4-pr2.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/431-DM24-EX4-NIJISANJI-Collab-Masters-Virtual-Duelist/Dm24ex4-pr2.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "width": 745,
+     "height": 1041
+    },
+    "ja": {
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/c/ce/Dm24ex4-pr2.jpg/revision/latest",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "width": 650,
+     "height": 908
+    }
+   },
+   "illustrator": "kousaku"
+  }
+ ],
+ "related": [],
+ "tags": [
+  "OCG",
+  "OCG Only",
+  "Prevents Leaving of the Battle Zone",
+  "Shield Recovery"
+ ],
+ "images": [
+  {
+   "kind": "official-scan",
+   "lang": "ja",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/2/2e/Dm24ex4-42.jpg/revision/latest",
+   "file": "dm24ex4-42.jpg",
+   "width": 650,
+   "height": 908,
+   "rights": "third-party, linked",
+   "printing": "dm24-ex4-042",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Masters Wiki",
+    "frame": "modern-creature"
+   },
+   "orientation": "portrait"
+  },
+  {
+   "kind": "artwork",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/a/a1/Elnadonna%2C_Primachine_DM24-EX4_artwork.jpg/revision/latest",
+   "file": "Elnadonna, Primachine DM24-EX4 artwork.jpg",
+   "width": 883,
+   "height": 1200,
+   "rights": "third-party, linked",
+   "credit": "Artwork by NOMISAKI",
+   "art_crop": {
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "focal_point": [
+     0.5,
+     0.5
+    ],
+    "status": "artwork",
+    "source": "Duel Masters Wiki",
+    "frame": "artwork"
+   },
+   "orientation": "portrait"
+  }
+ ],
+ "source": {
+  "url": "https://duelmasters.fandom.com/wiki/Elnadonna%2C_Primachine",
+  "revid": 649882,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26"
+ },
+ "aliases": [
+  {
+   "value": "Elnadonna",
+   "lang": "en",
+   "kind": "short"
+  }
+ ],
+ "frame_classification": {
+  "status": "draft",
+  "method": "card-type-and-printing-date-v1",
+  "types": [
+   "modern-creature"
+  ],
+  "printings": {
+   "dm23-rp4-012": "modern-creature",
+   "dm23-rp4x-012": "modern-creature",
+   "dm24-ex4-042": "modern-creature",
+   "dm24-ex4-pr2": "modern-creature"
+  }
+ },
+ "layout": "portrait",
+ "layout_basis": "image",
+ "face": {
+  "img": {
+   "kind": "generated-translation",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm23-rp4x/full/dm23-rp4x-012-c9dc02e3.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm23-rp4x/thumb/dm23-rp4x-012-c9dc02e3.webp",
+   "width": 1300,
+   "height": 1816,
+   "rights": "third-party, hosted",
+   "source": "Duel Surfer translation",
+   "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+   "embeddable": true,
+   "printing": "dm23-rp4x-012",
+   "generated": {
+    "by": "duelsurfer-generated",
+    "method": "Duel Surfer: Japanese text removed, English set from DM API",
+    "date": "2026-12-28",
+    "from": null,
+    "fromNote": "Japanese card picture; no source address recorded",
+    "decision": "0066",
+    "issue": 362,
+    "text": [
+     {
+      "status": "community",
+      "sources": [
+       "https://duelmasters.fandom.com/wiki/Elnadonna%2C_Primachine"
+      ]
+     }
+    ],
+    "aiPlate": false,
+    "rightsNote": "Card art belongs to Takara Tomy, Wizards of the Coast and Shogakukan. English lettering by Duel Surfer. Taken down on request.",
+    "approvedBy": "Duel Surfer"
+   },
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm23-rp4x/tile/dm23-rp4x-012-c9dc02e3.webp",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Surfer translation",
+    "frame": "modern-creature"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "generated-translation",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm23-rp4x/full/dm23-rp4x-012-c9dc02e3.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm23-rp4x/thumb/dm23-rp4x-012-c9dc02e3.webp",
+   "width": 1300,
+   "height": 1816,
+   "rights": "third-party, hosted",
+   "source": "Duel Surfer translation",
+   "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+   "embeddable": true,
+   "printing": "dm23-rp4x-012",
+   "generated": {
+    "by": "duelsurfer-generated",
+    "method": "Duel Surfer: Japanese text removed, English set from DM API",
+    "date": "2026-12-28",
+    "from": null,
+    "fromNote": "Japanese card picture; no source address recorded",
+    "decision": "0066",
+    "issue": 362,
+    "text": [
+     {
+      "status": "community",
+      "sources": [
+       "https://duelmasters.fandom.com/wiki/Elnadonna%2C_Primachine"
+      ]
+     }
+    ],
+    "aiPlate": false,
+    "rightsNote": "Card art belongs to Takara Tomy, Wizards of the Coast and Shogakukan. English lettering by Duel Surfer. Taken down on request.",
+    "approvedBy": "Duel Surfer"
+   },
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm23-rp4x/tile/dm23-rp4x-012-c9dc02e3.webp",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Surfer translation",
+    "frame": "modern-creature"
+   },
+   "orientation": "portrait"
+  },
+  "ja": {
+   "kind": "official-scan",
+   "lang": "ja",
+   "host": "dm.takaratomy.co.jp",
+   "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm23rp4x-012.jpg",
+   "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm23rp4x-012.jpg",
+   "id": "dm23rp4x-012",
+   "source": "Takara Tomy",
+   "credit": "Takara Tomy",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": [
+     0.07076923,
+     0.17951542,
+     0.86,
+     0.39977974
+    ],
+    "focal_point": [
+     0.50076923,
+     0.37940529
+    ],
+    "status": "default",
+    "source": "Takara Tomy",
+    "frame": "modern-creature"
+   }
+  },
+  "rarity": "Rare",
+  "foil": "none",
+  "lazy": false,
+  "printing": "dm23-rp4x-012",
+  "jaPrinting": "dm23-rp4x-012"
+ },
+ "rulings": [
+  {
+   "id": "48753",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/48753/",
+   "date": "2026-05-15",
+   "verdict": "yes",
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": 1,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "Yes, it stays with 1500 power, because Hyperify is released through Zet Rush before the state-based action makes it leave.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "自分の《星姫械 エルナドンナ》と《世界のY チャクラ・デル・フィン》がバトルゾーンにいる状況です。\n相手の《堕魔 グリデリア / 堕呪 フンズヴァイ》の「出た時」の能力で、山札から魔導具カード３枚が墓地に置かれ、自分の《世界のY チャクラ・デル・フィン》のパワーが-6000されました。\nパワーが０になった《世界のY チャクラ・デル・フィン》がバトルゾーンを離れる際、《星姫械 エルナドンナ》の「各ターンに一度、自分の他のクリーチャーが離れる時、かわりに自分のシールドを１つ手札に加えてもよい」の置換効果を適用して自分のシールドを手札に加えたのですが、これによりシールドが離れるので、「Zラッシュ」でパワーが増えた《世界のY チャクラ・デル・フィン》はバトルゾーンに残りますか？",
+    "en": {
+     "value": "I have 《Elnadonna, Primachine》 and 《Chakra Del Fin, Yggdrasil Y》 in the battle zone. Through the \"when this creature enters the battle zone\" ability of my opponent's 《Gridelier, Darma / Founzwei, Daspell》, 3 Gate of Moonless Night cards from the top of their deck were put into the graveyard, and the power of my 《Chakra Del Fin, Yggdrasil Y》 got -6000. When 《Chakra Del Fin, Yggdrasil Y》, whose power became 0, was about to leave the battle zone, I applied the replacement effect of 《Elnadonna, Primachine》, \"Once each turn, when another creature of yours would leave the battle zone, you may instead add one of your shields to your hand,\" and added one of my shields to my hand. Since a shield leaves because of this, does 《Chakra Del Fin, Yggdrasil Y》, whose power increased through \"Zet Rush,\" stay in the battle zone?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "はい、《世界のY チャクラ・デル・フィン》はパワー1500でバトルゾーンに残ります。\n状況起因処理で《世界のY チャクラ・デル・フィン》が離れるよりも前に、「Zラッシュ」でハイパーモードが解放されます。",
+    "en": {
+     "value": "Yes, 《Chakra Del Fin, Yggdrasil Y》 stays in the battle zone with 1500 power.\nBefore 《Chakra Del Fin, Yggdrasil Y》 leaves through the state-based action, Hyperify is released through \"Zet Rush.\"",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:chakra-del-fin-yggdrasil-y",
+    "ocg:gridelier-darma-founzwei-daspell"
+   ]
+  }
+ ]
+}

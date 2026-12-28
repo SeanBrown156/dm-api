@@ -1,0 +1,448 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://duelsurfer.com/schema/v1/card.schema.json",
+  "title": "Card",
+  "description": "A card's identity in one game: what it is and what it does. Physical printings (set, number, rarity, art, flavour) are separate records.",
+  "type": "object",
+  "required": [
+    "id",
+    "game",
+    "faces",
+    "printings",
+    "related",
+    "source"
+  ],
+  "properties": {
+    "id": {
+      "description": "<game>:<slug of the wiki page title>, e.g. ocg:bolshack-dragon.",
+      "type": "string",
+      "pattern": "^(ocg|tcg|kaijudo|plays):[\\p{L}\\p{N}-]+$"
+    },
+    "game": {
+      "$ref": "common.schema.json#/$defs/game"
+    },
+    "faces": {
+      "description": "One face for most cards; two for twinpacts, psychic and other two-sided cards, in printed order.",
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/face"
+      }
+    },
+    "printings": {
+      "description": "Ids of this card's printings in this game.",
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "layout": {
+      "description": "Which way the card is printed: landscape (every Field, Orega and Giga Orega Auras, Dragheart Fortresses, and any card whose printed-card scans are wider than tall) or portrait. Derived by scripts/lib/card-layout.mjs; layout_basis says from what.",
+      "enum": [
+        "landscape",
+        "portrait"
+      ]
+    },
+    "layout_basis": {
+      "description": "type: the front face's card type sets the frame. image: the majority shape of the card's sourced printed-card scans (official-scan, official-en, translated-scan) with dimensions. default: neither is known, so the usual portrait.",
+      "enum": [
+        "type",
+        "image",
+        "default"
+      ]
+    },
+    "frame_classification": {
+      "description": "Persisted first-pass frame labels for this card's own printings. Derived from faces[].type and each printing's set/release date; follow the existing card and set source records for input provenance. Draft, not visual verification; alternate scans can differ. Per-image art_crop.frame remains authoritative for a particular measured image.",
+      "type": "object",
+      "required": [
+        "status",
+        "method",
+        "types",
+        "printings"
+      ],
+      "properties": {
+        "status": {
+          "const": "draft"
+        },
+        "method": {
+          "const": "card-type-and-printing-date-v1"
+        },
+        "types": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/frameType"
+          }
+        },
+        "printings": {
+          "description": "Printing ID to draft frame type; unknowns are explicitly labelled unknown.",
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/$defs/frameType"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "related": {
+      "description": "Links to other cards: the same card in another game (never merged automatically), the other side of a two-sided card with its own page, and cards named in this card's text.",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "relation",
+          "differs"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "relation": {
+            "description": "same-card, adapted, inspired-by, similar: across games. adapted: the same card reprinted and reworded (Kaijudo: the same art, or the same name and stats). inspired-by: the same name on a redesigned card. similar: near-identical rules text on a differently named card, found automatically; it says the cards play alike, not that one came from the other. shares-art: the same artwork on a different card (Kaijudo reused DM art on new designs). flip-side: the other side of a psychic or Dragheart card. linked: a card it joins with into one creature (Psychic Link). mentions: this card's rules text names the other card; mentioned-by is the reverse.",
+            "enum": [
+              "same-card",
+              "adapted",
+              "inspired-by",
+              "similar",
+              "shares-art",
+              "flip-side",
+              "linked",
+              "mentions",
+              "mentioned-by"
+            ]
+          },
+          "evidence": {
+            "description": "Why two cards in different games are linked, when it was found automatically: the same art (image matching), name, stats (cost, power, civilizations) or rules text; trivia: the DM wiki's Trivia page says so; review: a person linked them against the official Japanese.",
+            "type": "array",
+            "items": {
+              "enum": [
+                "art",
+                "name",
+                "stats",
+                "text",
+                "trivia",
+                "review"
+              ]
+            }
+          },
+          "differs": {
+            "description": "Cross-game links: fields that differ between the two records, found by comparing them (Play's against OCG). text: the Japanese wording differs (true of most Play's cards). text-numbers: the numbers in the text differ, the likelier sign of a rules change. null means not compared: OCG and TCG records come from one wiki page.",
+            "type": [
+              "array",
+              "null"
+            ],
+            "items": {
+              "enum": [
+                "name",
+                "text",
+                "text-numbers",
+                "cost",
+                "power",
+                "race",
+                "civilizations",
+                "type",
+                "art"
+              ]
+            }
+          },
+          "verified": {
+            "description": "true once the relation and the differences are confirmed: by a person, or for OCG-TCG same-card links by the check recorded in `check`. An OCG printing shows the English TCG scan first only when its same-card link is verified with differs [].",
+            "type": "boolean"
+          },
+          "check": {
+            "description": "How an OCG-TCG same-card link was verified, or how a Play's-OCG link was read by a person.",
+            "type": "object",
+            "required": [
+              "method",
+              "date"
+            ],
+            "properties": {
+              "method": {
+                "type": "string"
+              },
+              "date": {
+                "type": "string",
+                "format": "date"
+              }
+            },
+            "additionalProperties": false
+          },
+          "note": {
+            "description": "How the two differ, in our words, where a person recorded it.",
+            "type": "string"
+          },
+          "ocg_face": {
+            "description": "A Play's card that became one face of an OCG twinpact (DM26-EX5): the index of that face on the OCG card.",
+            "type": "integer",
+            "minimum": 0
+          },
+          "source": {
+            "$ref": "common.schema.json#/$defs/source"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "tags": {
+      "description": "The wiki's categories for the page: mechanics, archetypes and availability (e.g. OCG Only).",
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "images": {
+      "description": "The image the wiki shows for the card, from any of its printings; `printing` names it when the file name matches one.",
+      "type": "array",
+      "items": {
+        "$ref": "common.schema.json#/$defs/image"
+      }
+    },
+    "aliases": {
+      "description": "What players call the card: nicknames and abbreviations, from Yami Michael's Card Nicknames page (DM wiki) and the Japanese DM wiki's 俗称一覧 (dmwiki.net). Each carries its source. ja for Japanese, ja-Latn for romanisation.",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "value",
+          "lang"
+        ],
+        "properties": {
+          "value": {
+            "type": "string",
+            "minLength": 1
+          },
+          "lang": {
+            "$ref": "common.schema.json#/$defs/lang"
+          },
+          "kind": {
+            "description": "short: derived, not sourced: the part before a comma, or one word of the name, that names only this card in its game (Petrova, Hulcus).",
+            "enum": [
+              "short"
+            ]
+          },
+          "source": {
+            "$ref": "common.schema.json#/$defs/source"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "changes": {
+      "description": "Play's only: the card's changes, oldest first. Text changes and Hall of Fame moves come from plays/meta-periods.json (dmwiki's 歴史年表 and 環境 pages, and plays/hall-of-fame.json), with period: the meta period it fell in. Balance adjustments come from plays/card-adjustments.json (the Play's Wiki's yearly Card Adjustments pages): change buff, nerf or adjustment (neither), the wiki's English summary, Takara Tomy's news link and any refund period.",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "date",
+          "change"
+        ],
+        "properties": {
+          "date": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "change": {
+            "enum": [
+              "ability-change",
+              "text-fix",
+              "dp-hall",
+              "ad-hall",
+              "dp-hall-lifted",
+              "ad-hall-lifted",
+              "buff",
+              "nerf",
+              "adjustment"
+            ]
+          },
+          "period": {
+            "type": "string"
+          },
+          "summary": {
+            "$ref": "common.schema.json#/$defs/localized"
+          },
+          "news": {
+            "type": "string",
+            "format": "uri"
+          },
+          "refund": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "rulings": {
+      "description": "Official Q&A about this card, newest first, added by the build: role about (the question is about it), similar (類似例) or ref (参照, or named in the answer); source takaratomy, or dmwiki for a dmwiki.net quotation the official pages no longer carry; cards lists the ids of the other cards the ruling names (about, similar and ref together), never this card itself.",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "cards"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "cards": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "voice": {
+      "description": "Play's only: the card's voice actor, from the wiki's `cv` field.",
+      "$ref": "common.schema.json#/$defs/localized"
+    },
+    "source": {
+      "$ref": "common.schema.json#/$defs/source"
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "frameType": {
+      "enum": [
+        "unknown",
+        "creature",
+        "spell",
+        "evolution",
+        "old-creature",
+        "old-spell",
+        "old-evolution",
+        "round-creature",
+        "round-spell",
+        "round-evolution",
+        "modern-creature",
+        "modern-spell",
+        "modern-evolution",
+        "twinpact",
+        "cross-gear",
+        "psychic",
+        "dragheart",
+        "gr",
+        "tamaseed"
+      ]
+    },
+    "face": {
+      "type": "object",
+      "required": [
+        "name",
+        "type",
+        "civilizations",
+        "cost",
+        "power",
+        "races",
+        "text"
+      ],
+      "properties": {
+        "name": {
+          "$ref": "common.schema.json#/$defs/localized"
+        },
+        "reading": {
+          "description": "Romanised Japanese name (the wiki's `phonetic`).",
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "ruby": {
+          "description": "Ruby names only: the Japanese name as read, each part printed in kanji or kana under a katakana ruby replaced by that reading (〜そして覚醒へ…〜 is read 〜グレイテスト・シーザー〜), from the wiki's {{Ruby}} markup. Furigana in hiragana and rubies over Latin letters stay as printed. Used to match a ruling or list that writes the reading.",
+          "type": "string"
+        },
+        "type": {
+          "description": "Card type in English, e.g. Creature, Spell, Evolution Creature, Tamaseed / Creature.",
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "civilizations": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "Light",
+              "Water",
+              "Darkness",
+              "Fire",
+              "Nature",
+              "Zero"
+            ]
+          }
+        },
+        "cost": {
+          "description": "An integer, or the printed text for a non-numeric cost (e.g. ∞). null if the card has none.",
+          "type": [
+            "integer",
+            "string",
+            "null"
+          ]
+        },
+        "power": {
+          "description": "As printed, e.g. 6000, 6000+, 3000-. null if the card has none.",
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "statSources": {
+          "description": "Per-field publisher provenance for corrected cost or power; other fields retain the card source.",
+          "type": "object",
+          "properties": {
+            "cost": {
+              "$ref": "common.schema.json#/$defs/source"
+            },
+            "power": {
+              "$ref": "common.schema.json#/$defs/source"
+            }
+          },
+          "additionalProperties": false
+        },
+        "mana": {
+          "description": "The mana number in the mana symbol. As the wiki states it where it does (0 on some multicolour and special cards); otherwise 1 on every main-deck card, null on cards that start outside the deck (psychic, Dragheart, GR, Duelmate, Forbidden, Zeron) and on Kaijudo cards.",
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "races": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "keywords": {
+          "description": "Keyword abilities in English (Blocker, Double Breaker, Revolution Change…), from the wiki's keyword templates.",
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "text": {
+          "description": "Rules text: {SST} preserves the boxed-S Super Shield Trigger bonus marker at its source position, including reminders. Render its icon or a readable bonus-ability label; it is distinct from the gold heading mark.",
+          "$ref": "common.schema.json#/$defs/localized"
+        },
+        "textSources": {
+          "description": "Per-language publisher provenance for parts of the rules text added by a sourced correction (e.g. a Mana Reburst or Recycle cost read from the official card image); the rest of the text keeps the card source.",
+          "type": "object",
+          "propertyNames": {
+            "$ref": "common.schema.json#/$defs/lang"
+          },
+          "additionalProperties": {
+            "type": "array",
+            "items": {
+              "$ref": "common.schema.json#/$defs/source"
+            }
+          }
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

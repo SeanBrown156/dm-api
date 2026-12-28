@@ -1,0 +1,133 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://duelsurfer.com/schema/v1/regulation.schema.json",
+  "title": "Regulation",
+  "description": "The Japanese deck regulation (殿堂入り, the Hall of Fame): which cards are banned, limited to one copy, or banned as a pair. Data only; website/deck-builder/rules applies it.",
+  "type": "object",
+  "required": [
+    "game",
+    "list_date",
+    "source",
+    "deck_size",
+    "premium_hall_of_fame",
+    "hall_of_fame",
+    "duo_premium_hall_of_fame",
+    "prohibited",
+    "tournament_restricted"
+  ],
+  "properties": {
+    "game": {
+      "const": "ocg"
+    },
+    "list_date": {
+      "description": "Date the official list took effect. From the publisher's regulation page when it is newer than the wiki's, otherwise the wiki's.",
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "source": {
+      "$ref": "common.schema.json#/$defs/source"
+    },
+    "official_source": {
+      "type": "string",
+      "format": "uri"
+    },
+    "wiki_source": {
+      "description": "The DM wiki page, when the lists come from the publisher: prohibited and tournament_restricted still come from it.",
+      "type": "object"
+    },
+    "released": {
+      "description": "Cards released from the lists when this list took effect (殿堂解除).",
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/entry"
+      }
+    },
+    "deck_size": {
+      "description": "Japanese decks are exactly this many cards.",
+      "type": "integer"
+    },
+    "premium_hall_of_fame": {
+      "description": "Premium Hall of Fame (プレミアム殿堂): no copies allowed.",
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/entry"
+      }
+    },
+    "hall_of_fame": {
+      "description": "Hall of Fame (殿堂入り): at most one copy.",
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/entry"
+      }
+    },
+    "duo_premium_hall_of_fame": {
+      "description": "Pairs that can't both be in one deck.",
+      "type": "array",
+      "items": {
+        "type": "array",
+        "items": {
+          "$ref": "#/$defs/entry"
+        },
+        "minItems": 2,
+        "maxItems": 2
+      }
+    },
+    "prohibited": {
+      "description": "Prohibited cards: never legal (misprints, joke and non-Japanese cards). Some entries are kinds of card, not one card.",
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/entry"
+      }
+    },
+    "tournament_restricted": {
+      "description": "Cards some official tournaments disallow, or whose effects they restrict.",
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/entry"
+      }
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "entry": {
+      "type": "object",
+      "required": [
+        "card",
+        "name"
+      ],
+      "properties": {
+        "card": {
+          "description": "Card id, or null when the entry isn't one card page.",
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "name": {
+          "description": "The English name: as the wiki lists it, or the card's when the list is the publisher's.",
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "name_ja": {
+          "description": "The Japanese name as the publisher lists it.",
+          "type": "string"
+        },
+        "sides": {
+          "description": "The other sides of a psychic, Dragheart or two-sided card, which the list names by one side.",
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "note": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

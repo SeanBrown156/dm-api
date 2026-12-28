@@ -1,0 +1,885 @@
+{
+ "id": "ocg:earthquake",
+ "game": "ocg",
+ "faces": [
+  {
+   "name": {
+    "ja": {
+     "value": "地震",
+     "status": "official"
+    },
+    "en": {
+     "value": "Earthquake",
+     "status": "community"
+    }
+   },
+   "reading": "Jishin",
+   "type": "Spell",
+   "civilizations": [
+    "Fire"
+   ],
+   "cost": 1,
+   "power": null,
+   "mana": 1,
+   "races": [],
+   "keywords": [],
+   "text": {
+    "ja": {
+     "value": "■ 自分のマナゾーンのカードを好きな枚数タップする。\n\n■ こうしてタップした枚数を1000倍した数以下のパワーを持ち、「飛行」を持たないクリーチャーをすべて破壊する。\n\n■ こうしてタップした枚数4枚ごとに、各プレイヤーは自身のシールドを1つブレイクする。",
+     "status": "official"
+    },
+    "en": {
+     "value": "■ Tap any number of cards in your mana zone.\n\n■ Destroy all creatures that don't have \"Flying\" that have power less than 1000 times the number of cards you tapped.\n\n■ For each 4 cards tapped in this way, each player breaks one of their shields.",
+     "status": "community"
+    }
+   }
+  }
+ ],
+ "printings": [
+  {
+   "id": "dmex-18-027",
+   "game": "ocg",
+   "card": "ocg:earthquake",
+   "set": "dmex-18",
+   "lang": "ja",
+   "rarity": "Rare",
+   "artist": "Adrian Smith",
+   "flavor": {
+    "ja": {
+     "value": "僕らはまるで井戸に投げ込まれたたくさんの小石のように、叫びながら地割れの深みに落ちていった。",
+     "status": "official"
+    },
+    "en": {
+     "value": "They fell screaming into the depths of the chasm like so many pebbles tossed down a well.",
+     "status": "community"
+    }
+   },
+   "number": "27/75",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DMEX-18/DMEX-18-027-Earthquake.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DMEX-18/DMEX-18-027-Earthquake.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DMEX-18/DMEX-18-027-Earthquake.webp",
+     "width": 1490,
+     "height": 2080,
+     "rights": "third-party, hosted",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "embeddable": true,
+     "printing": "dmex-18-027",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.22958694,
+       0.86040268,
+       0.36023055
+      ],
+      "focal_point": [
+       0.5,
+       0.40970221
+      ],
+      "status": "default",
+      "source": "Wolfvane (English proxies)",
+      "frame": "modern-spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/329-DMEX-18-20th-Anniversary-Huge-Thanks-Memorial-Pack-The-Chapter-of-The-Shadow-Parallel-Masters/Dmex18-27.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/329-DMEX-18-20th-Anniversary-Huge-Thanks-Memorial-Pack-The-Chapter-of-The-Shadow-Parallel-Masters/Dmex18-27.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dmex-18-027",
+     "path": "329 DMEX-18 20th Anniversary Huge Thanks Memorial Pack - The Chapter of The Shadow Parallel Masters/Dmex18-27.png",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.22958694,
+       0.86040268,
+       0.36023055
+      ],
+      "focal_point": [
+       0.5,
+       0.40970221
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "modern-spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmex18-027.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmex18-027.jpg",
+     "id": "dmex18-027",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.07076923,
+       0.23017621,
+       0.86,
+       0.36013216
+      ],
+      "focal_point": [
+       0.50076923,
+       0.41024229
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "modern-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmex18/dmex18-027.webp",
+     "id": "dmex18-027",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "modern-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/3/3e/Dmex18-27.jpg/revision/latest",
+     "file": "dmex18-27.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dmex-18-027",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "modern-spell"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "R",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmex18-027",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DMEX-18/DMEX-18-027-Earthquake.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DMEX-18/DMEX-18-027-Earthquake.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DMEX-18/DMEX-18-027-Earthquake.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "width": 1490,
+     "height": 2080
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmex18-027.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmex18-027.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "adrian-smith"
+  },
+  {
+   "id": "dm22-rp2-tf9",
+   "game": "ocg",
+   "card": "ocg:earthquake",
+   "set": "dm22-rp2",
+   "lang": "ja",
+   "rarity": "Rare",
+   "artist": "Sansyu",
+   "flavor": {
+    "ja": {
+     "value": "暴竜爵の降臨は、大地をも震わせる。",
+     "status": "official"
+    },
+    "en": {
+     "value": "The descent of the Raging Dragon Count shakes even the earth.",
+     "status": "community"
+    }
+   },
+   "number": "TF9/TF20",
+   "variant": "ft|9",
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/355-DM22-RP2-Dragon-Emperor-of-Booming-Flame/Dm22rp2-tf9.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/355-DM22-RP2-Dragon-Emperor-of-Booming-Flame/Dm22rp2-tf9.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dm22-rp2-tf9",
+     "path": "355 DM22-RP2 Dragon Emperor of Booming Flame/Dm22rp2-tf9.png",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.22958694,
+       0.86040268,
+       0.36023055
+      ],
+      "focal_point": [
+       0.5,
+       0.40970221
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "modern-spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/2/2d/Dm22rp2-tf9.jpg/revision/latest",
+     "file": "dm22rp2-tf9.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dm22-rp2-tf9",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "modern-spell"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "R",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dm22rp2-TF9",
+     "licence": "Publisher reference; card names, numbers and rarity labels only",
+     "retrieved": "2026-11-06",
+     "credit": "Takara Tomy card page, matched by name, set and number"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/355-DM22-RP2-Dragon-Emperor-of-Booming-Flame/Dm22rp2-tf9.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/355-DM22-RP2-Dragon-Emperor-of-Booming-Flame/Dm22rp2-tf9.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "width": 745,
+     "height": 1041
+    },
+    "ja": {
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/2/2d/Dm22rp2-tf9.jpg/revision/latest",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "width": 650,
+     "height": 908
+    }
+   },
+   "illustrator": "sansyu"
+  },
+  {
+   "id": "dm22-rp2-t9",
+   "game": "ocg",
+   "card": "ocg:earthquake",
+   "set": "dm22-rp2",
+   "lang": "ja",
+   "rarity": "Rare",
+   "artist": "Sansyu",
+   "flavor": {
+    "ja": {
+     "value": "暴竜爵の降臨は、大地をも震わせる。",
+     "status": "official"
+    },
+    "en": {
+     "value": "The descent of the Raging Dragon Count shakes even the earth.",
+     "status": "community"
+    }
+   },
+   "number": "T9/T20",
+   "variant": "t|9",
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/355-DM22-RP2-Dragon-Emperor-of-Booming-Flame/Dm22rp2-t9.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/355-DM22-RP2-Dragon-Emperor-of-Booming-Flame/Dm22rp2-t9.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dm22-rp2-t9",
+     "path": "355 DM22-RP2 Dragon Emperor of Booming Flame/Dm22rp2-t9.png",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.22958694,
+       0.86040268,
+       0.36023055
+      ],
+      "focal_point": [
+       0.5,
+       0.40970221
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "modern-spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm22rp2-T9.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm22rp2-T9.jpg",
+     "id": "dm22rp2-T9",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.07076923,
+       0.23017621,
+       0.86,
+       0.36013216
+      ],
+      "focal_point": [
+       0.50076923,
+       0.41024229
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "modern-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dm22rp2/dm22rp2-T9.webp",
+     "id": "dm22rp2-T9",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "modern-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/1/16/Dm22rp2-t9.jpg/revision/latest",
+     "file": "dm22rp2-t9.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dm22-rp2-t9",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "modern-spell"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "R",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dm22rp2-T9",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/355-DM22-RP2-Dragon-Emperor-of-Booming-Flame/Dm22rp2-t9.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/355-DM22-RP2-Dragon-Emperor-of-Booming-Flame/Dm22rp2-t9.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "width": 745,
+     "height": 1041
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm22rp2-T9.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm22rp2-T9.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "sansyu"
+  },
+  {
+   "id": "promotional-p44-y25",
+   "game": "ocg",
+   "card": "ocg:earthquake",
+   "set": "promotional",
+   "lang": "ja",
+   "rarity": "Rare",
+   "artist": "Shigenobu Matsumoto",
+   "flavor": {
+    "ja": {
+     "value": "デュエル・マスターズ　1999年4月～2001年7月",
+     "status": "official"
+    },
+    "en": {
+     "value": "Duel Masters, April 1999 – July 2001",
+     "status": "duelsurfer",
+     "source": {
+      "url": "https://duelmasters.fandom.com/wiki/Earthquake",
+      "licence": "Duel Surfer translation of the official Japanese",
+      "retrieved": "2026-11-18",
+      "credit": "Duel Surfer translation"
+     }
+    }
+   },
+   "number": "P44/Y25",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/331-Japanese-Promotional-Cards-Gallery-Year-21-25/Dm-p44-y25.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/331-Japanese-Promotional-Cards-Gallery-Year-21-25/Dm-p44-y25.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "promotional-p44-y25",
+     "path": "331 Japanese Promotional Cards Gallery (Year 21-25)/Dm-p44-y25.png",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "unknown"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/promoy25-044.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/promoy25-044.jpg",
+     "id": "promoy25-044",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Takara Tomy",
+      "frame": "unknown"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/promoy25/promoy25-044.webp",
+     "id": "promoy25-044",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "unknown"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/e/eb/Dm-p44-y25.jpg/revision/latest",
+     "file": "Dm-p44-y25.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "promotional-p44-y25",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "unknown"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "R",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=promoy25-044",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/331-Japanese-Promotional-Cards-Gallery-Year-21-25/Dm-p44-y25.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/331-Japanese-Promotional-Cards-Gallery-Year-21-25/Dm-p44-y25.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "width": 745,
+     "height": 1041
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/promoy25-044.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/promoy25-044.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "shigenobu-matsumoto"
+  }
+ ],
+ "related": [],
+ "tags": [
+  "OCG",
+  "OCG Only",
+  "Power Based Removal",
+  "Shield Break",
+  "Self Shield Break",
+  "Mass Removal"
+ ],
+ "images": [
+  {
+   "kind": "official-scan",
+   "lang": "ja",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/1/16/Dm22rp2-t9.jpg/revision/latest",
+   "file": "dm22rp2-t9.jpg",
+   "width": 650,
+   "height": 908,
+   "rights": "third-party, linked",
+   "printing": "dm22-rp2-t9",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Masters Wiki",
+    "frame": "modern-spell"
+   },
+   "orientation": "portrait"
+  },
+  {
+   "kind": "artwork",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/4/45/Earthquake_artwork.png/revision/latest",
+   "file": "Earthquake artwork.png",
+   "width": 600,
+   "height": 441,
+   "rights": "third-party, linked",
+   "credit": "Artwork by Adrian Smith",
+   "art_crop": {
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "focal_point": [
+     0.5,
+     0.5
+    ],
+    "status": "artwork",
+    "source": "Duel Masters Wiki",
+    "frame": "artwork"
+   },
+   "orientation": "landscape"
+  }
+ ],
+ "source": {
+  "url": "https://duelmasters.fandom.com/wiki/Earthquake",
+  "revid": 697327,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26"
+ },
+ "frame_classification": {
+  "status": "draft",
+  "method": "card-type-and-printing-date-v1",
+  "types": [
+   "modern-spell",
+   "unknown"
+  ],
+  "printings": {
+   "dmex-18-027": "modern-spell",
+   "dm22-rp2-tf9": "modern-spell",
+   "dm22-rp2-t9": "modern-spell",
+   "promotional-p44-y25": "unknown"
+  }
+ },
+ "layout": "portrait",
+ "layout_basis": "image",
+ "face": {
+  "img": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DMEX-18/DMEX-18-027-Earthquake.webp",
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DMEX-18/DMEX-18-027-Earthquake.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DMEX-18/DMEX-18-027-Earthquake.webp",
+   "width": 1490,
+   "height": 2080,
+   "rights": "third-party, hosted",
+   "source": "Wolfvane (English proxies)",
+   "credit": "Wolfvane",
+   "embeddable": true,
+   "printing": "dmex-18-027",
+   "art_crop": {
+    "box": [
+     0.06979866,
+     0.22958694,
+     0.86040268,
+     0.36023055
+    ],
+    "focal_point": [
+     0.5,
+     0.40970221
+    ],
+    "status": "default",
+    "source": "Wolfvane (English proxies)",
+    "frame": "modern-spell"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DMEX-18/DMEX-18-027-Earthquake.webp",
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DMEX-18/DMEX-18-027-Earthquake.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DMEX-18/DMEX-18-027-Earthquake.webp",
+   "width": 1490,
+   "height": 2080,
+   "rights": "third-party, hosted",
+   "source": "Wolfvane (English proxies)",
+   "credit": "Wolfvane",
+   "embeddable": true,
+   "printing": "dmex-18-027",
+   "art_crop": {
+    "box": [
+     0.06979866,
+     0.22958694,
+     0.86040268,
+     0.36023055
+    ],
+    "focal_point": [
+     0.5,
+     0.40970221
+    ],
+    "status": "default",
+    "source": "Wolfvane (English proxies)",
+    "frame": "modern-spell"
+   },
+   "orientation": "portrait"
+  },
+  "ja": {
+   "kind": "official-scan",
+   "lang": "ja",
+   "host": "dm.takaratomy.co.jp",
+   "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmex18-027.jpg",
+   "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmex18-027.jpg",
+   "id": "dmex18-027",
+   "source": "Takara Tomy",
+   "credit": "Takara Tomy",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": [
+     0.07076923,
+     0.23017621,
+     0.86,
+     0.36013216
+    ],
+    "focal_point": [
+     0.50076923,
+     0.41024229
+    ],
+    "status": "default",
+    "source": "Takara Tomy",
+    "frame": "modern-spell"
+   }
+  },
+  "rarity": "Rare",
+  "foil": "none",
+  "lazy": false,
+  "printing": "dmex-18-027",
+  "jaPrinting": "dmex-18-027"
+ },
+ "rulings": [
+  {
+   "id": "42631",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/42631/",
+   "date": "2023-02-17",
+   "verdict": null,
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": 2,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "Neither goes first; both players' shields are broken simultaneously, and any declared abilities such as Shield Trigger or Strike Back are declared and resolved turn player first, then non-turn player.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "《地震》の「各プレイヤーは自身のシールドを１つブレイクする」の効果は、どちらのプレイヤーからシールドをブレイクしますか？",
+    "en": {
+     "value": "For the effect of 《Earthquake》 \"Each player breaks one of his own shields,\" which player's shield is broken first?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "各プレイヤーは、すべてのシールドを同時にブレイクします。「S・トリガー」や「S・バック」など、宣言が必要な能力を使用する場合、まずターン・プレイヤーが宣言を行い、次に非ターン・プレイヤーが宣言を行います。すべてのプレイヤーの宣言が終わったら、ターン・プレイヤー、非ターン・プレイヤーの順番で宣言した能力の解決を行います。",
+    "en": {
+     "value": "Each player breaks all of their shields simultaneously. When using abilities that require a declaration, such as \"Shield Trigger\" or \"Strike Back,\" the turn player declares first, and then the non-turn player declares. Once all players have finished declaring, the declared abilities are resolved in order: the turn player first, then the non-turn player.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《地震》",
+     "url": "https://dmwiki.net/%E3%80%8A%E5%9C%B0%E9%9C%87%E3%80%8B",
+     "by": "citation"
+    }
+   ]
+  },
+  {
+   "id": "40878",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/40878/",
+   "date": "2022-02-18",
+   "verdict": "yes",
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "Yes, because the tapping of mana zone cards is done by the effect of 《Earthquake》, so it works even when cast without paying its cost.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "《地震》をコストを支払わず唱える際、マナゾーンのカードをタップできますか？",
+    "en": {
+     "value": "When casting 《Earthquake》 without paying its cost, can you tap cards in your mana zone?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "はい、タップできます。呪文の効果でマナゾーンのカードをタップするので、コストを支払わずに唱える際にもタップできます。",
+    "en": {
+     "value": "Yes, you can. Since you tap the cards in the mana zone by the spell's effect, you can tap them even when casting it without paying its cost.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:zardiclica-hybrid-winds-dragon"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《地震》",
+     "url": "https://dmwiki.net/%E3%80%8A%E5%9C%B0%E9%9C%87%E3%80%8B",
+     "by": "citation"
+    }
+   ]
+  }
+ ]
+}

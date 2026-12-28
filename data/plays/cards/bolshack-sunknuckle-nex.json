@@ -1,0 +1,335 @@
+{
+ "id": "plays:bolshack-sunknuckle-nex",
+ "game": "plays",
+ "faces": [
+  {
+   "name": {
+    "ja": {
+     "value": "ボルシャック・サンナックル・NEX",
+     "status": "official"
+    },
+    "en": {
+     "value": "Bolshack Sunknuckle NEX",
+     "status": "community"
+    }
+   },
+   "reading": null,
+   "type": "Creature",
+   "civilizations": [
+    "Light",
+    "Fire",
+    "Nature"
+   ],
+   "cost": 6,
+   "power": "7000",
+   "mana": 1,
+   "races": [
+    "Armored Dragon"
+   ],
+   "keywords": [
+    "Blocker",
+    "Double Breaker"
+   ],
+   "text": {
+    "ja": {
+     "value": "ブロッカー (このクリーチャーをタップして、相手クリーチャーの攻撃先をこのクリーチャーに変更してもよい)\n\nW・ブレイカー （シールドを2つブレイクする）\n\n■ 相手のカードの効果によって自分の手札から捨てられる時、かわりにバトルゾーンに出す。\n\n■ バトルゾーンに出た時、自分の山札の上から2枚をマナゾーンに置く。その後、自分のマナゾーンからクリーチャー1枚を手札に戻す。(ただし、使用可能マナは増えない)",
+     "status": "official"
+    },
+    "en": {
+     "value": "Blocker (Tap this creature to change your opponent's attacking creature to this creature.)\n\nDouble Breaker (Breaks 2 shields.)\n\n■ When this would be discarded from your hand by one of your opponent's card's effects, put it into the battle zone instead.\n\n■ When this enters the battle zone, put the top 2 cards of your deck into your mana zone. Then return a creature from your mana zone to your hand. (This effect doesn't increase available mana.)",
+     "status": "community"
+    }
+   }
+  }
+ ],
+ "printings": [
+  {
+   "id": "dmpx-03-bolshack-sunknuckle-nex",
+   "game": "plays",
+   "card": "plays:bolshack-sunknuckle-nex",
+   "set": "dmpx-03",
+   "lang": "ja",
+   "rarity": "Rare",
+   "artist": "jintetsu",
+   "flavor": {
+    "ja": {
+     "value": "ルピコよ聞けぇ! アイドルとはっ! 己に打ち克つ心だ! そのためにも、まずは特訓だ!",
+     "status": "official"
+    },
+    "en": {
+     "value": "\"Lupico, listen up! An idol is all about the spirit to overcome yourself! And for that, first things first, special training!\" ―Bolshack Sunknuckle NEX",
+     "status": "community"
+    }
+   },
+   "number": null,
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/full/2257000-1a10a981.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/thumb/2257000-1a10a981.webp",
+     "width": 728,
+     "height": 1020,
+     "rights": "third-party, hosted",
+     "source": "Duel Surfer render (Play's client assets)",
+     "credit": "Takara Tomy (Play's client art and frames); English text from DM API",
+     "embeddable": true,
+     "printing": "dmpx-03-bolshack-sunknuckle-nex",
+     "id": 2257000,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Surfer render (Play's client assets)",
+      "frame": "creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "digital",
+     "lang": "ja",
+     "host": "dmps.takaratomy.co.jp",
+     "url": "https://dmps.takaratomy.co.jp/card/img/card/2257000.png",
+     "width": 360,
+     "height": 504,
+     "id": 2257000,
+     "source": "Takara Tomy (Play's)",
+     "credit": "Takara Tomy (Play's)",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Takara Tomy (Play's)",
+      "frame": "creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/full/2257000-1a10a981.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/thumb/2257000-1a10a981.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Duel Surfer render (Play's client assets)",
+     "credit": "Takara Tomy (Play's client art and frames); English text from DM API",
+     "width": 728,
+     "height": 1020
+    },
+    "ja": {
+     "url": "https://dmps.takaratomy.co.jp/card/img/card/2257000.png",
+     "kind": "digital",
+     "lang": "ja",
+     "source": "Takara Tomy (Play's)",
+     "credit": "Takara Tomy (Play's)",
+     "width": 360,
+     "height": 504
+    }
+   },
+   "illustrator": "jintetsu",
+   "dmp": {
+    "generate": 300,
+    "dismantle": 70,
+    "source": {
+     "url": "https://dmps.takaratomy.co.jp/card/",
+     "licence": "Publisher reference; no redistribution licence asserted",
+     "retrieved": "2026-12-17",
+     "credit": "Takara Tomy; official card_id 2257000"
+    }
+   }
+  },
+  {
+   "id": "dmpb-10-bolshack-sunknuckle-nex",
+   "game": "plays",
+   "card": "plays:bolshack-sunknuckle-nex",
+   "set": "dmpb-10",
+   "lang": "ja",
+   "rarity": "Rare",
+   "artist": "Shiobara",
+   "flavor": {},
+   "number": null,
+   "variant": null,
+   "images": [
+    {
+     "kind": "digital",
+     "lang": "ja",
+     "source": "Duel Masters Play's Wiki",
+     "host": "duelmastersplays.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmastersplays/images/3/37/Bolshack_Sunknuckle_NEX_%28DMPB-10%29.png/revision/latest",
+     "file": "Bolshack Sunknuckle NEX (DMPB-10).png",
+     "width": 360,
+     "height": 504,
+     "rights": "third-party, linked",
+     "credit": "DMPB-10 LEGEND OF PLAY´S 2027",
+     "printing": "dmpb-10-bolshack-sunknuckle-nex",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Play's Wiki",
+      "frame": "creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "face": {
+    "en": null,
+    "ja": {
+     "url": "https://static.wikia.nocookie.net/duelmastersplays/images/3/37/Bolshack_Sunknuckle_NEX_%28DMPB-10%29.png/revision/latest",
+     "kind": "digital",
+     "lang": "ja",
+     "source": "Duel Masters Play's Wiki",
+     "credit": "DMPB-10 LEGEND OF PLAY´S 2027",
+     "width": 360,
+     "height": 504
+    }
+   },
+   "illustrator": "shiobara"
+  }
+ ],
+ "related": [],
+ "tags": [
+  "Bolshack",
+  "NEX",
+  "Discard Substitution",
+  "Mana Acceleration",
+  "Creature Recovery",
+  "Mana Recovery",
+  "Game Original Card"
+ ],
+ "images": [
+  {
+   "kind": "digital",
+   "lang": "ja",
+   "source": "Duel Masters Play's Wiki",
+   "host": "duelmastersplays.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmastersplays/images/1/19/Bolshack_Sunknuckle_NEX.png/revision/latest",
+   "file": "Bolshack Sunknuckle NEX.png",
+   "width": 360,
+   "height": 504,
+   "rights": "third-party, linked",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Masters Play's Wiki",
+    "frame": "creature"
+   },
+   "orientation": "portrait"
+  }
+ ],
+ "source": {
+  "url": "https://duelmastersplays.fandom.com/wiki/Bolshack_Sunknuckle_NEX",
+  "revid": 88156,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26"
+ },
+ "voice": {
+  "ja": {
+   "value": "木村良平",
+   "status": "official"
+  }
+ },
+ "frame_classification": {
+  "status": "draft",
+  "method": "card-type-and-printing-date-v1",
+  "types": [
+   "creature"
+  ],
+  "printings": {
+   "dmpx-03-bolshack-sunknuckle-nex": "creature",
+   "dmpb-10-bolshack-sunknuckle-nex": "creature"
+  }
+ },
+ "layout": "portrait",
+ "layout_basis": "default",
+ "officialId": 2257000,
+ "dmp": {
+  "generate": 300,
+  "dismantle": 70,
+  "source": {
+   "url": "https://dmps.takaratomy.co.jp/card/",
+   "licence": "Publisher reference; no redistribution licence asserted",
+   "retrieved": "2026-12-17",
+   "credit": "Takara Tomy; official card_id 2257000"
+  }
+ },
+ "face": {
+  "img": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/full/2257000-1a10a981.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/thumb/2257000-1a10a981.webp",
+   "width": 728,
+   "height": 1020,
+   "rights": "third-party, hosted",
+   "source": "Duel Surfer render (Play's client assets)",
+   "credit": "Takara Tomy (Play's client art and frames); English text from DM API",
+   "embeddable": true,
+   "printing": "dmpx-03-bolshack-sunknuckle-nex",
+   "id": 2257000,
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Surfer render (Play's client assets)",
+    "frame": "creature"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/full/2257000-1a10a981.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/thumb/2257000-1a10a981.webp",
+   "width": 728,
+   "height": 1020,
+   "rights": "third-party, hosted",
+   "source": "Duel Surfer render (Play's client assets)",
+   "credit": "Takara Tomy (Play's client art and frames); English text from DM API",
+   "embeddable": true,
+   "printing": "dmpx-03-bolshack-sunknuckle-nex",
+   "id": 2257000,
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Surfer render (Play's client assets)",
+    "frame": "creature"
+   },
+   "orientation": "portrait"
+  },
+  "ja": {
+   "kind": "digital",
+   "lang": "ja",
+   "host": "dmps.takaratomy.co.jp",
+   "url": "https://dmps.takaratomy.co.jp/card/img/card/2257000.png",
+   "width": 360,
+   "height": 504,
+   "id": 2257000,
+   "source": "Takara Tomy (Play's)",
+   "credit": "Takara Tomy (Play's)",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Takara Tomy (Play's)",
+    "frame": "creature"
+   },
+   "orientation": "portrait"
+  },
+  "rarity": "Rare",
+  "foil": "none",
+  "lazy": false,
+  "printing": "dmpx-03-bolshack-sunknuckle-nex",
+  "jaPrinting": "dmpx-03-bolshack-sunknuckle-nex"
+ }
+}

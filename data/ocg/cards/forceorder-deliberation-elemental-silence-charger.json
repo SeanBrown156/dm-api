@@ -1,0 +1,661 @@
+{
+ "id": "ocg:forceorder-deliberation-elemental-silence-charger",
+ "game": "ocg",
+ "faces": [
+  {
+   "name": {
+    "ja": {
+     "value": "審議の精霊フォースオーダー",
+     "status": "official"
+    },
+    "en": {
+     "value": "Forceorder, Deliberation Elemental",
+     "status": "community"
+    }
+   },
+   "reading": null,
+   "type": "Creature",
+   "civilizations": [
+    "Light"
+   ],
+   "cost": 6,
+   "power": "7000",
+   "mana": 1,
+   "races": [
+    "Angel Command"
+   ],
+   "keywords": [
+    "Blocker",
+    "Double Breaker"
+   ],
+   "text": {
+    "ja": {
+     "value": "ブロッカー（このクリーチャーをタップして、相手クリーチャーの攻撃先をこのクリーチャーに変更してもよい）\n\n■ W・ブレイカー\n\n■ このクリーチャーが出た時、自分の山札の上から2枚を見る。そのうちの1枚をシールド化し、もう1枚を手札に加える。",
+     "status": "official"
+    },
+    "en": {
+     "value": "Blocker (Whenever an opponent's creature attacks, you may tap this creature to stop the attack. Then the 2 creatures battle.)\n\n■ Double breaker\n\n■ When you put this creature, look at the top 2 cards of your deck. Shieldify one of them and put the other into your hand.",
+     "status": "community"
+    }
+   }
+  },
+  {
+   "name": {
+    "ja": {
+     "value": "サイレンス・チャージャー",
+     "status": "official"
+    },
+    "en": {
+     "value": "Silence Charger",
+     "status": "community"
+    }
+   },
+   "reading": null,
+   "type": "Spell",
+   "civilizations": [
+    "Light"
+   ],
+   "cost": 3,
+   "power": null,
+   "mana": null,
+   "races": [],
+   "keywords": [
+    "Charger"
+   ],
+   "text": {
+    "ja": {
+     "value": "■ 相手のクリーチャーを1体選び、タップする。次の相手のターンのはじめに、そのクリーチャーをアンタップしない。\n\n■ チャージャー（この呪文を唱えた後、墓地に置くかわりにマナゾーンに置く）",
+     "status": "official"
+    },
+    "en": {
+     "value": "■ Choose one of your opponent's creatures and tap it. That creature doesn't untap at the start of your opponent's next turn.\n\n■ Charger (After you cast this spell, put it into your mana zone instead of your graveyard.)",
+     "status": "community"
+    }
+   }
+  }
+ ],
+ "printings": [
+  {
+   "id": "dm24-ex4-061",
+   "game": "ocg",
+   "card": "ocg:forceorder-deliberation-elemental-silence-charger",
+   "set": "dm24-ex4",
+   "lang": "ja",
+   "rarity": "Uncommon",
+   "artist": "MATSUMOTO EIGHT",
+   "flavor": {},
+   "number": "61/100",
+   "variant": "|61",
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/24EX4/24EX4-061a-Forceorder-Deliberation-Elemental.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/24EX4/24EX4-061a-Forceorder-Deliberation-Elemental.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/24EX4/24EX4-061a-Forceorder-Deliberation-Elemental.webp",
+     "width": 1490,
+     "height": 2080,
+     "rights": "third-party, hosted",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "embeddable": true,
+     "printing": "dm24-ex4-061",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.14038462,
+       0.86040268,
+       0.20961538
+      ],
+      "focal_point": [
+       0.5,
+       0.24519231
+      ],
+      "status": "default",
+      "source": "Wolfvane (English proxies)",
+      "frame": "twinpact"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/431-DM24-EX4-NIJISANJI-Collab-Masters-Virtual-Duelist/Dm24ex4-61.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/431-DM24-EX4-NIJISANJI-Collab-Masters-Virtual-Duelist/Dm24ex4-61.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dm24-ex4-061",
+     "path": "431 DM24-EX4 NIJISANJI Collab Masters - Virtual Duelist/Dm24ex4-61.png",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.14038462,
+       0.86040268,
+       0.20961538
+      ],
+      "focal_point": [
+       0.5,
+       0.24519231
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "twinpact"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm24ex4-061a.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm24ex4-061a.jpg",
+     "id": "dm24ex4-061",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.08,
+       0.14994487,
+       0.84,
+       0.19955899
+      ],
+      "focal_point": [
+       0.5,
+       0.24972437
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "twinpact"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dm24ex4/dm24ex4-061.webp",
+     "id": "dm24ex4-061",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "twinpact"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/b/b1/Dm24ex4-61.jpg/revision/latest",
+     "file": "dm24ex4-61.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dm24-ex4-061",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "twinpact"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "U",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dm24ex4-061",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/24EX4/24EX4-061a-Forceorder-Deliberation-Elemental.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/24EX4/24EX4-061a-Forceorder-Deliberation-Elemental.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/24EX4/24EX4-061a-Forceorder-Deliberation-Elemental.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "width": 1490,
+     "height": 2080
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm24ex4-061a.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm24ex4-061a.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "matsumoto-eight"
+  },
+  {
+   "id": "dm24-ex4-pr21",
+   "game": "ocg",
+   "card": "ocg:forceorder-deliberation-elemental-silence-charger",
+   "set": "dm24-ex4",
+   "lang": "ja",
+   "rarity": "Uncommon",
+   "artist": "MATSUMOTO EIGHT",
+   "flavor": {},
+   "number": "PR21/PR60",
+   "variant": "pr|21",
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/431-DM24-EX4-NIJISANJI-Collab-Masters-Virtual-Duelist/Dm24ex4-pr21.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/431-DM24-EX4-NIJISANJI-Collab-Masters-Virtual-Duelist/Dm24ex4-pr21.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dm24-ex4-pr21",
+     "path": "431 DM24-EX4 NIJISANJI Collab Masters - Virtual Duelist/Dm24ex4-pr21.png",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.14038462,
+       0.86040268,
+       0.20961538
+      ],
+      "focal_point": [
+       0.5,
+       0.24519231
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "twinpact"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/1/19/Dm24ex4-pr21.jpg/revision/latest",
+     "file": "dm24ex4-pr21.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dm24-ex4-pr21",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "twinpact"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "U",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dm24ex4-PR021",
+     "licence": "Publisher reference; card names, numbers and rarity labels only",
+     "retrieved": "2026-11-06",
+     "credit": "Takara Tomy card page, matched by name, set and number"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/431-DM24-EX4-NIJISANJI-Collab-Masters-Virtual-Duelist/Dm24ex4-pr21.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/431-DM24-EX4-NIJISANJI-Collab-Masters-Virtual-Duelist/Dm24ex4-pr21.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "width": 745,
+     "height": 1041
+    },
+    "ja": {
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/1/19/Dm24ex4-pr21.jpg/revision/latest",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "width": 650,
+     "height": 908
+    }
+   },
+   "illustrator": "matsumoto-eight"
+  },
+  {
+   "id": "promotional-p120",
+   "game": "ocg",
+   "card": "ocg:forceorder-deliberation-elemental-silence-charger",
+   "set": "promotional",
+   "lang": "ja",
+   "rarity": "Uncommon",
+   "artist": "MATSUMOTO EIGHT",
+   "flavor": {},
+   "number": "P120/Y23",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/331-Japanese-Promotional-Cards-Gallery-Year-21-25/Dm-p120-y23.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/331-Japanese-Promotional-Cards-Gallery-Year-21-25/Dm-p120-y23.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "promotional-p120",
+     "path": "331 Japanese Promotional Cards Gallery (Year 21-25)/Dm-p120-y23.png",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.14038462,
+       0.86040268,
+       0.20961538
+      ],
+      "focal_point": [
+       0.5,
+       0.24519231
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "twinpact"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/promoy23-120a.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/promoy23-120a.jpg",
+     "id": "promoy23-120",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.08,
+       0.14994487,
+       0.84,
+       0.19955899
+      ],
+      "focal_point": [
+       0.5,
+       0.24972437
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "twinpact"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/promoy23/promoy23-120.webp",
+     "id": "promoy23-120",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "twinpact"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/0/00/Dm-p120-y23.jpg/revision/latest",
+     "file": "dm-p120-y23.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "promotional-p120",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "twinpact"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "U",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=promoy23-120",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/331-Japanese-Promotional-Cards-Gallery-Year-21-25/Dm-p120-y23.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/331-Japanese-Promotional-Cards-Gallery-Year-21-25/Dm-p120-y23.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "width": 745,
+     "height": 1041
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/promoy23-120a.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/promoy23-120a.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "matsumoto-eight"
+  }
+ ],
+ "related": [],
+ "tags": [
+  "OCG",
+  "OCG Only",
+  "Come Into Play Trigger",
+  "Shield Addition",
+  "Hand Addition",
+  "Creature Tapper",
+  "Prevents Untapping"
+ ],
+ "images": [
+  {
+   "kind": "official-scan",
+   "lang": "ja",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/b/b1/Dm24ex4-61.jpg/revision/latest",
+   "file": "dm24ex4-61.jpg",
+   "width": 650,
+   "height": 908,
+   "rights": "third-party, linked",
+   "printing": "dm24-ex4-061",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Masters Wiki",
+    "frame": "twinpact"
+   },
+   "orientation": "portrait"
+  },
+  {
+   "kind": "artwork",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/f/f5/Forceorder%2C_Deliberation_Elemental_and_Silence_Charger_artwork.jpg/revision/latest",
+   "file": "Forceorder, Deliberation Elemental and Silence Charger artwork.jpg",
+   "width": 1000,
+   "height": 1207,
+   "rights": "third-party, linked",
+   "credit": "Artwork by MATSUMOTO EIGHT",
+   "art_crop": {
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "focal_point": [
+     0.5,
+     0.5
+    ],
+    "status": "artwork",
+    "source": "Duel Masters Wiki",
+    "frame": "artwork"
+   },
+   "orientation": "portrait"
+  }
+ ],
+ "source": {
+  "url": "https://duelmasters.fandom.com/wiki/Forceorder%2C_Deliberation_Elemental_%2F_Silence_Charger",
+  "revid": 706305,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26"
+ },
+ "frame_classification": {
+  "status": "draft",
+  "method": "card-type-and-printing-date-v1",
+  "types": [
+   "twinpact"
+  ],
+  "printings": {
+   "dm24-ex4-061": "twinpact",
+   "dm24-ex4-pr21": "twinpact",
+   "promotional-p120": "twinpact"
+  }
+ },
+ "layout": "portrait",
+ "layout_basis": "image",
+ "face": {
+  "img": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/24EX4/24EX4-061a-Forceorder-Deliberation-Elemental.webp",
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/24EX4/24EX4-061a-Forceorder-Deliberation-Elemental.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/24EX4/24EX4-061a-Forceorder-Deliberation-Elemental.webp",
+   "width": 1490,
+   "height": 2080,
+   "rights": "third-party, hosted",
+   "source": "Wolfvane (English proxies)",
+   "credit": "Wolfvane",
+   "embeddable": true,
+   "printing": "dm24-ex4-061",
+   "art_crop": {
+    "box": [
+     0.06979866,
+     0.14038462,
+     0.86040268,
+     0.20961538
+    ],
+    "focal_point": [
+     0.5,
+     0.24519231
+    ],
+    "status": "default",
+    "source": "Wolfvane (English proxies)",
+    "frame": "twinpact"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/24EX4/24EX4-061a-Forceorder-Deliberation-Elemental.webp",
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/24EX4/24EX4-061a-Forceorder-Deliberation-Elemental.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/24EX4/24EX4-061a-Forceorder-Deliberation-Elemental.webp",
+   "width": 1490,
+   "height": 2080,
+   "rights": "third-party, hosted",
+   "source": "Wolfvane (English proxies)",
+   "credit": "Wolfvane",
+   "embeddable": true,
+   "printing": "dm24-ex4-061",
+   "art_crop": {
+    "box": [
+     0.06979866,
+     0.14038462,
+     0.86040268,
+     0.20961538
+    ],
+    "focal_point": [
+     0.5,
+     0.24519231
+    ],
+    "status": "default",
+    "source": "Wolfvane (English proxies)",
+    "frame": "twinpact"
+   },
+   "orientation": "portrait"
+  },
+  "ja": {
+   "kind": "official-scan",
+   "lang": "ja",
+   "host": "dm.takaratomy.co.jp",
+   "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm24ex4-061a.jpg",
+   "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm24ex4-061a.jpg",
+   "id": "dm24ex4-061",
+   "source": "Takara Tomy",
+   "credit": "Takara Tomy",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": [
+     0.08,
+     0.14994487,
+     0.84,
+     0.19955899
+    ],
+    "focal_point": [
+     0.5,
+     0.24972437
+    ],
+    "status": "default",
+    "source": "Takara Tomy",
+    "frame": "twinpact"
+   }
+  },
+  "rarity": "Uncommon",
+  "foil": "none",
+  "lazy": false,
+  "printing": "dm24-ex4-061",
+  "jaPrinting": "dm24-ex4-061"
+ }
+}

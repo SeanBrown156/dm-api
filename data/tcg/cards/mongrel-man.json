@@ -1,0 +1,507 @@
+{
+ "id": "tcg:mongrel-man",
+ "game": "tcg",
+ "faces": [
+  {
+   "name": {
+    "ja": {
+     "value": "屑男",
+     "status": "official"
+    },
+    "en": {
+     "value": "Mongrel Man",
+     "status": "official"
+    }
+   },
+   "reading": "Kuzu Otoko",
+   "type": "Creature",
+   "civilizations": [
+    "Darkness"
+   ],
+   "cost": 5,
+   "power": "2000",
+   "mana": 1,
+   "races": [
+    "Hedrian"
+   ],
+   "keywords": [],
+   "text": {
+    "ja": {
+     "value": "■ 他のクリーチャーが破壊された時、カードを1枚引いてもよい。",
+     "status": "official"
+    },
+    "en": {
+     "value": "■ Whenever another creature is destroyed, you may draw a card.",
+     "status": "official"
+    }
+   }
+  }
+ ],
+ "printings": [
+  {
+   "id": "dm-04-033",
+   "game": "tcg",
+   "card": "tcg:mongrel-man",
+   "set": "dm-04",
+   "lang": "en",
+   "rarity": "Uncommon",
+   "artist": "Dustmoss",
+   "flavor": {
+    "en": {
+     "value": "\"Shut off a light for a split second, and darkness rushes in to fill the void. This should be an easy war.\"",
+     "status": "official"
+    }
+   },
+   "number": "33/55",
+   "variant": null,
+   "images": [
+    {
+     "kind": "official-en",
+     "lang": "en",
+     "host": "duelmastersarena.com",
+     "url": "https://duelmastersarena.com/art/0278.webp",
+     "width": 1000,
+     "height": 1410,
+     "source": "DM Arena",
+     "credit": "DM Arena",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.15963855,
+       0.15991471,
+       0.79016064,
+       0.43994314
+      ],
+      "focal_point": [
+       0.55471887,
+       0.37988628
+      ],
+      "status": "default",
+      "source": "DM Arena",
+      "frame": "creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-en",
+     "lang": "en",
+     "host": "scans.shobu.io",
+     "url": "https://scans.shobu.io/593ca472-b8d1-4fec-ae07-0102afd12a48.webp",
+     "width": 403,
+     "height": 560,
+     "source": "Shobu",
+     "credit": "Shobu",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.15880893,
+       0.16071429,
+       0.77915633,
+       0.43928571
+      ],
+      "focal_point": [
+       0.54838709,
+       0.38035715
+      ],
+      "status": "default",
+      "source": "Shobu",
+      "frame": "creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-en",
+     "lang": "en",
+     "host": "trackmydm.com",
+     "url": "https://trackmydm.com/img/Mongrel_Man.webp",
+     "width": 400,
+     "height": 561,
+     "source": "TrackMyDM",
+     "credit": "TrackMyDM",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.16,
+       0.1598579,
+       0.78,
+       0.44049734
+      ],
+      "focal_point": [
+       0.55,
+       0.38010657
+      ],
+      "status": "default",
+      "source": "TrackMyDM",
+      "frame": "creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-en",
+     "lang": "en",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/e/ec/Mongrel_Man.jpg/revision/latest",
+     "file": "Mongrel Man.jpg",
+     "width": 1484,
+     "height": 2071,
+     "rights": "third-party, linked",
+     "printing": "dm-04-033",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/DM-04/Mongrel-Man-jpg.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/DM-04/Mongrel-Man-jpg.webp",
+     "width": 745,
+     "height": 1013,
+     "rights": "third-party, hosted",
+     "source": "Raz (English proxies, MakePlayingCards upscale by spectralpumpkin12)",
+     "credit": "Raz (English proxies, MakePlayingCards upscale by spectralpumpkin12)",
+     "embeddable": true,
+     "printing": "dm-04-033",
+     "path": "DM-04/Mongrel Man.jpg",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Raz (English proxies, MakePlayingCards upscale by spectralpumpkin12)",
+      "frame": "creature"
+     },
+     "trim": [
+      0.04659,
+      0.03723,
+      0.9095,
+      0.9285
+     ],
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/DM-04/Mongrel-Man_1-jpg.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/DM-04/Mongrel-Man_1-jpg.webp",
+     "width": 745,
+     "height": 1013,
+     "rights": "third-party, hosted",
+     "source": "Raz (English proxies, MakePlayingCards upscale by spectralpumpkin12)",
+     "credit": "Raz (English proxies, MakePlayingCards upscale by spectralpumpkin12)",
+     "embeddable": true,
+     "printing": "dm-04-033",
+     "path": "DM-04/Mongrel Man_1.jpg",
+     "alternate": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Raz (English proxies, MakePlayingCards upscale by spectralpumpkin12)",
+      "frame": "creature"
+     },
+     "trim": [
+      0.04659,
+      0.03723,
+      0.9095,
+      0.9285
+     ],
+     "orientation": "portrait"
+    }
+   ],
+   "face": {
+    "en": {
+     "url": "https://duelmastersarena.com/art/0278.webp",
+     "kind": "official-en",
+     "lang": "en",
+     "source": "DM Arena",
+     "credit": "DM Arena",
+     "width": 1000,
+     "height": 1410
+    },
+    "ja": null
+   },
+   "illustrator": "dustmoss"
+  },
+  {
+   "id": "shadowclash-collector-tin-026",
+   "game": "tcg",
+   "card": "tcg:mongrel-man",
+   "set": "shadowclash-collector-tin",
+   "lang": "en",
+   "rarity": "Uncommon",
+   "artist": "Dustmoss",
+   "flavor": {},
+   "number": "26/46",
+   "variant": "|26",
+   "images": [
+    {
+     "kind": "official-en",
+     "lang": "en",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/a/a2/Mongrel_Man_%28DM-04_Tin_holo%29.jpg/revision/latest",
+     "file": "Mongrel Man (DM-04 Tin holo).jpg",
+     "width": 1472,
+     "height": 2064,
+     "rights": "third-party, linked",
+     "printing": "shadowclash-collector-tin-026",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "face": {
+    "en": {
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/a/a2/Mongrel_Man_%28DM-04_Tin_holo%29.jpg/revision/latest",
+     "kind": "official-en",
+     "lang": "en",
+     "source": "Duel Masters Wiki",
+     "width": 1472,
+     "height": 2064
+    },
+    "ja": null
+   },
+   "illustrator": "dustmoss"
+  },
+  {
+   "id": "shadowclash-collector-tin-26a",
+   "game": "tcg",
+   "card": "tcg:mongrel-man",
+   "set": "shadowclash-collector-tin",
+   "lang": "en",
+   "rarity": "Uncommon",
+   "artist": "Dustmoss",
+   "flavor": {},
+   "number": "26a/46",
+   "variant": "a|26",
+   "images": [
+    {
+     "kind": "official-en",
+     "lang": "en",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/3/34/Mongrel_Man_%28DM-04_Tin%29.jpg/revision/latest",
+     "file": "Mongrel Man (DM-04 Tin).jpg",
+     "width": 1480,
+     "height": 2076,
+     "rights": "third-party, linked",
+     "printing": "shadowclash-collector-tin-26a",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "face": {
+    "en": {
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/3/34/Mongrel_Man_%28DM-04_Tin%29.jpg/revision/latest",
+     "kind": "official-en",
+     "lang": "en",
+     "source": "Duel Masters Wiki",
+     "width": 1480,
+     "height": 2076
+    },
+    "ja": null
+   },
+   "illustrator": "dustmoss"
+  },
+  {
+   "id": "promotional-m12",
+   "game": "tcg",
+   "card": "tcg:mongrel-man",
+   "set": "promotional",
+   "lang": "en",
+   "rarity": "No Rarity",
+   "artist": "Dustmoss",
+   "flavor": {
+    "en": {
+     "value": "\"Smell? Dirty?! Like the Princess of War, the trash're getting so much praise.\"",
+     "status": "official"
+    }
+   },
+   "number": "M12/Y1",
+   "variant": null,
+   "images": [
+    {
+     "kind": "official-en",
+     "lang": "en",
+     "host": "trackmydm.com",
+     "url": "https://trackmydm.com/img/Dm-m12-y1.webp",
+     "width": 400,
+     "height": 561,
+     "source": "TrackMyDM",
+     "credit": "TrackMyDM",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.16,
+       0.1598579,
+       0.78,
+       0.44049734
+      ],
+      "focal_point": [
+       0.55,
+       0.38010657
+      ],
+      "status": "default",
+      "source": "TrackMyDM",
+      "frame": "creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-en",
+     "lang": "en",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/5/54/Dm-m12-y1.jpg/revision/latest",
+     "file": "dm-m12-y1.jpg",
+     "width": 739,
+     "height": 1034,
+     "rights": "third-party, linked",
+     "printing": "promotional-m12",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "face": {
+    "en": {
+     "url": "https://trackmydm.com/img/Dm-m12-y1.webp",
+     "kind": "official-en",
+     "lang": "en",
+     "source": "TrackMyDM",
+     "credit": "TrackMyDM",
+     "width": 400,
+     "height": 561
+    },
+    "ja": null
+   },
+   "illustrator": "dustmoss"
+  }
+ ],
+ "related": [
+  {
+   "id": "ocg:mongrel-man",
+   "relation": "same-card",
+   "differs": [],
+   "verified": true,
+   "check": {
+    "method": "stats and English text compared; Japanese vs English text compared for numbers, keywords and ability count; flagged cards and DM wiki Trivia notes read by a reviewer (data/versions.json same_card_check)",
+    "date": "2026-10-22"
+   }
+  }
+ ],
+ "tags": [
+  "TCG",
+  "OCG",
+  "Darkness",
+  "Hedrian",
+  "2000 Power Creatures",
+  "Card Draw",
+  "Put Into Graveyard"
+ ],
+ "images": [],
+ "source": {
+  "url": "https://duelmasters.fandom.com/wiki/Mongrel_Man",
+  "revid": 613431,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26"
+ },
+ "aliases": [
+  {
+   "value": "Mongrel",
+   "lang": "en",
+   "kind": "short"
+  }
+ ],
+ "frame_classification": {
+  "status": "draft",
+  "method": "card-type-and-printing-date-v1",
+  "types": [
+   "creature"
+  ],
+  "printings": {
+   "dm-04-033": "creature",
+   "shadowclash-collector-tin-026": "creature",
+   "shadowclash-collector-tin-26a": "creature",
+   "promotional-m12": "creature"
+  }
+ },
+ "layout": "portrait",
+ "layout_basis": "default",
+ "face": {
+  "img": {
+   "kind": "official-en",
+   "lang": "en",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/3/34/Mongrel_Man_%28DM-04_Tin%29.jpg/revision/latest",
+   "file": "Mongrel Man (DM-04 Tin).jpg",
+   "width": 1480,
+   "height": 2076,
+   "rights": "third-party, linked",
+   "printing": "shadowclash-collector-tin-26a",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Masters Wiki",
+    "frame": "creature"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "official-en",
+   "lang": "en",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/3/34/Mongrel_Man_%28DM-04_Tin%29.jpg/revision/latest",
+   "file": "Mongrel Man (DM-04 Tin).jpg",
+   "width": 1480,
+   "height": 2076,
+   "rights": "third-party, linked",
+   "printing": "shadowclash-collector-tin-26a",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Masters Wiki",
+    "frame": "creature"
+   },
+   "orientation": "portrait"
+  },
+  "ja": null,
+  "rarity": "Uncommon",
+  "foil": "none",
+  "lazy": false,
+  "printing": "shadowclash-collector-tin-26a",
+  "jaPrinting": null
+ }
+}

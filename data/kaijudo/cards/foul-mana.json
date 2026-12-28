@@ -1,0 +1,239 @@
+{
+ "id": "kaijudo:foul-mana",
+ "game": "kaijudo",
+ "faces": [
+  {
+   "name": {
+    "en": {
+     "value": "Foul Mana",
+     "status": "official"
+    }
+   },
+   "reading": null,
+   "type": "Spell",
+   "civilizations": [
+    "Darkness",
+    "Nature"
+   ],
+   "cost": 6,
+   "power": null,
+   "mana": null,
+   "races": [],
+   "keywords": [
+    "Shield Blast"
+   ],
+   "text": {
+    "en": {
+     "value": "(This card enters your mana zone tapped.)\n\nShield Blast (Instead of putting this spell into your hand from a broken shield, you may cast it for free.)\n\nTarget enemy creature gets -2000 power until the end of the turn. (A creature that has power 0 or less is banished.)\n\nPut the top card of your deck into your mana zone.",
+     "status": "official"
+    }
+   }
+  }
+ ],
+ "printings": [
+  {
+   "id": "shattered-alliances-074",
+   "game": "kaijudo",
+   "card": "kaijudo:foul-mana",
+   "set": "shattered-alliances",
+   "lang": "en",
+   "rarity": "Rare",
+   "artist": "Koji Harada",
+   "flavor": {
+    "en": {
+     "value": "Misuse of mana leads to places no duelist should go.",
+     "status": "official"
+    }
+   },
+   "number": "74/80",
+   "variant": null,
+   "images": [
+    {
+     "kind": "official-en",
+     "lang": "en",
+     "host": "www.kaijudochannel.com",
+     "url": "http://www.kaijudochannel.com/images/cards/Foul_Mana.png",
+     "width": 308,
+     "height": 430,
+     "source": "Kaijudo Channel",
+     "credit": "Kaijudo Channel",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.19155844,
+       0.25116279,
+       0.72077922,
+       0.33953488
+      ],
+      "focal_point": [
+       0.55194805,
+       0.42093023
+      ],
+      "status": "default",
+      "source": "Kaijudo Channel",
+      "frame": "spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-en",
+     "lang": "en",
+     "source": "Kaijudo Wiki",
+     "host": "kaijudo.fandom.com",
+     "url": "https://static.wikia.nocookie.net/kaijudo/images/2/20/Foul_Mana_%289SHA%29.png/revision/latest",
+     "file": "Foul Mana (9SHA).png",
+     "width": 306,
+     "height": 430,
+     "rights": "third-party, linked",
+     "printing": "shattered-alliances-074",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Kaijudo Wiki",
+      "frame": "spell"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "face": {
+    "en": {
+     "url": "http://www.kaijudochannel.com/images/cards/Foul_Mana.png",
+     "kind": "official-en",
+     "lang": "en",
+     "source": "Kaijudo Channel",
+     "credit": "Kaijudo Channel",
+     "width": 308,
+     "height": 430
+    },
+    "ja": null
+   },
+   "illustrator": "koji-harada"
+  }
+ ],
+ "related": [
+  {
+   "id": "ocg:flesh-to-spirit-conversion",
+   "relation": "inspired-by",
+   "evidence": [
+    "art"
+   ],
+   "differs": [
+    "name",
+    "text",
+    "text-numbers",
+    "cost"
+   ],
+   "verified": false
+  }
+ ],
+ "tags": [
+  "Mana Acceleration",
+  "Decrease Power"
+ ],
+ "images": [
+  {
+   "kind": "official-en",
+   "lang": "en",
+   "source": "Kaijudo Wiki",
+   "host": "kaijudo.fandom.com",
+   "url": "https://static.wikia.nocookie.net/kaijudo/images/2/20/Foul_Mana_%289SHA%29.png/revision/latest",
+   "file": "Foul Mana (9SHA).png",
+   "width": 306,
+   "height": 430,
+   "rights": "third-party, linked",
+   "printing": "shattered-alliances-074",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Kaijudo Wiki",
+    "frame": "spell"
+   },
+   "orientation": "portrait"
+  }
+ ],
+ "source": {
+  "url": "https://kaijudo.fandom.com/wiki/Foul_Mana",
+  "revid": 50842,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26"
+ },
+ "frame_classification": {
+  "status": "draft",
+  "method": "card-type-and-printing-date-v1",
+  "types": [
+   "spell"
+  ],
+  "printings": {
+   "shattered-alliances-074": "spell"
+  }
+ },
+ "layout": "portrait",
+ "layout_basis": "image",
+ "face": {
+  "img": {
+   "kind": "official-en",
+   "lang": "en",
+   "host": "www.kaijudochannel.com",
+   "url": "http://www.kaijudochannel.com/images/cards/Foul_Mana.png",
+   "width": 308,
+   "height": 430,
+   "source": "Kaijudo Channel",
+   "credit": "Kaijudo Channel",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": [
+     0.19155844,
+     0.25116279,
+     0.72077922,
+     0.33953488
+    ],
+    "focal_point": [
+     0.55194805,
+     0.42093023
+    ],
+    "status": "default",
+    "source": "Kaijudo Channel",
+    "frame": "spell"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "official-en",
+   "lang": "en",
+   "host": "www.kaijudochannel.com",
+   "url": "http://www.kaijudochannel.com/images/cards/Foul_Mana.png",
+   "width": 308,
+   "height": 430,
+   "source": "Kaijudo Channel",
+   "credit": "Kaijudo Channel",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": [
+     0.19155844,
+     0.25116279,
+     0.72077922,
+     0.33953488
+    ],
+    "focal_point": [
+     0.55194805,
+     0.42093023
+    ],
+    "status": "default",
+    "source": "Kaijudo Channel",
+    "frame": "spell"
+   },
+   "orientation": "portrait"
+  },
+  "ja": null,
+  "rarity": "Rare",
+  "foil": "none",
+  "lazy": false,
+  "printing": "shattered-alliances-074",
+  "jaPrinting": null
+ }
+}

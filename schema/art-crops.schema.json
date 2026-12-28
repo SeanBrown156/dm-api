@@ -1,0 +1,109 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://duelsurfer.com/schema/v1/art-crops.schema.json",
+  "type": "object",
+  "required": [
+    "version",
+    "measured",
+    "method",
+    "rights",
+    "profiles"
+  ],
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "measured": {
+      "type": "string",
+      "format": "date"
+    },
+    "method": {
+      "type": "string"
+    },
+    "rights": {
+      "type": "string"
+    },
+    "profiles": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "source",
+          "frame",
+          "box",
+          "focal_point",
+          "samples",
+          "note"
+        ],
+        "properties": {
+          "source": {
+            "type": "string"
+          },
+          "frame": {
+            "type": "string"
+          },
+          "box": {
+            "$ref": "common.schema.json#/$defs/artBox"
+          },
+          "focal_point": {
+            "$ref": "common.schema.json#/$defs/artFocalPoint"
+          },
+          "note": {
+            "type": "string"
+          },
+          "samples": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": [
+                "card",
+                "printing",
+                "url",
+                "size",
+                "pixels",
+                "box"
+              ],
+              "properties": {
+                "card": {
+                  "type": "string"
+                },
+                "printing": {
+                  "type": "string"
+                },
+                "url": {
+                  "type": "string",
+                  "format": "uri"
+                },
+                "size": {
+                  "type": "array",
+                  "items": {
+                    "type": "integer",
+                    "minimum": 1
+                  },
+                  "minItems": 2,
+                  "maxItems": 2
+                },
+                "pixels": {
+                  "type": "array",
+                  "items": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "minItems": 4,
+                  "maxItems": 4
+                },
+                "box": {
+                  "$ref": "common.schema.json#/$defs/artBox"
+                }
+              },
+              "additionalProperties": false
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

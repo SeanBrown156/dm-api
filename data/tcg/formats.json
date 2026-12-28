@@ -1,0 +1,1123 @@
+[
+ {
+  "id": "tcg-historical",
+  "game": "tcg",
+  "name": {
+   "en": "English TCG (Wizards, 2004–07)"
+  },
+  "status": "official-retired",
+  "kind": "constructed",
+  "introduced": "2004-04-16",
+  "retired": null,
+  "pool": {
+   "all": true,
+   "note": "Every card and promo Wizards of the Coast published, each set from its release date (DM-01 to DM-12).",
+   "cards": 906
+  },
+  "deck_size": {
+   "min": 40,
+   "max": null
+  },
+  "copies": 4,
+  "zones": {
+   "hyperspatial_max": 0,
+   "gr": "none"
+  },
+  "ban_list": "none",
+  "banned": [],
+  "limits": [],
+  "special_rules": [
+   "Constructed was the only sanctioned format in the DCI floor rules (v1.0, 16 Apr 2004): at least 40 cards with no maximum beyond shuffling, at most 4 copies.",
+   "The DCI announced a banned list on 6 Apr 2006 with no cards on it, and a watch list naming Bombazar, Dragon of Destiny; no card was ever banned or restricted.",
+   "Matches best of 3, 50-minute rounds."
+  ],
+  "checkable": true,
+  "unconfirmed": [
+   "An official end date: DM-12 (Dec 2006) was the last set; the last sanctioned event wasn't found."
+  ],
+  "sources": [
+   {
+    "url": "https://web.archive.org/web/2004/http://www.wizards.com/dci/downloads/DM_FLR_v1.doc",
+    "credit": "Wizards of the Coast, DCI Duel Masters Floor Rules v1.0 (archive.org)"
+   },
+   {
+    "url": "https://web.archive.org/web/20060513000000/http://www.wizards.com/default.asp?x=duelmasters/leagues/tournannouncement",
+    "credit": "Wizards of the Coast, tournament announcement of 6 Apr 2006 (archive.org)"
+   },
+   {
+    "url": "https://duelmasters.fandom.com/wiki/Hall_of_Fame",
+    "credit": "Duel Masters Wiki (Fandom), CC BY-SA"
+   }
+  ]
+ },
+ {
+  "id": "tcg-limited",
+  "game": "tcg",
+  "name": {
+   "en": "English TCG Sealed and Booster Draft (Wizards)"
+  },
+  "status": "official-retired",
+  "kind": "limited",
+  "introduced": null,
+  "retired": null,
+  "pool": {
+   "note": "The product opened at the event: 5 boosters for sealed, 4 for draft."
+  },
+  "deck_size": {
+   "min": 30,
+   "max": null
+  },
+  "copies": null,
+  "ban_list": "none",
+  "banned": [],
+  "limits": [],
+  "special_rules": [
+   "Release events such as Shockwaves of the Shattered Rainbow (7–9 Apr 2006) used sealed deck (5 boosters) or booster draft (4 boosters), each with a 30-card minimum deck."
+  ],
+  "checkable": false,
+  "unconfirmed": [
+   "When limited events began: the 2004 floor rules sanctioned constructed only."
+  ],
+  "sources": [
+   {
+    "url": "https://web.archive.org/web/2006/http://www.wizards.com/default.asp?x=duelmasters/leagues/releasetournament",
+    "credit": "Wizards of the Coast, release tournament page (archive.org)"
+   }
+  ]
+ },
+ {
+  "id": "tcg-dmf",
+  "game": "tcg",
+  "name": {
+   "en": "English TCG (Duel Masters Finland)"
+  },
+  "status": "community-active",
+  "updated": "2026-06-01",
+  "pool": {
+   "all": true,
+   "note": "Every English TCG card, DM-01 to DM-12 and promos.",
+   "cards": 906
+  },
+  "deck_size": {
+   "min": 40,
+   "max": 40
+  },
+  "banned": [
+   {
+    "card": "tcg:bombazar-dragon-of-destiny",
+    "name": "Bombazar, Dragon of Destiny"
+   }
+  ],
+  "limits": [
+   {
+    "copies": 1,
+    "cards": [
+     {
+      "card": "tcg:slash-charger",
+      "name": "Slash Charger"
+     },
+     {
+      "card": "tcg:future-slash",
+      "name": "Future Slash"
+     }
+    ]
+   },
+   {
+    "copies": 2,
+    "cards": [
+     {
+      "card": "tcg:soulswap",
+      "name": "Soulswap"
+     }
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://duelmasters.fi/pelaaminen",
+    "credit": "Duel Masters Finland"
+   },
+   {
+    "url": "https://dmdr.bazat.net/api/formats",
+    "credit": "MrBazat, DMDR client formats",
+    "note": "DMDR's \"Finnish Format\" follows this list (40 cards; Bombazar banned; Slash Charger and Future Slash 1; Soulswap 2). DMDR also offers Unrestricted, No Bombazar and Draft."
+   }
+  ],
+  "substitutes": [
+   {
+    "card": "ocg:cyber-brain",
+    "name": "Cyber Brain",
+    "for": {
+     "card": "tcg:brain-serum",
+     "name": "Brain Serum"
+    }
+   },
+   {
+    "card": "ocg:deep-operation",
+    "name": "Deep Operation",
+    "for": {
+     "card": "tcg:thought-probe",
+     "name": "Thought Probe"
+    }
+   },
+   {
+    "card": "ocg:wicked-soul-reincarnation",
+    "name": "Wicked Soul Reincarnation",
+    "for": {
+     "card": "tcg:intense-evil",
+     "name": "Intense Evil"
+    }
+   },
+   {
+    "card": "ocg:curse-totem",
+    "name": "Curse Totem",
+    "for": {
+     "card": "tcg:cryptic-totem",
+     "name": "Cryptic Totem"
+    }
+   },
+   {
+    "card": "ocg:skeleton-vice",
+    "name": "Skeleton Vice",
+    "for": {
+     "card": "tcg:cranium-clamp",
+     "name": "Cranium Clamp"
+    }
+   }
+  ],
+  "substitutes_note": "Japanese originals of English cards that were weakened for release. A deck may hold the original in place of the English card when cost, power and icons match; it is played with the English card's text and counts as that card.",
+  "history": [
+   {
+    "updated": "2017-12-09",
+    "deck_size": null,
+    "banned": [
+     {
+      "card": "tcg:bombazar-dragon-of-destiny",
+      "name": "Bombazar, Dragon of Destiny"
+     }
+    ],
+    "limits": [
+     {
+      "copies": 1,
+      "cards": [
+       {
+        "card": "tcg:corile",
+        "name": "Corile"
+       },
+       {
+        "card": "tcg:cranium-clamp",
+        "name": "Cranium Clamp"
+       }
+      ]
+     },
+     {
+      "copies": 2,
+      "cards": [
+       {
+        "card": "tcg:mist-rias-sonic-guardian",
+        "name": "Mist Rias, Sonic Guardian"
+       }
+      ]
+     }
+    ],
+    "substitutes": false,
+    "source": "https://duelmastersfinland.rpg-board.net/t220-dmfn-tiedotukset"
+   },
+   {
+    "updated": "2018-05-02",
+    "deck_size": null,
+    "banned": [
+     {
+      "card": "tcg:bombazar-dragon-of-destiny",
+      "name": "Bombazar, Dragon of Destiny"
+     },
+     {
+      "card": "tcg:corile",
+      "name": "Corile"
+     }
+    ],
+    "limits": [
+     {
+      "copies": 1,
+      "cards": [
+       {
+        "card": "tcg:cranium-clamp",
+        "name": "Cranium Clamp"
+       }
+      ]
+     },
+     {
+      "copies": 2,
+      "cards": [
+       {
+        "card": "tcg:gonta-the-warrior-savage",
+        "name": "Gonta, the Warrior Savage"
+       },
+       {
+        "card": "tcg:mist-rias-sonic-guardian",
+        "name": "Mist Rias, Sonic Guardian"
+       },
+       {
+        "card": "tcg:slash-charger",
+        "name": "Slash Charger"
+       }
+      ]
+     }
+    ],
+    "substitutes": false,
+    "source": "https://duelmastersfinland.rpg-board.net/t220-dmfn-tiedotukset"
+   },
+   {
+    "updated": "2018-09-19",
+    "deck_size": null,
+    "banned": [
+     {
+      "card": "tcg:bombazar-dragon-of-destiny",
+      "name": "Bombazar, Dragon of Destiny"
+     },
+     {
+      "card": "tcg:corile",
+      "name": "Corile"
+     },
+     {
+      "card": "tcg:cranium-clamp",
+      "name": "Cranium Clamp"
+     }
+    ],
+    "limits": [
+     {
+      "copies": 1,
+      "cards": [
+       {
+        "card": "tcg:slash-charger",
+        "name": "Slash Charger"
+       },
+       {
+        "card": "tcg:sapian-tark-flame-dervish",
+        "name": "Sapian Tark, Flame Dervish"
+       }
+      ]
+     },
+     {
+      "copies": 2,
+      "cards": [
+       {
+        "card": "tcg:mist-rias-sonic-guardian",
+        "name": "Mist Rias, Sonic Guardian"
+       }
+      ]
+     }
+    ],
+    "substitutes": false,
+    "source": "https://duelmastersfinland.rpg-board.net/t360-dmfn-virallinen-kielto-ja-rajoituslista-dmf-s-hall-of-fame-restrictions"
+   },
+   {
+    "updated": "2018-12-30",
+    "deck_size": null,
+    "banned": [
+     {
+      "card": "tcg:bombazar-dragon-of-destiny",
+      "name": "Bombazar, Dragon of Destiny"
+     },
+     {
+      "card": "tcg:corile",
+      "name": "Corile"
+     }
+    ],
+    "limits": [
+     {
+      "copies": 1,
+      "cards": [
+       {
+        "card": "tcg:cranium-clamp",
+        "name": "Cranium Clamp"
+       },
+       {
+        "card": "tcg:slash-charger",
+        "name": "Slash Charger"
+       }
+      ]
+     },
+     {
+      "copies": 2,
+      "cards": [
+       {
+        "card": "tcg:mist-rias-sonic-guardian",
+        "name": "Mist Rias, Sonic Guardian"
+       },
+       {
+        "card": "tcg:sapian-tark-flame-dervish",
+        "name": "Sapian Tark, Flame Dervish"
+       }
+      ]
+     }
+    ],
+    "substitutes": false,
+    "source": "https://duelmastersfinland.rpg-board.net/t220p40-dmfn-tiedotukset"
+   },
+   {
+    "updated": "2022-04-05",
+    "deck_size": {
+     "min": 40,
+     "max": 40
+    },
+    "banned": [
+     {
+      "card": "tcg:bombazar-dragon-of-destiny",
+      "name": "Bombazar, Dragon of Destiny"
+     }
+    ],
+    "limits": [
+     {
+      "copies": 1,
+      "cards": [
+       {
+        "card": "tcg:corile",
+        "name": "Corile"
+       },
+       {
+        "card": "tcg:slash-charger",
+        "name": "Slash Charger"
+       }
+      ]
+     },
+     {
+      "copies": 2,
+      "cards": [
+       {
+        "card": "tcg:future-slash",
+        "name": "Future Slash"
+       },
+       {
+        "card": "tcg:soulswap",
+        "name": "Soulswap"
+       }
+      ]
+     }
+    ],
+    "substitutes": true,
+    "source": "https://web.archive.org/web/20220522162514/https://duelmasters.fi/pelaaminen.html"
+   },
+   {
+    "updated": "2022-10-10",
+    "deck_size": {
+     "min": 40,
+     "max": 40
+    },
+    "banned": [
+     {
+      "card": "tcg:bombazar-dragon-of-destiny",
+      "name": "Bombazar, Dragon of Destiny"
+     }
+    ],
+    "limits": [
+     {
+      "copies": 1,
+      "cards": [
+       {
+        "card": "tcg:slash-charger",
+        "name": "Slash Charger"
+       }
+      ]
+     },
+     {
+      "copies": 2,
+      "cards": [
+       {
+        "card": "tcg:corile",
+        "name": "Corile"
+       },
+       {
+        "card": "tcg:future-slash",
+        "name": "Future Slash"
+       },
+       {
+        "card": "tcg:soulswap",
+        "name": "Soulswap"
+       }
+      ]
+     }
+    ],
+    "substitutes": true,
+    "source": "https://web.archive.org/web/20230311175049/https://duelmasters.fi/assets/js/rajoitukset.js"
+   },
+   {
+    "updated": "2024-06-03",
+    "deck_size": {
+     "min": 40,
+     "max": 40
+    },
+    "banned": [
+     {
+      "card": "tcg:bombazar-dragon-of-destiny",
+      "name": "Bombazar, Dragon of Destiny"
+     }
+    ],
+    "limits": [
+     {
+      "copies": 1,
+      "cards": [
+       {
+        "card": "tcg:slash-charger",
+        "name": "Slash Charger"
+       }
+      ]
+     },
+     {
+      "copies": 2,
+      "cards": [
+       {
+        "card": "tcg:corile",
+        "name": "Corile"
+       },
+       {
+        "card": "tcg:soulswap",
+        "name": "Soulswap"
+       }
+      ]
+     }
+    ],
+    "substitutes": true,
+    "source": "https://web.archive.org/web/20241221072205/https://duelmasters.fi/assets/js/rajoitukset.js"
+   },
+   {
+    "updated": "2025",
+    "deck_size": {
+     "min": 40,
+     "max": 40
+    },
+    "banned": [
+     {
+      "card": "tcg:bombazar-dragon-of-destiny",
+      "name": "Bombazar, Dragon of Destiny"
+     }
+    ],
+    "limits": [
+     {
+      "copies": 2,
+      "cards": [
+       {
+        "card": "tcg:slash-charger",
+        "name": "Slash Charger"
+       },
+       {
+        "card": "tcg:soulswap",
+        "name": "Soulswap"
+       }
+      ]
+     }
+    ],
+    "substitutes": true,
+    "source": "https://duelmasters.fi/megameet2025.html"
+   }
+  ]
+ },
+ {
+  "id": "tcg-singapore",
+  "game": "tcg",
+  "name": {
+   "en": "English TCG (Duel Masters Singapore, DM 01-12)"
+  },
+  "status": "community-active",
+  "updated": "2026-09",
+  "pool": {
+   "all": true,
+   "cards": 906
+  },
+  "deck_size": {
+   "min": 40,
+   "max": 40
+  },
+  "banned": [
+   {
+    "card": "tcg:bombazar-dragon-of-destiny",
+    "name": "Bombazar, Dragon of Destiny"
+   },
+   {
+    "card": "tcg:slash-charger",
+    "name": "Slash Charger"
+   }
+  ],
+  "limits": [
+   {
+    "copies": 1,
+    "cards": [
+     {
+      "card": "tcg:cranium-clamp",
+      "name": "Cranium Clamp"
+     },
+     {
+      "card": "tcg:soulswap",
+      "name": "Soulswap"
+     }
+    ]
+   },
+   {
+    "copies": 2,
+    "cards": [
+     {
+      "card": "tcg:mist-rias-sonic-guardian",
+      "name": "Mist Rias, Sonic Guardian"
+     },
+     {
+      "card": "tcg:future-slash",
+      "name": "Future Slash"
+     },
+     {
+      "card": "tcg:miraculous-snare",
+      "name": "Miraculous Snare"
+     },
+     {
+      "card": "tcg:miraculous-plague",
+      "name": "Miraculous Plague"
+     }
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://drive.google.com/drive/folders/1pSuJ3fvcMTf5n10tZMhcUOp-hqHkwi_Y",
+    "credit": "Duel Masters Singapore (Restrictions for DM 01-12)"
+   }
+  ]
+ },
+ {
+  "id": "tcg-earthp0w3r",
+  "game": "tcg",
+  "name": {
+   "en": "English TCG (EarthP0w3R brackets)"
+  },
+  "status": "community-active",
+  "updated": "2023-04-01",
+  "pool": {
+   "all": true,
+   "cards": 906
+  },
+  "deck_size": {
+   "min": 40,
+   "max": null
+  },
+  "copies": 4,
+  "banned": [
+   {
+    "card": "tcg:bombazar-dragon-of-destiny",
+    "name": "Bombazar, Dragon of Destiny"
+   }
+  ],
+  "limits": [
+   {
+    "copies": 1,
+    "cards": [
+     {
+      "card": "tcg:corile",
+      "name": "Corile"
+     },
+     {
+      "card": "tcg:cranium-clamp",
+      "name": "Cranium Clamp"
+     }
+    ]
+   },
+   {
+    "copies": 2,
+    "cards": [
+     {
+      "card": "tcg:soulswap",
+      "name": "Soulswap"
+     },
+     {
+      "card": "tcg:slash-charger",
+      "name": "Slash Charger"
+     },
+     {
+      "card": "tcg:future-slash",
+      "name": "Future Slash"
+     }
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.youtube.com/@EarthP0w3R",
+    "credit": "EarthP0w3R / Webcam Duel Masters USA"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=agcPReEgTFU",
+    "credit": "EarthP0w3R, 2023 Bracket Tournament (Season 1) Top 16, description (2 Feb 2023)",
+    "note": "States the new ban/limited list: Bombazar banned; Corile and Cranium Clamp limited to 1; Soul Swap, Slash Charger and Future Slash limited to 2."
+   }
+  ],
+  "unconfirmed": [
+   "Deck size and copies: the list gives only restrictions, so the standard English TCG rules are assumed for checking (40 cards minimum, 4 copies)."
+  ]
+ },
+ {
+  "id": "tcg-idc",
+  "game": "tcg",
+  "name": {
+   "en": "English TCG (IDC)"
+  },
+  "status": "community-active",
+  "updated": "2022-10-16",
+  "pool": {
+   "all": true,
+   "cards": 906
+  },
+  "deck_size": {
+   "min": 40,
+   "max": 100
+  },
+  "banned": [
+   {
+    "card": "tcg:bombazar-dragon-of-destiny",
+    "name": "Bombazar, Dragon of Destiny"
+   }
+  ],
+  "limits": [],
+  "sources": [
+   {
+    "url": "https://dmreborn.forumieren.com/t490-idc30-21th-may",
+    "credit": "IDC organisers (German Duel Masters): the IDC24 announcement, the newest public ruleset; later changes are on their Discord"
+   },
+   {
+    "url": "https://dmreborn.forumieren.com/t503-idc-standings",
+    "credit": "IDC organisers (German Duel Masters)"
+   }
+  ]
+ },
+ {
+  "id": "tcg-dm05",
+  "game": "tcg",
+  "name": {
+   "en": "DM05 (GenCon 2025)"
+  },
+  "status": "community-active",
+  "kind": "constructed",
+  "introduced": "2025-08",
+  "retired": null,
+  "pool": {
+   "sets": [
+    "dm-01",
+    "dm-02",
+    "dm-03",
+    "dm-04",
+    "dm-05"
+   ],
+   "note": "English DM-01 to DM-05.",
+   "cards": 360
+  },
+  "deck_size": {
+   "min": 40,
+   "max": null
+  },
+  "copies": 4,
+  "ban_list": "none",
+  "banned": [],
+  "limits": [],
+  "checkable": true,
+  "sources": [
+   {
+    "url": "https://www.youtube.com/@EarthP0w3R",
+    "credit": "EarthP0w3R / Webcam Duel Masters USA (GenCon 2025 videos)"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=NZmTcmwmF2k",
+    "credit": "EarthP0w3R, Deck Profiles: Finalist lists - GenCon DM05 Tournament (25 Aug 2025)",
+    "note": "States the only rule given: in this format, only the first 5 Duel Masters sets are legal."
+   }
+  ],
+  "unconfirmed": [
+   "Deck size, copies and restrictions: the event announced only the card pool, so the standard English TCG rules are assumed for checking (40 cards minimum, 4 copies, no restrictions)."
+  ]
+ },
+ {
+  "id": "tcg-plus",
+  "game": "tcg",
+  "name": {
+   "en": "TCG+"
+  },
+  "status": "community-archived",
+  "kind": "constructed",
+  "introduced": "2023",
+  "retired": "2025-02",
+  "updated": "2025-02-03",
+  "pool": {
+   "all": true,
+   "also": {
+    "game": "ocg",
+    "first_printed_by": "2005-03-31",
+    "promo_years": [
+     1,
+     2,
+     3
+    ],
+    "note": "OCG cards released before April 2005: DM-01 to DM-13, DMC-01 to DMC-21 and the year 1 to 3 promos. Played as the OCG cards (their own text), alongside every TCG card. DM-13 is in the pool: the rules post lists OCG exclusives only to DM-12, but 14 of the 26 archived lists play DM-13 cards (Oct 2023 to Dec 2024), ruled in by Duel Surfer on 3 Nov 2026.",
+    "cards": 968
+   },
+   "note": "Every English TCG card (TCG exclusives included) plus every OCG card released before April 2005 (DM-01 to DM-13, DMC-01 to DMC-21, promos Y1 to Y3).",
+   "cards": 906
+  },
+  "deck_size": {
+   "min": 40,
+   "max": 40
+  },
+  "copies": 4,
+  "ban_list": "none",
+  "banned": [],
+  "limits": [],
+  "outside_cards": [
+   {
+    "name": "Aquan",
+    "game": "ocg",
+    "set": "DM-04",
+    "adjusted": {
+     "card": "tcg:marinomancer",
+     "name": "Marinomancer"
+    },
+    "card": "ocg:aquan"
+   },
+   {
+    "name": "Alshia, Nova Elemental",
+    "game": "ocg",
+    "set": "DMC-20",
+    "card": "ocg:alshia-nova-elemental",
+    "adjusted": null
+   },
+   {
+    "name": "Angila, Electro-Mask",
+    "game": "ocg",
+    "set": "Y3",
+    "card": "ocg:angila-electro-mask",
+    "adjusted": null
+   },
+   {
+    "name": "Astral Reef",
+    "game": "ocg",
+    "set": "DM-04",
+    "adjusted": {
+     "card": "tcg:astral-warper",
+     "name": "Astral Warper"
+    },
+    "card": "ocg:astral-reef"
+   },
+   {
+    "name": "Bolsred Fire Dragon",
+    "game": "ocg",
+    "set": "DMC-20",
+    "card": "ocg:bolsred-fire-dragon",
+    "adjusted": null
+   },
+   {
+    "name": "Construction Mutant",
+    "game": "ocg",
+    "set": "DMC-21",
+    "card": "ocg:construction-mutant",
+    "adjusted": null
+   },
+   {
+    "name": "Curse Totem",
+    "game": "ocg",
+    "set": "DM-07",
+    "adjusted": {
+     "card": "tcg:cryptic-totem",
+     "name": "Cryptic Totem"
+    },
+    "card": "ocg:curse-totem"
+   },
+   {
+    "name": "Cyber Brain",
+    "game": "ocg",
+    "set": "DM-01",
+    "adjusted": {
+     "card": "tcg:brain-serum",
+     "name": "Brain Serum"
+    },
+    "card": "ocg:cyber-brain"
+   },
+   {
+    "name": "Dark Hydra, Evil Planet Lord",
+    "game": "ocg",
+    "set": "DMC-13",
+    "card": "ocg:dark-hydra-evil-planet-lord",
+    "adjusted": null
+   },
+   {
+    "name": "Divine Machine Armor Valborg",
+    "game": "ocg",
+    "set": "Y1",
+    "adjusted": {
+     "card": "tcg:armored-groblav",
+     "name": "Armored Groblav"
+    },
+    "card": "ocg:divine-machine-armor-valborg"
+   },
+   {
+    "name": "Deep Operation",
+    "game": "ocg",
+    "set": "DM-02",
+    "adjusted": {
+     "card": "tcg:thought-probe",
+     "name": "Thought Probe"
+    },
+    "card": "ocg:deep-operation"
+   },
+   {
+    "name": "Elena, Channeler of Suns",
+    "game": "ocg",
+    "set": "DMC-12",
+    "card": "ocg:elena-channeler-of-suns",
+    "adjusted": null
+   },
+   {
+    "name": "Fist Blader",
+    "game": "ocg",
+    "set": "DMC-21",
+    "card": "ocg:fist-blader",
+    "adjusted": null
+   },
+   {
+    "name": "Forte, Brave Fear Lord",
+    "game": "ocg",
+    "set": "Y3",
+    "card": "ocg:forte-brave-fear-lord",
+    "adjusted": null
+   },
+   {
+    "name": "Galberius Dragon",
+    "game": "ocg",
+    "set": "Y2",
+    "card": "ocg:galberius-dragon",
+    "adjusted": null
+   },
+   {
+    "name": "Galzark, Divine Destruction Dragon Knight",
+    "game": "ocg",
+    "set": "Y3",
+    "card": "ocg:galzark-divine-destruction-dragon-knight",
+    "adjusted": null
+   },
+   {
+    "name": "Gett's Saw",
+    "game": "ocg",
+    "set": "DMC-20",
+    "card": "ocg:gett-s-saw",
+    "adjusted": null
+   },
+   {
+    "name": "Gigajiras",
+    "game": "ocg",
+    "set": "DMC-21",
+    "card": "ocg:gigajiras",
+    "adjusted": null
+   },
+   {
+    "name": "Glaris, Electro-Elemental",
+    "game": "ocg",
+    "set": "Y3",
+    "card": "ocg:glaris-electro-elemental",
+    "adjusted": null
+   },
+   {
+    "name": "Hell Slash",
+    "game": "ocg",
+    "set": "DM-06",
+    "adjusted": {
+     "card": "tcg:future-slash",
+     "name": "Future Slash"
+    },
+    "card": "ocg:hell-slash"
+   },
+   {
+    "name": "Kicky Yacoopy",
+    "game": "ocg",
+    "set": "DMC-20",
+    "card": "ocg:kicky-yacoopy",
+    "adjusted": null
+   },
+   {
+    "name": "Magmadragon Balga Geyser",
+    "game": "ocg",
+    "set": "DMC-11",
+    "card": "ocg:magmadragon-balga-geyser",
+    "adjusted": null
+   },
+   {
+    "name": "Magmadragon Gardos",
+    "game": "ocg",
+    "set": "DMC-20",
+    "card": "ocg:magmadragon-gardos",
+    "adjusted": null
+   },
+   {
+    "name": "Mirror Force Dragon",
+    "game": "ocg",
+    "set": "DMC-13",
+    "card": "ocg:mirror-force-dragon",
+    "adjusted": null
+   },
+   {
+    "name": "Necrodragon Bagrazard",
+    "game": "ocg",
+    "set": "DMC-21",
+    "card": "ocg:necrodragon-bagrazard",
+    "adjusted": null
+   },
+   {
+    "name": "Necrodragon Bazradyuda",
+    "game": "ocg",
+    "set": "DMC-21",
+    "card": "ocg:necrodragon-bazradyuda",
+    "adjusted": null
+   },
+   {
+    "name": "Necrodragon Zekira",
+    "game": "ocg",
+    "set": "DMC-21",
+    "card": "ocg:necrodragon-zekira",
+    "adjusted": null
+   },
+   {
+    "name": "Saberfili, the Paladin",
+    "game": "ocg",
+    "set": "Y2",
+    "card": "ocg:saberfili-the-paladin",
+    "adjusted": null
+   },
+   {
+    "name": "Streaming Shaper",
+    "game": "ocg",
+    "set": "DM-03",
+    "adjusted": {
+     "card": "tcg:psychic-shaper",
+     "name": "Psychic Shaper"
+    },
+    "card": "ocg:streaming-shaper"
+   },
+   {
+    "name": "Skeleton Vice",
+    "game": "ocg",
+    "set": "DM-08",
+    "adjusted": {
+     "card": "tcg:cranium-clamp",
+     "name": "Cranium Clamp"
+    },
+    "card": "ocg:skeleton-vice"
+   },
+   {
+    "name": "Storm Javelin Wyvern",
+    "game": "ocg",
+    "set": "DM-05",
+    "adjusted": {
+     "card": "tcg:ruthless-skyterror",
+     "name": "Ruthless Skyterror"
+    },
+    "card": "ocg:storm-javelin-wyvern"
+   },
+   {
+    "name": "Terradragon Soulgardas",
+    "game": "ocg",
+    "set": "Y3",
+    "card": "ocg:terradragon-soulgardas",
+    "adjusted": null
+   },
+   {
+    "name": "Terradragon Zalberg",
+    "game": "ocg",
+    "set": "DMC-20",
+    "card": "ocg:terradragon-zalberg",
+    "adjusted": null
+   },
+   {
+    "name": "Überdragon Baham",
+    "game": "ocg",
+    "set": "Y2",
+    "card": "ocg:überdragon-baham",
+    "adjusted": null
+   },
+   {
+    "name": "Wicked Soul Reincarnation",
+    "game": "ocg",
+    "set": "DM-06",
+    "adjusted": {
+     "card": "tcg:intense-evil",
+     "name": "Intense Evil"
+    },
+    "card": "ocg:wicked-soul-reincarnation"
+   },
+   {
+    "name": "Zardia, Bloody Winds Elemental",
+    "game": "ocg",
+    "set": "Y3",
+    "card": "ocg:zardia-bloody-winds-elemental",
+    "adjusted": null
+   }
+  ],
+  "special_rules": [
+   "No bans or restrictions.",
+   "A player uses the same deck for the whole tournament."
+  ],
+  "checkable": true,
+  "sources": [
+   {
+    "url": "https://discord.com/channels/962670646129741865/1335896909151211550",
+    "credit": "DM Classic05 server (English, Discord), #tcg-plus-format",
+    "date": "2025-02-03",
+    "note": "Rules post and the list of OCG exclusives from DM-01 to DM-12, DMC-01 to DMC-21 and Y1 to Y3, with set and adjusted TCG version."
+   }
+  ],
+  "notes": "An English Discord format run by the DM Classic05 server from 2023 until February 2025, when the server moved to Duema Classic 05; its channels are archived. Filed under game tcg with OCG cards allowed as outside cards (as the IDC bonus formats allowed OCG cards: decklists marks such entries matchedGame ocg), since its base is the English TCG card pool and its players use English names.",
+  "unconfirmed": [
+   "Copies per card: the rules post states no limit, so the TCG's 4 is assumed for checking."
+  ]
+ },
+ {
+  "id": "tcg-octgn-kc",
+  "game": "tcg",
+  "name": {
+   "en": "KC (Kirricorp) format, OCTGN"
+  },
+  "status": "community-archived",
+  "kind": "constructed",
+  "introduced": "2016-05-26",
+  "retired": null,
+  "updated": "2018-06-07",
+  "pool": {
+   "all": true,
+   "also": {
+    "game": "ocg",
+    "first_printed_by": "2006-03-17",
+    "note": "OCG cards to DM-17, DMC-27 and the year 3 promos.",
+    "cards": 1279
+   },
+   "note": "Every TCG card plus the OCG to DM-17 (promos to year 3, decks to DMC-27), except the OCG originals of cards the TCG changed.",
+   "cards": 906
+  },
+  "deck_size": {
+   "min": 40,
+   "max": 40
+  },
+  "copies": 4,
+  "ban_list": "own",
+  "banned": [],
+  "limits": [],
+  "special_rules": [
+   "Cards are banned or fully allowed, no restricted tier; about 13 cards (Bombazar, Future Slash, Slash Charger, Soulswap among them) are played with errata. A KC+ variant changes some errata.",
+   "Banned: Miraculous Meltdown, Bolmeteus Sapphire Dragon, and Galzark (marked uncertain by the poster).",
+   "Not allowed (OCG originals of TCG cards): Curse Totem, Divine Machine Armor Valborg, Storm Javelin Wyvern, Skeleton Vice, Streaming Shaper, Astral Reef, Cyber Brain, Deep Operation, Aquan, Hell Slash."
+  ],
+  "checkable": false,
+  "unconfirmed": [
+   "Whether it is still played."
+  ],
+  "sources": [
+   {
+    "url": "https://dmoctgn.proboards.com/thread/299/kc-format",
+    "credit": "nitrox, DM OCTGN forum (26 May 2016, edited 7 Jun 2018)",
+    "note": "Read 28 Oct 2026: lists Miraculous Meltdown, Bolmeteus Sapphire Dragon and Galzark as banned (a later reply is unsure about Galzark), states a 40-card deck limit and says a card is either banned or fully allowed. It gives errata text for Corile, Searing Wave, Cranium Clamp, Soulswap, Bombazar, Cloned Nightmare, Future Slash, Nariel, Petrova, Slash Charger, Pacific Champion, Dark Hydra and Judgement of the Flame's Spear and Water's Blade; cost, power and race are unchanged."
+   }
+  ],
+  "rule_gaps": [
+   "The errata texts and whether Galzark is banned."
+  ]
+ }
+]

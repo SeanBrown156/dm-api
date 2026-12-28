@@ -1,0 +1,689 @@
+{
+ "id": "ocg:cotton-izanai-s-prophecy",
+ "game": "ocg",
+ "faces": [
+  {
+   "name": {
+    "ja": {
+     "value": "予言のイザナイ コットン",
+     "status": "official"
+    },
+    "en": {
+     "value": "Cotton, Izanai's Prophecy",
+     "status": "community"
+    }
+   },
+   "reading": "Yogen no Izanai Kotton",
+   "type": "Creature",
+   "civilizations": [
+    "Light"
+   ],
+   "cost": 5,
+   "power": "2000",
+   "mana": 1,
+   "races": [
+    "Light Bringer",
+    "Oracle"
+   ],
+   "keywords": [
+    "Escape"
+   ],
+   "text": {
+    "ja": {
+     "value": "■ 自分のターン中、最初のカードを引いた時、カードの名前を1つ言う。その後、自分の山札の上から1枚目を表向きにする。それがそのカードなら、コストを支払わずに使ってもよい。\n\n■ エスケープ（このクリーチャーが破壊される時、墓地に置くかわりに自分のシールドを1つ手札に加えてもよい。ただし、その「S・トリガー」は使えない）",
+     "status": "official"
+    },
+    "en": {
+     "value": "■ When you draw the first card during each of your turns, choose a card name. Then reveal the top card of your deck. If it's that card, you may use it for no cost.\n\n■ Escape (When this creature would be destroyed, you may add one of your shields to your hand instead. You can't use the \"shield trigger\" ability of that shield.)",
+     "status": "community"
+    }
+   }
+  }
+ ],
+ "printings": [
+  {
+   "id": "dmex-18-002",
+   "game": "ocg",
+   "card": "ocg:cotton-izanai-s-prophecy",
+   "set": "dmex-18",
+   "lang": "ja",
+   "rarity": "Very Rare",
+   "artist": "HIRO\"WO\"NORI",
+   "flavor": {
+    "ja": {
+     "value": "アウトレイジとオラクルが協力して止めたサバイバーの暴走。その裏で、サファイア・ウィズダムとサファイア・ミスティによる「見えざる戦争」があったことは知られていない。",
+     "status": "official"
+    },
+    "en": {
+     "value": "Outrage and Oracle cooperated to stop the Survivor's rampage. It is not known that there was an \"invisible war\" between Sapphire Wisdom and Sapphire Misty behind the scenes.",
+     "status": "community"
+    }
+   },
+   "number": "2/75",
+   "variant": null,
+   "images": [
+    {
+     "kind": "generated-translation",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmex-18/full/dmex-18-002-6e39513f.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmex-18/thumb/dmex-18-002-6e39513f.webp",
+     "width": 1300,
+     "height": 1816,
+     "rights": "third-party, hosted",
+     "source": "Duel Surfer translation",
+     "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+     "embeddable": true,
+     "printing": "dmex-18-002",
+     "generated": {
+      "by": "duelsurfer-generated",
+      "method": "Duel Surfer: Japanese text removed, English set from DM API",
+      "date": "2026-12-29",
+      "from": null,
+      "fromNote": "Japanese card picture; no source address recorded",
+      "decision": "0066",
+      "issue": 362,
+      "text": [
+       {
+        "status": "community",
+        "sources": []
+       }
+      ],
+      "aiPlate": false,
+      "rightsNote": "Card art belongs to Takara Tomy, Wizards of the Coast and Shogakukan. English lettering by Duel Surfer. Taken down on request.",
+      "approvedBy": "Duel Surfer"
+     },
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmex-18/tile/dmex-18-002-6e39513f.webp",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Surfer translation",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DMEX-18/DMEX-18-002-Cotton-Izanai-s-Prophecy.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DMEX-18/DMEX-18-002-Cotton-Izanai-s-Prophecy.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DMEX-18/DMEX-18-002-Cotton-Izanai-s-Prophecy.webp",
+     "width": 1490,
+     "height": 2080,
+     "rights": "third-party, hosted",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "embeddable": true,
+     "printing": "dmex-18-002",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.17963497,
+       0.86040268,
+       0.39961575
+      ],
+      "focal_point": [
+       0.5,
+       0.37944285
+      ],
+      "status": "default",
+      "source": "Wolfvane (English proxies)",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/329-DMEX-18-20th-Anniversary-Huge-Thanks-Memorial-Pack-The-Chapter-of-The-Shadow-Parallel-Masters/Dmex18-2.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/329-DMEX-18-20th-Anniversary-Huge-Thanks-Memorial-Pack-The-Chapter-of-The-Shadow-Parallel-Masters/Dmex18-2.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dmex-18-002",
+     "path": "329 DMEX-18 20th Anniversary Huge Thanks Memorial Pack - The Chapter of The Shadow Parallel Masters/Dmex18-2.png",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.17963497,
+       0.86040268,
+       0.39961575
+      ],
+      "focal_point": [
+       0.5,
+       0.37944285
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmex18-002.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmex18-002.jpg",
+     "id": "dmex18-002",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.07076923,
+       0.17951542,
+       0.86,
+       0.39977974
+      ],
+      "focal_point": [
+       0.50076923,
+       0.37940529
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "modern-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmex18/dmex18-002.webp",
+     "id": "dmex18-002",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "modern-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/1/14/Dmex18-2.jpg/revision/latest",
+     "file": "dmex18-2.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dmex-18-002",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "VR",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmex18-002",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmex-18/full/dmex-18-002-6e39513f.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmex-18/tile/dmex-18-002-6e39513f.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmex-18/thumb/dmex-18-002-6e39513f.webp",
+     "kind": "generated-translation",
+     "lang": "en",
+     "source": "Duel Surfer translation",
+     "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+     "width": 1300,
+     "height": 1816
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmex18-002.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmex18-002.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "hiro-wo-nori"
+  }
+ ],
+ "related": [
+  {
+   "id": "plays:cotton-izanai-s-prophecy",
+   "relation": "same-card",
+   "differs": [
+    "text",
+    "text-numbers"
+   ],
+   "verified": false
+  }
+ ],
+ "tags": [
+  "OCG",
+  "OCG Only",
+  "For No Cost"
+ ],
+ "images": [
+  {
+   "kind": "official-scan",
+   "lang": "ja",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/1/14/Dmex18-2.jpg/revision/latest",
+   "file": "dmex18-2.jpg",
+   "width": 650,
+   "height": 908,
+   "rights": "third-party, linked",
+   "printing": "dmex-18-002",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Masters Wiki",
+    "frame": "modern-creature"
+   },
+   "orientation": "portrait"
+  }
+ ],
+ "source": {
+  "url": "https://duelmasters.fandom.com/wiki/Cotton%2C_Izanai's_Prophecy",
+  "revid": 596021,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26"
+ },
+ "frame_classification": {
+  "status": "draft",
+  "method": "card-type-and-printing-date-v1",
+  "types": [
+   "modern-creature"
+  ],
+  "printings": {
+   "dmex-18-002": "modern-creature"
+  }
+ },
+ "layout": "portrait",
+ "layout_basis": "image",
+ "face": {
+  "img": {
+   "kind": "generated-translation",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmex-18/full/dmex-18-002-6e39513f.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmex-18/thumb/dmex-18-002-6e39513f.webp",
+   "width": 1300,
+   "height": 1816,
+   "rights": "third-party, hosted",
+   "source": "Duel Surfer translation",
+   "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+   "embeddable": true,
+   "printing": "dmex-18-002",
+   "generated": {
+    "by": "duelsurfer-generated",
+    "method": "Duel Surfer: Japanese text removed, English set from DM API",
+    "date": "2026-12-29",
+    "from": null,
+    "fromNote": "Japanese card picture; no source address recorded",
+    "decision": "0066",
+    "issue": 362,
+    "text": [
+     {
+      "status": "community",
+      "sources": []
+     }
+    ],
+    "aiPlate": false,
+    "rightsNote": "Card art belongs to Takara Tomy, Wizards of the Coast and Shogakukan. English lettering by Duel Surfer. Taken down on request.",
+    "approvedBy": "Duel Surfer"
+   },
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmex-18/tile/dmex-18-002-6e39513f.webp",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Surfer translation",
+    "frame": "modern-creature"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "generated-translation",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmex-18/full/dmex-18-002-6e39513f.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmex-18/thumb/dmex-18-002-6e39513f.webp",
+   "width": 1300,
+   "height": 1816,
+   "rights": "third-party, hosted",
+   "source": "Duel Surfer translation",
+   "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+   "embeddable": true,
+   "printing": "dmex-18-002",
+   "generated": {
+    "by": "duelsurfer-generated",
+    "method": "Duel Surfer: Japanese text removed, English set from DM API",
+    "date": "2026-12-29",
+    "from": null,
+    "fromNote": "Japanese card picture; no source address recorded",
+    "decision": "0066",
+    "issue": 362,
+    "text": [
+     {
+      "status": "community",
+      "sources": []
+     }
+    ],
+    "aiPlate": false,
+    "rightsNote": "Card art belongs to Takara Tomy, Wizards of the Coast and Shogakukan. English lettering by Duel Surfer. Taken down on request.",
+    "approvedBy": "Duel Surfer"
+   },
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmex-18/tile/dmex-18-002-6e39513f.webp",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Surfer translation",
+    "frame": "modern-creature"
+   },
+   "orientation": "portrait"
+  },
+  "ja": {
+   "kind": "official-scan",
+   "lang": "ja",
+   "host": "dm.takaratomy.co.jp",
+   "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmex18-002.jpg",
+   "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmex18-002.jpg",
+   "id": "dmex18-002",
+   "source": "Takara Tomy",
+   "credit": "Takara Tomy",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": [
+     0.07076923,
+     0.17951542,
+     0.86,
+     0.39977974
+    ],
+    "focal_point": [
+     0.50076923,
+     0.37940529
+    ],
+    "status": "default",
+    "source": "Takara Tomy",
+    "frame": "modern-creature"
+   }
+  },
+  "rarity": "Very Rare",
+  "foil": "foil",
+  "lazy": false,
+  "printing": "dmex-18-002",
+  "jaPrinting": "dmex-18-002"
+ },
+ "rulings": [
+  {
+   "id": "40967",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/40967/",
+   "date": "2022-02-18",
+   "verdict": "no",
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": 0,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "No. The ability can only be used if the card's name matches the named card exactly.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "《予言のイザナイ コットン》の「自分のターン中、最初のカードを引いた時」の能力でカードの名前を《「正義星帝」》と言いました。その後、表向きにしたカードが《「正義星帝」 ＜ダンテ.Star＞》だった場合、コストを支払わずに召喚できますか？",
+    "en": {
+     "value": "When using the \"when you draw your first card during your turn\" ability of 《Cotton, Izanai's Prophecy》, I named the card 《Still Justice Till The End》. If the card I then turned face up is 《Still Justice Till The End》, can I summon it without paying its cost?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "いいえ、召喚できません。《予言のイザナイ コットン》の「自分のターン中、最初のカードを引いた時」の能力は、名前が完全に一致していなければ使えません。",
+    "en": {
+     "value": "No, you cannot summon it. The \"when you draw your first card during your turn\" ability of 《Cotton, Izanai's Prophecy》 cannot be used unless the name matches exactly.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:still-justice-till-the-end",
+    "ocg:still-justice-till-the-end-dante-star"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《予言のイザナイ コットン》",
+     "url": "https://dmwiki.net/%E3%80%8A%E4%BA%88%E8%A8%80%E3%81%AE%E3%82%A4%E3%82%B6%E3%83%8A%E3%82%A4+%E3%82%B3%E3%83%83%E3%83%88%E3%83%B3%E3%80%8B",
+     "by": "citation"
+    }
+   ]
+  },
+  {
+   "id": "40966",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/40966/",
+   "date": "2022-02-18",
+   "verdict": "no",
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": 0,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "No. Only the side of the twin-pact card whose name matches the named card name can be used without paying the cost, and 《Brain's Coral Saint Tree》 does not match.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "《予言のイザナイ コットン》の「自分のターン中、最初のカードを引いた時」の能力でカードの名前を《エターナル・ブレイン》と言いました。その後、表向きにしたカードが《エターナル・ブレイン / ブレイン珊瑚の仙樹》だった場合、自分はこれを《ブレイン珊瑚の仙樹》としてコストを支払わずに使えますか？",
+    "en": {
+     "value": "I named 《Eternal Brain》 with the ability of 《Cotton, Izanai's Prophecy》 that triggers \"when you draw your first card during your turn\". If the card I then turned face up is 《Eternal Brain / Brain's Coral Saint Tree》, can I use it as 《Brain's Coral Saint Tree》 without paying its cost?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "いいえ、使えません。ツインパクトの片側が言ったカード名と一致していた場合は、その一致している側のみコストを支払わずに使えます。",
+    "en": {
+     "value": "No, you cannot. If one side of a twin-pact card matches the card name that was named, only that matching side can be used without paying the cost.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:eternal-brain",
+    "ocg:eternal-brain-brain-s-coral-saint-tree",
+    "ocg:brain-s-coral-saint-tree"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《予言のイザナイ コットン》",
+     "url": "https://dmwiki.net/%E3%80%8A%E4%BA%88%E8%A8%80%E3%81%AE%E3%82%A4%E3%82%B6%E3%83%8A%E3%82%A4+%E3%82%B3%E3%83%83%E3%83%88%E3%83%B3%E3%80%8B",
+     "by": "citation"
+    }
+   ]
+  },
+  {
+   "id": "40965",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/40965/",
+   "date": "2022-02-18",
+   "verdict": null,
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "No. You can name only one of the twin-pact card's two names, not both.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "《予言のイザナイ コットン》の効果でツインパクトカードの名前を指定する場合、その両側の名前を指定できますか？",
+    "en": {
+     "value": "When naming a twin-pact card with the effect of 《Cotton, Izanai's Prophecy》, can you name both of its sides?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "ツインパクトカードのカード名を言う場合、そのどちらかの名前のみを言うことになります。\n例えば、《奇石 ミクセル / ジャミング・チャフ》の場合、≪奇石ミクセル≫か≪ジャミング・チャフ≫としてのみ指定できます。",
+    "en": {
+     "value": "When you name a twin-pact card, you name only one of its two names.\nFor example, in the case of 《Mixel, Strange Stone / Jamming Chaff》, you can name it only as 《Mixel, Strange Stone》 or 《Jamming Chaff》.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:mixel-strange-stone-jamming-chaff"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《予言のイザナイ コットン》",
+     "url": "https://dmwiki.net/%E3%80%8A%E4%BA%88%E8%A8%80%E3%81%AE%E3%82%A4%E3%82%B6%E3%83%8A%E3%82%A4+%E3%82%B3%E3%83%83%E3%83%88%E3%83%B3%E3%80%8B",
+     "by": "citation"
+    }
+   ]
+  },
+  {
+   "id": "40964",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/40964/",
+   "date": "2022-02-18",
+   "verdict": "no",
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": 0,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "No. Vividdraw must be declared when it triggers, before resolving any other ability, so using 《Cotton, Izanai's Prophecy》 first makes the timing pass.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "ターンの開始時に引いたカードが「ビビッドロー」を持つカードでした。《予言のイザナイ コットン》の「自分のターン中、最初のカードを引いた時」の能力を使った後で、「ビビッドロー」を使うかどうか選べますか？",
+    "en": {
+     "value": "The card I drew at the start of the turn was a card with \"Vividdraw\". After using the ability of 《Cotton, Izanai's Prophecy》 that says \"When you draw your first card during your turn\", can I choose whether to use \"Vividdraw\"?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "いいえ、「ビビッドロー」を使いたい場合、《予言のイザナイ コットン》の能力を使う前に「ビビッドロー」の使用宣言を行う必要があります。使用宣言を行う前に《予言のイザナイ コットン》の能力を使ってしまった場合、能力の使用宣言を行うタイミングを過ぎてしまっているので、後から「ビビッドロー」を使うことはできません。\n「ビビッドロー」は使用宣言が必要な誘発型能力ですので、その能力が誘発したタイミングで、他の能力の解決を始める前に相手に見せ、使用を宣言する必要があります。\n（総合ルール　603.2e）",
+    "en": {
+     "value": "No. If you want to use \"Vividdraw\", you must declare its use before using the ability of 《Cotton, Izanai's Prophecy》. If you use the ability of 《Cotton, Izanai's Prophecy》 before declaring its use, the timing for declaring the use of the ability has already passed, so you cannot use \"Vividdraw\" afterward.\n\"Vividdraw\" is a triggered ability that requires a declaration of use, so at the time that ability triggers, before beginning to resolve any other ability, you must show the card to your opponent and declare its use.\n(Comprehensive Rules 603.2e)",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《予言のイザナイ コットン》",
+     "url": "https://dmwiki.net/%E3%80%8A%E4%BA%88%E8%A8%80%E3%81%AE%E3%82%A4%E3%82%B6%E3%83%8A%E3%82%A4+%E3%82%B3%E3%83%83%E3%83%88%E3%83%B3%E3%80%8B",
+     "by": "similarity"
+    }
+   ]
+  },
+  {
+   "id": "40963",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/40963/",
+   "date": "2022-02-18",
+   "verdict": "yes",
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": 0,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "Yes. You may look at the top card of your deck at any time during your turn, so you can name that card and use it without paying its cost.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "自分がターン中最初のカードを引いた時、《予言のイザナイ コットン》の「自分のターン中、最初のカードを引いた時」の能力でカード名を１つ言う前に、《斬龍電融 オロチリュウセイ》の常在型能力「自分のターン中、自分の山札の上から１枚目をいつでも見てもよい。」によって、山札の一番上のカードを見れますか？",
+    "en": {
+     "value": "When I draw the first card during my turn, before naming a card name with the ability of 《Cotton, Izanai's Prophecy》 \"When you draw your first card during your turn,\" can I look at the top card of my deck with the static ability of 《Orochiryusei, Electrofused Blade Dragon》 \"During your turn, you may look at the top card of your deck at any time.\"?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "はい、見れます。見ているカードの名前を指定して、言ったカードをコストを支払わずに使えます。",
+    "en": {
+     "value": "Yes, you can. You can name the card you are looking at, and use the card you named without paying its cost.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:orochiryusei-electrofused-blade-dragon",
+    "ocg:lagoon-mermaid"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《予言のイザナイ コットン》",
+     "url": "https://dmwiki.net/%E3%80%8A%E4%BA%88%E8%A8%80%E3%81%AE%E3%82%A4%E3%82%B6%E3%83%8A%E3%82%A4+%E3%82%B3%E3%83%83%E3%83%88%E3%83%B3%E3%80%8B",
+     "by": "citation"
+    },
+    {
+     "source": "dmwiki",
+     "page": "《斬龍電融 オロチリュウセイ》",
+     "url": "https://dmwiki.net/%E3%80%8A%E6%96%AC%E9%BE%8D%E9%9B%BB%E8%9E%8D+%E3%82%AA%E3%83%AD%E3%83%81%E3%83%AA%E3%83%A5%E3%82%A6%E3%82%BB%E3%82%A4%E3%80%8B",
+     "by": "citation"
+    }
+   ]
+  }
+ ]
+}

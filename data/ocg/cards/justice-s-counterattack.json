@@ -1,0 +1,721 @@
+{
+ "id": "ocg:justice-s-counterattack",
+ "game": "ocg",
+ "faces": [
+  {
+   "name": {
+    "ja": {
+     "value": "正義の逆転撃",
+     "status": "official"
+    },
+    "en": {
+     "value": "Justice's Counterattack",
+     "status": "community"
+    }
+   },
+   "reading": null,
+   "type": "Spell",
+   "civilizations": [
+    "Light"
+   ],
+   "cost": 3,
+   "power": null,
+   "mana": 1,
+   "races": [],
+   "keywords": [],
+   "text": {
+    "ja": {
+     "value": "■ 逆転撃 {光3}: クリーチャーが自分を攻撃する時、その攻撃中にまだ「逆転撃」を使っていなければ、この呪文を自分の手札からコストを支払わずに唱えてもよい。そうしたら、次の自分のターンのはじめに{光3}を支払う。支払えなければ、自分はゲームに負ける。\n\n■ カードを1枚引き、その後、光のコスト3以下のクリーチャーを1体、自分の手札から出してもよい。次の自分のターンのはじめまで、そのクリーチャーに「ブロッカー」を与える。",
+     "status": "official"
+    },
+    "en": {
+     "value": "■ Counterattack {light 3}: When a creature attacks you, if you haven't used 'Counterattack' during that attack, you may cast this spell from your hand for no cost. If you do, pay {light 3} at the start of your next turn. If you can't pay, you lose the game.\n\n■ Draw a card, then you may put a light creature that costs 3 or less from your hand. That creature gets \"blocker\" until the start of your next turn.",
+     "status": "community"
+    }
+   },
+   "textSources": {
+    "en": [
+     {
+      "url": "https://duelmasters.fandom.com/wiki/Justice's_Counterattack",
+      "revid": 714199,
+      "licence": "CC-BY-SA",
+      "retrieved": "2026-12-26"
+     }
+    ]
+   }
+  }
+ ],
+ "printings": [
+  {
+   "id": "dm24-rp3-001",
+   "game": "ocg",
+   "card": "ocg:justice-s-counterattack",
+   "set": "dm24-rp3",
+   "lang": "ja",
+   "rarity": "Very Rare",
+   "artist": "Kogaratsu",
+   "flavor": {
+    "ja": {
+     "value": "正義の一撃が星を砕く。",
+     "status": "official"
+    },
+    "en": {
+     "value": "The strike of justice shatters the stars.",
+     "status": "community"
+    }
+   },
+   "number": "1/76",
+   "variant": "|1",
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/24RP3/24RP3-001-Justice-s-Counterattack.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/24RP3/24RP3-001-Justice-s-Counterattack.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/24RP3/24RP3-001-Justice-s-Counterattack.webp",
+     "width": 1490,
+     "height": 2080,
+     "rights": "third-party, hosted",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "embeddable": true,
+     "printing": "dm24-rp3-001",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.22958694,
+       0.86040268,
+       0.36023055
+      ],
+      "focal_point": [
+       0.5,
+       0.40970221
+      ],
+      "status": "default",
+      "source": "Wolfvane (English proxies)",
+      "frame": "modern-spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/415-DM24-RP3-Gold-of-Hyperangel/Dm24rp3-1.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/415-DM24-RP3-Gold-of-Hyperangel/Dm24rp3-1.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dm24-rp3-001",
+     "path": "415 DM24-RP3 Gold of Hyperangel/Dm24rp3-1.png",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.22958694,
+       0.86040268,
+       0.36023055
+      ],
+      "focal_point": [
+       0.5,
+       0.40970221
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "modern-spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm24rp3-001.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm24rp3-001.jpg",
+     "id": "dm24rp3-001",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.07076923,
+       0.23017621,
+       0.86,
+       0.36013216
+      ],
+      "focal_point": [
+       0.50076923,
+       0.41024229
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "modern-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dm24rp3/dm24rp3-001.webp",
+     "id": "dm24rp3-001",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "modern-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/b/b6/Dm24rp3-1.jpg/revision/latest",
+     "file": "dm24rp3-1.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dm24-rp3-001",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "modern-spell"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "VR",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dm24rp3-001",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/24RP3/24RP3-001-Justice-s-Counterattack.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/24RP3/24RP3-001-Justice-s-Counterattack.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/24RP3/24RP3-001-Justice-s-Counterattack.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "width": 1490,
+     "height": 2080
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm24rp3-001.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm24rp3-001.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "kogaratsu"
+  },
+  {
+   "id": "dm24-rp3-秘13",
+   "game": "ocg",
+   "card": "ocg:justice-s-counterattack",
+   "set": "dm24-rp3",
+   "lang": "ja",
+   "rarity": "Very Rare",
+   "artist": "Kogaratsu",
+   "flavor": {
+    "ja": {
+     "value": "正義の一撃が星を砕く。",
+     "status": "official"
+    },
+    "en": {
+     "value": "The strike of justice shatters the stars.",
+     "status": "community"
+    }
+   },
+   "number": "㊙13/㊙24",
+   "variant": "秘|13",
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/415-DM24-RP3-Gold-of-Hyperangel/Dm24rp3-%E7%A7%9813.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/415-DM24-RP3-Gold-of-Hyperangel/Dm24rp3-%E7%A7%9813.webp",
+     "width": 745,
+     "height": 1042,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dm24-rp3-秘13",
+     "path": "415 DM24-RP3 Gold of Hyperangel/Dm24rp3-㊙13.png",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.22958694,
+       0.86040268,
+       0.36023055
+      ],
+      "focal_point": [
+       0.5,
+       0.40970221
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "modern-spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/d/d7/Dm24rp3-%E3%8A%9913.jpg/revision/latest",
+     "file": "dm24rp3-㊙13.jpg",
+     "width": 649,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dm24-rp3-秘13",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "modern-spell"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "VR",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dm24rp3-001",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity; the code of its base printing, as Takara Tomy lists no ㊙ printings"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/415-DM24-RP3-Gold-of-Hyperangel/Dm24rp3-%E7%A7%9813.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/415-DM24-RP3-Gold-of-Hyperangel/Dm24rp3-%E7%A7%9813.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "width": 745,
+     "height": 1042
+    },
+    "ja": {
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/d/d7/Dm24rp3-%E3%8A%9913.jpg/revision/latest",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "width": 649,
+     "height": 908
+    }
+   },
+   "illustrator": "kogaratsu"
+  }
+ ],
+ "related": [],
+ "tags": [
+  "OCG",
+  "OCG Only",
+  "Counterattack",
+  "Card Draw",
+  "For No Cost",
+  "Gives \"Blocker\"",
+  "Alternate Loss Condition"
+ ],
+ "images": [
+  {
+   "kind": "official-scan",
+   "lang": "ja",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/b/b6/Dm24rp3-1.jpg/revision/latest",
+   "file": "dm24rp3-1.jpg",
+   "width": 650,
+   "height": 908,
+   "rights": "third-party, linked",
+   "printing": "dm24-rp3-001",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Masters Wiki",
+    "frame": "modern-spell"
+   },
+   "orientation": "portrait"
+  }
+ ],
+ "source": {
+  "url": "https://duelmasters.fandom.com/wiki/Justice's_Counterattack",
+  "revid": 714199,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26"
+ },
+ "aliases": [
+  {
+   "value": "Justice's",
+   "lang": "en",
+   "kind": "short"
+  }
+ ],
+ "frame_classification": {
+  "status": "draft",
+  "method": "card-type-and-printing-date-v1",
+  "types": [
+   "modern-spell"
+  ],
+  "printings": {
+   "dm24-rp3-001": "modern-spell",
+   "dm24-rp3-秘13": "modern-spell"
+  }
+ },
+ "layout": "portrait",
+ "layout_basis": "image",
+ "face": {
+  "img": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/24RP3/24RP3-001-Justice-s-Counterattack.webp",
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/24RP3/24RP3-001-Justice-s-Counterattack.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/24RP3/24RP3-001-Justice-s-Counterattack.webp",
+   "width": 1490,
+   "height": 2080,
+   "rights": "third-party, hosted",
+   "source": "Wolfvane (English proxies)",
+   "credit": "Wolfvane",
+   "embeddable": true,
+   "printing": "dm24-rp3-001",
+   "art_crop": {
+    "box": [
+     0.06979866,
+     0.22958694,
+     0.86040268,
+     0.36023055
+    ],
+    "focal_point": [
+     0.5,
+     0.40970221
+    ],
+    "status": "default",
+    "source": "Wolfvane (English proxies)",
+    "frame": "modern-spell"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/24RP3/24RP3-001-Justice-s-Counterattack.webp",
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/24RP3/24RP3-001-Justice-s-Counterattack.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/24RP3/24RP3-001-Justice-s-Counterattack.webp",
+   "width": 1490,
+   "height": 2080,
+   "rights": "third-party, hosted",
+   "source": "Wolfvane (English proxies)",
+   "credit": "Wolfvane",
+   "embeddable": true,
+   "printing": "dm24-rp3-001",
+   "art_crop": {
+    "box": [
+     0.06979866,
+     0.22958694,
+     0.86040268,
+     0.36023055
+    ],
+    "focal_point": [
+     0.5,
+     0.40970221
+    ],
+    "status": "default",
+    "source": "Wolfvane (English proxies)",
+    "frame": "modern-spell"
+   },
+   "orientation": "portrait"
+  },
+  "ja": {
+   "kind": "official-scan",
+   "lang": "ja",
+   "host": "dm.takaratomy.co.jp",
+   "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm24rp3-001.jpg",
+   "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm24rp3-001.jpg",
+   "id": "dm24rp3-001",
+   "source": "Takara Tomy",
+   "credit": "Takara Tomy",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": [
+     0.07076923,
+     0.23017621,
+     0.86,
+     0.36013216
+    ],
+    "focal_point": [
+     0.50076923,
+     0.41024229
+    ],
+    "status": "default",
+    "source": "Takara Tomy",
+    "frame": "modern-spell"
+   }
+  },
+  "rarity": "Very Rare",
+  "foil": "foil",
+  "lazy": false,
+  "printing": "dm24-rp3-001",
+  "jaPrinting": "dm24-rp3-001"
+ },
+ "rulings": [
+  {
+   "id": "45459",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/45459/",
+   "date": "2024-09-20",
+   "verdict": null,
+   "role": "ref",
+   "answer_short": {
+    "value": "Counterattack lets you cast the spell from your hand for free when an opponent's creature attacks you, but you must pay its cost at the start of your next turn or lose the game.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "「逆転撃」とは、どういう能力ですか？",
+    "en": {
+     "value": "What kind of ability is \"Counterattack\"?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "相手クリーチャーが自分を攻撃した時に、手札から使用宣言をすることで、コストを支払わずに唱えられる能力です。\nこの能力を使って唱えたら、次の自分のターンのはじめにカードをアンタップした後で、指定のコストを支払います。(例えば《正義の逆転撃》を「逆転撃」で唱えたら、次の自分のターンのはじめに光文明のマナを含む３マナを支払います)\nアンタップしたマナゾーンのカードを含めてもコストの支払いができない場合、自分はゲームに負けます。",
+    "en": {
+     "value": "It is an ability that lets you declare use of the card from your hand when an opponent's creature attacks you, and cast it without paying its cost.\nIf you cast it using this ability, you pay the specified cost at the start of your next turn, after untapping your cards. (For example, if you cast 《Justice's Counterattack》 with \"Counterattack\", at the start of your next turn you pay 3 mana that includes mana of Light civilization.)\nIf you cannot pay the cost even including the cards in your mana zone that were untapped, you lose the game.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:liberty-s-counterattack",
+    "ocg:abyssal-counterattack",
+    "ocg:legend-s-counterattack",
+    "ocg:passion-s-counterattack"
+   ]
+  },
+  {
+   "id": "45458",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/45458/",
+   "date": "2024-09-20",
+   "verdict": null,
+   "role": "ref",
+   "answer_short": {
+    "value": "Once all of your opponent's triggered abilities from the attack have resolved, show a spell with Counterattack from your hand and declare it, then cast it without paying its cost and pay the specified cost at the start of your next turn after untapping.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "「逆転撃」はどうやって使えばいいですか？",
+    "en": {
+     "value": "How do I use \"Counterattack\"?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "相手のクリーチャーが攻撃した際、その「攻撃する時」の能力など、トリガーした相手のカードの能力をすべて解決し終えた後、手札から「逆転撃」を持つ呪文を相手に見せて使用宣言をします。\nその後、宣言した「逆転撃」を持つ呪文をコストを支払わずに唱えます。\n次の自分のターンのはじめに、自分のカードをアンタップした後、「逆転撃」で指定されたコストを支払います。",
+    "en": {
+     "value": "When an opponent's creature attacks, after you have finished resolving all of the triggered abilities of the opponent's cards, such as that creature's \"when this creature attacks\" abilities, you show a spell with \"Counterattack\" from your hand to your opponent and declare its use.\nThen you cast the declared spell with \"Counterattack\" without paying its cost.\nAt the start of your next turn, after you untap your cards, you pay the cost specified by \"Counterattack\".",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:liberty-s-counterattack",
+    "ocg:abyssal-counterattack",
+    "ocg:legend-s-counterattack",
+    "ocg:passion-s-counterattack"
+   ]
+  },
+  {
+   "id": "45457",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/45457/",
+   "date": "2024-09-20",
+   "verdict": null,
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": 0,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "You must pay 6 cost in total, which is a cost of 3 including Light civilization twice, because you cast it twice in the previous turn; if you cannot pay either payment, you lose the game.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "相手クリーチャーが攻撃した際、自分は「逆転撃」で《正義の逆転撃》を唱えました。\n同ターン中に相手の２体目のクリーチャーの攻撃の際、自分は「逆転撃」で２枚目の《正義の逆転撃》を唱えました。\n次の自分のターンのはじめに、自分は負けないために何コスト支払う必要がありますか？",
+    "en": {
+     "value": "When an opponent's creature attacked, I cast 《Justice's Counterattack》 with \"Counterattack\".\nLater in the same turn, when the opponent's second creature attacked, I cast a second 《Justice's Counterattack》 with \"Counterattack\".\nAt the start of my next turn, how much cost do I need to pay in order not to lose?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "前のターンに《正義の逆転撃》を２回唱えているので、光文明含む３コストを２回、合計で６コスト支払う必要があります。\nマナゾーンに光文明のカードが１枚しかない、マナゾーンに合計５枚しかカードが無いなど、どちらか片方でも支払えなかった場合はゲームに負けます。",
+    "en": {
+     "value": "Since you cast 《Justice's Counterattack》 twice in the previous turn, you must pay a cost of 3 that includes a Light civilization twice, for a total of 6 cost.\nIf you cannot pay either one of them, for example because there is only 1 Light civilization card in your mana zone or there are only 5 cards in total in your mana zone, you lose the game.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": []
+  },
+  {
+   "id": "45456",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/45456/",
+   "date": "2024-09-20",
+   "verdict": "no",
+   "role": "ref",
+   "answer_short": {
+    "value": "No. The ability of 《Kurokami, Like Reading Music Love》 does not reduce the cost paid for \"Counterattack\".",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "自分の《好詠音愛 クロカミ》がバトルゾーンにいる状況です。\n「逆転撃」で呪文を唱えた次の自分のターンのはじめに支払うコストは《好詠音愛 クロカミ》の能力で１少なくなりますか？",
+    "en": {
+     "value": "I have my 《Kurokami, Like Reading Music Love》 in the battle zone. At the start of my next turn after casting a spell with \"Counterattack\", is the cost I pay reduced by 1 by the ability of 《Kurokami, Like Reading Music Love》?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "いいえ、《好詠音愛 クロカミ》の能力で「逆転撃」で支払うコストは少なくなりません。",
+    "en": {
+     "value": "No, the cost paid for \"Counterattack\" is not reduced by the ability of 《Kurokami, Like Reading Music Love》.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:kurokami-like-reading-music-love",
+    "ocg:liberty-s-counterattack",
+    "ocg:abyssal-counterattack",
+    "ocg:legend-s-counterattack",
+    "ocg:passion-s-counterattack"
+   ]
+  },
+  {
+   "id": "45455",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/45455/",
+   "date": "2024-09-20",
+   "verdict": null,
+   "role": "ref",
+   "answer_short": {
+    "value": "You must still pay the Counterattack cost when you notice, for example by tapping mana zone cards, because it had to be paid at the start of the turn; at an event, follow the judge's or organizer's decision.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "「逆転撃」で呪文を唱えた次の自分のターンのはじめに、コストを支払い忘れてカードを引いてしまいました。\nこの場合、どうすればいいですか？",
+    "en": {
+     "value": "I cast a spell with \"Counterattack\", and at the start of my next turn I forgot to pay the cost and drew a card. What should I do in this case?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "「逆転撃」のコストは、ターンのはじめの時点で支払える状況だったなら必ず支払う必要があります。\n友達と遊んでいる時に、コストを支払える状況だったのに支払わずにゲームを進めてしまった場合、支払い忘れに気づいた時点でマナゾーンのカードをタップしてコストを支払うなどしてゲームを進めてください。\n大会など、イベント中に支払い忘れに気づいた場合、ジャッジや主催者の判断に従ってください。",
+    "en": {
+     "value": "The cost of \"Counterattack\" must always be paid if you were in a position to pay it at the start of the turn.\nIf you are playing with friends and continued the game without paying the cost even though you were in a position to pay it, then when you notice you forgot to pay, continue the game by, for example, tapping cards in your mana zone to pay the cost.\nIf you notice the missed payment during an event such as a tournament, follow the decision of the judge or the organizer.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:liberty-s-counterattack",
+    "ocg:abyssal-counterattack",
+    "ocg:legend-s-counterattack",
+    "ocg:passion-s-counterattack"
+   ]
+  },
+  {
+   "id": "45454",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/45454/",
+   "date": "2024-09-20",
+   "verdict": null,
+   "role": "ref",
+   "answer_short": {
+    "value": "No. If you can pay the Counterattack cost with your mana you must pay it; you only skip it when you cannot pay, because 《Sezen the Fumate, Hybrid Super Disaster》 prevents the loss.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "自分の《頂災混成 セーゼン・ザ・フメイト》がバトルゾーンにいる状況で、相手のターン中に「逆転撃」で《自由の逆転撃》を唱えました。\n自分は《頂災混成 セーゼン・ザ・フメイト》の能力で「逆転撃」の効果ではゲームに負けないので、次の自分のターンのはじめに「逆転撃」のコストを支払わずにゲームを進められますか？",
+    "en": {
+     "value": "While my 《Sezen the Fumate, Hybrid Super Disaster》 is in the battle zone, I cast 《Liberty's Counterattack》 with \"Counterattack\" during my opponent's turn.\nSince I do not lose the game from the effect of \"Counterattack\" because of the ability of 《Sezen the Fumate, Hybrid Super Disaster》, can I proceed with the game at the start of my next turn without paying the cost for \"Counterattack\"?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "「逆転撃」のコストを支払えるマナがある場合は、必ず支払う必要があります。\n支払えるマナがない場合、「逆転撃」の効果によるゲームの敗北は《頂災混成 セーゼン・ザ・フメイト》の能力で防がれるので、コストを支払わずにゲームを進めることができます。\n今回の場合、《自由の逆転撃》を「逆転撃」で唱えているので、ターン開始時のアンタップの後、自分のマナゾーンに水文明のマナを含む２マナがあれば、それを「逆転撃」の効果でタップする必要があります。マナゾーンに水文明のカードが１枚もないなど、コストを支払えない状況ならそのままゲームを続けます。",
+    "en": {
+     "value": "If you have mana with which you can pay the cost for \"Counterattack\", you must pay it.\nIf you do not have mana to pay it, losing the game from the effect of \"Counterattack\" is prevented by the ability of 《Sezen the Fumate, Hybrid Super Disaster》, so you can proceed with the game without paying the cost.\nIn this case, since you cast 《Liberty's Counterattack》 with \"Counterattack\", after untapping at the start of your turn, if you have 2 mana in your mana zone including mana of a Water civilization, you must tap it for the effect of \"Counterattack\". If you cannot pay the cost, for example because there are no Water civilization cards at all in your mana zone, the game simply continues.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:sezen-the-fumate-hybrid-super-disaster",
+    "ocg:liberty-s-counterattack",
+    "ocg:abyssal-counterattack",
+    "ocg:legend-s-counterattack",
+    "ocg:passion-s-counterattack"
+   ]
+  }
+ ]
+}

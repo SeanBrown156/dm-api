@@ -1,0 +1,256 @@
+{
+ "id": "kaijudo:keeper-of-clouds",
+ "game": "kaijudo",
+ "faces": [
+  {
+   "name": {
+    "en": {
+     "value": "Keeper of Clouds",
+     "status": "official"
+    }
+   },
+   "reading": null,
+   "type": "Creature",
+   "civilizations": [
+    "Light"
+   ],
+   "cost": 4,
+   "power": "5000",
+   "mana": 1,
+   "races": [
+    "Storm Patrol"
+   ],
+   "keywords": [
+    "Blocker",
+    "Skirmisher"
+   ],
+   "text": {
+    "en": {
+     "value": "Blocker (You may tap this creature to change an enemy creature's attack to this creature.)\n\nSkirmisher (This creature can attack only creatures.)",
+     "status": "official"
+    }
+   }
+  }
+ ],
+ "printings": [
+  {
+   "id": "the-dojo-edition-003",
+   "game": "kaijudo",
+   "card": "kaijudo:keeper-of-clouds",
+   "set": "the-dojo-edition",
+   "lang": "en",
+   "rarity": "Uncommon",
+   "artist": "Tomofumi Ogasawara",
+   "flavor": {
+    "en": {
+     "value": "They dart among the cloud banks, descending on unsuspecting foes.",
+     "status": "official"
+    }
+   },
+   "number": "3/55",
+   "variant": null,
+   "images": [
+    {
+     "kind": "official-en",
+     "lang": "en",
+     "host": "www.kaijudochannel.com",
+     "url": "http://www.kaijudochannel.com/images/cards/Keeper_of_Clouds.png",
+     "width": 308,
+     "height": 430,
+     "source": "Kaijudo Channel",
+     "credit": "Kaijudo Channel",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.10064935,
+       0.2,
+       0.82142857,
+       0.36976744
+      ],
+      "focal_point": [
+       0.51136364,
+       0.38488372
+      ],
+      "status": "default",
+      "source": "Kaijudo Channel",
+      "frame": "creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "face": {
+    "en": {
+     "url": "http://www.kaijudochannel.com/images/cards/Keeper_of_Clouds.png",
+     "kind": "official-en",
+     "lang": "en",
+     "source": "Kaijudo Channel",
+     "credit": "Kaijudo Channel",
+     "width": 308,
+     "height": 430
+    },
+    "ja": null
+   },
+   "illustrator": "tomofumi-ogasawara"
+  },
+  {
+   "id": "rise-of-the-duel-masters-009",
+   "game": "kaijudo",
+   "card": "kaijudo:keeper-of-clouds",
+   "set": "rise-of-the-duel-masters",
+   "lang": "en",
+   "rarity": "Uncommon",
+   "artist": "Tomofumi Ogasawara",
+   "flavor": {},
+   "number": "9/165",
+   "variant": null,
+   "images": [
+    {
+     "kind": "official-en",
+     "lang": "en",
+     "source": "Kaijudo Wiki",
+     "host": "kaijudo.fandom.com",
+     "url": "https://static.wikia.nocookie.net/kaijudo/images/f/fb/Keeper_of_Clouds_%283RIS%29.png/revision/latest",
+     "file": "Keeper of Clouds (3RIS).png",
+     "width": 308,
+     "height": 430,
+     "rights": "third-party, linked",
+     "printing": "rise-of-the-duel-masters-009",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Kaijudo Wiki",
+      "frame": "creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "face": {
+    "en": {
+     "url": "https://static.wikia.nocookie.net/kaijudo/images/f/fb/Keeper_of_Clouds_%283RIS%29.png/revision/latest",
+     "kind": "official-en",
+     "lang": "en",
+     "source": "Kaijudo Wiki",
+     "width": 308,
+     "height": 430
+    },
+    "ja": null
+   },
+   "illustrator": "tomofumi-ogasawara"
+  }
+ ],
+ "related": [
+  {
+   "id": "ocg:dia-nork-moonlight-guardian",
+   "relation": "inspired-by",
+   "evidence": [
+    "art",
+    "stats"
+   ],
+   "differs": [
+    "name",
+    "text",
+    "race"
+   ],
+   "verified": false
+  }
+ ],
+ "tags": [],
+ "images": [
+  {
+   "kind": "official-en",
+   "lang": "en",
+   "source": "Kaijudo Wiki",
+   "host": "kaijudo.fandom.com",
+   "url": "https://static.wikia.nocookie.net/kaijudo/images/f/fb/Keeper_of_Clouds_%283RIS%29.png/revision/latest",
+   "file": "Keeper of Clouds (3RIS).png",
+   "width": 308,
+   "height": 430,
+   "rights": "third-party, linked",
+   "printing": "rise-of-the-duel-masters-009",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Kaijudo Wiki",
+    "frame": "creature"
+   },
+   "orientation": "portrait"
+  }
+ ],
+ "source": {
+  "url": "https://kaijudo.fandom.com/wiki/Keeper_of_Clouds",
+  "revid": 17675,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26"
+ },
+ "aliases": [
+  {
+   "value": "Clouds",
+   "lang": "en",
+   "kind": "short"
+  }
+ ],
+ "frame_classification": {
+  "status": "draft",
+  "method": "card-type-and-printing-date-v1",
+  "types": [
+   "creature"
+  ],
+  "printings": {
+   "the-dojo-edition-003": "creature",
+   "rise-of-the-duel-masters-009": "creature"
+  }
+ },
+ "layout": "portrait",
+ "layout_basis": "image",
+ "face": {
+  "img": {
+   "kind": "official-en",
+   "lang": "en",
+   "source": "Kaijudo Wiki",
+   "host": "kaijudo.fandom.com",
+   "url": "https://static.wikia.nocookie.net/kaijudo/images/f/fb/Keeper_of_Clouds_%283RIS%29.png/revision/latest",
+   "file": "Keeper of Clouds (3RIS).png",
+   "width": 308,
+   "height": 430,
+   "rights": "third-party, linked",
+   "printing": "rise-of-the-duel-masters-009",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Kaijudo Wiki",
+    "frame": "creature"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "official-en",
+   "lang": "en",
+   "source": "Kaijudo Wiki",
+   "host": "kaijudo.fandom.com",
+   "url": "https://static.wikia.nocookie.net/kaijudo/images/f/fb/Keeper_of_Clouds_%283RIS%29.png/revision/latest",
+   "file": "Keeper of Clouds (3RIS).png",
+   "width": 308,
+   "height": 430,
+   "rights": "third-party, linked",
+   "printing": "rise-of-the-duel-masters-009",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Kaijudo Wiki",
+    "frame": "creature"
+   },
+   "orientation": "portrait"
+  },
+  "ja": null,
+  "rarity": "Uncommon",
+  "foil": "none",
+  "lazy": false,
+  "printing": "rise-of-the-duel-masters-009",
+  "jaPrinting": null
+ }
+}

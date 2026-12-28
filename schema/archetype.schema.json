@@ -1,0 +1,299 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://duelsurfer.com/schema/v1/archetype.schema.json",
+  "title": "Archetype",
+  "description": "One deck archetype: its key and candidate cards, sample lists, related archetypes and tags. OCG and Play's archetypes are the Japanese DM wiki's (dmwiki.net) catalogue; the English TCG's and Kaijudo's are Duel Surfer's, built from the labels its deck sources use. A catalogue, not a classification: a deck's archetype is assigned in the deck record.",
+  "type": "object",
+  "required": [
+    "id",
+    "name",
+    "title",
+    "key_cards",
+    "candidate_cards",
+    "sample_lists",
+    "related",
+    "strategy",
+    "tags",
+    "source",
+    "updated"
+  ],
+  "properties": {
+    "id": {
+      "description": "Slug of the page title, Japanese kept: 白赤緑ボルシャック.",
+      "type": "string"
+    },
+    "name": {
+      "$ref": "common.schema.json#/$defs/localized"
+    },
+    "title": {
+      "description": "The page title as the wiki writes it, e.g. 【白赤緑ボルシャック】 or 【…】 (デュエプレ).",
+      "type": "string"
+    },
+    "key_cards": {
+      "description": "主要カード: the cards that define the archetype.",
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/ref"
+      }
+    },
+    "candidate_cards": {
+      "description": "候補カード: cards the archetype often plays, with the wiki's grouping.",
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/ref"
+      }
+    },
+    "sample_lists": {
+      "description": "サンプルレシピ: published decklists, each with the wiki's caption (usually the event, format and placing).",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "caption",
+          "cards",
+          "total"
+        ],
+        "properties": {
+          "caption": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "cards": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "allOf": [
+                {
+                  "$ref": "#/$defs/ref"
+                }
+              ],
+              "required": [
+                "count"
+              ]
+            }
+          },
+          "total": {
+            "type": "integer"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "related": {
+      "description": "Archetypes the page links to: an id in the same game, or { game, id } in another (a deck of the same race or strategy, or with a shared key card: not the same deck).",
+      "type": "array",
+      "items": {
+        "oneOf": [
+          {
+            "type": "string"
+          },
+          {
+            "$ref": "#/$defs/link"
+          }
+        ]
+      }
+    },
+    "archetype": {
+      "description": "The archetype this variant belongs to when its name alone doesn't say so. Without it the archetype is the English name minus its colour words.",
+      "type": "object",
+      "required": [
+        "en"
+      ],
+      "properties": {
+        "en": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "same_as": {
+      "description": "The same deck in another game's catalogue (Hydro Hurricane and ハイドロ・ハリケーン). Two-way in the built API.",
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/link"
+      }
+    },
+    "tags": {
+      "description": "Optional detail: the finer types (loop, lock, hand-destruction, ramp, …) and what the deck is built around (tribal, evolution, five-color, …). Ids from /v1/archetype-strategies.json, which names each in English and Japanese and gives the main strategy it points to.",
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "wiki_tags": {
+      "description": "dmwiki's categories for the page (種族デッキ, 名称デッキ, …), as the wiki writes them.",
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "source": {
+      "$ref": "common.schema.json#/$defs/source"
+    },
+    "updated": {
+      "description": "When the wiki page last changed.",
+      "type": "string",
+      "format": "date"
+    },
+    "aliases": {
+      "description": "Curated archetypes: other names, including every label a deck source uses for it (FN Rush, Fire Nature Rush).",
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "civilizations": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "light",
+          "water",
+          "darkness",
+          "fire",
+          "nature",
+          "zero"
+        ]
+      }
+    },
+    "era": {
+      "description": "The sets it was played from and to in the game's original run.",
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "from": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "to": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "played_in": {
+      "description": "original (the game's own run), revival (community events after it ended).",
+      "type": "array",
+      "items": {
+        "enum": [
+          "original",
+          "revival"
+        ]
+      }
+    },
+    "sources": {
+      "description": "Every source behind a curated archetype.",
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "strategy": {
+      "description": "How the deck wins: aggro, midrange, control or combo, or a named hybrid (aggro-control, aggro-combo, combo-control); a midrange hybrid takes its other half. Names in /v1/archetype-strategies.json. status — derived: from dmwiki's strategy categories; derived-from-ocg: a Play's deck taking its OCG namesake's; draft: Duel Surfer's, unreviewed; reviewed.",
+      "type": "object",
+      "required": [
+        "id",
+        "status"
+      ],
+      "properties": {
+        "id": {
+          "enum": [
+            "aggro",
+            "midrange",
+            "control",
+            "combo",
+            "aggro-control",
+            "aggro-combo",
+            "combo-control"
+          ]
+        },
+        "status": {
+          "enum": [
+            "derived",
+            "derived-from-ocg",
+            "draft",
+            "reviewed"
+          ]
+        },
+        "from": {
+          "description": "The dmwiki categories it was derived from.",
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "link": {
+      "type": "object",
+      "required": [
+        "game",
+        "id"
+      ],
+      "properties": {
+        "game": {
+          "enum": [
+            "ocg",
+            "tcg",
+            "kaijudo",
+            "plays"
+          ]
+        },
+        "id": {
+          "type": "string"
+        },
+        "why": {
+          "description": "For related: race (a deck of the same race), strategy (the same plan with other cards) or card (it shares a key card).",
+          "enum": [
+            "race",
+            "strategy",
+            "card"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "ref": {
+      "type": "object",
+      "required": [
+        "card",
+        "name"
+      ],
+      "properties": {
+        "card": {
+          "description": "Card id, or null when the name didn't match a card.",
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "name": {
+          "description": "The card name as the wiki writes it.",
+          "type": "string"
+        },
+        "group": {
+          "type": "string"
+        },
+        "section": {
+          "type": "string"
+        },
+        "count": {
+          "type": "integer"
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

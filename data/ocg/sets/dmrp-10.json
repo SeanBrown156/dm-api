@@ -1,0 +1,832 @@
+{
+ "id": "dmrp-10",
+ "game": "ocg",
+ "code": "DMRP-10",
+ "name": {
+  "en": {
+   "value": "Blue C.A.P and Black DaiBanZai",
+   "status": "community"
+  }
+ },
+ "kind": "expansion",
+ "source": {
+  "url": "https://duelmasters.fandom.com/wiki/DMRP-10_Blue_C.A.P_and_Black_DaiBanZai",
+  "revid": 615301,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-10-18"
+ },
+ "released": "2019-06-22",
+ "printings": [
+  {
+   "id": "dmrp-10-g4",
+   "card": "ocg:miraculous-snare",
+   "number": "G4/G7",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dmrp-10-g5",
+   "card": "ocg:miraculous-truce",
+   "number": "G5/G7",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dmrp-10-g3",
+   "card": "ocg:bolbalzak-ex",
+   "number": "G3/G7",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dmrp-10-g6",
+   "card": "ocg:ragnarok-the-clock",
+   "number": "G6/G7",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmrp-10-g2",
+   "card": "ocg:mega-magma-dragon",
+   "number": "G2/G7",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dmrp-10-g1",
+   "card": "ocg:gyuujinmaru-legendary-identity",
+   "number": "G1/G7",
+   "rarity": "Legend Card"
+  },
+  {
+   "id": "dmrp-10-g7",
+   "card": "ocg:demon-s-light",
+   "number": "G7/G7",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-10-m2",
+   "card": "ocg:wayball-wayball",
+   "number": "M2/M3",
+   "rarity": "Master Card"
+  },
+  {
+   "id": "dmrp-10-m2秘",
+   "card": "ocg:wayball-wayball",
+   "number": "M2㊙/M3",
+   "rarity": "Master Card"
+  },
+  {
+   "id": "dmrp-10-m1",
+   "card": "ocg:captain-aarukait",
+   "number": "M1/M3",
+   "rarity": "Master Card"
+  },
+  {
+   "id": "dmrp-10-m1秘",
+   "card": "ocg:captain-aarukait",
+   "number": "M1㊙/M3",
+   "rarity": "Master Card"
+  },
+  {
+   "id": "dmrp-10-059",
+   "card": "ocg:spring-seeker-double-fall",
+   "number": "59/103",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-10-m3",
+   "card": "ocg:do-raganzark-卍-daibanzai",
+   "number": "M3/M3",
+   "rarity": "Master Card"
+  },
+  {
+   "id": "dmrp-10-m3秘",
+   "card": "ocg:do-raganzark-卍-daibanzai",
+   "number": "M3㊙/M3",
+   "rarity": "Master Card"
+  },
+  {
+   "id": "dmrp-10-023",
+   "card": "ocg:ugoka-saruko-darkness-s-end-glow-of-rebirth",
+   "number": "23/103",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmrp-10-037",
+   "card": "ocg:shantan-play-music",
+   "number": "37/103",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-10-081",
+   "card": "ocg:hei-isshiki-sasui",
+   "number": "81/103",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-10-s8",
+   "card": "ocg:goodlooking-bravo",
+   "number": "S8/S12",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dmrp-10-s10",
+   "card": "ocg:blanky-runaway-jet",
+   "number": "S10/S12",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dmrp-10-013",
+   "card": "ocg:papparapali-nights",
+   "number": "13/103",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmrp-10-087",
+   "card": "ocg:desatspider-suisin",
+   "number": "87/103",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-10-s1",
+   "card": "ocg:god-gayondam",
+   "number": "S1/S12",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dmrp-10-079",
+   "card": "ocg:aaru-a-k-a-heaven",
+   "number": "79/103",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-10-045",
+   "card": "ocg:jager-a-k-a-jet",
+   "number": "45/103",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-10-040",
+   "card": "ocg:shake-shark",
+   "number": "40/103",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-10-078",
+   "card": "ocg:spiral-a-k-a-tornado",
+   "number": "78/103",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-10-018",
+   "card": "ocg:jenne-topy-gyorai-cannon",
+   "number": "18/103",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmrp-10-042",
+   "card": "ocg:dangou-hidden-ruins",
+   "number": "42/103",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-10-073",
+   "card": "ocg:clio-neck",
+   "number": "73/103",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-10-046",
+   "card": "ocg:hei-nishiki-daraku",
+   "number": "46/103",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-10-050",
+   "card": "ocg:hasil-misfortune-demon-51",
+   "number": "50/103",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-10-051",
+   "card": "ocg:beasbout-kyosin",
+   "number": "51/103",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-10-084",
+   "card": "ocg:duran-beltran",
+   "number": "84/103",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-10-s2",
+   "card": "ocg:imamugu-senior-judgment-officer",
+   "number": "S2/S12",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dmrp-10-s3",
+   "card": "ocg:gimshou-green-knowledge-silver",
+   "number": "S3/S12",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dmrp-10-s4",
+   "card": "ocg:jude-luka-kyokugensei",
+   "number": "S4/S12",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dmrp-10-s5",
+   "card": "ocg:perfect-water",
+   "number": "S5/S12",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dmrp-10-s6",
+   "card": "ocg:daftphantoma-necro-dragon-armored",
+   "number": "S6/S12",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dmrp-10-s7",
+   "card": "ocg:jawal-pendora-shinjura",
+   "number": "S7/S12",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dmrp-10-103",
+   "card": "ocg:campda-hohohoi",
+   "number": "103/103",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-10-s9",
+   "card": "ocg:emog",
+   "number": "S9/S12",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dmrp-10-101",
+   "card": "ocg:mashmurian-rhapsody",
+   "number": "101/103",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-10-100",
+   "card": "ocg:botegutta-shiguta",
+   "number": "100/103",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-10-s11",
+   "card": "ocg:bangrid-cross-seven",
+   "number": "S11/S12",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dmrp-10-s12",
+   "card": "ocg:yamaion-iokaio",
+   "number": "S12/S12",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dmrp-10-001",
+   "card": "ocg:beaskes-white-emperor-s-will",
+   "number": "1/103",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dmrp-10-002",
+   "card": "ocg:saharan-red-attack-silver-red-magic",
+   "number": "2/103",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dmrp-10-003",
+   "card": "ocg:emperor-doguro",
+   "number": "3/103",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dmrp-10-004",
+   "card": "ocg:core-calibur-mobile-base-electro-shower",
+   "number": "4/103",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dmrp-10-005",
+   "card": "ocg:exhaust-two-four",
+   "number": "5/103",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dmrp-10-006",
+   "card": "ocg:szark-ban-winger",
+   "number": "6/103",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dmrp-10-007",
+   "card": "ocg:sukima-de-meer-welcome-to-here",
+   "number": "7/103",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dmrp-10-008",
+   "card": "ocg:jogranma-shimbatsushikou",
+   "number": "8/103",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dmrp-10-026",
+   "card": "ocg:fasorasi-dokkan-dowadokkannodo",
+   "number": "26/103",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmrp-10-009",
+   "card": "ocg:ziggy-thunder-bolt-round-one",
+   "number": "9/103",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dmrp-10-030",
+   "card": "ocg:pomirin-rainbow-faerie-rainy-atlas",
+   "number": "30/103",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmrp-10-035",
+   "card": "ocg:jarly-strange-stone-sentimental-jarly",
+   "number": "35/103",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-10-041",
+   "card": "ocg:magi-mechanic-power-of-hand-des",
+   "number": "41/103",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-10-047",
+   "card": "ocg:khan-misfortune-demon-30-okke-punch",
+   "number": "47/103",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-10-053",
+   "card": "ocg:jet-reming-dragon-armored-lorentz-typhoon",
+   "number": "53/103",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-10-011",
+   "card": "ocg:greeji-fabnore-vanish-death",
+   "number": "11/103",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dmrp-10-014",
+   "card": "ocg:silt-blue-defense-silver-killer-tune",
+   "number": "14/103",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmrp-10-086",
+   "card": "ocg:mandadamu-jushin",
+   "number": "86/103",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-10-099",
+   "card": "ocg:gaddura-gaji",
+   "number": "99/103",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-10-076",
+   "card": "ocg:kobitro-nigen",
+   "number": "76/103",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-10-062",
+   "card": "ocg:farie-famik",
+   "number": "62/103",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-10-061",
+   "card": "ocg:porndel-megadel",
+   "number": "61/103",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-10-043",
+   "card": "ocg:nobiamil-shigen",
+   "number": "43/103",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-10-032",
+   "card": "ocg:kumana-muny",
+   "number": "32/103",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmrp-10-024",
+   "card": "ocg:daipasatsude-ranshin",
+   "number": "24/103",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmrp-10-020",
+   "card": "ocg:unavarez-shigen",
+   "number": "20/103",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmrp-10-012",
+   "card": "ocg:gappazeo-kuderze",
+   "number": "12/103",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dmrp-10-010",
+   "card": "ocg:megatoon-dokkandeiya",
+   "number": "10/103",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dmrp-10-015",
+   "card": "ocg:pia-ni-play-music",
+   "number": "15/103",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmrp-10-016",
+   "card": "ocg:play-by-glory",
+   "number": "16/103",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmrp-10-017",
+   "card": "ocg:magu-kajiro",
+   "number": "17/103",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmrp-10-019",
+   "card": "ocg:healm-endion",
+   "number": "19/103",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmrp-10-021",
+   "card": "ocg:hei-nishiki-goumon",
+   "number": "21/103",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmrp-10-022",
+   "card": "ocg:otsu-isshiki-moudoku",
+   "number": "22/103",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmrp-10-029",
+   "card": "ocg:rafusia-third",
+   "number": "29/103",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmrp-10-033",
+   "card": "ocg:rokepan-manjiro",
+   "number": "33/103",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-10-034",
+   "card": "ocg:felmel-capturing-will",
+   "number": "34/103",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-10-052",
+   "card": "ocg:brunrumble",
+   "number": "52/103",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-10-058",
+   "card": "ocg:scup-third",
+   "number": "58/103",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-10-064",
+   "card": "ocg:chocolate-factory",
+   "number": "64/103",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-10-065",
+   "card": "ocg:titsui-evil-breaking-will",
+   "number": "65/103",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-10-072",
+   "card": "ocg:ts-10-shell",
+   "number": "72/103",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-10-089",
+   "card": "ocg:sonysonic",
+   "number": "89/103",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-10-096",
+   "card": "ocg:pakiraki-second",
+   "number": "96/103",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-10-098",
+   "card": "ocg:soisoimi",
+   "number": "98/103",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-10-031",
+   "card": "ocg:rinurijio-dragon-armored-car",
+   "number": "31/103",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmrp-10-028",
+   "card": "ocg:mangano-castle",
+   "number": "28/103",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmrp-10-027",
+   "card": "ocg:nidogyurion-dragon-armored-car",
+   "number": "27/103",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmrp-10-025",
+   "card": "ocg:sin-koku-satsu",
+   "number": "25/103",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dmrp-10-036",
+   "card": "ocg:trumpetora-play-music",
+   "number": "36/103",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-10-039",
+   "card": "ocg:dispene-yugrasil",
+   "number": "39/103",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-10-038",
+   "card": "ocg:if-you-pass-the-judgment",
+   "number": "38/103",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-10-049",
+   "card": "ocg:gal-morgani",
+   "number": "49/103",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-10-044",
+   "card": "ocg:deep-a-k-a-waterfall",
+   "number": "44/103",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-10-048",
+   "card": "ocg:schro-dinger",
+   "number": "48/103",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-10-057",
+   "card": "ocg:souprince",
+   "number": "57/103",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-10-056",
+   "card": "ocg:depp-and-chil-s-circus",
+   "number": "56/103",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-10-055",
+   "card": "ocg:girigiri-chiktak",
+   "number": "55/103",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-10-054",
+   "card": "ocg:shuwawa-sosoda",
+   "number": "54/103",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-10-060",
+   "card": "ocg:mortal-giant",
+   "number": "60/103",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-10-063",
+   "card": "ocg:tasukete-resukyun",
+   "number": "63/103",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dmrp-10-066",
+   "card": "ocg:rokka-judgment-bond-s-stop",
+   "number": "66/103",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-10-067",
+   "card": "ocg:bals-halfgod-elemental",
+   "number": "67/103",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-10-069",
+   "card": "ocg:alnashi-vizier-of-sluggishness",
+   "number": "69/103",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-10-068",
+   "card": "ocg:pureen-ancient-growth",
+   "number": "68/103",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-10-070",
+   "card": "ocg:tsumodobil-the-explorer",
+   "number": "70/103",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-10-102",
+   "card": "ocg:flying-senkko",
+   "number": "102/103",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-10-097",
+   "card": "ocg:tonbara",
+   "number": "97/103",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-10-071",
+   "card": "ocg:jockin-glass",
+   "number": "71/103",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-10-095",
+   "card": "ocg:steamneon-street",
+   "number": "95/103",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-10-088",
+   "card": "ocg:radio-head",
+   "number": "88/103",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-10-085",
+   "card": "ocg:kabiwassan-man",
+   "number": "85/103",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-10-077",
+   "card": "ocg:cyber-a-k-a-lion",
+   "number": "77/103",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-10-094",
+   "card": "ocg:outottsu-kenkaya",
+   "number": "94/103",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-10-080",
+   "card": "ocg:covert-peeping",
+   "number": "80/103",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-10-074",
+   "card": "ocg:giafan-dragon-armored",
+   "number": "74/103",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-10-075",
+   "card": "ocg:coanco-big-pirate",
+   "number": "75/103",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-10-082",
+   "card": "ocg:hols-halfdemon-nightmaster",
+   "number": "82/103",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-10-090",
+   "card": "ocg:the-tsukemen",
+   "number": "90/103",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-10-091",
+   "card": "ocg:vocal-megahit",
+   "number": "91/103",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-10-092",
+   "card": "ocg:dobolzaurus",
+   "number": "92/103",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-10-093",
+   "card": "ocg:closet-beard-father",
+   "number": "93/103",
+   "rarity": "Common"
+  },
+  {
+   "id": "dmrp-10-083",
+   "card": "ocg:imerius-light-ray-doll",
+   "number": "83/103",
+   "rarity": "Common"
+  }
+ ],
+ "pack": {
+  "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/packs/ocg/dmrp-10.webp",
+  "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/packs/ocg/thumbs/dmrp-10.webp",
+  "width": 223,
+  "height": 435,
+  "rights": "third-party, hosted",
+  "credit": "Takara Tomy",
+  "source": {
+   "name": "Takara Tomy",
+   "page": "https://dm.takaratomy.co.jp/product/dmrp10/",
+   "image": "https://dm.takaratomy.co.jp/wp-content/themes/dm2019/img/product/dmrp10/thumb.png",
+   "title_ja": "DMRP-10 超天篇 拡張パック第2弾 青きC.A.P.と漆黒の大卍罪",
+   "type_ja": "拡張パック",
+   "retrieved": "2026-11-17"
+  },
+  "wiki": {
+   "file": "DMRP-10 pack.jpg",
+   "file_page": "https://duelmasters.fandom.com/wiki/File:DMRP-10_pack.jpg",
+   "page": "https://duelmasters.fandom.com/wiki/DMRP-10_Blue_C.A.P_and_Black_DaiBanZai",
+   "revid": 615301,
+   "width": 223,
+   "height": 435,
+   "licence": null,
+   "mirrored": false
+  },
+  "cutout": "clean",
+  "shape": "pack",
+  "cutout_url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/packs/ocg/cutouts/dmrp-10-259f9eaf.webp",
+  "cutout_thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/packs/ocg/cutouts/thumbs/dmrp-10-259f9eaf.webp",
+  "bbox": [
+   0.0269,
+   0,
+   0.9552,
+   1
+  ]
+ },
+ "format": "booster",
+ "format_source": {
+  "basis": "publisher-type",
+  "note": "拡張パック",
+  "url": "https://dm.takaratomy.co.jp/product/dmrp10/",
+  "retrieved": "2026-11-17"
+ }
+}

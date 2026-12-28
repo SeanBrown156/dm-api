@@ -1,0 +1,304 @@
+{
+ "id": "plays:olmegas-earth-military-god",
+ "game": "plays",
+ "faces": [
+  {
+   "name": {
+    "ja": {
+     "value": "地武神オルメガス",
+     "status": "official"
+    },
+    "en": {
+     "value": "Olmegas, Military Earth God",
+     "status": "community",
+     "source": {
+      "url": "https://duelmasters.fandom.com/wiki/Olmegas%2C_Military_Earth_God",
+      "revid": 602012,
+      "licence": "CC-BY-SA",
+      "retrieved": "2026-12-26"
+     }
+    }
+   },
+   "reading": "Chi Bu Shin Orumegasu",
+   "type": "God Creature",
+   "civilizations": [
+    "Nature"
+   ],
+   "cost": 5,
+   "power": "5000+",
+   "mana": 1,
+   "races": [
+    "God"
+   ],
+   "keywords": [],
+   "text": {
+    "ja": {
+     "value": "■ G・リンク {火5}：《炎武神バルザック》とリンクして《炎地武神バルザック・オルメガス》になる。\n\n■ バトルゾーンに出た時、自分の山札からゴッドを探索 (ランダムにカードを3種類見らる.) し、1枚を公開してもよい。その後、山札をシャッフルし、公開したゴッドを山札の一番上に置く。",
+     "status": "official"
+    },
+    "en": {
+     "value": "■ God Link {fire 5}： Links with \"Balzack, Flame Military God\" into \"Balzack Olmegas, Military God of Flame and Earth\"\n\n■ When this enters the battle zone, you may search (Look at 3 specified random cards.) your deck for Gods. Then shuffle your deck and put that revealed God on the top of your deck.",
+     "status": "community"
+    }
+   }
+  }
+ ],
+ "printings": [
+  {
+   "id": "dmpp-08-olmegas-earth-military-god",
+   "game": "plays",
+   "card": "plays:olmegas-earth-military-god",
+   "set": "dmpp-08",
+   "lang": "ja",
+   "rarity": "Rare",
+   "artist": "hippo",
+   "flavor": {
+    "ja": {
+     "value": "大地より生まれた武神は静かに世界を見守る。",
+     "status": "official"
+    },
+    "en": {
+     "value": "Born from the earth, the Military God quietly watches over the world.",
+     "status": "duelsurfer",
+     "source": {
+      "url": "https://duelmastersplays.fandom.com/wiki/Olmegas%2C_Earth_Military_God",
+      "licence": "Duel Surfer translation of the official Japanese",
+      "retrieved": "2026-11-18",
+      "credit": "Duel Surfer translation"
+     }
+    }
+   },
+   "number": null,
+   "variant": null,
+   "images": [
+    {
+     "kind": "digital",
+     "lang": "ja",
+     "host": "dmps.takaratomy.co.jp",
+     "url": "https://dmps.takaratomy.co.jp/card/img/card/105300.png",
+     "width": 360,
+     "height": 504,
+     "id": 105300,
+     "source": "Takara Tomy (Play's)",
+     "credit": "Takara Tomy (Play's)",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Takara Tomy (Play's)",
+      "frame": "unknown"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "digital",
+     "lang": "ja",
+     "source": "Duel Masters Play's Wiki",
+     "host": "duelmastersplays.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmastersplays/images/e/e0/Olmegas%2C_Earth_Military_God.png/revision/latest",
+     "file": "Olmegas, Earth Military God.png",
+     "width": 360,
+     "height": 504,
+     "rights": "third-party, linked",
+     "printing": "dmpp-08-olmegas-earth-military-god",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Play's Wiki",
+      "frame": "unknown"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "face": {
+    "en": null,
+    "ja": {
+     "url": "https://dmps.takaratomy.co.jp/card/img/card/105300.png",
+     "kind": "digital",
+     "lang": "ja",
+     "source": "Takara Tomy (Play's)",
+     "credit": "Takara Tomy (Play's)",
+     "width": 360,
+     "height": 504
+    }
+   },
+   "illustrator": "hippo",
+   "dmp": {
+    "generate": 300,
+    "dismantle": 70,
+    "source": {
+     "url": "https://dmps.takaratomy.co.jp/card/",
+     "licence": "Publisher reference; no redistribution licence asserted",
+     "retrieved": "2026-12-17",
+     "credit": "Takara Tomy; official card_id 105300"
+    }
+   }
+  }
+ ],
+ "related": [
+  {
+   "id": "ocg:olmegas-military-earth-god",
+   "relation": "same-card",
+   "differs": [
+    "text",
+    "text-numbers",
+    "power",
+    "type"
+   ],
+   "verified": false
+  },
+  {
+   "id": "plays:balzack-flame-military-god",
+   "relation": "mentions",
+   "differs": null
+  },
+  {
+   "id": "plays:balzack-olmegas-military-god-of-flame-and-earth",
+   "relation": "mentions",
+   "differs": null
+  },
+  {
+   "id": "plays:balzack-flame-military-god",
+   "relation": "mentioned-by",
+   "differs": null
+  },
+  {
+   "id": "plays:military-gods-of-flame-and-earth",
+   "relation": "mentioned-by",
+   "differs": null
+  },
+  {
+   "id": "plays:balzack-olmegas-military-god-of-flame-and-earth",
+   "relation": "mentioned-by",
+   "differs": null
+  }
+ ],
+ "tags": [
+  "5000 Power Creatures",
+  "Deck Search",
+  "God Link",
+  "God Search"
+ ],
+ "images": [
+  {
+   "kind": "digital",
+   "lang": "ja",
+   "source": "Duel Masters Play's Wiki",
+   "host": "duelmastersplays.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmastersplays/images/e/e0/Olmegas%2C_Earth_Military_God.png/revision/latest",
+   "file": "Olmegas, Earth Military God.png",
+   "width": 360,
+   "height": 504,
+   "rights": "third-party, linked",
+   "printing": "dmpp-08-olmegas-earth-military-god",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Masters Play's Wiki",
+    "frame": "unknown"
+   },
+   "orientation": "portrait"
+  }
+ ],
+ "source": {
+  "url": "https://duelmastersplays.fandom.com/wiki/Olmegas%2C_Earth_Military_God",
+  "revid": 42826,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26"
+ },
+ "voice": {
+  "ja": {
+   "value": "小野寺悠貴",
+   "status": "official"
+  }
+ },
+ "aliases": [
+  {
+   "value": "Olmegas, Earth Military God",
+   "lang": "en",
+   "source": {
+    "url": "https://duelmastersplays.fandom.com/wiki/Olmegas%2C_Earth_Military_God",
+    "revid": 42826,
+    "licence": "CC-BY-SA",
+    "retrieved": "2026-12-26"
+   }
+  }
+ ],
+ "frame_classification": {
+  "status": "draft",
+  "method": "card-type-and-printing-date-v1",
+  "types": [
+   "unknown"
+  ],
+  "printings": {
+   "dmpp-08-olmegas-earth-military-god": "unknown"
+  }
+ },
+ "layout": "portrait",
+ "layout_basis": "default",
+ "officialId": 105300,
+ "dmp": {
+  "generate": 300,
+  "dismantle": 70,
+  "source": {
+   "url": "https://dmps.takaratomy.co.jp/card/",
+   "licence": "Publisher reference; no redistribution licence asserted",
+   "retrieved": "2026-12-17",
+   "credit": "Takara Tomy; official card_id 105300"
+  }
+ },
+ "face": {
+  "img": {
+   "kind": "digital",
+   "lang": "ja",
+   "host": "dmps.takaratomy.co.jp",
+   "url": "https://dmps.takaratomy.co.jp/card/img/card/105300.png",
+   "width": 360,
+   "height": 504,
+   "id": 105300,
+   "source": "Takara Tomy (Play's)",
+   "credit": "Takara Tomy (Play's)",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Takara Tomy (Play's)",
+    "frame": "unknown"
+   },
+   "orientation": "portrait"
+  },
+  "en": null,
+  "ja": {
+   "kind": "digital",
+   "lang": "ja",
+   "host": "dmps.takaratomy.co.jp",
+   "url": "https://dmps.takaratomy.co.jp/card/img/card/105300.png",
+   "width": 360,
+   "height": 504,
+   "id": 105300,
+   "source": "Takara Tomy (Play's)",
+   "credit": "Takara Tomy (Play's)",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Takara Tomy (Play's)",
+    "frame": "unknown"
+   },
+   "orientation": "portrait"
+  },
+  "rarity": "Rare",
+  "foil": "none",
+  "lazy": false,
+  "printing": "dmpp-08-olmegas-earth-military-god",
+  "jaPrinting": "dmpp-08-olmegas-earth-military-god"
+ }
+}

@@ -1,0 +1,271 @@
+{
+ "id": "tcg:brigade-shell-q",
+ "game": "tcg",
+ "faces": [
+  {
+   "name": {
+    "ja": {
+     "value": "シェル・ブリゲードγ",
+     "status": "official"
+    },
+    "en": {
+     "value": "Brigade Shell Q",
+     "status": "official"
+    }
+   },
+   "reading": "Sheru Burigēdo Gamma (Shell Brigade Gamma)",
+   "type": "Creature",
+   "civilizations": [
+    "Nature"
+   ],
+   "cost": 3,
+   "power": "1000",
+   "mana": 1,
+   "races": [
+    "Survivor",
+    "Colony Beetle"
+   ],
+   "keywords": [
+    "Survivor Ability"
+   ],
+   "text": {
+    "ja": {
+     "value": "このクリーチャーが攻撃するとき、自分の山札の上から1枚目を表向きにする。そのカードがサバイバーであれば自分の手札に加え、サバイバーでなければ自分の墓地に置く。\n\n サバイバー （このクリーチャーがバトルゾーンにある間、自分の他のサバイバーも上の能力を得る）",
+     "status": "official"
+    },
+    "en": {
+     "value": "■ Survivor (Each of your Survivors has this creature's ability.)\n: Whenever this creature attacks, reveal the top card of your deck. If it's a Survivor, put it into your hand. Otherwise, put it into your graveyard.",
+     "status": "official"
+    }
+   }
+  }
+ ],
+ "printings": [
+  {
+   "id": "promotional-l18-20y1",
+   "game": "tcg",
+   "card": "tcg:brigade-shell-q",
+   "set": "promotional",
+   "lang": "en",
+   "rarity": null,
+   "artist": "Sansyu",
+   "flavor": {
+    "en": {
+     "value": "On the back of the Brigad Shell, only memories reside.",
+     "status": "official"
+    }
+   },
+   "number": "L18/20 Y1",
+   "variant": null,
+   "images": [
+    {
+     "kind": "official-en",
+     "lang": "en",
+     "host": "duelmastersarena.com",
+     "url": "https://duelmastersarena.com/art/9018.webp",
+     "width": 1000,
+     "height": 1410,
+     "source": "DM Arena",
+     "credit": "DM Arena",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.15963855,
+       0.15991471,
+       0.79016064,
+       0.43994314
+      ],
+      "focal_point": [
+       0.55471887,
+       0.37988628
+      ],
+      "status": "default",
+      "source": "DM Arena",
+      "frame": "creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-en",
+     "lang": "en",
+     "host": "scans.shobu.io",
+     "url": "https://scans.shobu.io/80f04b78-bcd4-418f-8429-88dee42a522d.webp",
+     "width": 403,
+     "height": 560,
+     "source": "Shobu",
+     "credit": "Shobu",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.15880893,
+       0.16071429,
+       0.77915633,
+       0.43928571
+      ],
+      "focal_point": [
+       0.54838709,
+       0.38035715
+      ],
+      "status": "default",
+      "source": "Shobu",
+      "frame": "creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-en",
+     "lang": "en",
+     "host": "trackmydm.com",
+     "url": "https://trackmydm.com/img/Brigade_Shell_Q.webp",
+     "width": 400,
+     "height": 561,
+     "source": "TrackMyDM",
+     "credit": "TrackMyDM",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.16,
+       0.1598579,
+       0.78,
+       0.44049734
+      ],
+      "focal_point": [
+       0.55,
+       0.38010657
+      ],
+      "status": "default",
+      "source": "TrackMyDM",
+      "frame": "creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "face": {
+    "en": {
+     "url": "https://duelmastersarena.com/art/9018.webp",
+     "kind": "official-en",
+     "lang": "en",
+     "source": "DM Arena",
+     "credit": "DM Arena",
+     "width": 1000,
+     "height": 1410
+    },
+    "ja": null
+   },
+   "illustrator": "sansyu"
+  }
+ ],
+ "related": [
+  {
+   "id": "ocg:brigade-shell-q",
+   "relation": "same-card",
+   "differs": [],
+   "verified": true,
+   "check": {
+    "method": "stats and English text compared; Japanese vs English text compared for numbers, keywords and ability count; flagged cards and DM wiki Trivia notes read by a reviewer (data/versions.json same_card_check)",
+    "date": "2026-10-22"
+   }
+  }
+ ],
+ "tags": [
+  "TCG",
+  "OCG",
+  "Promotional Only",
+  "Hand Addition",
+  "Self Mill",
+  "Attack Trigger"
+ ],
+ "images": [],
+ "source": {
+  "url": "https://duelmasters.fandom.com/wiki/Brigade_Shell_Q",
+  "revid": 632369,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26"
+ },
+ "aliases": [
+  {
+   "value": "Brigade",
+   "lang": "en",
+   "kind": "short"
+  }
+ ],
+ "frame_classification": {
+  "status": "draft",
+  "method": "card-type-and-printing-date-v1",
+  "types": [
+   "creature"
+  ],
+  "printings": {
+   "promotional-l18-20y1": "creature"
+  }
+ },
+ "layout": "portrait",
+ "layout_basis": "default",
+ "face": {
+  "img": {
+   "kind": "official-en",
+   "lang": "en",
+   "host": "duelmastersarena.com",
+   "url": "https://duelmastersarena.com/art/9018.webp",
+   "width": 1000,
+   "height": 1410,
+   "source": "DM Arena",
+   "credit": "DM Arena",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": [
+     0.15963855,
+     0.15991471,
+     0.79016064,
+     0.43994314
+    ],
+    "focal_point": [
+     0.55471887,
+     0.37988628
+    ],
+    "status": "default",
+    "source": "DM Arena",
+    "frame": "creature"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "official-en",
+   "lang": "en",
+   "host": "duelmastersarena.com",
+   "url": "https://duelmastersarena.com/art/9018.webp",
+   "width": 1000,
+   "height": 1410,
+   "source": "DM Arena",
+   "credit": "DM Arena",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": [
+     0.15963855,
+     0.15991471,
+     0.79016064,
+     0.43994314
+    ],
+    "focal_point": [
+     0.55471887,
+     0.37988628
+    ],
+    "status": "default",
+    "source": "DM Arena",
+    "frame": "creature"
+   },
+   "orientation": "portrait"
+  },
+  "ja": null,
+  "rarity": null,
+  "foil": "none",
+  "lazy": false,
+  "printing": "promotional-l18-20y1",
+  "jaPrinting": null
+ }
+}

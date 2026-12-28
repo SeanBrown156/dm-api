@@ -1,0 +1,256 @@
+{
+ "id": "kaijudo:bolt-tail-dragon",
+ "game": "kaijudo",
+ "faces": [
+  {
+   "name": {
+    "en": {
+     "value": "Bolt-Tail Dragon",
+     "status": "official"
+    }
+   },
+   "reading": null,
+   "type": "Creature",
+   "civilizations": [
+    "Fire"
+   ],
+   "cost": 8,
+   "power": "7000",
+   "mana": 1,
+   "races": [
+    "Armored Dragon"
+   ],
+   "keywords": [
+    "Fast Attack",
+    "Double Breaker"
+   ],
+   "text": {
+    "en": {
+     "value": "Fast Attack (This creature can attack on the turn it enters the battle zone.)\n\nDouble Breaker (This creature breaks 2 shields.)",
+     "status": "official"
+    }
+   }
+  }
+ ],
+ "printings": [
+  {
+   "id": "the-dojo-edition-034",
+   "game": "kaijudo",
+   "card": "kaijudo:bolt-tail-dragon",
+   "set": "the-dojo-edition",
+   "lang": "en",
+   "rarity": "Rare",
+   "artist": "Miho Midorikawa",
+   "flavor": {
+    "en": {
+     "value": "It will engulf your entire world in fire and chaos, and then you'll see it coming.",
+     "status": "official"
+    }
+   },
+   "number": "34/55",
+   "variant": null,
+   "images": [
+    {
+     "kind": "official-en",
+     "lang": "en",
+     "host": "www.kaijudochannel.com",
+     "url": "http://www.kaijudochannel.com/images/cards/Bolt-Tail_Dragon.png",
+     "width": 308,
+     "height": 430,
+     "source": "Kaijudo Channel",
+     "credit": "Kaijudo Channel",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.10064935,
+       0.2,
+       0.82142857,
+       0.36976744
+      ],
+      "focal_point": [
+       0.51136364,
+       0.38488372
+      ],
+      "status": "default",
+      "source": "Kaijudo Channel",
+      "frame": "creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "face": {
+    "en": {
+     "url": "http://www.kaijudochannel.com/images/cards/Bolt-Tail_Dragon.png",
+     "kind": "official-en",
+     "lang": "en",
+     "source": "Kaijudo Channel",
+     "credit": "Kaijudo Channel",
+     "width": 308,
+     "height": 430
+    },
+    "ja": null
+   },
+   "illustrator": "miho-midorikawa"
+  },
+  {
+   "id": "rise-of-the-duel-masters-106",
+   "game": "kaijudo",
+   "card": "kaijudo:bolt-tail-dragon",
+   "set": "rise-of-the-duel-masters",
+   "lang": "en",
+   "rarity": "Rare",
+   "artist": "Miho Midorikawa",
+   "flavor": {},
+   "number": "106/165",
+   "variant": null,
+   "images": [
+    {
+     "kind": "official-en",
+     "lang": "en",
+     "source": "Kaijudo Wiki",
+     "host": "kaijudo.fandom.com",
+     "url": "https://static.wikia.nocookie.net/kaijudo/images/2/21/Bolt-Tail_Dragon_%283RIS%29.png/revision/latest",
+     "file": "Bolt-Tail Dragon (3RIS).png",
+     "width": 308,
+     "height": 430,
+     "rights": "third-party, linked",
+     "printing": "rise-of-the-duel-masters-106",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Kaijudo Wiki",
+      "frame": "creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "face": {
+    "en": {
+     "url": "https://static.wikia.nocookie.net/kaijudo/images/2/21/Bolt-Tail_Dragon_%283RIS%29.png/revision/latest",
+     "kind": "official-en",
+     "lang": "en",
+     "source": "Kaijudo Wiki",
+     "width": 308,
+     "height": 430
+    },
+    "ja": null
+   },
+   "illustrator": "miho-midorikawa"
+  }
+ ],
+ "related": [
+  {
+   "id": "ocg:boltail-dragon",
+   "relation": "adapted",
+   "evidence": [
+    "art"
+   ],
+   "differs": [
+    "name",
+    "text",
+    "cost",
+    "power"
+   ],
+   "verified": false
+  }
+ ],
+ "tags": [],
+ "images": [
+  {
+   "kind": "official-en",
+   "lang": "en",
+   "source": "Kaijudo Wiki",
+   "host": "kaijudo.fandom.com",
+   "url": "https://static.wikia.nocookie.net/kaijudo/images/2/21/Bolt-Tail_Dragon_%283RIS%29.png/revision/latest",
+   "file": "Bolt-Tail Dragon (3RIS).png",
+   "width": 308,
+   "height": 430,
+   "rights": "third-party, linked",
+   "printing": "rise-of-the-duel-masters-106",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Kaijudo Wiki",
+    "frame": "creature"
+   },
+   "orientation": "portrait"
+  }
+ ],
+ "source": {
+  "url": "https://kaijudo.fandom.com/wiki/Bolt-Tail_Dragon",
+  "revid": 17873,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26"
+ },
+ "aliases": [
+  {
+   "value": "Bolt-Tail",
+   "lang": "en",
+   "kind": "short"
+  }
+ ],
+ "frame_classification": {
+  "status": "draft",
+  "method": "card-type-and-printing-date-v1",
+  "types": [
+   "creature"
+  ],
+  "printings": {
+   "the-dojo-edition-034": "creature",
+   "rise-of-the-duel-masters-106": "creature"
+  }
+ },
+ "layout": "portrait",
+ "layout_basis": "image",
+ "face": {
+  "img": {
+   "kind": "official-en",
+   "lang": "en",
+   "source": "Kaijudo Wiki",
+   "host": "kaijudo.fandom.com",
+   "url": "https://static.wikia.nocookie.net/kaijudo/images/2/21/Bolt-Tail_Dragon_%283RIS%29.png/revision/latest",
+   "file": "Bolt-Tail Dragon (3RIS).png",
+   "width": 308,
+   "height": 430,
+   "rights": "third-party, linked",
+   "printing": "rise-of-the-duel-masters-106",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Kaijudo Wiki",
+    "frame": "creature"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "official-en",
+   "lang": "en",
+   "source": "Kaijudo Wiki",
+   "host": "kaijudo.fandom.com",
+   "url": "https://static.wikia.nocookie.net/kaijudo/images/2/21/Bolt-Tail_Dragon_%283RIS%29.png/revision/latest",
+   "file": "Bolt-Tail Dragon (3RIS).png",
+   "width": 308,
+   "height": 430,
+   "rights": "third-party, linked",
+   "printing": "rise-of-the-duel-masters-106",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Kaijudo Wiki",
+    "frame": "creature"
+   },
+   "orientation": "portrait"
+  },
+  "ja": null,
+  "rarity": "Rare",
+  "foil": "none",
+  "lazy": false,
+  "printing": "rise-of-the-duel-masters-106",
+  "jaPrinting": null
+ }
+}

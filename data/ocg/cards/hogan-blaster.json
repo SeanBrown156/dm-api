@@ -1,0 +1,1966 @@
+{
+ "id": "ocg:hogan-blaster",
+ "game": "ocg",
+ "faces": [
+  {
+   "name": {
+    "ja": {
+     "value": "ホーガン・ブラスター",
+     "status": "official"
+    },
+    "en": {
+     "value": "Hogan Blaster",
+     "status": "community"
+    }
+   },
+   "reading": "Hōgan Burasutā",
+   "type": "Spell",
+   "civilizations": [
+    "Water"
+   ],
+   "cost": 5,
+   "power": null,
+   "mana": 1,
+   "races": [],
+   "keywords": [
+    "Shield Trigger"
+   ],
+   "text": {
+    "ja": {
+     "value": "S・トリガー (この呪文をシールドゾーンから手札に加える時、コストを支払わずにすぐ唱えてもよい)\n\n■ 自分の山札をシャッフルし、上から1枚目をすべてのプレイヤーに見せる。そのカードがクリーチャーであれば、バトルゾーンに出してもよい。呪文であれば、コストを支払わずに唱えてもよい。",
+     "status": "official"
+    },
+    "en": {
+     "value": "Shield trigger (When this spell is put into your hand from your shield zone, you may cast it immediately for no cost.)\n\n■ Shuffle your deck, then reveal the top card of your deck. If that card is a creature, you may put it into the battle zone. If that card is a spell, you may cast it for no cost.",
+     "status": "community"
+    }
+   }
+  }
+ ],
+ "printings": [
+  {
+   "id": "dm-39-026",
+   "game": "ocg",
+   "card": "ocg:hogan-blaster",
+   "set": "dm-39",
+   "lang": "ja",
+   "rarity": "Uncommon",
+   "artist": "hideki ishikawa",
+   "flavor": {},
+   "number": "26/55",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DM-39/DM39-026-English.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DM-39/DM39-026-English.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DM-39/DM39-026-English.webp",
+     "width": 1490,
+     "height": 2080,
+     "rights": "third-party, hosted",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "embeddable": true,
+     "printing": "dm-39-026",
+     "art_crop": {
+      "box": [
+       0.135,
+       0.29,
+       0.72,
+       0.3
+      ],
+      "focal_point": [
+       0.495,
+       0.44
+      ],
+      "status": "default",
+      "source": "Wolfvane (English proxies)",
+      "frame": "old-spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/DM-39/Hogan-Blaster.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/DM-39/Hogan-Blaster.webp",
+     "width": 745,
+     "height": 1009,
+     "rights": "third-party, hosted",
+     "source": "Raz (English proxies, MakePlayingCards upscale by spectralpumpkin12)",
+     "credit": "Raz (English proxies, MakePlayingCards upscale by spectralpumpkin12)",
+     "embeddable": true,
+     "printing": "dm-39-026",
+     "path": "DM-39/Hogan Blaster.png",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Raz (English proxies, MakePlayingCards upscale by spectralpumpkin12)",
+      "frame": "old-spell"
+     },
+     "trim": [
+      0.04505,
+      0.03128,
+      0.91392,
+      0.93743
+     ],
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm39-026.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm39-026.jpg",
+     "id": "dm39-026",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.12,
+       0.27012128,
+       0.77076923,
+       0.33958104
+      ],
+      "focal_point": [
+       0.50538461,
+       0.4399118
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "old-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dm39/dm39-026.webp",
+     "id": "dm39-026",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "old-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/1/19/Dm39-26.jpg/revision/latest",
+     "file": "dm39-26.jpg",
+     "width": 650,
+     "height": 909,
+     "rights": "third-party, linked",
+     "printing": "dm-39-026",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "old-spell"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "U",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dm39-026",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DM-39/DM39-026-English.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DM-39/DM39-026-English.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DM-39/DM39-026-English.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "width": 1490,
+     "height": 2080
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm39-026.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm39-026.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "hideki-ishikawa"
+  },
+  {
+   "id": "dmx-12-a17",
+   "game": "ocg",
+   "card": "ocg:hogan-blaster",
+   "set": "dmx-12",
+   "lang": "ja",
+   "rarity": "Uncommon",
+   "artist": "Shigenobu Matsumoto",
+   "flavor": {},
+   "number": "a17/38",
+   "variant": null,
+   "images": [
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmx12a-017.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmx12a-017.jpg",
+     "id": "dmx12a-017",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.12,
+       0.23017621,
+       0.82,
+       0.37004405
+      ],
+      "focal_point": [
+       0.53,
+       0.41519823
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "round-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmx12a/dmx12a-017.webp",
+     "id": "dmx12a-017",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "round-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/7/7f/Dmx12a-17.jpg/revision/latest",
+     "file": "dmx12a-17.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dmx-12-a17",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "round-spell"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "U",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmx12a-017",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": null,
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmx12a-017.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmx12a-017.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "shigenobu-matsumoto"
+  },
+  {
+   "id": "dmx-16-034",
+   "game": "ocg",
+   "card": "ocg:hogan-blaster",
+   "set": "dmx-16",
+   "lang": "ja",
+   "rarity": "Uncommon",
+   "artist": "Hatapug",
+   "flavor": {},
+   "number": "34/84",
+   "variant": null,
+   "images": [
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmx16-034.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmx16-034.jpg",
+     "id": "dmx16-034",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.12,
+       0.23017621,
+       0.82,
+       0.37004405
+      ],
+      "focal_point": [
+       0.53,
+       0.41519823
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "round-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmx16/dmx16-034.webp",
+     "id": "dmx16-034",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "round-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/3/3c/Dmx16-34.jpg/revision/latest",
+     "file": "dmx16-34.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dmx-16-034",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "round-spell"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "U",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmx16-034",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": null,
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmx16-034.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmx16-034.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "hatapug"
+  },
+  {
+   "id": "dmx-21-067",
+   "game": "ocg",
+   "card": "ocg:hogan-blaster",
+   "set": "dmx-21",
+   "lang": "ja",
+   "rarity": "Uncommon",
+   "artist": "イノオカ",
+   "flavor": {},
+   "number": "67/70",
+   "variant": null,
+   "images": [
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmx21-067.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmx21-067.jpg",
+     "id": "dmx21-067",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.12,
+       0.23017621,
+       0.82,
+       0.37004405
+      ],
+      "focal_point": [
+       0.53,
+       0.41519823
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "round-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmx21/dmx21-067.webp",
+     "id": "dmx21-067",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "round-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/b/b7/Dmx21-67.jpg/revision/latest",
+     "file": "dmx21-67.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dmx-21-067",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "round-spell"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "U",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmx21-067",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": null,
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmx21-067.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmx21-067.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "inooka"
+  },
+  {
+   "id": "dmex-01-g6",
+   "game": "ocg",
+   "card": "ocg:hogan-blaster",
+   "set": "dmex-01",
+   "lang": "ja",
+   "rarity": "Uncommon",
+   "artist": "hideki ishikawa",
+   "flavor": {},
+   "number": "G6/G10",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/227-DMEX-01-Duel-Masters-Golden-Best/Dmex1-g6.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/227-DMEX-01-Duel-Masters-Golden-Best/Dmex1-g6.webp",
+     "width": 745,
+     "height": 1061,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dmex-01-g6",
+     "path": "227 DMEX-01 Duel Masters - Golden Best/Dmex1-g6.png",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.22958694,
+       0.86040268,
+       0.36023055
+      ],
+      "focal_point": [
+       0.5,
+       0.40970221
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "modern-spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmex01-g06.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmex01-g06.jpg",
+     "id": "dmex01-g06",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.07076923,
+       0.23017621,
+       0.86,
+       0.36013216
+      ],
+      "focal_point": [
+       0.50076923,
+       0.41024229
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "modern-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmex01/dmex01-g06.webp",
+     "id": "dmex01-g06",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "modern-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/9/98/Dmex1-g6.jpg/revision/latest",
+     "file": "Dmex1-g6.jpg",
+     "width": 389,
+     "height": 554,
+     "rights": "third-party, linked",
+     "printing": "dmex-01-g6",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "modern-spell"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "U",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmex01-g06",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/227-DMEX-01-Duel-Masters-Golden-Best/Dmex1-g6.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/227-DMEX-01-Duel-Masters-Golden-Best/Dmex1-g6.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "width": 745,
+     "height": 1061
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmex01-g06.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmex01-g06.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "hideki-ishikawa"
+  },
+  {
+   "id": "dmex-15-083",
+   "game": "ocg",
+   "card": "ocg:hogan-blaster",
+   "set": "dmex-15",
+   "lang": "ja",
+   "rarity": "Uncommon",
+   "artist": "hideki ishikawa",
+   "flavor": {
+    "ja": {
+     "value": "ガルドの「T」トトの刺客、クレオバトラーから勝舞を守るためれく太が戦う中……勝舞は父である勝利のカードを使いとんでもないデッキをくみ上げていた……",
+     "status": "official"
+    },
+    "en": {
+     "value": "\"While Rekuta fights to protect Shobu from GARDE's 'T' Thoth's assassin, Cleobutler... Shobu is using his father Shori's cards, to build an incredible deck...\" —Duel Masters: Fighting Edge Volume 5",
+     "status": "community"
+    }
+   },
+   "number": "83/100",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/312-DMEX-15-20th-Anniversary-Huge-Thanks-Memorial-Pack-The-Chapter-of-The-Souls-The-BEST-of-Great-Scenes/Dmex15b-83.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/312-DMEX-15-20th-Anniversary-Huge-Thanks-Memorial-Pack-The-Chapter-of-The-Souls-The-BEST-of-Great-Scenes/Dmex15b-83.webp",
+     "width": 745,
+     "height": 1040,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dmex-15-083",
+     "path": "312 DMEX-15 20th Anniversary Huge Thanks Memorial Pack - The Chapter of The Souls The BEST of Great Scenes/Dmex15b-83.png",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.22958694,
+       0.86040268,
+       0.36023055
+      ],
+      "focal_point": [
+       0.5,
+       0.40970221
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "modern-spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmex15-b083.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmex15-b083.jpg",
+     "id": "dmex15-b083",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.07076923,
+       0.23017621,
+       0.86,
+       0.36013216
+      ],
+      "focal_point": [
+       0.50076923,
+       0.41024229
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "modern-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmex15/dmex15-b083.webp",
+     "id": "dmex15-b083",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "modern-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/b/b8/Dmex15b-83.jpg/revision/latest",
+     "file": "dmex15b-83.jpg",
+     "width": 650,
+     "height": 907,
+     "rights": "third-party, linked",
+     "printing": "dmex-15-083",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "modern-spell"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "U",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmex15-b083",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/312-DMEX-15-20th-Anniversary-Huge-Thanks-Memorial-Pack-The-Chapter-of-The-Souls-The-BEST-of-Great-Scenes/Dmex15b-83.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/312-DMEX-15-20th-Anniversary-Huge-Thanks-Memorial-Pack-The-Chapter-of-The-Souls-The-BEST-of-Great-Scenes/Dmex15b-83.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "width": 745,
+     "height": 1040
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmex15-b083.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmex15-b083.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "hideki-ishikawa"
+  },
+  {
+   "id": "dmbd-18-012",
+   "game": "ocg",
+   "card": "ocg:hogan-blaster",
+   "set": "dmbd-18",
+   "lang": "ja",
+   "rarity": "Uncommon",
+   "artist": "hideki ishikawa",
+   "flavor": {
+    "ja": {
+     "value": "「神歌」によって呼び出された暴竜たち。その未知なる存在に、力では劣らない五大龍神も不意をつかれ、封じられてしまったのだった。",
+     "status": "official"
+    },
+    "en": {
+     "value": "The rampaging dragons summoned by the \"Divine Song\". Even the Five Great Dragon Gods, whose power wasn't inferior, were caught off guard and sealed by these unknown beings.",
+     "status": "community"
+    }
+   },
+   "number": "12/14",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/326-DMBD-18-Legend-Super-Deck-The-Storm-of-Divine-Songs/Dmbd18-12.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/326-DMBD-18-Legend-Super-Deck-The-Storm-of-Divine-Songs/Dmbd18-12.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dmbd-18-012",
+     "path": "326 DMBD-18 Legend Super Deck - The Storm of Divine Songs/Dmbd18-12.png",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.22958694,
+       0.86040268,
+       0.36023055
+      ],
+      "focal_point": [
+       0.5,
+       0.40970221
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "modern-spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmbd18-012.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmbd18-012.jpg",
+     "id": "dmbd18-012",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.07076923,
+       0.23017621,
+       0.86,
+       0.36013216
+      ],
+      "focal_point": [
+       0.50076923,
+       0.41024229
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "modern-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmbd18/dmbd18-012.webp",
+     "id": "dmbd18-012",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "modern-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/a/a8/Dmbd18-12.jpg/revision/latest",
+     "file": "Dmbd18-12.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dmbd-18-012",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "modern-spell"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "U",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmbd18-012",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/326-DMBD-18-Legend-Super-Deck-The-Storm-of-Divine-Songs/Dmbd18-12.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/326-DMBD-18-Legend-Super-Deck-The-Storm-of-Divine-Songs/Dmbd18-12.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "width": 745,
+     "height": 1041
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmbd18-012.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmbd18-012.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "hideki-ishikawa"
+  },
+  {
+   "id": "dm26-ex5-dp20",
+   "game": "ocg",
+   "card": "ocg:hogan-blaster",
+   "set": "dm26-ex5",
+   "lang": "ja",
+   "rarity": "Uncommon",
+   "artist": "hideki ishikawa",
+   "flavor": {
+    "ja": {
+     "value": "これは神代の時代より演算されたシークエンス。  — キリコ",
+     "status": "official",
+     "source": {
+      "url": "https://dm.takaratomy.co.jp/card/detail/?id=dm26ex5-DP020",
+      "licence": "Publisher reference; official Japanese flavour text",
+      "retrieved": "2026-11-16",
+      "credit": "Takara Tomy card page (official Japanese flavour)"
+     }
+    },
+    "en": {
+     "value": "\"This is a sequence calculated since the age of the gods.\" — Kiriko",
+     "status": "duelsurfer",
+     "source": {
+      "url": "https://dm.takaratomy.co.jp/card/detail/?id=dm26ex5-DP020",
+      "licence": "Duel Surfer translation of the official Japanese",
+      "retrieved": "2026-11-16",
+      "credit": "Duel Surfer translation"
+     }
+    }
+   },
+   "number": "DP20/DP40",
+   "variant": null,
+   "images": [
+    {
+     "kind": "generated-translation",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm26-ex5/full/dm26-ex5-dp20-9a2c4cec.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm26-ex5/thumb/dm26-ex5-dp20-9a2c4cec.webp",
+     "width": 1300,
+     "height": 1816,
+     "rights": "third-party, hosted",
+     "source": "Duel Surfer translation",
+     "credit": "Duel Surfer translation of the Takara Tomy card image; English text from DM API",
+     "embeddable": true,
+     "printing": "dm26-ex5-dp20",
+     "generated": {
+      "by": "duelsurfer-generated",
+      "method": "OCG face engine: Japanese text removed, English set from DM API; edited by hand",
+      "engine": "0.16",
+      "date": "2026-12-26",
+      "from": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm26ex5-DP020.jpg",
+      "decision": "0066",
+      "issue": 205,
+      "approvedBy": "Duel Surfer",
+      "text": [
+       {
+        "status": "community",
+        "sources": []
+       }
+      ],
+      "englishSource": [
+       "Duel Masters Wiki"
+      ],
+      "flavour": "our draft",
+      "aiPlate": false,
+      "rightsNote": "Card art belongs to Takara Tomy, Wizards of the Coast and Shogakukan. English lettering by Duel Surfer. Taken down on request."
+     },
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm26-ex5/tile/dm26-ex5-dp20-9a2c4cec.webp",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Surfer translation",
+      "frame": "modern-spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm26ex5-DP020.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm26ex5-DP020.jpg",
+     "id": "dm26ex5-DP020",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.07076923,
+       0.23017621,
+       0.86,
+       0.36013216
+      ],
+      "focal_point": [
+       0.50076923,
+       0.41024229
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "modern-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dm26ex5/dm26ex5-DP020.webp",
+     "id": "dm26ex5-DP020",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "modern-spell"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/0/08/Dm26ex5-dp20.jpg/revision/latest",
+     "file": "dm26ex5-dp20.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dm26-ex5-dp20",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "modern-spell"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "U",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dm26ex5-DP020",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm26-ex5/full/dm26-ex5-dp20-9a2c4cec.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm26-ex5/tile/dm26-ex5-dp20-9a2c4cec.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm26-ex5/thumb/dm26-ex5-dp20-9a2c4cec.webp",
+     "kind": "generated-translation",
+     "lang": "en",
+     "source": "Duel Surfer translation",
+     "credit": "Duel Surfer translation of the Takara Tomy card image; English text from DM API",
+     "width": 1300,
+     "height": 1816
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm26ex5-DP020.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm26ex5-DP020.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "hideki-ishikawa"
+  },
+  {
+   "id": "promotional-p111",
+   "game": "ocg",
+   "card": "ocg:hogan-blaster",
+   "set": "promotional",
+   "lang": "ja",
+   "rarity": "Uncommon",
+   "artist": "hideki ishikawa",
+   "flavor": {},
+   "number": "P111/Y23",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/331-Japanese-Promotional-Cards-Gallery-Year-21-25/Dm-p111-y23.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/331-Japanese-Promotional-Cards-Gallery-Year-21-25/Dm-p111-y23.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "promotional-p111",
+     "path": "331 Japanese Promotional Cards Gallery (Year 21-25)/Dm-p111-y23.png",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "unknown"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/promoy23-111.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/promoy23-111.jpg",
+     "id": "promoy23-111",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Takara Tomy",
+      "frame": "unknown"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/promoy23/promoy23-111.webp",
+     "id": "promoy23-111",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "unknown"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/7/7a/Dm-p111-y23.jpg/revision/latest",
+     "file": "Dm-p111-y23.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "promotional-p111",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "unknown"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "U",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=promoy23-111",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/331-Japanese-Promotional-Cards-Gallery-Year-21-25/Dm-p111-y23.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/331-Japanese-Promotional-Cards-Gallery-Year-21-25/Dm-p111-y23.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "width": 745,
+     "height": 1041
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/promoy23-111.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/promoy23-111.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "hideki-ishikawa"
+  }
+ ],
+ "related": [
+  {
+   "id": "plays:hogan-blaster",
+   "relation": "same-card",
+   "differs": [
+    "text",
+    "cost"
+   ],
+   "verified": true,
+   "check": {
+    "method": "read against the official Japanese",
+    "date": "2026-11-12"
+   },
+   "source": {
+    "url": "https://dm.takaratomy.co.jp/card/detail/?id=dm26ex5-DP020",
+    "licence": "Publisher reference; card facts only; no redistribution licence asserted",
+    "retrieved": "2026-11-12",
+    "credit": "Takara Tomy / Wizards of the Coast"
+   }
+  }
+ ],
+ "tags": [
+  "OCG",
+  "OCG Only",
+  "For No Cost"
+ ],
+ "images": [
+  {
+   "kind": "official-scan",
+   "lang": "ja",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/0/08/Dm26ex5-dp20.jpg/revision/latest",
+   "file": "dm26ex5-dp20.jpg",
+   "width": 650,
+   "height": 908,
+   "rights": "third-party, linked",
+   "printing": "dm26-ex5-dp20",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Masters Wiki",
+    "frame": "modern-spell"
+   },
+   "orientation": "portrait"
+  },
+  {
+   "kind": "artwork",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/0/02/Hogan_Blaster_artwork.jpg/revision/latest",
+   "file": "Hogan Blaster artwork.jpg",
+   "width": 800,
+   "height": 674,
+   "rights": "third-party, linked",
+   "credit": "Artwork by hideki ishikawa",
+   "art_crop": {
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "focal_point": [
+     0.5,
+     0.5
+    ],
+    "status": "artwork",
+    "source": "Duel Masters Wiki",
+    "frame": "artwork"
+   },
+   "orientation": "landscape"
+  },
+  {
+   "kind": "artwork",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/a/aa/Hogan_Blaster_ultra_golden_card_artwork.jpg/revision/latest",
+   "file": "Hogan Blaster ultra golden card artwork.jpg",
+   "width": 1030,
+   "height": 1500,
+   "rights": "third-party, linked",
+   "credit": "Artwork by hideki ishikawa",
+   "art_crop": {
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "focal_point": [
+     0.5,
+     0.5
+    ],
+    "status": "artwork",
+    "source": "Duel Masters Wiki",
+    "frame": "artwork"
+   },
+   "orientation": "portrait"
+  },
+  {
+   "kind": "artwork",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/4/4d/Hogan_Blaster_DMBD-18_artwork.jpg/revision/latest",
+   "file": "Hogan Blaster DMBD-18 artwork.jpg",
+   "width": 1404,
+   "height": 1243,
+   "rights": "third-party, linked",
+   "credit": "Artwork by Hatapug",
+   "art_crop": {
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "focal_point": [
+     0.5,
+     0.5
+    ],
+    "status": "artwork",
+    "source": "Duel Masters Wiki",
+    "frame": "artwork"
+   },
+   "orientation": "landscape"
+  },
+  {
+   "kind": "artwork",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/9/93/Hogan_Blaster_promotional_artwork.jpg/revision/latest",
+   "file": "Hogan Blaster promotional artwork.jpg",
+   "width": 1171,
+   "height": 1630,
+   "rights": "third-party, linked",
+   "credit": "Artwork by Hatapug",
+   "art_crop": {
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "focal_point": [
+     0.5,
+     0.5
+    ],
+    "status": "artwork",
+    "source": "Duel Masters Wiki",
+    "frame": "artwork"
+   },
+   "orientation": "portrait"
+  }
+ ],
+ "source": {
+  "url": "https://duelmasters.fandom.com/wiki/Hogan_Blaster",
+  "revid": 715387,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26"
+ },
+ "frame_classification": {
+  "status": "draft",
+  "method": "card-type-and-printing-date-v1",
+  "types": [
+   "modern-spell",
+   "old-spell",
+   "round-spell",
+   "unknown"
+  ],
+  "printings": {
+   "dm-39-026": "old-spell",
+   "dmx-12-a17": "round-spell",
+   "dmx-16-034": "round-spell",
+   "dmx-21-067": "round-spell",
+   "dmex-01-g6": "modern-spell",
+   "dmex-15-083": "modern-spell",
+   "dmbd-18-012": "modern-spell",
+   "dm26-ex5-dp20": "modern-spell",
+   "promotional-p111": "unknown"
+  }
+ },
+ "layout": "portrait",
+ "layout_basis": "image",
+ "face": {
+  "img": {
+   "kind": "generated-translation",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm26-ex5/full/dm26-ex5-dp20-9a2c4cec.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm26-ex5/thumb/dm26-ex5-dp20-9a2c4cec.webp",
+   "width": 1300,
+   "height": 1816,
+   "rights": "third-party, hosted",
+   "source": "Duel Surfer translation",
+   "credit": "Duel Surfer translation of the Takara Tomy card image; English text from DM API",
+   "embeddable": true,
+   "printing": "dm26-ex5-dp20",
+   "generated": {
+    "by": "duelsurfer-generated",
+    "method": "OCG face engine: Japanese text removed, English set from DM API; edited by hand",
+    "engine": "0.16",
+    "date": "2026-12-26",
+    "from": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm26ex5-DP020.jpg",
+    "decision": "0066",
+    "issue": 205,
+    "approvedBy": "Duel Surfer",
+    "text": [
+     {
+      "status": "community",
+      "sources": []
+     }
+    ],
+    "englishSource": [
+     "Duel Masters Wiki"
+    ],
+    "flavour": "our draft",
+    "aiPlate": false,
+    "rightsNote": "Card art belongs to Takara Tomy, Wizards of the Coast and Shogakukan. English lettering by Duel Surfer. Taken down on request."
+   },
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm26-ex5/tile/dm26-ex5-dp20-9a2c4cec.webp",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Surfer translation",
+    "frame": "modern-spell"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "generated-translation",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm26-ex5/full/dm26-ex5-dp20-9a2c4cec.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm26-ex5/thumb/dm26-ex5-dp20-9a2c4cec.webp",
+   "width": 1300,
+   "height": 1816,
+   "rights": "third-party, hosted",
+   "source": "Duel Surfer translation",
+   "credit": "Duel Surfer translation of the Takara Tomy card image; English text from DM API",
+   "embeddable": true,
+   "printing": "dm26-ex5-dp20",
+   "generated": {
+    "by": "duelsurfer-generated",
+    "method": "OCG face engine: Japanese text removed, English set from DM API; edited by hand",
+    "engine": "0.16",
+    "date": "2026-12-26",
+    "from": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm26ex5-DP020.jpg",
+    "decision": "0066",
+    "issue": 205,
+    "approvedBy": "Duel Surfer",
+    "text": [
+     {
+      "status": "community",
+      "sources": []
+     }
+    ],
+    "englishSource": [
+     "Duel Masters Wiki"
+    ],
+    "flavour": "our draft",
+    "aiPlate": false,
+    "rightsNote": "Card art belongs to Takara Tomy, Wizards of the Coast and Shogakukan. English lettering by Duel Surfer. Taken down on request."
+   },
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm26-ex5/tile/dm26-ex5-dp20-9a2c4cec.webp",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Surfer translation",
+    "frame": "modern-spell"
+   },
+   "orientation": "portrait"
+  },
+  "ja": {
+   "kind": "official-scan",
+   "lang": "ja",
+   "host": "dm.takaratomy.co.jp",
+   "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm26ex5-DP020.jpg",
+   "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm26ex5-DP020.jpg",
+   "id": "dm26ex5-DP020",
+   "source": "Takara Tomy",
+   "credit": "Takara Tomy",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": [
+     0.07076923,
+     0.23017621,
+     0.86,
+     0.36013216
+    ],
+    "focal_point": [
+     0.50076923,
+     0.41024229
+    ],
+    "status": "default",
+    "source": "Takara Tomy",
+    "frame": "modern-spell"
+   }
+  },
+  "rarity": "Uncommon",
+  "foil": "none",
+  "lazy": false,
+  "printing": "dm26-ex5-dp20",
+  "jaPrinting": "dm26-ex5-dp20"
+ },
+ "rulings": [
+  {
+   "id": "47359",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/47359/",
+   "date": "2025-09-19",
+   "verdict": null,
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "You cast the spell and resolve its effect as normal, since 《Capital Faerie》 does not stop casting from the deck; afterward the spell cannot go to the graveyard and stays face down on top of the deck.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "相手の《試算の妖精》がバトルゾーンにいる状況です。\n自分が《ホーガン・ブラスター》を唱えて、表向きにしたのが呪文のカードだった場合、処理はどうなりますか？",
+    "en": {
+     "value": "The opponent's 《Capital Faerie》 is in the battle zone. If I cast 《Hogan Blaster》 and the card I turn face up is a spell, how is this resolved?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "《試算の妖精》がいても山札から呪文は唱えられるので、通常通り呪文の効果を解決します。\n解決後、唱えた呪文は墓地に置けないので、山札の上に裏向きでとどまります。",
+    "en": {
+     "value": "Even with 《Capital Faerie》 present, a spell can be cast from the deck, so you resolve that spell's effect as normal.\nAfter it resolves, the cast spell cannot be put into the graveyard, so it stays face down on top of the deck.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:capital-faerie",
+    "ocg:positron-sign"
+   ]
+  },
+  {
+   "id": "43078",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/43078/",
+   "date": "2023-04-21",
+   "verdict": "yes",
+   "role": "similar",
+   "answer_short": {
+    "value": "Yes. The spell becomes pending as soon as it is cast, which empties your deck before its effect resolves, so you lose the game.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "自分の山札が残り１枚の状況です。\n自分の《アクア・スペルブルー / インビンシブル・オーラ》の「出た時」の能力で、山札から《der'Zen Mondo / ♪必殺で つわものどもが 夢の跡》の呪文側を唱えた場合、自分はゲームに負けますか？",
+    "en": {
+     "value": "My deck has only 1 card left. If my 《Aqua Spellblue / Invincible Aura》's \"when put into the battle zone\" ability casts the spell side of 《der'Zen Mondo / ♪ With a Signature Move, Strongest are the Traces of a Dream》 from my deck, do I lose the game?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "はい、ゲームに負けます。呪文を唱える時点でその呪文は保留状態になります。効果を解決する前に山札が０になり、ゲームに負けます。\n（総合ルール　409.1b　409.1c　703.4b）",
+    "en": {
+     "value": "Yes, you lose the game. At the point when the spell is cast, that spell is put into a pending state. Before its effect is resolved, your deck becomes 0 cards, and you lose the game.\n(Comprehensive Rules 409.1b, 409.1c, 703.4b)",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:aqua-spellblue-invincible-aura",
+    "ocg:der-zen-mondo-with-a-signature-move-strongest-are-the-traces-of-a-dream",
+    "ocg:super-spell-great-blue-the-blue-tide"
+   ]
+  },
+  {
+   "id": "40893",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/40893/",
+   "date": "2022-02-18",
+   "verdict": "no",
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": 0,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "No. The creature does not retain the \"Master Bad Action Dynamite\" information after it becomes 《Bad Brand》.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "相手は《“罰怒“ブランド》を「マスターB・A・D」で召喚し、自分を攻撃しました。自分は「S・トリガー」で《ホーガン・ブラスター》を唱えて《アカシック・パラレル》を山札から出しました。「出た時」の能力でその《“罰怒“ブランド》を選んだ場合、そのターンの終わりに自分は自分のクリーチャーを１体破壊する必要がありますか？",
+    "en": {
+     "value": "My opponent summoned 《Bad Brand》 with \"Master Bad Action Dynamite\" and attacked me. I cast 《Hogan Blaster》 with \"Shield Trigger\" and put 《Akashic Parallel》 onto the battlefield from my deck. If I choose that 《Bad Brand》 with its \"when put into the battle zone\" ability, do I have to destroy one of my creatures at the end of that turn?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "いいえ、破壊しません。《“罰怒“ブランド》になっても、「マスターB・A・D」の情報は持ちません。",
+    "en": {
+     "value": "No, you do not destroy one. Even if it becomes 《Bad Brand》, it does not retain the information of \"Master Bad Action Dynamite\".",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:bad-brand",
+    "ocg:akashic-parallel",
+    "ocg:memotta-mysterious-being"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《アカシック・パラレル》",
+     "url": "https://dmwiki.net/%E3%80%8A%E3%82%A2%E3%82%AB%E3%82%B7%E3%83%83%E3%82%AF%E3%83%BB%E3%83%91%E3%83%A9%E3%83%AC%E3%83%AB%E3%80%8B",
+     "by": "citation"
+    }
+   ]
+  },
+  {
+   "id": "40891",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/40891/",
+   "date": "2022-02-18",
+   "verdict": "no",
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": 0,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "No. 《Akashic Parallel》 is not affected by abilities or effects that were given to the chosen creature.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "相手は《鎧亜の咆哮キリュー・ジルヴェス》を召喚し、そのターンに自分を攻撃しました。自分は「S・トリガー」で《ホーガン・ブラスター》を唱えて《アカシック・パラレル》を出しました。「出た時」の能力でその《鎧亜の咆哮キリュー・ジルヴェス》を選びましたが、《アカシック・パラレル》は《鎧亜の咆哮キリュー・ジルヴェス》の「出た時」の能力にある「スピードアタッカー」や「スレイヤー」を得ますか？",
+    "en": {
+     "value": "The opponent summoned 《Kiryu Jilves, Gaia's Roar》 and attacked me with it that turn. I cast 《Hogan Blaster》 with \"Shield Trigger\" and put out 《Akashic Parallel》. With its \"when put into the battle zone\" ability, I chose that 《Kiryu Jilves, Gaia's Roar》. Does 《Akashic Parallel》 gain \"Speed Attacker\" and \"Slayer\" from the \"when put into the battle zone\" ability of 《Kiryu Jilves, Gaia's Roar》?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "いいえ、得ません。《アカシック・パラレル》は選んだクリーチャーに与えられていた能力や効果の影響を受けません。",
+    "en": {
+     "value": "No, it does not. 《Akashic Parallel》 is not affected by abilities or effects that were given to the chosen creature.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:kiryu-jilves-gaia-s-roar",
+    "ocg:akashic-parallel",
+    "ocg:memotta-mysterious-being"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《アカシック・パラレル》",
+     "url": "https://dmwiki.net/%E3%80%8A%E3%82%A2%E3%82%AB%E3%82%B7%E3%83%83%E3%82%AF%E3%83%BB%E3%83%91%E3%83%A9%E3%83%AC%E3%83%AB%E3%80%8B",
+     "by": "citation"
+    }
+   ]
+  },
+  {
+   "id": "40537",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/40537/",
+   "date": "2021-11-19",
+   "verdict": "yes",
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "Yes. The static ability of 《Duema Ogre! Kikuchi, Assistant Instructor》 only functions while it is in the battle zone, so it does not prevent this.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "《ホーガン・ブラスター》の効果で《デュエマの鬼！キクチ師範代》自身を山札からバトルゾーンに出せますか？",
+    "en": {
+     "value": "Can the effect of 《Hogan Blaster》 put 《Duema Ogre! Kikuchi, Assistant Instructor》 itself from the deck onto the battle zone?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "はい、バトルゾーンに出せます。《デュエマの鬼！キクチ師範代》の常在型能力は、自身がバトルゾーンにある間にのみ機能します。",
+    "en": {
+     "value": "Yes, it can be put onto the battle zone. The static ability of 《Duema Ogre! Kikuchi, Assistant Instructor》 functions only while it is in the battle zone.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:duema-ogre-kikuchi-assistant-instructor",
+    "ocg:kareiko-karma-s-banned-technique"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《デュエマの鬼！キクチ師範代》",
+     "url": "https://dmwiki.net/%E3%80%8A%E3%83%87%E3%83%A5%E3%82%A8%E3%83%9E%E3%81%AE%E9%AC%BC%EF%BC%81%E3%82%AD%E3%82%AF%E3%83%81%E5%B8%AB%E7%AF%84%E4%BB%A3%E3%80%8B",
+     "by": "citation"
+    },
+    {
+     "source": "dmwiki",
+     "page": "《禁術のカルマ カレイコ》",
+     "url": "https://dmwiki.net/%E3%80%8A%E7%A6%81%E8%A1%93%E3%81%AE%E3%82%AB%E3%83%AB%E3%83%9E+%E3%82%AB%E3%83%AC%E3%82%A4%E3%82%B3%E3%80%8B",
+     "by": "citation"
+    }
+   ]
+  },
+  {
+   "id": "40177",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/40177/",
+   "date": "2021-09-24",
+   "verdict": "no",
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "No. Becoming Unattackable during an attack does not stop that attack, so it continues.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "相手のクリーチャーが自分を攻撃する時、自分の《Dの博才 サイバーダイス・ベガス》の「Dスイッチ」を使って、手札から《ホーガン・ブラスター》を唱えました。効果で《大樹王 ギガンディダノス》がバトルゾーンに出ましたが、相手の攻撃は中止されますか？",
+    "en": {
+     "value": "When an opponent's creature attacks me, I used the \"Denjara Switch\" of my 《Cyberdice Vegas, Gambling Expert of D》 to cast 《Hogan Blaster》 from my hand. 《Gigandydanos, Big Tree King》 came into the battle zone from the effect. Is the opponent's attack stopped?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "いいえ、中止されません。攻撃中に「攻撃されない」状態になっても、攻撃は継続されます。",
+    "en": {
+     "value": "No, it is not stopped. Even if a creature becomes \"Unattackable\" during an attack, the attack continues.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:cyberdice-vegas-gambling-expert-of-d",
+    "ocg:gigandydanos-big-tree-king"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《大樹王 ギガンディダノス》",
+     "url": "https://dmwiki.net/%E3%80%8A%E5%A4%A7%E6%A8%B9%E7%8E%8B+%E3%82%AE%E3%82%AC%E3%83%B3%E3%83%87%E3%82%A3%E3%83%80%E3%83%8E%E3%82%B9%E3%80%8B",
+     "by": "citation"
+    }
+   ]
+  },
+  {
+   "id": "39657",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/39657/",
+   "date": "2021-04-16",
+   "verdict": "no",
+   "role": "similar",
+   "answer_short": {
+    "value": "No. The top card of the deck can't be looked at while shuffling.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "自分の《斬龍電融 オロチリュウセイ》がバトルゾーンにいる状況です。自分は《クリスタル・メモリー》を使いました。山札から好きなカードを手札に加えた後にシャッフルをしますが、山札の一番上のカードを見ながらシャッフルできますか？",
+    "en": {
+     "value": "My 《Orochiryusei, Electrofused Blade Dragon》 is in the battle zone. I used 《Crystal Memory》. After adding any card from my deck to my hand, I shuffle my deck. Can I shuffle while looking at the top card of my deck?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "いいえ、できません。シャッフル中は山札の一番上のカードを見れません。",
+    "en": {
+     "value": "No, you can't. You can't look at the top card of your deck while shuffling.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:orochiryusei-electrofused-blade-dragon",
+    "ocg:crystal-memory"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《斬龍電融 オロチリュウセイ》",
+     "url": "https://dmwiki.net/%E3%80%8A%E6%96%AC%E9%BE%8D%E9%9B%BB%E8%9E%8D+%E3%82%AA%E3%83%AD%E3%83%81%E3%83%AA%E3%83%A5%E3%82%A6%E3%82%BB%E3%82%A4%E3%80%8B",
+     "by": "citation"
+    }
+   ]
+  },
+  {
+   "id": "39546",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/39546/",
+   "date": "2021-04-02",
+   "verdict": "yes",
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "Yes. The face-up creature can be put into the battle zone, and the cards under it become shields through its \"EX Life\" ability.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "《ホーガン・ブラスター》や《ミステリー・キューブ》を使い、表向きにした山札の一番上のカードが《聖魔連結王 バロディアス》のような「EXライフ」を持つクリーチャーだった場合、それをバトルゾーンに出せますか？",
+    "en": {
+     "value": "If you use 《Hogan Blaster》 or 《Mystery Cube》 and the top card of your deck that you turned face up is a creature with \"EX Life\", like 《Ballodeias, Holy Demon Concatenated King》, can you put it into the battle zone?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "はい、出せます。その場合、表向きにしたクリーチャーの下にあるカードを「EXライフ」の能力でシールド化します。",
+    "en": {
+     "value": "Yes, you can. In that case, the cards under the creature that was turned face up become shields through the \"EX Life\" ability.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:mystery-cube",
+    "ocg:ballodeias-holy-demon-concatenated-king"
+   ]
+  },
+  {
+   "id": "39305",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/39305/",
+   "date": "2021-02-05",
+   "verdict": "yes",
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "Yes, you decide which side of the twin-pact card to use after turning it face up.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "《ホーガン・ブラスター》の効果でツインパクトカードを表向きにした場合、どちらか好きな方を使えますか？",
+    "en": {
+     "value": "If a twin-pact card is turned face up by the effect of 《Hogan Blaster》, can you use whichever side you like?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "はい、表向きにしてからどちらを使うかを決めます。",
+    "en": {
+     "value": "Yes, after turning it face up, you decide which side to use.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": []
+  }
+ ]
+}

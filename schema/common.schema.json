@@ -1,0 +1,527 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://duelsurfer.com/schema/v1/common.schema.json",
+  "title": "Shared definitions",
+  "$defs": {
+    "faceImage": {
+      "description": "One face of a printing, as DM API decided it: the chosen image's address and credit. Clients render it as given and do not rank images themselves.",
+      "type": "object",
+      "required": [
+        "url",
+        "kind"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "tile": {
+          "type": "string",
+          "format": "uri",
+          "description": "About 745 px wide, for grids and tiles, when the host has one."
+        },
+        "thumb": {
+          "type": "string",
+          "format": "uri"
+        },
+        "kind": {
+          "type": "string"
+        },
+        "lang": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "source": {
+          "type": "string"
+        },
+        "credit": {
+          "type": "string"
+        },
+        "width": {
+          "type": "integer"
+        },
+        "height": {
+          "type": "integer"
+        }
+      }
+    },
+    "printingFace": {
+      "description": "A printing's face in each language: the first usable image of that language in the printing's images, which hold only the printing's own scans, best first. English is an official English scan of this printing, else Duel Surfer's translation of it, else Wolfvane's card, else Lazy's scan of it; null means the printing has no English and shows Japanese only. Japanese is Takara Tomy's scan, else GeekStack's.",
+      "type": "object",
+      "required": [
+        "en",
+        "ja"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "en": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/faceImage"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "ja": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/faceImage"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    },
+    "game": {
+      "description": "Which game a record belongs to. The same card can differ between games, so every record is scoped to one.",
+      "enum": [
+        "ocg",
+        "tcg",
+        "kaijudo",
+        "plays"
+      ]
+    },
+    "lang": {
+      "description": "BCP 47 language tag: ja, en, de, it, fr, es, es-MX, pt, zh-HK; ja-Latn for romanised readings.",
+      "type": "string",
+      "pattern": "^[a-z]{2,3}(-[A-Za-z0-9]{2,8})*$"
+    },
+    "status": {
+      "description": "official: printed by the publisher. community: a fan or wiki translation. duelsurfer: Duel Surfer's own translation, shown as real until the wiki or an official English replaces it. draft: unreviewed (e.g. machine output). unknown: not yet established.",
+      "enum": [
+        "official",
+        "community",
+        "duelsurfer",
+        "draft",
+        "unknown"
+      ]
+    },
+    "localized": {
+      "description": "One value per language. Japanese and English are separate entries, each with its own status and, where it differs from the record's source, its own source.",
+      "type": "object",
+      "propertyNames": {
+        "$ref": "#/$defs/lang"
+      },
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "value",
+          "status"
+        ],
+        "properties": {
+          "value": {
+            "type": "string",
+            "minLength": 1
+          },
+          "status": {
+            "$ref": "#/$defs/status"
+          },
+          "source": {
+            "$ref": "#/$defs/source"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "source": {
+      "description": "Where a record or value came from, so it can be credited and re-checked.",
+      "type": "object",
+      "required": [
+        "url",
+        "licence",
+        "retrieved"
+      ],
+      "properties": {
+        "url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "revid": {
+          "description": "Wiki revision id at import time; lets the importer tell whether the page has changed.",
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "licence": {
+          "description": "Licence of the text taken from this source (e.g. CC-BY-SA for Fandom wiki text). Images carry their rights separately.",
+          "type": "string"
+        },
+        "retrieved": {
+          "type": "string",
+          "format": "date"
+        },
+        "credit": {
+          "description": "Who to credit, when it isn't obvious from the URL.",
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "image": {
+      "description": "An image of the printing, best first in a printing's list. Most are links to other sites; a few are copies on our own bucket (rights: third-party, hosted). `rights` says what they are.",
+      "type": "object",
+      "required": [
+        "kind",
+        "host",
+        "url",
+        "rights"
+      ],
+      "properties": {
+        "kind": {
+          "enum": [
+            "official-scan",
+            "official-en",
+            "artwork",
+            "proxy",
+            "digital",
+            "render-recipe",
+            "en-layer",
+            "translated-scan",
+            "generated-translation"
+          ],
+          "description": "official-scan: a scan of a printed card in its own language. official-en: a scan of an official English printing. artwork: text-free art. proxy: a fan-made card. translated-scan: a scan of a Japanese printing with English text lettered on by someone else (Wolfvane's cards, Lazy's Duel Online scans). digital: a Play's card image. render-recipe / en-layer: our own English layer. generated-translation: our own English face of a Japanese printing, made from its Takara Tomy scan with the Japanese text removed and DM API's English set, labelled as Duel Surfer's translation and ranked below every real English scan."
+        },
+        "host": {
+          "type": "string"
+        },
+        "url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "file": {
+          "description": "The file name on the host's wiki, when there is one.",
+          "type": "string"
+        },
+        "width": {
+          "type": "integer"
+        },
+        "height": {
+          "type": "integer"
+        },
+        "rights": {
+          "enum": [
+            "third-party, linked",
+            "third-party, linked with permission",
+            "third-party, hosted",
+            "ours"
+          ],
+          "description": "third-party, hosted: someone else's image served from our own bucket (Lazy's scans on R2)."
+        },
+        "credit": {
+          "type": "string"
+        },
+        "card": {
+          "description": "The card the image shows when it's this card's version in another game: an English TCG card's scan leading an OCG printing (tcg:bolshack-dragon). `printing` is then that card's printing.",
+          "type": "string"
+        },
+        "printing": {
+          "description": "Id of the printing the image shows, when known.",
+          "type": "string"
+        },
+        "same_art": {
+          "description": "A borrowed English face (another card's or set's scan) accepted as this printing's own because its art matched the printing's Japanese scan. `printing` is then this printing.",
+          "const": true
+        },
+        "twin": {
+          "type": "string",
+          "description": "On an OCG printing, the English TCG printing this official scan is of: the same set code and number, the card linked same-card."
+        },
+        "borrowed_from": {
+          "description": "With same_art: the printing the borrowed scan was taken from, when it named one.",
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "lang": {
+          "description": "The card's language in the image: ja or en.",
+          "enum": [
+            "ja",
+            "en"
+          ]
+        },
+        "source": {
+          "description": "Whose image it is, by name (Duel Masters Wiki, Kaijudo Wiki, Duel Masters Play's Wiki, Takara Tomy, GeekStack, DM Arena, Shobu, TrackMyDM, Kaijudo Channel, Wolfvane (English proxies), Lazy (Duel Online English scans)).",
+          "type": "string"
+        },
+        "embeddable": {
+          "description": "true when the host serves it to other sites and scripts (the wikis' image server does not).",
+          "type": "boolean"
+        },
+        "tile": {
+          "description": "A mid-size copy (about 745 px wide) for grids and tiles, when the host has one; the full image stays for a card drawer or zoom.",
+          "type": "string",
+          "format": "uri"
+        },
+        "thumb": {
+          "description": "A smaller version, when the host has one.",
+          "type": "string",
+          "format": "uri"
+        },
+        "path": {
+          "description": "Where the image came from in its source's own files, when it was copied to our bucket (Lazy's folder path).",
+          "type": "string"
+        },
+        "sha1": {
+          "description": "SHA-1 of the source file, when the source lists one.",
+          "type": "string"
+        },
+        "face": {
+          "description": "Which side or state of the card the image shows, when it isn't the front (e.g. awakening for a psychic creature's awakened side).",
+          "type": "string"
+        },
+        "alternate": {
+          "description": "true for further images of the printing from the same source (alternate art, another file format, another face); the first one without it is the source's pick.",
+          "type": "boolean"
+        },
+        "id": {
+          "description": "The host's own id for the card image.",
+          "type": [
+            "string",
+            "integer"
+          ]
+        },
+        "art_crop": {
+          "$ref": "#/$defs/artCrop"
+        },
+        "trim": {
+          "$ref": "#/$defs/artBox",
+          "description": "Where the printed card sits in this image, [x,y,width,height] as fractions of the image: crop to it and every scan frames the card the same, the printed border the same width. Absent when the image is the card edge to edge. Measured by scripts/measure-card-borders.py into data/scan-trims.json."
+        },
+        "generated": {
+          "description": "Our own generated image, not a source's: a generated-translation face, or full art made by an image edit of the Takara Tomy scan with the card furniture removed, registered onto the printing. Labelled as our generated version; shown only where no real frameless illustration exists. data/games/ocg/generated-artwork.json.",
+          "type": "object",
+          "required": [
+            "by",
+            "method",
+            "date",
+            "from",
+            "decision"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "by": {
+              "const": "duelsurfer-generated"
+            },
+            "method": {
+              "type": "string"
+            },
+            "date": {
+              "type": "string"
+            },
+            "from": {
+              "description": "The scan it was made from; null when it was a scan Duel Surfer supplied with no recorded source (fromNote says which).",
+              "type": [
+                "string",
+                "null"
+              ],
+              "format": "uri"
+            },
+            "fromBy": {
+              "description": "Who published the scan it was made from.",
+              "type": "string"
+            },
+            "fromNote": {
+              "description": "Where the scan came from when there is no URL for it.",
+              "type": "string"
+            },
+            "original": {
+              "description": "The edit as it came back, before registration.",
+              "type": "string",
+              "format": "uri"
+            },
+            "originalSize": {
+              "type": "array",
+              "items": {
+                "type": "integer"
+              }
+            },
+            "decision": {
+              "type": "string"
+            },
+            "issue": {
+              "type": "integer"
+            },
+            "approvedBy": {
+              "type": "string"
+            },
+            "rightsNote": {
+              "type": "string"
+            },
+            "qa": {
+              "type": "object"
+            },
+            "engine": {
+              "description": "generated-translation: the face engine's version.",
+              "type": "string"
+            },
+            "text": {
+              "description": "generated-translation: each face's English text status (official, community, draft) and its source URLs.",
+              "type": "array",
+              "items": {
+                "type": "object"
+              }
+            },
+            "englishSource": {
+              "description": "generated-translation: whose English the face carries.",
+              "type": [
+                "array",
+                "null"
+              ],
+              "items": {
+                "type": "string"
+              }
+            },
+            "flavour": {
+              "description": "generated-translation: set when the flavour on the face is our own draft, not a source's.",
+              "type": "string"
+            },
+            "aiPlate": {
+              "description": "generated-translation: the face is set over a ChatGPT clean plate.",
+              "type": "boolean"
+            }
+          }
+        },
+        "orientation": {
+          "description": "The image's own shape from its width and height (the build adds it when both are known): landscape, portrait or square. For a card scan it is the printed orientation; artwork and Play's banners can differ from the card's layout.",
+          "enum": [
+            "landscape",
+            "portrait",
+            "square"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "artBox": {
+      "type": "array",
+      "prefixItems": [
+        {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        }
+      ],
+      "items": false,
+      "minItems": 4,
+      "maxItems": 4,
+      "description": "[x,y,width,height], fractions of the entire image; positive size, wholly inside image (build also checks geometry)."
+    },
+    "artFocalPoint": {
+      "type": "array",
+      "items": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "minItems": 2,
+      "maxItems": 2,
+      "description": "[x,y] in whole-image fractions; the crop helper clamps the viewport inside the art box."
+    },
+    "artCrop": {
+      "type": "object",
+      "required": [
+        "box",
+        "focal_point",
+        "status",
+        "source",
+        "frame"
+      ],
+      "properties": {
+        "box": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/artBox"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "focal_point": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/artFocalPoint"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "status": {
+          "enum": [
+            "measured",
+            "default",
+            "override",
+            "artwork",
+            "unresolved"
+          ]
+        },
+        "source": {
+          "type": "string"
+        },
+        "frame": {
+          "type": "string"
+        },
+        "note": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "unresolved"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "box": {
+                "type": "null"
+              },
+              "focal_point": {
+                "type": "null"
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "box": {
+                "$ref": "#/$defs/artBox"
+              },
+              "focal_point": {
+                "$ref": "#/$defs/artFocalPoint"
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,581 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://duelsurfer.com/schema/v1/set.schema.json",
+  "title": "Set",
+  "description": "A product: expansion, deck, reprint pack or promo series, in one game.",
+  "type": "object",
+  "required": [
+    "id",
+    "game",
+    "code",
+    "name",
+    "kind",
+    "source"
+  ],
+  "properties": {
+    "id": {
+      "description": "Lower-case product code, e.g. dm-39, dm25-sd1, or a slug of the title for products without one (Japanese characters kept, e.g. dmart極-1-…). Unique within a game.",
+      "type": "string",
+      "pattern": "^[\\p{Ll}\\p{Lo}\\p{N}+-]+$"
+    },
+    "game": {
+      "$ref": "common.schema.json#/$defs/game"
+    },
+    "code": {
+      "description": "Product code as printed, e.g. DM-39, DM25-SD1.",
+      "type": "string"
+    },
+    "name": {
+      "$ref": "common.schema.json#/$defs/localized"
+    },
+    "kind": {
+      "enum": [
+        "expansion",
+        "deck",
+        "reprint-pack",
+        "promo",
+        "other"
+      ]
+    },
+    "format": {
+      "description": "What the buyer gets, from explicit evidence only: booster (random packs), deck (a fixed deck), fixed-set (a fixed list of cards that is not a deck, e.g. DMART), bundle (several products or packs together), reward (in-game or campaign rewards), promo (a promotional series), unknown. Set by scripts/import-set-classification.mjs from the publisher's own product type or page, or data/set-classification-overrides.json; never derived from the set code, pack shape or card count. `kind` stays as it was.",
+      "enum": [
+        "booster",
+        "deck",
+        "fixed-set",
+        "bundle",
+        "reward",
+        "promo",
+        "unknown"
+      ]
+    },
+    "format_source": {
+      "$ref": "#/$defs/classificationSource"
+    },
+    "line": {
+      "description": "The product line the publisher files the set under (DMART's 神アート). Japanese and English labels are separate, each with its own source; a community English label says so.",
+      "type": "object",
+      "required": [
+        "key",
+        "ja"
+      ],
+      "properties": {
+        "key": {
+          "type": "string",
+          "pattern": "^[a-z0-9-]+$"
+        },
+        "ja": {
+          "$ref": "#/$defs/lineLabel"
+        },
+        "en": {
+          "$ref": "#/$defs/lineLabel"
+        }
+      },
+      "additionalProperties": false
+    },
+    "distribution": {
+      "description": "How the product is sold, only where a source says: retail, made-to-order, store-campaign, magazine, in-game, unknown.",
+      "enum": [
+        "retail",
+        "made-to-order",
+        "store-campaign",
+        "magazine",
+        "in-game",
+        "unknown"
+      ]
+    },
+    "distribution_source": {
+      "$ref": "#/$defs/classificationSource"
+    },
+    "contents_kind": {
+      "description": "Whether the cards are new, reprinted or both, only where the publisher says; a reprint is contents, never a format.",
+      "enum": [
+        "new",
+        "reprint",
+        "mixed",
+        "unknown"
+      ]
+    },
+    "contents_kind_source": {
+      "$ref": "#/$defs/classificationSource"
+    },
+    "contents": {
+      "description": "The exact cards of a fixed product with their copies, read from the publisher's product page. Absent for a random booster (its card list is the set's possible cards, never contents) and for a fixed product whose quantities no source gives.",
+      "type": "object",
+      "required": [
+        "items",
+        "total",
+        "verified",
+        "source"
+      ],
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "printing",
+              "quantity"
+            ],
+            "properties": {
+              "printing": {
+                "type": "string"
+              },
+              "card": {
+                "type": "string"
+              },
+              "quantity": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "zone": {
+                "type": "string"
+              },
+              "deck": {
+                "description": "A booster of several fixed decks: the deck letter whose list this row is, the letter its printing numbers start with.",
+                "type": "string"
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "decks": {
+          "description": "A booster of several fixed decks: each deck letter with the copies its own table lists. Each deck is one of the random contents; `total` then adds all the decks together. Takara Tomy's page counts a card, not its printings: the wiki deck lists give each printing's copies, so the key card's normal and ☆ versions and each foil carry their own; the secret versions replace copies at random and carry none.",
+          "type": "object",
+          "additionalProperties": {
+            "type": "integer"
+          }
+        },
+        "deck_names": {
+          "description": "A booster of several fixed decks: the publisher's own name for each deck letter, Japanese as Takara Tomy gives it (its deck explanation page); no English unless the publisher gives one. Read from data/set-deck-names.json, matched to the letter by card list.",
+          "type": "object",
+          "additionalProperties": {
+            "type": "object",
+            "required": [
+              "ja"
+            ],
+            "properties": {
+              "ja": {
+                "type": "object",
+                "required": [
+                  "value",
+                  "source"
+                ],
+                "properties": {
+                  "value": {
+                    "type": "string"
+                  },
+                  "source": {
+                    "$ref": "#/$defs/classificationSource"
+                  }
+                },
+                "additionalProperties": false
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "copies_sources": {
+          "description": "DM26-SD1: the wiki deck lists the per-printing copies come from (Duel Masters Wiki on Fandom, CC-BY-SA; dmwiki.net), each with its URL and retrieval date.",
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "url",
+              "retrieved"
+            ],
+            "properties": {
+              "url": {
+                "type": "string"
+              },
+              "retrieved": {
+                "type": "string"
+              },
+              "licence": {
+                "type": "string"
+              },
+              "credit": {
+                "type": "string"
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "total": {
+          "description": "The sum of the quantities.",
+          "type": "integer"
+        },
+        "stated_total": {
+          "description": "The size the page itself states (カード40枚入り), when it does.",
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "verified": {
+          "description": "True when every row of the publisher's table matched a printing of the set and the total agrees with the page's stated size, if it states one.",
+          "type": "boolean"
+        },
+        "unmatched": {
+          "description": "Rows of the table no printing of the set matched (name as printed, copies).",
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "name",
+              "quantity"
+            ],
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "quantity": {
+                "type": "integer"
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "source": {
+          "$ref": "#/$defs/classificationSource"
+        }
+      },
+      "additionalProperties": false
+    },
+    "released": {
+      "description": "Release date from the set's wiki page, at the precision the page gives: 2004-05-07, 2004-03 or 2004; or from data/set-dates.json, with released_note.",
+      "type": "string",
+      "pattern": "^\\d{4}(-\\d{2}(-\\d{2})?)?$"
+    },
+    "released_span": {
+      "description": "A collection released over time (promos, a game mode's rewards): the first and, if it ended, last year. Such a set has no single released date.",
+      "type": "object",
+      "properties": {
+        "from": {
+          "type": "string"
+        },
+        "to": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "released_note": {
+      "description": "Where a date from data/set-dates.json comes from, or what a span covers.",
+      "type": "string"
+    },
+    "released_sources": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "series": {
+      "description": "Numbering series in the set (main, S for super rares, D, …): the total printed on the cards and how many the wiki lists.",
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "printed_total",
+          "listed"
+        ],
+        "properties": {
+          "printed_total": {
+            "type": "integer"
+          },
+          "listed": {
+            "type": "integer"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "card_pages": {
+      "description": "Distinct card pages the set lists (a two-sided card counts once per side).",
+      "type": "integer"
+    },
+    "pack": {
+      "description": "The product's own image (pack, box or deck), merged at build from data/games/<game>/pack-images.json: mirrored to R2 from the publisher: Takara Tomy's product listing or 20th-anniversary history (OCG), its DM Play's release posts (Play's), and Wizards of the Coast's retired product pages through the Internet Archive (TCG, Kaijudo); where none has the product, a wiki reference only (docs/PACK-IMAGES.md). A wiki file is kept only as a reference and never downloaded, except the TCG and Kaijudo wikis' own infobox images, mirrored once from Duel Surfer's signed-in browser with his approval, which take precedence. Third-party.",
+      "type": "object",
+      "required": [
+        "rights",
+        "credit"
+      ],
+      "properties": {
+        "url": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "thumb": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "width": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "height": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "rights": {
+          "type": "string"
+        },
+        "credit": {
+          "type": "string"
+        },
+        "source": {
+          "description": "Where the hosted image came from: the publisher (name), its page and image. An image from a retired site names the Internet Archive capture it was read from (via, archived_page, archived_image, captured). A wiki image Duel Surfer mirrored from his browser names the wiki (name), its file page (page), the original file URL (image), the file and who read it (mirrored_by). A texture read from a game client names the client (client), the asset path inside it (image), its bundle (bundle) and how it was matched to the set (matched_by).",
+          "type": [
+            "object",
+            "null"
+          ],
+          "required": [
+            "name",
+            "image",
+            "retrieved"
+          ],
+          "properties": {
+            "name": {
+              "enum": [
+                "Takara Tomy",
+                "Wizards of the Coast",
+                "DM Wiki",
+                "Kaijudo Wiki",
+                "Takara Tomy Arts",
+                "CoroCoro"
+              ]
+            },
+            "page": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "image": {
+              "type": "string"
+            },
+            "title_ja": {
+              "type": "string"
+            },
+            "type_ja": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "title": {
+              "type": "string"
+            },
+            "via": {
+              "const": "Internet Archive"
+            },
+            "archived_page": {
+              "type": "string"
+            },
+            "archived_image": {
+              "type": "string"
+            },
+            "captured": {
+              "type": "string"
+            },
+            "retrieved": {
+              "type": "string"
+            },
+            "fetch_status": {
+              "type": "integer"
+            },
+            "file": {
+              "type": "string"
+            },
+            "mirrored_by": {
+              "type": "string"
+            },
+            "crop": {
+              "type": "string"
+            },
+            "approved_by": {
+              "type": "string"
+            },
+            "client": {
+              "type": "string"
+            },
+            "bundle": {
+              "type": "string"
+            },
+            "matched_by": {
+              "type": "string"
+            }
+          },
+          "additionalProperties": false
+        },
+        "cutout": {
+          "description": "The transparent-background copy's grade: clean (use cutout_url), partial (the cut lost part of the product: keep url) or none (the image is not on white).",
+          "enum": [
+            "clean",
+            "partial",
+            "none"
+          ]
+        },
+        "cutout_url": {
+          "description": "The product on a transparent background (WebP, content-hashed name); null when cutout is none.",
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "cutout_thumb": {
+          "description": "The same, 160 px wide.",
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "bbox": {
+          "description": "The product's bounding box in the original image (pack.url), as [x, y, w, h] fractions of its width and height: for placing marks on the uncut image. The cut-out is already cropped to it (plus 2% for the shadow).",
+          "type": "array",
+          "items": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "minItems": 4,
+          "maxItems": 4
+        },
+        "shape": {
+          "description": "The packaging, measured from the product's bounding box (a foil pack is about twice as tall as wide), with data/pack-cutout-overrides.json for the exceptions: pack or box (deck boxes, booster boxes, tins, blisters); banner for a wide key visual rather than a product shot (Play's release-post banners, 2.5 or more times as wide as tall), which is never cut out (cutout none, bbox the whole image); magazine for a CoroCoro cover that stands for an appendix deck (the whole cover, never cut out); poster for a flat printed sheet (a card checklist), shown without 3D.",
+          "enum": [
+            "pack",
+            "box",
+            "banner",
+            "magazine",
+            "poster"
+          ]
+        },
+        "manual": {
+          "description": "True for an image chosen, cropped and cut by hand with Duel Surfer's approval; the importer and pack-cutouts leave it alone.",
+          "type": "boolean"
+        },
+        "wiki": {
+          "type": [
+            "object",
+            "null"
+          ],
+          "required": [
+            "file",
+            "file_page"
+          ],
+          "properties": {
+            "file": {
+              "type": "string"
+            },
+            "file_page": {
+              "type": "string"
+            },
+            "page": {
+              "type": "string"
+            },
+            "revid": {
+              "type": "integer"
+            },
+            "width": {
+              "type": "integer"
+            },
+            "height": {
+              "type": "integer"
+            },
+            "licence": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "mirrored": {
+              "type": "boolean"
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "printings": {
+      "description": "Ids of the printings in this set, when imported.",
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "check": {
+      "description": "Problems found in the source that a person should check. Never corrected automatically.",
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "source": {
+      "$ref": "common.schema.json#/$defs/source"
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "classificationSource": {
+      "description": "Where a classification comes from: the basis (publisher-type: the publisher's product type; publisher-text: the product page or release post; id-table: a reviewed table of a game's own product codes; wiki-set-type: the wiki's set type; reviewed: a reviewed override), a short note, and the page.",
+      "type": "object",
+      "required": [
+        "basis"
+      ],
+      "properties": {
+        "basis": {
+          "enum": [
+            "publisher-type",
+            "publisher-text",
+            "id-table",
+            "wiki-set-type",
+            "reviewed"
+          ]
+        },
+        "note": {
+          "type": "string"
+        },
+        "url": {
+          "type": "string"
+        },
+        "retrieved": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "lineLabel": {
+      "type": "object",
+      "required": [
+        "value",
+        "status"
+      ],
+      "properties": {
+        "value": {
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "official",
+            "community"
+          ]
+        },
+        "source": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

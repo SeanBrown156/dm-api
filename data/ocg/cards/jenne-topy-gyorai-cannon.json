@@ -1,0 +1,547 @@
+{
+ "id": "ocg:jenne-topy-gyorai-cannon",
+ "game": "ocg",
+ "faces": [
+  {
+   "name": {
+    "ja": {
+     "value": "ジェンネ・トーピー",
+     "status": "official"
+    },
+    "en": {
+     "value": "Jenne Topy",
+     "status": "community"
+    }
+   },
+   "reading": null,
+   "type": "Creature",
+   "civilizations": [
+    "Water"
+   ],
+   "cost": 1,
+   "power": "1000",
+   "mana": 1,
+   "races": [
+    "Tricks",
+    "Wonderforce"
+   ],
+   "keywords": [
+    "Blocker"
+   ],
+   "text": {
+    "ja": {
+     "value": "ブロッカー（このクリーチャーをタップして、相手クリーチャーの攻撃先をこのクリーチャーに変更してもよい）\n\n■ このターン中に、自分が呪文を唱えていなければ、このクリーチャーは攻撃できない。",
+     "status": "official"
+    },
+    "en": {
+     "value": "Blocker (Whenever an opponent's creature attacks, you may tap this creature to stop the attack. Then the 2 creatures battle.)\n\n■ This creature can't attack unless you cast a spell during your turn.",
+     "status": "community"
+    }
+   }
+  },
+  {
+   "name": {
+    "ja": {
+     "value": "GYORAI-CANNON!",
+     "status": "official"
+    },
+    "en": {
+     "value": "GYORAI-CANNON!",
+     "status": "community"
+    }
+   },
+   "reading": null,
+   "type": "Spell",
+   "civilizations": [
+    "Fire"
+   ],
+   "cost": 3,
+   "power": null,
+   "mana": null,
+   "races": [],
+   "keywords": [],
+   "text": {
+    "ja": {
+     "value": "■ GR召喚する。このターン、そのGRクリーチャーに「スピードアタッカー」を与える。（GR召喚：自分の超GRの上から1枚目を、コストを支払ったものとして召喚する）",
+     "status": "official"
+    },
+    "en": {
+     "value": "■ Gacharange summon. That creature gets \"speed attacker\" until the end of the turn. (Gacharange summon: Summon the top card of your super gacharange with its cost paid.)",
+     "status": "community"
+    }
+   }
+  }
+ ],
+ "printings": [
+  {
+   "id": "dmsd-11-008",
+   "game": "ocg",
+   "card": "ocg:jenne-topy-gyorai-cannon",
+   "set": "dmsd-11",
+   "lang": "ja",
+   "rarity": "Rare",
+   "artist": "kawasumi",
+   "flavor": {
+    "ja": {
+     "value": "守りたい時はクリーチャー側を、攻めたい時は呪文側を使おう!",
+     "status": "official"
+    },
+    "en": {
+     "value": "When you want to defend, use the creature side; when you want to attack, use the spell side!",
+     "status": "community"
+    }
+   },
+   "number": "8/20",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/260-DMSD-11-Super-GR-Start-Deck-Cap-s-WAVE-Gacha-Paradise/Dmsd11-8.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/260-DMSD-11-Super-GR-Start-Deck-Cap-s-WAVE-Gacha-Paradise/Dmsd11-8.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dmsd-11-008",
+     "path": "260 DMSD-11 Super GR Start Deck - Cap's WAVE Gacha Paradise/Dmsd11-8.png",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.14038462,
+       0.86040268,
+       0.20961538
+      ],
+      "focal_point": [
+       0.5,
+       0.24519231
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "twinpact"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmsd11-008a.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmsd11-008a.jpg",
+     "id": "dmsd11-008",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.08,
+       0.14994487,
+       0.84,
+       0.19955899
+      ],
+      "focal_point": [
+       0.5,
+       0.24972437
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "twinpact"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmsd11/dmsd11-008.webp",
+     "id": "dmsd11-008",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "twinpact"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/9/9d/Dmsd11-8.jpg/revision/latest",
+     "file": "dmsd11-8.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dmsd-11-008",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "twinpact"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "R",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmsd11-008",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/260-DMSD-11-Super-GR-Start-Deck-Cap-s-WAVE-Gacha-Paradise/Dmsd11-8.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/260-DMSD-11-Super-GR-Start-Deck-Cap-s-WAVE-Gacha-Paradise/Dmsd11-8.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "width": 745,
+     "height": 1041
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmsd11-008a.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmsd11-008a.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "kawasumi"
+  },
+  {
+   "id": "dmrp-10-018",
+   "game": "ocg",
+   "card": "ocg:jenne-topy-gyorai-cannon",
+   "set": "dmrp-10",
+   "lang": "ja",
+   "rarity": "Rare",
+   "artist": "kawasumi",
+   "flavor": {
+    "ja": {
+     "value": "超スピードでビビッと敵をビート!",
+     "status": "official"
+    },
+    "en": {
+     "value": "Defeat your enemies in a flash with lightning speed!",
+     "status": "community"
+    }
+   },
+   "number": "18/103",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/262-DMRP-10-Blue-C.A.P-and-Black-DaiBanZai/Dmrp10-18.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/262-DMRP-10-Blue-C.A.P-and-Black-DaiBanZai/Dmrp10-18.webp",
+     "width": 745,
+     "height": 1041,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dmrp-10-018",
+     "path": "262 DMRP-10 Blue C.A.P and Black DaiBanZai/Dmrp10-18.png",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.14038462,
+       0.86040268,
+       0.20961538
+      ],
+      "focal_point": [
+       0.5,
+       0.24519231
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "twinpact"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmrp10-018a.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmrp10-018a.jpg",
+     "id": "dmrp10-018",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.08,
+       0.14994487,
+       0.84,
+       0.19955899
+      ],
+      "focal_point": [
+       0.5,
+       0.24972437
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "twinpact"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmrp10/dmrp10-018.webp",
+     "id": "dmrp10-018",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "twinpact"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/c/ce/Dmrp10-18.jpg/revision/latest",
+     "file": "Dmrp10-18.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dmrp-10-018",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "twinpact"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "R",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmrp10-018",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/262-DMRP-10-Blue-C.A.P-and-Black-DaiBanZai/Dmrp10-18.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/262-DMRP-10-Blue-C.A.P-and-Black-DaiBanZai/Dmrp10-18.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "width": 745,
+     "height": 1041
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmrp10-018a.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmrp10-018a.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "kawasumi"
+  }
+ ],
+ "related": [],
+ "tags": [
+  "OCG",
+  "OCG Only",
+  "Multicolored",
+  "Gacharange Summon",
+  "Gives \"Speed Attacker\""
+ ],
+ "images": [
+  {
+   "kind": "official-scan",
+   "lang": "ja",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/9/9d/Dmsd11-8.jpg/revision/latest",
+   "file": "dmsd11-8.jpg",
+   "width": 650,
+   "height": 908,
+   "rights": "third-party, linked",
+   "printing": "dmsd-11-008",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Masters Wiki",
+    "frame": "twinpact"
+   },
+   "orientation": "portrait"
+  },
+  {
+   "kind": "artwork",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/e/ec/Jenne_Topy_%26_GYORAI-CANNON%21.jpg/revision/latest",
+   "file": "Jenne Topy & GYORAI-CANNON!.jpg",
+   "width": 675,
+   "height": 1000,
+   "rights": "third-party, linked",
+   "credit": "Artwork by kawasumi",
+   "art_crop": {
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "focal_point": [
+     0.5,
+     0.5
+    ],
+    "status": "artwork",
+    "source": "Duel Masters Wiki",
+    "frame": "artwork"
+   },
+   "orientation": "portrait"
+  }
+ ],
+ "source": {
+  "url": "https://duelmasters.fandom.com/wiki/Jenne_Topy_%2F_GYORAI-CANNON!",
+  "revid": 640110,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26"
+ },
+ "frame_classification": {
+  "status": "draft",
+  "method": "card-type-and-printing-date-v1",
+  "types": [
+   "twinpact"
+  ],
+  "printings": {
+   "dmsd-11-008": "twinpact",
+   "dmrp-10-018": "twinpact"
+  }
+ },
+ "layout": "portrait",
+ "layout_basis": "image",
+ "face": {
+  "img": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/262-DMRP-10-Blue-C.A.P-and-Black-DaiBanZai/Dmrp10-18.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/262-DMRP-10-Blue-C.A.P-and-Black-DaiBanZai/Dmrp10-18.webp",
+   "width": 745,
+   "height": 1041,
+   "rights": "third-party, hosted",
+   "source": "Lazy (Duel Online English scans)",
+   "credit": "Lazy (Duel Online English scans)",
+   "embeddable": true,
+   "printing": "dmrp-10-018",
+   "path": "262 DMRP-10 Blue C.A.P and Black DaiBanZai/Dmrp10-18.png",
+   "art_crop": {
+    "box": [
+     0.06979866,
+     0.14038462,
+     0.86040268,
+     0.20961538
+    ],
+    "focal_point": [
+     0.5,
+     0.24519231
+    ],
+    "status": "default",
+    "source": "Lazy (Duel Online English scans)",
+    "frame": "twinpact"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/262-DMRP-10-Blue-C.A.P-and-Black-DaiBanZai/Dmrp10-18.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/262-DMRP-10-Blue-C.A.P-and-Black-DaiBanZai/Dmrp10-18.webp",
+   "width": 745,
+   "height": 1041,
+   "rights": "third-party, hosted",
+   "source": "Lazy (Duel Online English scans)",
+   "credit": "Lazy (Duel Online English scans)",
+   "embeddable": true,
+   "printing": "dmrp-10-018",
+   "path": "262 DMRP-10 Blue C.A.P and Black DaiBanZai/Dmrp10-18.png",
+   "art_crop": {
+    "box": [
+     0.06979866,
+     0.14038462,
+     0.86040268,
+     0.20961538
+    ],
+    "focal_point": [
+     0.5,
+     0.24519231
+    ],
+    "status": "default",
+    "source": "Lazy (Duel Online English scans)",
+    "frame": "twinpact"
+   },
+   "orientation": "portrait"
+  },
+  "ja": {
+   "kind": "official-scan",
+   "lang": "ja",
+   "host": "dm.takaratomy.co.jp",
+   "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmrp10-018a.jpg",
+   "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmrp10-018a.jpg",
+   "id": "dmrp10-018",
+   "source": "Takara Tomy",
+   "credit": "Takara Tomy",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": [
+     0.08,
+     0.14994487,
+     0.84,
+     0.19955899
+    ],
+    "focal_point": [
+     0.5,
+     0.24972437
+    ],
+    "status": "default",
+    "source": "Takara Tomy",
+    "frame": "twinpact"
+   }
+  },
+  "rarity": "Rare",
+  "foil": "none",
+  "lazy": true,
+  "printing": "dmrp-10-018",
+  "jaPrinting": "dmrp-10-018"
+ }
+}

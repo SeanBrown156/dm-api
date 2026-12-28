@@ -1,0 +1,353 @@
+{
+ "id": "plays:fabula-snail-gorchop-trap",
+ "game": "plays",
+ "faces": [
+  {
+   "name": {
+    "ja": {
+     "value": "ファビュラ・スネイル",
+     "status": "official"
+    },
+    "en": {
+     "value": "Fabula Snail",
+     "status": "community"
+    }
+   },
+   "reading": "Fabyura Suneiru",
+   "type": "Creature",
+   "civilizations": [
+    "Nature"
+   ],
+   "cost": 3,
+   "power": "3000",
+   "mana": 1,
+   "races": [
+    "Gransect"
+   ],
+   "keywords": [],
+   "text": {
+    "ja": {
+     "value": "■ 自分のパワー6000以上のクリーチャーを召喚するコストは1少なくなる。ただし、コストは0以下にならない。",
+     "status": "official"
+    },
+    "en": {
+     "value": "■ Each of your creatures that have power 6000 or more cost 1 less to summon. They can't cost 0 or less.",
+     "status": "community"
+    }
+   },
+   "statSources": {
+    "power": {
+     "url": "https://dmps.takaratomy.co.jp/card/img/card/1773000.png",
+     "licence": "Publisher reference; card stats only; no redistribution licence asserted",
+     "retrieved": "2026-11-28",
+     "credit": "Takara Tomy / Wizards of the Coast"
+    }
+   }
+  },
+  {
+   "name": {
+    "ja": {
+     "value": "ゴルチョップ・トラップ",
+     "status": "official"
+    },
+    "en": {
+     "value": "Gorchop Trap",
+     "status": "community"
+    }
+   },
+   "reading": "Goruchoppu Torappu",
+   "type": "Spell",
+   "civilizations": [
+    "Nature"
+   ],
+   "cost": 9,
+   "power": null,
+   "mana": null,
+   "races": [],
+   "keywords": [
+    "Shield Trigger"
+   ],
+   "text": {
+    "ja": {
+     "value": "S・トリガー (シールドソゾーンから手札に加える時、コストを支払わずにすぐプレイしてもよい)\n\n■ 相手のパワー4000以下のクリーチャーをすべてマナゾーンに置く。",
+     "status": "official"
+    },
+    "en": {
+     "value": "Shield Trigger (When added to your hand from your shield zone, you may use it immediately for no cost.)\n\n■ Put all your opponent's creatures that have power 4000 or less into their owner's mana zone.",
+     "status": "community"
+    }
+   }
+  }
+ ],
+ "printings": [
+  {
+   "id": "dmpp-35-fabula-snail-gorchop-trap",
+   "game": "plays",
+   "card": "plays:fabula-snail-gorchop-trap",
+   "set": "dmpp-35",
+   "lang": "ja",
+   "rarity": "Rare",
+   "artist": "KIYA",
+   "flavor": {
+    "ja": {
+     "value": "説明しよう! ファビュラス対決とは! どちらがよりファビュラスであるかを競う戦いである! ノットファビュラスにはギルティな結末が待っているぞ!",
+     "status": "official"
+    },
+    "en": {
+     "value": "Let me explain! The Fabulous Showdown! It’s a battle to determine which is more fabulous! For the not fabulous, a guilty fate awaits!",
+     "status": "community"
+    }
+   },
+   "number": null,
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/full/1773000-b5962da6.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/thumb/1773000-b5962da6.webp",
+     "width": 728,
+     "height": 1020,
+     "rights": "third-party, hosted",
+     "source": "Duel Surfer render (Play's client assets)",
+     "credit": "Takara Tomy (Play's client art and frames); English text from DM API",
+     "embeddable": true,
+     "printing": "dmpp-35-fabula-snail-gorchop-trap",
+     "id": 1773000,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Surfer render (Play's client assets)",
+      "frame": "twinpact"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "digital",
+     "lang": "ja",
+     "host": "dmps.takaratomy.co.jp",
+     "url": "https://dmps.takaratomy.co.jp/card/img/card/1773000.png",
+     "width": 360,
+     "height": 504,
+     "id": 1773000,
+     "source": "Takara Tomy (Play's)",
+     "credit": "Takara Tomy (Play's)",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Takara Tomy (Play's)",
+      "frame": "twinpact"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "digital",
+     "lang": "ja",
+     "source": "Duel Masters Play's Wiki",
+     "host": "duelmastersplays.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmastersplays/images/d/da/Fabula_Snail_%2B_Gorchop_Trap.png/revision/latest",
+     "file": "Fabula Snail + Gorchop Trap.png",
+     "width": 360,
+     "height": 504,
+     "rights": "third-party, linked",
+     "printing": "dmpp-35-fabula-snail-gorchop-trap",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Play's Wiki",
+      "frame": "twinpact"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/full/1773000-b5962da6.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/thumb/1773000-b5962da6.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Duel Surfer render (Play's client assets)",
+     "credit": "Takara Tomy (Play's client art and frames); English text from DM API",
+     "width": 728,
+     "height": 1020
+    },
+    "ja": {
+     "url": "https://dmps.takaratomy.co.jp/card/img/card/1773000.png",
+     "kind": "digital",
+     "lang": "ja",
+     "source": "Takara Tomy (Play's)",
+     "credit": "Takara Tomy (Play's)",
+     "width": 360,
+     "height": 504
+    }
+   },
+   "illustrator": "kiya",
+   "dmp": {
+    "generate": 300,
+    "dismantle": 70,
+    "source": {
+     "url": "https://dmps.takaratomy.co.jp/card/",
+     "licence": "Publisher reference; no redistribution licence asserted",
+     "retrieved": "2026-12-17",
+     "credit": "Takara Tomy; official card_id 1773000"
+    }
+   }
+  }
+ ],
+ "related": [
+  {
+   "id": "ocg:fabula-snail-gorchop-trap",
+   "relation": "same-card",
+   "differs": [
+    "power",
+    "text"
+   ],
+   "verified": false
+  }
+ ],
+ "tags": [
+  "Trap",
+  "Cost Reduction",
+  "Power Removal",
+  "Mass Removal",
+  "Mana Feed"
+ ],
+ "images": [
+  {
+   "kind": "digital",
+   "lang": "ja",
+   "source": "Duel Masters Play's Wiki",
+   "host": "duelmastersplays.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmastersplays/images/d/da/Fabula_Snail_%2B_Gorchop_Trap.png/revision/latest",
+   "file": "Fabula Snail + Gorchop Trap.png",
+   "width": 360,
+   "height": 504,
+   "rights": "third-party, linked",
+   "printing": "dmpp-35-fabula-snail-gorchop-trap",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Masters Play's Wiki",
+    "frame": "twinpact"
+   },
+   "orientation": "portrait"
+  }
+ ],
+ "source": {
+  "url": "https://duelmastersplays.fandom.com/wiki/Fabula_Snail_%2F_Gorchop_Trap",
+  "revid": 77675,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26"
+ },
+ "voice": {
+  "ja": {
+   "value": "秋山絵理",
+   "status": "official"
+  }
+ },
+ "frame_classification": {
+  "status": "draft",
+  "method": "card-type-and-printing-date-v1",
+  "types": [
+   "twinpact"
+  ],
+  "printings": {
+   "dmpp-35-fabula-snail-gorchop-trap": "twinpact"
+  }
+ },
+ "layout": "portrait",
+ "layout_basis": "default",
+ "officialId": 1773000,
+ "officialKeyId": 1774000,
+ "dmp": {
+  "generate": 300,
+  "dismantle": 70,
+  "source": {
+   "url": "https://dmps.takaratomy.co.jp/card/",
+   "licence": "Publisher reference; no redistribution licence asserted",
+   "retrieved": "2026-12-17",
+   "credit": "Takara Tomy; official card_id 1773000"
+  }
+ },
+ "face": {
+  "img": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/full/1773000-b5962da6.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/thumb/1773000-b5962da6.webp",
+   "width": 728,
+   "height": 1020,
+   "rights": "third-party, hosted",
+   "source": "Duel Surfer render (Play's client assets)",
+   "credit": "Takara Tomy (Play's client art and frames); English text from DM API",
+   "embeddable": true,
+   "printing": "dmpp-35-fabula-snail-gorchop-trap",
+   "id": 1773000,
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Surfer render (Play's client assets)",
+    "frame": "twinpact"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/full/1773000-b5962da6.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/plays/thumb/1773000-b5962da6.webp",
+   "width": 728,
+   "height": 1020,
+   "rights": "third-party, hosted",
+   "source": "Duel Surfer render (Play's client assets)",
+   "credit": "Takara Tomy (Play's client art and frames); English text from DM API",
+   "embeddable": true,
+   "printing": "dmpp-35-fabula-snail-gorchop-trap",
+   "id": 1773000,
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Surfer render (Play's client assets)",
+    "frame": "twinpact"
+   },
+   "orientation": "portrait"
+  },
+  "ja": {
+   "kind": "digital",
+   "lang": "ja",
+   "host": "dmps.takaratomy.co.jp",
+   "url": "https://dmps.takaratomy.co.jp/card/img/card/1773000.png",
+   "width": 360,
+   "height": 504,
+   "id": 1773000,
+   "source": "Takara Tomy (Play's)",
+   "credit": "Takara Tomy (Play's)",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Takara Tomy (Play's)",
+    "frame": "twinpact"
+   },
+   "orientation": "portrait"
+  },
+  "rarity": "Rare",
+  "foil": "none",
+  "lazy": false,
+  "printing": "dmpp-35-fabula-snail-gorchop-trap",
+  "jaPrinting": "dmpp-35-fabula-snail-gorchop-trap"
+ }
+}

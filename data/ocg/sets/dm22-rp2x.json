@@ -1,0 +1,664 @@
+{
+ "id": "dm22-rp2x",
+ "game": "ocg",
+ "code": "DM22-RP2X",
+ "name": {
+  "en": {
+   "value": "Dragon Emperor of Booming Flame: Adrenaline Pack",
+   "status": "community"
+  }
+ },
+ "kind": "expansion",
+ "source": {
+  "url": "https://duelmasters.fandom.com/wiki/DM22-RP2X_Dragon_Emperor_of_Booming_Flame%3A_Adrenaline_Pack",
+  "revid": 654217,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-10-18"
+ },
+ "released": "2022-12-17",
+ "printings": [
+  {
+   "id": "dm22-rp2x-sp6",
+   "card": "ocg:lost-re-soul",
+   "number": "SP6/SP5",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm22-rp2x-or2",
+   "card": "ocg:jablood-wicked-dragon",
+   "number": "OR2/OR2",
+   "rarity": "Over Rare"
+  },
+  {
+   "id": "dm22-rp2x-or1",
+   "card": "ocg:bolshack-kaiser-dragon-emperor-of-booming-flame",
+   "number": "OR1/OR2",
+   "rarity": "Over Rare"
+  },
+  {
+   "id": "dm22-rp2x-s7",
+   "card": "ocg:curling-faerie",
+   "number": "S7/S8",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm22-rp2x-s7x",
+   "card": "ocg:curling-faerie",
+   "number": "S7X/S8",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm22-rp2x-024",
+   "card": "ocg:glass-opener",
+   "number": "24/74",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm22-rp2x-s6",
+   "card": "ocg:bolshack-balafiol",
+   "number": "S6/S8",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm22-rp2x-s6x",
+   "card": "ocg:bolshack-balafiol",
+   "number": "S6X/S8",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm22-rp2x-009",
+   "card": "ocg:chizentenna-r10",
+   "number": "9/74",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm22-rp2x-014",
+   "card": "ocg:brain-cyber-spell",
+   "number": "14/74",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm22-rp2x-042",
+   "card": "ocg:bolshack-loren-dragon",
+   "number": "42/74",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm22-rp2x-061",
+   "card": "ocg:dish-wish",
+   "number": "61/74",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm22-rp2x-062",
+   "card": "ocg:sill-charlotte",
+   "number": "62/74",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm22-rp2x-054",
+   "card": "ocg:rumbling-dragon-s-gift",
+   "number": "54/74",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm22-rp2x-020",
+   "card": "ocg:chitta-peloru-s-crown",
+   "number": "20/74",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm22-rp2x-s2",
+   "card": "ocg:rubel-gorghini",
+   "number": "S2/S8",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm22-rp2x-s2x",
+   "card": "ocg:rubel-gorghini",
+   "number": "S2X/S8",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm22-rp2x-003",
+   "card": "ocg:gakubutchi-ritchiemore-bad-luck",
+   "number": "3/8",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm22-rp2x-3x",
+   "card": "ocg:gakubutchi-ritchiemore-bad-luck",
+   "number": "3X/8",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm22-rp2x-s5",
+   "card": "ocg:madan-low-abyssal-furnace",
+   "number": "S5/S8",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm22-rp2x-s5x",
+   "card": "ocg:madan-low-abyssal-furnace",
+   "number": "S5X/S8",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm22-rp2x-037",
+   "card": "ocg:bedow-low",
+   "number": "37/74",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm22-rp2x-016",
+   "card": "ocg:broom-proof",
+   "number": "16/74",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm22-rp2x-041",
+   "card": "ocg:bolshack-mecha-dragon",
+   "number": "41/74",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm22-rp2x-067",
+   "card": "ocg:totto-gun-pipicchi",
+   "number": "67/74",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm22-rp2x-021",
+   "card": "ocg:scrapper-crushing-spell",
+   "number": "21/74",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm22-rp2x-068",
+   "card": "ocg:raging-dragon-s-gift",
+   "number": "68/74",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm22-rp2x-s1",
+   "card": "ocg:readygo-karizomidarma",
+   "number": "S1/S8",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm22-rp2x-s1x",
+   "card": "ocg:readygo-karizomidarma",
+   "number": "S1X/S8",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm22-rp2x-019",
+   "card": "ocg:cocco-arm-lupia",
+   "number": "19/74",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm22-rp2x-008",
+   "card": "ocg:perfect-solflare",
+   "number": "8/8",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm22-rp2x-8x",
+   "card": "ocg:perfect-solflare",
+   "number": "8X/8",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm22-rp2x-012",
+   "card": "ocg:luna-guerrilla-live",
+   "number": "12/74",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm22-rp2x-015",
+   "card": "ocg:serviette-erie",
+   "number": "15/74",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm22-rp2x-026",
+   "card": "ocg:chest-of-true-value-and-price",
+   "number": "26/74",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm22-rp2x-073",
+   "card": "ocg:leader-s-gift",
+   "number": "73/74",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm22-rp2x-049",
+   "card": "ocg:idea-paradox",
+   "number": "49/74",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm22-rp2x-052",
+   "card": "ocg:al-bu-dhabi-outlook-guardian",
+   "number": "52/74",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm22-rp2x-s4",
+   "card": "ocg:ronin-kaihawk",
+   "number": "S4/S8",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm22-rp2x-s4x",
+   "card": "ocg:ronin-kaihawk",
+   "number": "S4X/S8",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm22-rp2x-005",
+   "card": "ocg:bolshack-crysd",
+   "number": "5/8",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm22-rp2x-5x",
+   "card": "ocg:bolshack-crysd",
+   "number": "5X/8",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm22-rp2x-s3",
+   "card": "ocg:eine-k-reine",
+   "number": "S3/S8",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm22-rp2x-s3x",
+   "card": "ocg:eine-k-reine",
+   "number": "S3X/S8",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm22-rp2x-011",
+   "card": "ocg:spark-flashing-spell",
+   "number": "11/74",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm22-rp2x-017",
+   "card": "ocg:hand-fallen-hell-spell",
+   "number": "17/74",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm22-rp2x-025",
+   "card": "ocg:trap-wild-spell",
+   "number": "25/74",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm22-rp2x-s8",
+   "card": "ocg:kanran-hole-in-one-hercules",
+   "number": "S8/S8",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm22-rp2x-s8x",
+   "card": "ocg:kanran-hole-in-one-hercules",
+   "number": "S8X/S8",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm22-rp2x-043",
+   "card": "ocg:kumitate-churis",
+   "number": "43/74",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm22-rp2x-030",
+   "card": "ocg:denebia-primachine",
+   "number": "30/74",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm22-rp2x-007",
+   "card": "ocg:arumajiki-monjiro",
+   "number": "7/8",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm22-rp2x-7x",
+   "card": "ocg:arumajiki-monjiro",
+   "number": "7X/8",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm22-rp2x-048",
+   "card": "ocg:stratobag-dimension-type-infinite-storage",
+   "number": "48/74",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm22-rp2x-002",
+   "card": "ocg:akashic-vision",
+   "number": "2/8",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm22-rp2x-2x",
+   "card": "ocg:akashic-vision",
+   "number": "2X/8",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm22-rp2x-029",
+   "card": "ocg:kenigwight-c1",
+   "number": "29/74",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm22-rp2x-031",
+   "card": "ocg:neomach-diaengine",
+   "number": "31/74",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm22-rp2x-032",
+   "card": "ocg:diguru",
+   "number": "32/74",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm22-rp2x-033",
+   "card": "ocg:aqua-access",
+   "number": "33/74",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm22-rp2x-038",
+   "card": "ocg:saw-zaw",
+   "number": "38/74",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm22-rp2x-039",
+   "card": "ocg:goblet-blego",
+   "number": "39/74",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm22-rp2x-044",
+   "card": "ocg:bullraizer-s-hasami",
+   "number": "44/74",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm22-rp2x-006",
+   "card": "ocg:nex-s-gauntlet",
+   "number": "6/8",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm22-rp2x-6x",
+   "card": "ocg:nex-s-gauntlet",
+   "number": "6X/8",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm22-rp2x-004",
+   "card": "ocg:xenarch-reaper-tyrant",
+   "number": "4/8",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm22-rp2x-4x",
+   "card": "ocg:xenarch-reaper-tyrant",
+   "number": "4X/8",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm22-rp2x-010",
+   "card": "ocg:ultraquick-mahogany-handle",
+   "number": "10/74",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm22-rp2x-013",
+   "card": "ocg:masaoka-drumhiker",
+   "number": "13/74",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm22-rp2x-018",
+   "card": "ocg:show-you-the-gig",
+   "number": "18/74",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm22-rp2x-023",
+   "card": "ocg:dan-tyran-earth-s-trial",
+   "number": "23/74",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm22-rp2x-027",
+   "card": "ocg:sha-iroc-seeker-of-profit",
+   "number": "27/74",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm22-rp2x-028",
+   "card": "ocg:elba-strange-stone",
+   "number": "28/74",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm22-rp2x-047",
+   "card": "ocg:propelling-zero-gravity-gyroball",
+   "number": "47/74",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm22-rp2x-051",
+   "card": "ocg:dual-stand-channeler-of-suns",
+   "number": "51/74",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm22-rp2x-053",
+   "card": "ocg:zevokart-m2",
+   "number": "53/74",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm22-rp2x-055",
+   "card": "ocg:leverage-drift",
+   "number": "55/74",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm22-rp2x-056",
+   "card": "ocg:kobayashi-ziamarin",
+   "number": "56/74",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm22-rp2x-058",
+   "card": "ocg:suika-s-gift",
+   "number": "58/74",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm22-rp2x-063",
+   "card": "ocg:tyrant-s-gift",
+   "number": "63/74",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm22-rp2x-064",
+   "card": "ocg:skeleton-device",
+   "number": "64/74",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm22-rp2x-065",
+   "card": "ocg:viercannon-wyvern",
+   "number": "65/74",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm22-rp2x-066",
+   "card": "ocg:drysaurus",
+   "number": "66/74",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm22-rp2x-071",
+   "card": "ocg:poppin-mamesley",
+   "number": "71/74",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm22-rp2x-074",
+   "card": "ocg:blessyou-trap",
+   "number": "74/74",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm22-rp2x-050",
+   "card": "ocg:driver-of-spirit-and-grudge",
+   "number": "50/74",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm22-rp2x-069",
+   "card": "ocg:fujiyama-hold-raging-dragon-fortress",
+   "number": "69/74",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm22-rp2x-070",
+   "card": "ocg:kiringo",
+   "number": "70/74",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm22-rp2x-046",
+   "card": "ocg:ordermade-the-invoked",
+   "number": "46/74",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm22-rp2x-040",
+   "card": "ocg:abyss-letter",
+   "number": "40/74",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm22-rp2x-1x",
+   "card": "ocg:valpecula-truth-elemental",
+   "number": "1X/8",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm22-rp2x-034",
+   "card": "ocg:harp-fish",
+   "number": "34/74",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm22-rp2x-072",
+   "card": "ocg:hockey-faerie",
+   "number": "72/74",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm22-rp2x-060",
+   "card": "ocg:ominous-wind-shadow-of-black-sky",
+   "number": "60/74",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm22-rp2x-057",
+   "card": "ocg:kojeri-transparent-operative",
+   "number": "57/74",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm22-rp2x-045",
+   "card": "ocg:spur-faerie",
+   "number": "45/74",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm22-rp2x-022",
+   "card": "ocg:fourteen-forty-totem",
+   "number": "22/74",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm22-rp2x-036",
+   "card": "ocg:mic-carrying-voice-everywhere-for-live",
+   "number": "36/74",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm22-rp2x-059",
+   "card": "ocg:depths-of-winter-with-people-who-do-nothing",
+   "number": "59/74",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm22-rp2x-035",
+   "card": "ocg:living-ink-cyber-inkstone-electric-style",
+   "number": "35/74",
+   "rarity": "Uncommon"
+  }
+ ],
+ "pack": {
+  "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/packs/ocg/dm22-rp2x.webp",
+  "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/packs/ocg/thumbs/dm22-rp2x.webp",
+  "width": 320,
+  "height": 625,
+  "rights": "third-party, hosted",
+  "credit": "Takara Tomy",
+  "source": {
+   "name": "Takara Tomy",
+   "page": "https://dm.takaratomy.co.jp/product/dm22rp2x/",
+   "image": "https://dm.takaratomy.co.jp/wp-content/themes/dm2019/img/product/dm22rp2x/thumb.png",
+   "title_ja": "DM22-RP2X デュエル・マスターズTCG ゴッド・オブ・アビス 第2弾「轟炎の竜皇」超刺激パック",
+   "type_ja": "拡張パック",
+   "retrieved": "2026-11-17"
+  },
+  "wiki": {
+   "file": "DM22-RP2X pack.png",
+   "file_page": "https://duelmasters.fandom.com/wiki/File:DM22-RP2X_pack.png",
+   "page": "https://duelmasters.fandom.com/wiki/DM22-RP2X_Dragon_Emperor_of_Booming_Flame%3A_Adrenaline_Pack",
+   "revid": 654217,
+   "width": 320,
+   "height": 625,
+   "licence": null,
+   "mirrored": false
+  },
+  "cutout": "clean",
+  "shape": "pack",
+  "cutout_url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/packs/ocg/cutouts/dm22-rp2x-79217b99.webp",
+  "cutout_thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/packs/ocg/cutouts/thumbs/dm22-rp2x-79217b99.webp",
+  "bbox": [
+   0.0281,
+   0.0064,
+   0.9438,
+   0.9888
+  ]
+ },
+ "format": "booster",
+ "format_source": {
+  "basis": "publisher-type",
+  "note": "拡張パック",
+  "url": "https://dm.takaratomy.co.jp/product/dm22rp2x/",
+  "retrieved": "2026-11-17"
+ }
+}

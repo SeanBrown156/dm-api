@@ -1,0 +1,250 @@
+{
+ "id": "kaijudo:grave-worm-hatchling",
+ "game": "kaijudo",
+ "faces": [
+  {
+   "name": {
+    "en": {
+     "value": "Grave Worm Hatchling",
+     "status": "official"
+    }
+   },
+   "reading": null,
+   "type": "Creature",
+   "civilizations": [
+    "Darkness"
+   ],
+   "cost": 4,
+   "power": "3000",
+   "mana": null,
+   "races": [
+    "Rot Worm"
+   ],
+   "keywords": [],
+   "text": {}
+  }
+ ],
+ "printings": [
+  {
+   "id": "tatsurion-vs-razorkinder-battle-decks-017",
+   "game": "kaijudo",
+   "card": "kaijudo:grave-worm-hatchling",
+   "set": "tatsurion-vs-razorkinder-battle-decks",
+   "lang": "en",
+   "rarity": "Common",
+   "artist": "Yoko Tsukamoto",
+   "flavor": {
+    "en": {
+     "value": "A hatchling is as big as the grave it spawns from. If it survives into adulthood, it will become truly monstrous, stretching across an entire graveyard.",
+     "status": "official"
+    }
+   },
+   "number": "17/43",
+   "variant": null,
+   "images": [
+    {
+     "kind": "official-en",
+     "lang": "en",
+     "host": "www.kaijudochannel.com",
+     "url": "http://www.kaijudochannel.com/images/cards/Grave_Worm_Hatchling.png",
+     "width": 308,
+     "height": 430,
+     "source": "Kaijudo Channel",
+     "credit": "Kaijudo Channel",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.10064935,
+       0.2,
+       0.82142857,
+       0.36976744
+      ],
+      "focal_point": [
+       0.51136364,
+       0.38488372
+      ],
+      "status": "default",
+      "source": "Kaijudo Channel",
+      "frame": "creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "face": {
+    "en": {
+     "url": "http://www.kaijudochannel.com/images/cards/Grave_Worm_Hatchling.png",
+     "kind": "official-en",
+     "lang": "en",
+     "source": "Kaijudo Channel",
+     "credit": "Kaijudo Channel",
+     "width": 308,
+     "height": 430
+    },
+    "ja": null
+   },
+   "illustrator": "yoko-tsukamoto"
+  },
+  {
+   "id": "rise-of-the-duel-masters-080",
+   "game": "kaijudo",
+   "card": "kaijudo:grave-worm-hatchling",
+   "set": "rise-of-the-duel-masters",
+   "lang": "en",
+   "rarity": "Common",
+   "artist": "Yoko Tsukamoto",
+   "flavor": {},
+   "number": "80/165",
+   "variant": null,
+   "images": [
+    {
+     "kind": "official-en",
+     "lang": "en",
+     "source": "Kaijudo Wiki",
+     "host": "kaijudo.fandom.com",
+     "url": "https://static.wikia.nocookie.net/kaijudo/images/7/71/Grave_Worm_Hatchling_%283RIS%29.png/revision/latest",
+     "file": "Grave Worm Hatchling (3RIS).png",
+     "width": 308,
+     "height": 430,
+     "rights": "third-party, linked",
+     "printing": "rise-of-the-duel-masters-080",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Kaijudo Wiki",
+      "frame": "creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "face": {
+    "en": {
+     "url": "https://static.wikia.nocookie.net/kaijudo/images/7/71/Grave_Worm_Hatchling_%283RIS%29.png/revision/latest",
+     "kind": "official-en",
+     "lang": "en",
+     "source": "Kaijudo Wiki",
+     "width": 308,
+     "height": 430
+    },
+    "ja": null
+   },
+   "illustrator": "yoko-tsukamoto"
+  }
+ ],
+ "related": [
+  {
+   "id": "ocg:grave-worm-q",
+   "relation": "shares-art",
+   "evidence": [
+    "art"
+   ],
+   "differs": [
+    "name",
+    "text",
+    "cost",
+    "race"
+   ],
+   "verified": false
+  }
+ ],
+ "tags": [
+  "No Abilities"
+ ],
+ "images": [
+  {
+   "kind": "official-en",
+   "lang": "en",
+   "source": "Kaijudo Wiki",
+   "host": "kaijudo.fandom.com",
+   "url": "https://static.wikia.nocookie.net/kaijudo/images/7/71/Grave_Worm_Hatchling_%283RIS%29.png/revision/latest",
+   "file": "Grave Worm Hatchling (3RIS).png",
+   "width": 308,
+   "height": 430,
+   "rights": "third-party, linked",
+   "printing": "rise-of-the-duel-masters-080",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Kaijudo Wiki",
+    "frame": "creature"
+   },
+   "orientation": "portrait"
+  }
+ ],
+ "source": {
+  "url": "https://kaijudo.fandom.com/wiki/Grave_Worm_Hatchling",
+  "revid": 50734,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26"
+ },
+ "aliases": [
+  {
+   "value": "Hatchling",
+   "lang": "en",
+   "kind": "short"
+  }
+ ],
+ "frame_classification": {
+  "status": "draft",
+  "method": "card-type-and-printing-date-v1",
+  "types": [
+   "creature"
+  ],
+  "printings": {
+   "tatsurion-vs-razorkinder-battle-decks-017": "creature",
+   "rise-of-the-duel-masters-080": "creature"
+  }
+ },
+ "layout": "portrait",
+ "layout_basis": "image",
+ "face": {
+  "img": {
+   "kind": "official-en",
+   "lang": "en",
+   "source": "Kaijudo Wiki",
+   "host": "kaijudo.fandom.com",
+   "url": "https://static.wikia.nocookie.net/kaijudo/images/7/71/Grave_Worm_Hatchling_%283RIS%29.png/revision/latest",
+   "file": "Grave Worm Hatchling (3RIS).png",
+   "width": 308,
+   "height": 430,
+   "rights": "third-party, linked",
+   "printing": "rise-of-the-duel-masters-080",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Kaijudo Wiki",
+    "frame": "creature"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "official-en",
+   "lang": "en",
+   "source": "Kaijudo Wiki",
+   "host": "kaijudo.fandom.com",
+   "url": "https://static.wikia.nocookie.net/kaijudo/images/7/71/Grave_Worm_Hatchling_%283RIS%29.png/revision/latest",
+   "file": "Grave Worm Hatchling (3RIS).png",
+   "width": 308,
+   "height": 430,
+   "rights": "third-party, linked",
+   "printing": "rise-of-the-duel-masters-080",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Kaijudo Wiki",
+    "frame": "creature"
+   },
+   "orientation": "portrait"
+  },
+  "ja": null,
+  "rarity": "Common",
+  "foil": "none",
+  "lazy": false,
+  "printing": "rise-of-the-duel-masters-080",
+  "jaPrinting": null
+ }
+}

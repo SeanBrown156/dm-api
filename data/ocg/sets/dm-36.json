@@ -1,0 +1,860 @@
+{
+ "id": "dm-36",
+ "game": "ocg",
+ "code": "DM-36",
+ "name": {
+  "en": {
+   "value": "Psychic Shock",
+   "status": "community"
+  }
+ },
+ "kind": "expansion",
+ "series": {
+  "S": {
+   "printed_total": 10,
+   "listed": 10
+  },
+  "main": {
+   "printed_total": 110,
+   "listed": 110
+  }
+ },
+ "card_pages": 130,
+ "source": {
+  "url": "https://duelmasters.fandom.com/wiki/DM-36_Psychic_Shock",
+  "revid": 680723,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-10-18"
+ },
+ "released": "2010-06-26",
+ "printings": [
+  {
+   "id": "dm-36-101",
+   "card": "ocg:hyperspatial-bolshack-hole",
+   "number": "101/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-36-s7a",
+   "card": "ocg:bolshack-dragon-the-temporal-blaze",
+   "number": "S7a/S10",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm-36-s7b",
+   "card": "ocg:bolshack-möbius-victory-awakened",
+   "number": "S7b/S10",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm-36-秘1b",
+   "card": "ocg:bolshack-möbius-victory-awakened",
+   "number": "秘1b/秘1",
+   "rarity": "Secret Card"
+  },
+  {
+   "id": "dm-36-53b",
+   "card": "ocg:death-april-the-awakened-requiem",
+   "number": "53b/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-36-53a",
+   "card": "ocg:april-temporal-gunprincess",
+   "number": "53a/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-36-003",
+   "card": "ocg:cyber-g-hogan",
+   "number": "3/110",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm-36-105",
+   "card": "ocg:beetle-moguttan",
+   "number": "105/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-36-008",
+   "card": "ocg:tornado-shiva-double-cross-blastdragon",
+   "number": "8/110",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm-36-061",
+   "card": "ocg:shadow-sword-yagyuu-dragon",
+   "number": "61/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-36-060",
+   "card": "ocg:flame-shiva-double-cross-blastdragon",
+   "number": "60/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-36-085",
+   "card": "ocg:hyperspatial-energy-hole",
+   "number": "85/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-36-109",
+   "card": "ocg:hyperspatial-faerie-hole",
+   "number": "109/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-36-093",
+   "card": "ocg:hyperspatial-revive-hole",
+   "number": "93/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-36-077",
+   "card": "ocg:hyperspatial-shiny-hole",
+   "number": "77/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-36-s1b",
+   "card": "ocg:great-chakra-the-storm-awakened",
+   "number": "S1b/S10",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm-36-s1a",
+   "card": "ocg:chakra-temporal-thunder-dragon",
+   "number": "S1a/S10",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm-36-s3a",
+   "card": "ocg:luna-allegre-temporal-tower",
+   "number": "S3a/S10",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm-36-s3b",
+   "card": "ocg:luna-allegria-the-fortress-awakened",
+   "number": "S3b/S10",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm-36-s5a",
+   "card": "ocg:rumble-temporal-sage",
+   "number": "S5a/S10",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm-36-s5b",
+   "card": "ocg:rumble-lecter-terror-awakened",
+   "number": "S5b/S10",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm-36-054",
+   "card": "ocg:yaminostrike-reaper-beast",
+   "number": "54/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-36-076",
+   "card": "ocg:rapudo-vizier-of-cool-winds",
+   "number": "76/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-36-078",
+   "card": "ocg:tulk-s-spirit-reel",
+   "number": "78/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-36-086",
+   "card": "ocg:guard-grip",
+   "number": "86/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-36-094",
+   "card": "ocg:bloody-cross",
+   "number": "94/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-36-102",
+   "card": "ocg:tailspin-slash",
+   "number": "102/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-36-110",
+   "card": "ocg:rolling-snowman",
+   "number": "110/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-36-021",
+   "card": "ocg:aqua-doppel",
+   "number": "21/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-36-s2",
+   "card": "ocg:alephtina-spiritual-princess",
+   "number": "S2/S10",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm-36-s6",
+   "card": "ocg:necrodragon-end-of-the-world",
+   "number": "S6/S10",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm-36-s4",
+   "card": "ocg:cyber-a-irons",
+   "number": "S4/S10",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm-36-s8",
+   "card": "ocg:deep-purple-dragon",
+   "number": "S8/S10",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm-36-s10",
+   "card": "ocg:baban-ban-ban-earth-s-blessing",
+   "number": "S10/S10",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm-36-001",
+   "card": "ocg:almeric-prophecy-elemental",
+   "number": "1/110",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm-36-002",
+   "card": "ocg:sun-s-creed-revelation-elemental",
+   "number": "2/110",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm-36-004",
+   "card": "ocg:fuuma-andolorius",
+   "number": "4/110",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm-36-006",
+   "card": "ocg:azafaust-supreme-lord-of-the-end",
+   "number": "6/110",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm-36-007",
+   "card": "ocg:golden-eagle-the-scorching-dragon",
+   "number": "7/110",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm-36-009",
+   "card": "ocg:nazuna-guma-earth-unstoppable",
+   "number": "9/110",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm-36-010",
+   "card": "ocg:sanada-giant",
+   "number": "10/110",
+   "rarity": "Very Rare"
+  },
+  {
+   "id": "dm-36-015",
+   "card": "ocg:giovanni-the-10th-thunder-mecha-king",
+   "number": "15/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-36-029",
+   "card": "ocg:valtyson-fierce-armor",
+   "number": "29/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-36-058",
+   "card": "ocg:deadly-love",
+   "number": "58/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-36-092",
+   "card": "ocg:emily-injection-doll",
+   "number": "92/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-36-063",
+   "card": "ocg:noppi-lupia",
+   "number": "63/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-36-070",
+   "card": "ocg:future-blueprint",
+   "number": "70/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-36-075",
+   "card": "ocg:pure-trotter-the-thunder",
+   "number": "75/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-36-082",
+   "card": "ocg:seakai-submarine-soldier",
+   "number": "82/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-36-083",
+   "card": "ocg:mirlun",
+   "number": "83/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-36-084",
+   "card": "ocg:lantern-cluster",
+   "number": "84/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-36-091",
+   "card": "ocg:valikin-worm-suicidal-insect",
+   "number": "91/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-36-100",
+   "card": "ocg:einrad-the-centipede-soldier",
+   "number": "100/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-36-107",
+   "card": "ocg:pipe-sprout",
+   "number": "107/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-36-108",
+   "card": "ocg:yuuko-snow-cloth-faerie",
+   "number": "108/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-36-011",
+   "card": "ocg:shinran-the-awakener",
+   "number": "11/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-36-012",
+   "card": "ocg:rolan-the-oracle",
+   "number": "12/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-36-013",
+   "card": "ocg:lahsa-vizier-of-combined-lights",
+   "number": "13/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-36-014",
+   "card": "ocg:guze-north-blue-moon-guardian",
+   "number": "14/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-36-016",
+   "card": "ocg:rising-mane",
+   "number": "16/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-36-020",
+   "card": "ocg:luna-mystery-mansion",
+   "number": "20/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-36-s9a",
+   "card": "ocg:japan-temporal-enforcer",
+   "number": "S9a/S10",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm-36-s9b",
+   "card": "ocg:japanica-aggression-awakened",
+   "number": "S9b/S10",
+   "rarity": "Super Rare"
+  },
+  {
+   "id": "dm-36-017",
+   "card": "ocg:legendary-amphibious",
+   "number": "17/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-36-018",
+   "card": "ocg:fuuma-belarita",
+   "number": "18/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-36-019",
+   "card": "ocg:cool-beauty",
+   "number": "19/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-36-022",
+   "card": "ocg:parlock-s-treasury",
+   "number": "22/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-36-023",
+   "card": "ocg:jack-liger-the-endless-abyss",
+   "number": "23/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-36-024",
+   "card": "ocg:necrodragon-gebuki-baza",
+   "number": "24/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-36-025",
+   "card": "ocg:anvil-the-ghostly-count",
+   "number": "25/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-36-65b",
+   "card": "ocg:alligator-the-awakened-flower-beast",
+   "number": "65b/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-36-65a",
+   "card": "ocg:caiman-temporal-flower",
+   "number": "65a/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-36-026",
+   "card": "ocg:dark-mazelan-skeletal-sword-king",
+   "number": "26/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-36-027",
+   "card": "ocg:curse-guy-suicidal-treasure",
+   "number": "27/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-36-028",
+   "card": "ocg:unlucky-darts",
+   "number": "28/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-36-030",
+   "card": "ocg:magma-kilauea-the-explosive",
+   "number": "30/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-36-031",
+   "card": "ocg:double-revolver-dragon",
+   "number": "31/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-36-032",
+   "card": "ocg:vyrapon-squall-soldier",
+   "number": "32/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-36-033",
+   "card": "ocg:sonkun-the-blazing-meteor",
+   "number": "33/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-36-034",
+   "card": "ocg:jk-great-gamble",
+   "number": "34/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-36-035",
+   "card": "ocg:super-terradragon-jayanagi",
+   "number": "35/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-36-036",
+   "card": "ocg:terradragon-renjin",
+   "number": "36/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-36-037",
+   "card": "ocg:pugnosuke-sakuramaru",
+   "number": "37/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-36-038",
+   "card": "ocg:decoy-totem",
+   "number": "38/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-36-039",
+   "card": "ocg:goemonkey-snake-handed-boss",
+   "number": "39/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-36-040",
+   "card": "ocg:leaf-storm-trap",
+   "number": "40/110",
+   "rarity": "Rare"
+  },
+  {
+   "id": "dm-36-042",
+   "card": "ocg:nakatsumaki-godly-guns-elemental",
+   "number": "42/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-36-043",
+   "card": "ocg:pendelamon-spirit-knight",
+   "number": "43/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-36-050",
+   "card": "ocg:deepsea-dober",
+   "number": "50/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-36-044",
+   "card": "ocg:pure-kapala",
+   "number": "44/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-36-045",
+   "card": "ocg:banga-the-explorer",
+   "number": "45/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-36-046",
+   "card": "ocg:eternal-spark",
+   "number": "46/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-36-048",
+   "card": "ocg:diego-almeida-blue-divine-dragon",
+   "number": "48/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-36-049",
+   "card": "ocg:aqua-jester-loupe",
+   "number": "49/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-36-057",
+   "card": "ocg:haunted-choice",
+   "number": "57/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-36-056",
+   "card": "ocg:burial-worm-the-burying-insect",
+   "number": "56/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-36-051",
+   "card": "ocg:ezorad-electro-fuuma",
+   "number": "51/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-36-052",
+   "card": "ocg:project-god",
+   "number": "52/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-36-055",
+   "card": "ocg:fuuma-beelzebub",
+   "number": "55/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-36-41a",
+   "card": "ocg:diana-temporal-brave",
+   "number": "41a/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-36-41b",
+   "card": "ocg:el-diana-the-awakened-flash",
+   "number": "41b/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-36-47a",
+   "card": "ocg:aqua-cutlass-temporal-swordsman",
+   "number": "47a/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-36-47b",
+   "card": "ocg:aqua-excalibur-the-awakened-indigo-swordsman",
+   "number": "47b/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-36-59b",
+   "card": "ocg:o-flayer-awakened-djinn-of-destruction",
+   "number": "59b/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-36-59a",
+   "card": "ocg:o-flame-temporal-djinn",
+   "number": "59a/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-36-103",
+   "card": "ocg:mouri-giant",
+   "number": "103/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-36-064",
+   "card": "ocg:drill-trap",
+   "number": "64/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-36-097",
+   "card": "ocg:chai-aini",
+   "number": "97/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-36-062",
+   "card": "ocg:salamander-lizard",
+   "number": "62/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-36-066",
+   "card": "ocg:omen-osborne-spirit-knight",
+   "number": "66/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-36-067",
+   "card": "ocg:miezou-dancing-lion-faerie",
+   "number": "67/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-36-068",
+   "card": "ocg:squirrel-woodland-priest",
+   "number": "68/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-36-069",
+   "card": "ocg:shrine-of-rebirth",
+   "number": "69/110",
+   "rarity": "Uncommon"
+  },
+  {
+   "id": "dm-36-071",
+   "card": "ocg:rokkanata-the-explorer",
+   "number": "71/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-36-072",
+   "card": "ocg:carla-the-oracle",
+   "number": "72/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-36-073",
+   "card": "ocg:philippo-thunder-knight",
+   "number": "73/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-36-074",
+   "card": "ocg:barnian-divine-enforcer",
+   "number": "74/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-36-079",
+   "card": "ocg:tararira-crawler",
+   "number": "79/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-36-080",
+   "card": "ocg:cascade-guide",
+   "number": "80/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-36-081",
+   "card": "ocg:pelori-hat",
+   "number": "81/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-36-087",
+   "card": "ocg:necrodragon-tsukuyomi",
+   "number": "87/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-36-088",
+   "card": "ocg:labyrinth-rose-shadow-of-hades",
+   "number": "88/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-36-089",
+   "card": "ocg:globface-unearther-of-graves",
+   "number": "89/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-36-090",
+   "card": "ocg:ares-dragoon",
+   "number": "90/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-36-095",
+   "card": "ocg:snakeman-dragoon",
+   "number": "95/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-36-096",
+   "card": "ocg:kinpou-the-monkey-mountain-boss",
+   "number": "96/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-36-098",
+   "card": "ocg:ryūnosuke-squad-leader",
+   "number": "98/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-36-099",
+   "card": "ocg:ponkichi-the-patched-pulverizer",
+   "number": "99/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-36-104",
+   "card": "ocg:nyandake-prairie-dreamer",
+   "number": "104/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-36-106",
+   "card": "ocg:wandering-shroom",
+   "number": "106/110",
+   "rarity": "Common"
+  },
+  {
+   "id": "dm-36-005",
+   "card": "ocg:hannibal-zeta-the-charismatic-annihilator",
+   "number": "5/110",
+   "rarity": "Very Rare"
+  }
+ ],
+ "pack": {
+  "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/packs/ocg/dm-36.webp",
+  "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/packs/ocg/thumbs/dm-36.webp",
+  "width": 230,
+  "height": 230,
+  "rights": "third-party, hosted",
+  "credit": "Takara Tomy",
+  "source": {
+   "name": "Takara Tomy",
+   "page": null,
+   "image": "https://dm.takaratomy.co.jp/wp-content/themes/dm2019/img/product/old/dm36.jpg",
+   "title_ja": "DM-36 デュエル・マスターズ TCG 覚醒編 拡張パック 第1弾(サイキック・ショック)",
+   "type_ja": "拡張パック",
+   "retrieved": "2026-11-17"
+  },
+  "wiki": {
+   "file": "DM-36 pack.jpg",
+   "file_page": "https://duelmasters.fandom.com/wiki/File:DM-36_pack.jpg",
+   "page": "https://duelmasters.fandom.com/wiki/DM-36_Psychic_Shock",
+   "revid": 680723,
+   "width": 265,
+   "height": 542,
+   "licence": null,
+   "mirrored": false
+  },
+  "cutout": "clean",
+  "shape": "box",
+  "cutout_url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/packs/ocg/cutouts/dm-36-e9bc2485.webp",
+  "cutout_thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/packs/ocg/cutouts/thumbs/dm-36-e9bc2485.webp",
+  "bbox": [
+   0.0696,
+   0.0087,
+   0.8826,
+   0.9826
+  ]
+ },
+ "format": "booster",
+ "format_source": {
+  "basis": "publisher-type",
+  "note": "拡張パック",
+  "retrieved": "2026-11-17"
+ }
+}

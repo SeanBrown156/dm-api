@@ -1,0 +1,601 @@
+{
+ "id": "ocg:hydra-gilsaurus",
+ "game": "ocg",
+ "faces": [
+  {
+   "name": {
+    "ja": {
+     "value": "ハイドラ・ギルザウルス",
+     "status": "official"
+    },
+    "en": {
+     "value": "Hydra Gilsaurus",
+     "status": "community"
+    }
+   },
+   "reading": "Haidora Giruzaurusu",
+   "type": "Psychic Creature",
+   "civilizations": [
+    "Fire"
+   ],
+   "cost": 5,
+   "power": "5000",
+   "mana": null,
+   "races": [
+    "Rock Beast",
+    "Alien"
+   ],
+   "keywords": [],
+   "text": {
+    "ja": {
+     "value": "■ 相手がコストを支払わずにクリーチャーを召喚した時または呪文を唱えた時、相手はカードを1枚、自身のマナゾーンから選んで墓地に置く。\n\n(ゲーム開始時、サイキック・クリーチャーは山札には含めず、自分の超次元ゾーンに置き、バトルゾーン以外のゾーンに行った場合、そこに戻す)",
+     "status": "official"
+    },
+    "en": {
+     "value": "■ Whenever your opponent summons a creature or casts a spell for no cost, they choose a card in their mana zone and put it into their graveyard.\n\n(At the start of the game, psychic creatures aren't put into your deck and are put into your hyperspatial zone, and if a psychic creature is put into a zone other than the battle zone, they are returned there.)",
+     "status": "community"
+    }
+   }
+  }
+ ],
+ "printings": [
+  {
+   "id": "dmr-01-59a",
+   "game": "ocg",
+   "card": "ocg:hydra-gilsaurus",
+   "set": "dmr-01",
+   "lang": "ja",
+   "rarity": "Uncommon",
+   "artist": "Adachi Yosuke",
+   "flavor": {},
+   "number": "59a/110",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DMR-01/DMR01-059A-English.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DMR-01/DMR01-059A-English.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DMR-01/DMR01-059A-English.webp",
+     "width": 1490,
+     "height": 2080,
+     "rights": "third-party, hosted",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "embeddable": true,
+     "printing": "dmr-01-59a",
+     "art_crop": {
+      "box": [
+       0.08053691,
+       0.17971014,
+       0.71946309,
+       0.42028986
+      ],
+      "focal_point": [
+       0.44026846,
+       0.38985507
+      ],
+      "status": "default",
+      "source": "Wolfvane (English proxies)",
+      "frame": "psychic"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/086-DMR-01-First-Contact/Crops/fca53aac-00cb-4bdd-9d94-d9bc6b61b5f1.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/086-DMR-01-First-Contact/Crops/fca53aac-00cb-4bdd-9d94-d9bc6b61b5f1.webp",
+     "width": 745,
+     "height": 1043,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dmr-01-59a",
+     "path": "086 DMR-01 First Contact/Crops/fca53aac-00cb-4bdd-9d94-d9bc6b61b5f1.png",
+     "art_crop": {
+      "box": [
+       0.08053691,
+       0.17971014,
+       0.71946309,
+       0.42028986
+      ],
+      "focal_point": [
+       0.44026846,
+       0.38985507
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "psychic"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmr01-059a.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmr01-059a.jpg",
+     "id": "dmr01-059",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.1,
+       0.17051705,
+       0.83076923,
+       0.440044
+      ],
+      "focal_point": [
+       0.51538461,
+       0.39053905
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "psychic"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dmr01/dmr01-059.webp",
+     "id": "dmr01-059",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "psychic"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/9/99/Dmr1-59a.jpg/revision/latest",
+     "file": "dmr1-59a.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "dmr-01-59a",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "psychic"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "U",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmr01-059",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DMR-01/DMR01-059A-English.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DMR-01/DMR01-059A-English.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DMR-01/DMR01-059A-English.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "width": 1490,
+     "height": 2080
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmr01-059a.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmr01-059a.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "adachi-yosuke"
+  },
+  {
+   "id": "dmr-01-59a-110",
+   "game": "ocg",
+   "card": "ocg:hydra-gilsaurus",
+   "set": "dmr-01",
+   "lang": "ja",
+   "rarity": "No Rarity",
+   "artist": "Adachi Yosuke",
+   "flavor": {},
+   "number": "59a/110",
+   "variant": null,
+   "images": [
+    {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/086-DMR-01-First-Contact/Crops/fca53aac-00cb-4bdd-9d94-d9bc6b61b5f1.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/086-DMR-01-First-Contact/Crops/fca53aac-00cb-4bdd-9d94-d9bc6b61b5f1.webp",
+     "width": 745,
+     "height": 1043,
+     "rights": "third-party, hosted",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "embeddable": true,
+     "printing": "dmr-01-59a-110",
+     "path": "086 DMR-01 First Contact/Crops/fca53aac-00cb-4bdd-9d94-d9bc6b61b5f1.png",
+     "art_crop": {
+      "box": [
+       0.08053691,
+       0.17971014,
+       0.71946309,
+       0.42028986
+      ],
+      "focal_point": [
+       0.44026846,
+       0.38985507
+      ],
+      "status": "default",
+      "source": "Lazy (Duel Online English scans)",
+      "frame": "psychic"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/6/6e/Dmr1-59b.jpg/revision/latest",
+     "file": "dmr1-59b.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "credit": "(Gallows Devil Dragon, Dead Sea Dragon)",
+     "printing": "dmr-01-59a-110",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "psychic"
+     },
+     "orientation": "portrait"
+    }
+   ],
+   "rarity_code": {
+    "value": "U",
+    "source": {
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmr01-059",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
+    }
+   },
+   "face": {
+    "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/full/086-DMR-01-First-Contact/Crops/fca53aac-00cb-4bdd-9d94-d9bc6b61b5f1.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/lazy/thumb/086-DMR-01-First-Contact/Crops/fca53aac-00cb-4bdd-9d94-d9bc6b61b5f1.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Lazy (Duel Online English scans)",
+     "credit": "Lazy (Duel Online English scans)",
+     "width": 745,
+     "height": 1043
+    },
+    "ja": {
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/6/6e/Dmr1-59b.jpg/revision/latest",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "credit": "(Gallows Devil Dragon, Dead Sea Dragon)",
+     "width": 650,
+     "height": 908
+    }
+   },
+   "illustrator": "adachi-yosuke"
+  }
+ ],
+ "related": [
+  {
+   "id": "ocg:gallows-cebu-kaiser",
+   "relation": "linked",
+   "differs": null
+  },
+  {
+   "id": "ocg:gallows-devil-dragon-dead-sea-dragon",
+   "relation": "linked",
+   "differs": null
+  },
+  {
+   "id": "ocg:zabi-rigel-dragon-bone-keel",
+   "relation": "linked",
+   "differs": null
+  },
+  {
+   "id": "ocg:zabi-rigel-dragon-bone-keel",
+   "relation": "mentioned-by",
+   "differs": null
+  },
+  {
+   "id": "kaijudo:unstable-rockhound",
+   "relation": "shares-art",
+   "evidence": [
+    "art"
+   ],
+   "differs": [
+    "name",
+    "text",
+    "cost",
+    "power",
+    "race",
+    "civilizations",
+    "type"
+   ],
+   "verified": false
+  },
+  {
+   "id": "plays:hydra-gilsaurus",
+   "relation": "same-card",
+   "differs": [
+    "text"
+   ],
+   "verified": false
+  }
+ ],
+ "tags": [
+  "OCG",
+  "OCG Only",
+  "Mana Burn",
+  "Anti-For No Cost"
+ ],
+ "images": [
+  {
+   "kind": "official-scan",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/9/99/Dmr1-59a.jpg/revision/latest",
+   "file": "dmr1-59a.jpg",
+   "width": 650,
+   "height": 908,
+   "rights": "third-party, linked",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Masters Wiki",
+    "frame": "psychic"
+   },
+   "orientation": "portrait"
+  }
+ ],
+ "source": {
+  "url": "https://duelmasters.fandom.com/wiki/Hydra_Gilsaurus",
+  "revid": 629156,
+  "licence": "CC-BY-SA",
+  "retrieved": "2026-12-26"
+ },
+ "aliases": [
+  {
+   "value": "Gilsaurus",
+   "lang": "en",
+   "kind": "short"
+  }
+ ],
+ "frame_classification": {
+  "status": "draft",
+  "method": "card-type-and-printing-date-v1",
+  "types": [
+   "psychic"
+  ],
+  "printings": {
+   "dmr-01-59a": "psychic",
+   "dmr-01-59a-110": "psychic"
+  }
+ },
+ "layout": "portrait",
+ "layout_basis": "image",
+ "face": {
+  "img": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DMR-01/DMR01-059A-English.webp",
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DMR-01/DMR01-059A-English.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DMR-01/DMR01-059A-English.webp",
+   "width": 1490,
+   "height": 2080,
+   "rights": "third-party, hosted",
+   "source": "Wolfvane (English proxies)",
+   "credit": "Wolfvane",
+   "embeddable": true,
+   "printing": "dmr-01-59a",
+   "art_crop": {
+    "box": [
+     0.08053691,
+     0.17971014,
+     0.71946309,
+     0.42028986
+    ],
+    "focal_point": [
+     0.44026846,
+     0.38985507
+    ],
+    "status": "default",
+    "source": "Wolfvane (English proxies)",
+    "frame": "psychic"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DMR-01/DMR01-059A-English.webp",
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DMR-01/DMR01-059A-English.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DMR-01/DMR01-059A-English.webp",
+   "width": 1490,
+   "height": 2080,
+   "rights": "third-party, hosted",
+   "source": "Wolfvane (English proxies)",
+   "credit": "Wolfvane",
+   "embeddable": true,
+   "printing": "dmr-01-59a",
+   "art_crop": {
+    "box": [
+     0.08053691,
+     0.17971014,
+     0.71946309,
+     0.42028986
+    ],
+    "focal_point": [
+     0.44026846,
+     0.38985507
+    ],
+    "status": "default",
+    "source": "Wolfvane (English proxies)",
+    "frame": "psychic"
+   },
+   "orientation": "portrait"
+  },
+  "ja": {
+   "kind": "official-scan",
+   "lang": "ja",
+   "host": "dm.takaratomy.co.jp",
+   "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmr01-059a.jpg",
+   "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmr01-059a.jpg",
+   "id": "dmr01-059",
+   "source": "Takara Tomy",
+   "credit": "Takara Tomy",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": [
+     0.1,
+     0.17051705,
+     0.83076923,
+     0.440044
+    ],
+    "focal_point": [
+     0.51538461,
+     0.39053905
+    ],
+    "status": "default",
+    "source": "Takara Tomy",
+    "frame": "psychic"
+   }
+  },
+  "rarity": "Uncommon",
+  "foil": "none",
+  "lazy": false,
+  "printing": "dmr-01-59a",
+  "jaPrinting": "dmr-01-59a"
+ },
+ "rulings": [
+  {
+   "id": "45587",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/45587/",
+   "date": "2024-10-18",
+   "verdict": "no",
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "No. The ability of 《Prin, Saiko Princess》 cannot put out a creature made up of multiple cards, such as a Psychic Super Creature.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "自分の超次元ゾーンに《竜骨なる者ザビ・リゲル》《ハイドラ・ギルザウルス》《ガロウズ・セブ・カイザー》の３体があります。\n《再興王女プリン》の「自分のターンのはじめに」の能力で、超次元ゾーンの３体を≪死海竜ガロウズ・デビルドラゴン≫として出せますか？",
+    "en": {
+     "value": "In my hyperspatial zone I have the three cards 《Zabi Rigel, Dragon Bone Keel》, 《Hydra Gilsaurus》 and 《Gallows Cebu Kaiser》.\nCan I use the \"at the beginning of your turn\" ability of 《Prin, Saiko Princess》 to put those three cards from the hyperspatial zone into the battle zone as ≪Gallows Devil Dragon, Dead Sea Dragon≫?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "いいえ、出せません。《再興王女プリン》の能力で、サイキック・スーパー・クリーチャーのような複数枚で構成されるクリーチャーは出せません。",
+    "en": {
+     "value": "No, you can't. With the ability of 《Prin, Saiko Princess》, you can't put a creature made up of multiple cards, such as a Psychic Super Creature, into the battle zone.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:zabi-rigel-dragon-bone-keel",
+    "ocg:gallows-cebu-kaiser",
+    "ocg:prin-saiko-princess"
+   ]
+  },
+  {
+   "id": "45086",
+   "source": "takaratomy",
+   "url": "https://dm.takaratomy.co.jp/rule/qa/45086/",
+   "date": "2024-06-17",
+   "verdict": "no",
+   "role": "about",
+   "at": {
+    "face": 0,
+    "line": null,
+    "hyper": false
+   },
+   "answer_short": {
+    "value": "No. The ability triggers only if the effect that finally reduced the power to 0 was a spell, and here it was the ability of 《Brajesco-W1》.",
+    "status": "machine",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-08"
+   },
+   "q": {
+    "ja": "自分の《竜骨なる者ザビ・リゲル》と《ハイドラ・ギルザウルス》がバトルゾーンにいる状況です。\nターン中、相手がまず《Rev.ギロチン》を唱えて《ハイドラ・ギルザウルス》のパワーを-2000し、次に《ブラジェスコ-W1》の「出た時」の能力を使って《ハイドラ・ギルザウルス》のパワーを０にし、破壊しました。\nこの時《竜骨なる者ザビ・リゲル》の「自分のエイリアンのパワーが相手の呪文によって0以下に減らされた場合」の能力はトリガーしますか？",
+    "en": {
+     "value": "I have 《Zabi Rigel, Dragon Bone Keel》 and 《Hydra Gilsaurus》 in the battle zone.\nDuring the turn, my opponent first casts 《Revolution Guillotine》 to give 《Hydra Gilsaurus》 -2000 power, then uses the \"when it enters\" ability of 《Brajesco-W1》 to reduce 《Hydra Gilsaurus》's power to 0, and it is destroyed.\nIn this case, does the ability of 《Zabi Rigel, Dragon Bone Keel》, \"when the power of one of your Aliens is reduced to 0 or less by your opponent's spell,\" trigger?",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "a": {
+    "ja": "いいえ、トリガーしません。《竜骨なる者ザビ・リゲル》の能力は、最終的にパワーを0にした効果が呪文だった時にだけトリガーします。\n例えば、相手の《ブラジェスコ-W1》の能力でパワーが減らされた後で《Rev.ギロチン》の効果でパワーが０になった場合は、能力がトリガーします。",
+    "en": {
+     "value": "No, it does not trigger. The ability of 《Zabi Rigel, Dragon Bone Keel》 triggers only when the effect that finally reduced the power to 0 was a spell.\nFor example, if the power is reduced by the ability of the opponent's 《Brajesco-W1》 and then becomes 0 because of the effect of 《Revolution Guillotine》, the ability triggers.",
+     "status": "machine",
+     "model": "claude-sonnet-5-5",
+     "date": "2026-11-08"
+    }
+   },
+   "cards": [
+    "ocg:zabi-rigel-dragon-bone-keel",
+    "ocg:revolution-guillotine",
+    "ocg:brajesco-w1"
+   ],
+   "also_on": [
+    {
+     "source": "dmwiki",
+     "page": "《竜骨なる者ザビ・リゲル》",
+     "url": "https://dmwiki.net/%E3%80%8A%E7%AB%9C%E9%AA%A8%E3%81%AA%E3%82%8B%E8%80%85%E3%82%B6%E3%83%93%E3%83%BB%E3%83%AA%E3%82%B2%E3%83%AB%E3%80%8B",
+     "by": "citation"
+    }
+   ]
+  }
+ ]
+}
