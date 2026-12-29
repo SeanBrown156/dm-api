@@ -10,7 +10,7 @@ https://api.duelsurfer.com/v1/ocg/cards/bolshack-dragon.json
 
 | Japanese card | The same card in English |
 |---|---|
-| <img src="https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/site/tools/3/c-dmbd-10-010-ja.webp" alt="Deddam, Disaster in Japanese" width="220"> | <img src="https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/site/tools/3/c-dmbd-10-010-en.webp" alt="Deddam, Disaster in English" width="220"> |
+| <img src="https://assets.duelsurfer.com/site/tools/3/c-dmbd-10-010-ja.webp" alt="Deddam, Disaster in Japanese" width="220"> | <img src="https://assets.duelsurfer.com/site/tools/3/c-dmbd-10-010-en.webp" alt="Deddam, Disaster in English" width="220"> |
 
 **Contents:** [What's covered](#whats-covered) · [Quick start](#quick-start) · [Addresses](#addresses) · [What a card looks like](#what-a-card-looks-like) · [Card pictures](#card-pictures) · [Recipes](#recipes) · [Good to know](#good-to-know) · [What's in this repository](#whats-in-this-repository) · [Licence](#licence) · [Credits](#credits)
 
@@ -18,12 +18,12 @@ https://api.duelsurfer.com/v1/ocg/cards/bolshack-dragon.json
 
 | Game | In addresses | Cards | Printings | Sets |
 |---|---|---:|---:|---:|
-| OCG, the Japanese card game | `ocg` | <!--ocg.cards-->12,114<!--/--> | <!--ocg.printings-->24,937<!--/--> | <!--ocg.sets-->422<!--/--> |
-| TCG, the English game from 2004 | `tcg` | <!--tcg.cards-->906<!--/--> | <!--tcg.printings-->1,066<!--/--> | <!--tcg.sets-->25<!--/--> |
-| Duel Masters Play's, the phone game | `plays` | <!--plays.cards-->4,525<!--/--> | <!--plays.printings-->4,982<!--/--> | <!--plays.sets-->68<!--/--> |
-| Kaijudo | `kaijudo` | <!--kaijudo.cards-->1,139<!--/--> | <!--kaijudo.printings-->1,299<!--/--> | <!--kaijudo.sets-->27<!--/--> |
+| OCG, the Japanese card game | `ocg` | <!--ocg.cards-->0<!--/--> | <!--ocg.printings-->0<!--/--> | <!--ocg.sets-->0<!--/--> |
+| TCG, the English game from 2004 | `tcg` | <!--tcg.cards-->0<!--/--> | <!--tcg.printings-->0<!--/--> | <!--tcg.sets-->0<!--/--> |
+| Duel Masters Play's, the phone game | `plays` | <!--plays.cards-->0<!--/--> | <!--plays.printings-->0<!--/--> | <!--plays.sets-->0<!--/--> |
+| Kaijudo | `kaijudo` | <!--kaijudo.cards-->0<!--/--> | <!--kaijudo.printings-->0<!--/--> | <!--kaijudo.sets-->0<!--/--> |
 
-Data version **<!--version-->2026-12-29<!--/-->**. Also included: <!--rulings-->4,311<!--/--> official OCG rulings with English translations, every Hall of Fame list since 2004, community formats, <!--keywords-->232<!--/--> keywords and <!--icons-->636<!--/--> symbols.
+Data version **<!--version-->0<!--/-->**. Also included: <!--rulings-->0<!--/--> official OCG rulings with English translations, every Hall of Fame list since 2004, community formats, <!--keywords-->0<!--/--> keywords and <!--icons-->0<!--/--> symbols.
 
 The four games are kept apart. A card that exists in more than one has a record in each, because the text, cost or power can differ, and the records link to each other.
 
