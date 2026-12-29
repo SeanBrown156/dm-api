@@ -67,6 +67,37 @@
    "variant": null,
    "images": [
     {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/26EX5/26EX5-S009-Raizou-Arata-Super-Heavenly-Nova.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/26EX5/26EX5-S009-Raizou-Arata-Super-Heavenly-Nova.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/26EX5/26EX5-S009-Raizou-Arata-Super-Heavenly-Nova.webp",
+     "width": 1490,
+     "height": 2080,
+     "rights": "third-party, hosted",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "embeddable": true,
+     "printing": "dm26-ex5-s9",
+     "art_crop": {
+      "box": [
+       0.10067114,
+       0.17980769,
+       0.8,
+       0.35
+      ],
+      "focal_point": [
+       0.50067114,
+       0.35480769
+      ],
+      "status": "default",
+      "source": "Wolfvane (English proxies)",
+      "frame": "modern-evolution"
+     },
+     "orientation": "portrait"
+    },
+    {
      "kind": "generated-translation",
      "lang": "en",
      "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
@@ -108,37 +139,6 @@
       "focal_point": null,
       "status": "unresolved",
       "source": "Duel Surfer translation",
-      "frame": "modern-evolution"
-     },
-     "orientation": "portrait"
-    },
-    {
-     "kind": "translated-scan",
-     "lang": "en",
-     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
-     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/26EX5/26EX5-S009-Raizou-Arata-Super-Heavenly-Nova.webp",
-     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/26EX5/26EX5-S009-Raizou-Arata-Super-Heavenly-Nova.webp",
-     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/26EX5/26EX5-S009-Raizou-Arata-Super-Heavenly-Nova.webp",
-     "width": 1490,
-     "height": 2080,
-     "rights": "third-party, hosted",
-     "source": "Wolfvane (English proxies)",
-     "credit": "Wolfvane",
-     "embeddable": true,
-     "printing": "dm26-ex5-s9",
-     "art_crop": {
-      "box": [
-       0.10067114,
-       0.17980769,
-       0.8,
-       0.35
-      ],
-      "focal_point": [
-       0.50067114,
-       0.35480769
-      ],
-      "status": "default",
-      "source": "Wolfvane (English proxies)",
       "frame": "modern-evolution"
      },
      "orientation": "portrait"
@@ -248,6 +248,28 @@
    },
    "face": {
     "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/26EX5/26EX5-S009-Raizou-Arata-Super-Heavenly-Nova.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/26EX5/26EX5-S009-Raizou-Arata-Super-Heavenly-Nova.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/26EX5/26EX5-S009-Raizou-Arata-Super-Heavenly-Nova.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "width": 1490,
+     "height": 2080
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm26ex5-S009.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm26ex5-S009.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "gamazo",
+   "duelsurfer_face": {
+    "en": {
      "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm26-ex5/full/dm26-ex5-s9-5182423a.webp",
      "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm26-ex5/tile/dm26-ex5-s9-5182423a.webp",
      "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm26-ex5/thumb/dm26-ex5-s9-5182423a.webp",
@@ -266,8 +288,7 @@
      "source": "Takara Tomy",
      "credit": "Takara Tomy"
     }
-   },
-   "illustrator": "gamazo"
+   }
   }
  ],
  "related": [
@@ -281,7 +302,7 @@
    ],
    "verified": true,
    "check": {
-    "method": "read against the official Japanese (data/plays-links.json, #287)",
+    "method": "read against the official Japanese",
     "date": "2026-11-12"
    },
    "source": {
@@ -348,6 +369,102 @@
  "layout": "portrait",
  "layout_basis": "image",
  "face": {
+  "img": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/26EX5/26EX5-S009-Raizou-Arata-Super-Heavenly-Nova.webp",
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/26EX5/26EX5-S009-Raizou-Arata-Super-Heavenly-Nova.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/26EX5/26EX5-S009-Raizou-Arata-Super-Heavenly-Nova.webp",
+   "width": 1490,
+   "height": 2080,
+   "rights": "third-party, hosted",
+   "source": "Wolfvane (English proxies)",
+   "credit": "Wolfvane",
+   "embeddable": true,
+   "printing": "dm26-ex5-s9",
+   "art_crop": {
+    "box": [
+     0.10067114,
+     0.17980769,
+     0.8,
+     0.35
+    ],
+    "focal_point": [
+     0.50067114,
+     0.35480769
+    ],
+    "status": "default",
+    "source": "Wolfvane (English proxies)",
+    "frame": "modern-evolution"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/26EX5/26EX5-S009-Raizou-Arata-Super-Heavenly-Nova.webp",
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/26EX5/26EX5-S009-Raizou-Arata-Super-Heavenly-Nova.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/26EX5/26EX5-S009-Raizou-Arata-Super-Heavenly-Nova.webp",
+   "width": 1490,
+   "height": 2080,
+   "rights": "third-party, hosted",
+   "source": "Wolfvane (English proxies)",
+   "credit": "Wolfvane",
+   "embeddable": true,
+   "printing": "dm26-ex5-s9",
+   "art_crop": {
+    "box": [
+     0.10067114,
+     0.17980769,
+     0.8,
+     0.35
+    ],
+    "focal_point": [
+     0.50067114,
+     0.35480769
+    ],
+    "status": "default",
+    "source": "Wolfvane (English proxies)",
+    "frame": "modern-evolution"
+   },
+   "orientation": "portrait"
+  },
+  "ja": {
+   "kind": "official-scan",
+   "lang": "ja",
+   "host": "dm.takaratomy.co.jp",
+   "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm26ex5-S009.jpg",
+   "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm26ex5-S009.jpg",
+   "id": "dm26ex5-S009",
+   "source": "Takara Tomy",
+   "credit": "Takara Tomy",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": [
+     0.1,
+     0.17971334,
+     0.8,
+     0.34950386
+    ],
+    "focal_point": [
+     0.5,
+     0.35446527
+    ],
+    "status": "default",
+    "source": "Takara Tomy",
+    "frame": "modern-evolution"
+   }
+  },
+  "rarity": "Super Rare",
+  "foil": "foil",
+  "lazy": false,
+  "printing": "dm26-ex5-s9",
+  "jaPrinting": "dm26-ex5-s9"
+ },
+ "duelsurfer_face": {
   "img": {
    "kind": "generated-translation",
    "lang": "en",

@@ -58,7 +58,7 @@
       "url": "https://duelmasters.fandom.com/wiki/Corile",
       "licence": "Duel Surfer translation of the official Japanese",
       "retrieved": "2026-11-18",
-      "credit": "Duel Surfer translation (#288)"
+      "credit": "Duel Surfer translation"
      }
     }
    },
@@ -272,7 +272,7 @@
       "url": "https://duelmasters.fandom.com/wiki/Corile",
       "licence": "Duel Surfer translation of the official Japanese",
       "retrieved": "2026-11-18",
-      "credit": "Duel Surfer translation (#288)"
+      "credit": "Duel Surfer translation"
      }
     }
    },
@@ -483,6 +483,102 @@
  "layout": "portrait",
  "layout_basis": "default",
  "face": {
+  "img": {
+   "kind": "official-en",
+   "lang": "en",
+   "host": "duelmastersarena.com",
+   "url": "https://duelmastersarena.com/art/0139.webp",
+   "width": 1000,
+   "height": 1410,
+   "source": "DM Arena",
+   "credit": "DM Arena",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "printing": "dm-02-040",
+   "card": "tcg:corile",
+   "twin": "dm-02-014",
+   "art_crop": {
+    "box": [
+     0.15963855,
+     0.15991471,
+     0.79016064,
+     0.43994314
+    ],
+    "focal_point": [
+     0.55471887,
+     0.37988628
+    ],
+    "status": "default",
+    "source": "DM Arena",
+    "frame": "creature"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "official-en",
+   "lang": "en",
+   "host": "duelmastersarena.com",
+   "url": "https://duelmastersarena.com/art/0139.webp",
+   "width": 1000,
+   "height": 1410,
+   "source": "DM Arena",
+   "credit": "DM Arena",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "printing": "dm-02-040",
+   "card": "tcg:corile",
+   "twin": "dm-02-014",
+   "art_crop": {
+    "box": [
+     0.15963855,
+     0.15991471,
+     0.79016064,
+     0.43994314
+    ],
+    "focal_point": [
+     0.55471887,
+     0.37988628
+    ],
+    "status": "default",
+    "source": "DM Arena",
+    "frame": "creature"
+   },
+   "orientation": "portrait"
+  },
+  "ja": {
+   "kind": "official-scan",
+   "lang": "ja",
+   "host": "dm.takaratomy.co.jp",
+   "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm02-040.jpg",
+   "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm02-040.jpg",
+   "id": "dm02-040",
+   "source": "Takara Tomy",
+   "credit": "Takara Tomy",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": [
+     0.2,
+     0.16979052,
+     0.74,
+     0.42998897
+    ],
+    "focal_point": [
+     0.57,
+     0.38478501
+    ],
+    "status": "default",
+    "source": "Takara Tomy",
+    "frame": "old-creature"
+   }
+  },
+  "rarity": "Common",
+  "foil": "none",
+  "lazy": false,
+  "printing": "dm-02-040",
+  "jaPrinting": "dm-02-040"
+ },
+ "duelsurfer_face": {
   "img": {
    "kind": "generated-translation",
    "lang": "en",

@@ -111,6 +111,10 @@
     "face": {
       "$ref": "common.schema.json#/$defs/printingFace"
     },
+    "duelsurfer_face": {
+      "description": "Only where it differs from `face`: the picture duelsurfer.com shows, with Duel Surfer's own translation before Wolfvane's card.",
+      "$ref": "common.schema.json#/$defs/printingFace"
+    },
     "dmp": {
       "description": "Play's only: DM Points, from Takara Tomy's official card list. generate is what this printing costs to make (生成, create_disp), dismantle what it gives back (分解, break_disp); null where the list shows '-' (can't be generated, or gives nothing). Written at build by the printing's official card id.",
       "type": "object",

@@ -60,6 +60,37 @@
    "variant": null,
    "images": [
     {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DMSD-04/DMSD-04-003-Shadan-Q.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DMSD-04/DMSD-04-003-Shadan-Q.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DMSD-04/DMSD-04-003-Shadan-Q.webp",
+     "width": 1490,
+     "height": 2080,
+     "rights": "third-party, hosted",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "embeddable": true,
+     "printing": "dmsd-04-003",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.17963497,
+       0.86040268,
+       0.39961575
+      ],
+      "focal_point": [
+       0.5,
+       0.37944285
+      ],
+      "status": "default",
+      "source": "Wolfvane (English proxies)",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
      "kind": "generated-translation",
      "lang": "en",
      "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
@@ -96,37 +127,6 @@
       "focal_point": null,
       "status": "unresolved",
       "source": "Duel Surfer translation",
-      "frame": "modern-creature"
-     },
-     "orientation": "portrait"
-    },
-    {
-     "kind": "translated-scan",
-     "lang": "en",
-     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
-     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DMSD-04/DMSD-04-003-Shadan-Q.webp",
-     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DMSD-04/DMSD-04-003-Shadan-Q.webp",
-     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DMSD-04/DMSD-04-003-Shadan-Q.webp",
-     "width": 1490,
-     "height": 2080,
-     "rights": "third-party, hosted",
-     "source": "Wolfvane (English proxies)",
-     "credit": "Wolfvane",
-     "embeddable": true,
-     "printing": "dmsd-04-003",
-     "art_crop": {
-      "box": [
-       0.06979866,
-       0.17963497,
-       0.86040268,
-       0.39961575
-      ],
-      "focal_point": [
-       0.5,
-       0.37944285
-      ],
-      "status": "default",
-      "source": "Wolfvane (English proxies)",
       "frame": "modern-creature"
      },
      "orientation": "portrait"
@@ -239,6 +239,28 @@
    },
    "face": {
     "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DMSD-04/DMSD-04-003-Shadan-Q.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DMSD-04/DMSD-04-003-Shadan-Q.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DMSD-04/DMSD-04-003-Shadan-Q.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "width": 1490,
+     "height": 2080
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmsd04-003.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmsd04-003.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "miyamoto-satoru",
+   "duelsurfer_face": {
+    "en": {
      "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmsd-04/full/dmsd-04-003-abaa5180.webp",
      "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmsd-04/tile/dmsd-04-003-abaa5180.webp",
      "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmsd-04/thumb/dmsd-04-003-abaa5180.webp",
@@ -257,8 +279,7 @@
      "source": "Takara Tomy",
      "credit": "Takara Tomy"
     }
-   },
-   "illustrator": "miyamoto-satoru"
+   }
   },
   {
    "id": "dmex-07-017",
@@ -286,7 +307,7 @@
       "url": "https://static.wikia.nocookie.net/duelmasters/images/4/47/Dmex7-17.jpg/revision/latest",
       "licence": "Duel Surfer translation of the official Japanese",
       "retrieved": "2026-12-27",
-      "credit": "Duel Surfer translation (#288)"
+      "credit": "Duel Surfer translation"
      }
     }
    },
@@ -828,6 +849,102 @@
  "layout": "portrait",
  "layout_basis": "image",
  "face": {
+  "img": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DMSD-04/DMSD-04-003-Shadan-Q.webp",
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DMSD-04/DMSD-04-003-Shadan-Q.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DMSD-04/DMSD-04-003-Shadan-Q.webp",
+   "width": 1490,
+   "height": 2080,
+   "rights": "third-party, hosted",
+   "source": "Wolfvane (English proxies)",
+   "credit": "Wolfvane",
+   "embeddable": true,
+   "printing": "dmsd-04-003",
+   "art_crop": {
+    "box": [
+     0.06979866,
+     0.17963497,
+     0.86040268,
+     0.39961575
+    ],
+    "focal_point": [
+     0.5,
+     0.37944285
+    ],
+    "status": "default",
+    "source": "Wolfvane (English proxies)",
+    "frame": "modern-creature"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/DMSD-04/DMSD-04-003-Shadan-Q.webp",
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/DMSD-04/DMSD-04-003-Shadan-Q.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/DMSD-04/DMSD-04-003-Shadan-Q.webp",
+   "width": 1490,
+   "height": 2080,
+   "rights": "third-party, hosted",
+   "source": "Wolfvane (English proxies)",
+   "credit": "Wolfvane",
+   "embeddable": true,
+   "printing": "dmsd-04-003",
+   "art_crop": {
+    "box": [
+     0.06979866,
+     0.17963497,
+     0.86040268,
+     0.39961575
+    ],
+    "focal_point": [
+     0.5,
+     0.37944285
+    ],
+    "status": "default",
+    "source": "Wolfvane (English proxies)",
+    "frame": "modern-creature"
+   },
+   "orientation": "portrait"
+  },
+  "ja": {
+   "kind": "official-scan",
+   "lang": "ja",
+   "host": "dm.takaratomy.co.jp",
+   "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmsd04-003.jpg",
+   "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmsd04-003.jpg",
+   "id": "dmsd04-003",
+   "source": "Takara Tomy",
+   "credit": "Takara Tomy",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": [
+     0.07076923,
+     0.17951542,
+     0.86,
+     0.39977974
+    ],
+    "focal_point": [
+     0.50076923,
+     0.37940529
+    ],
+    "status": "default",
+    "source": "Takara Tomy",
+    "frame": "modern-creature"
+   }
+  },
+  "rarity": "No Rarity",
+  "foil": "none",
+  "lazy": false,
+  "printing": "dmsd-04-003",
+  "jaPrinting": "dmsd-04-003"
+ },
+ "duelsurfer_face": {
   "img": {
    "kind": "generated-translation",
    "lang": "en",

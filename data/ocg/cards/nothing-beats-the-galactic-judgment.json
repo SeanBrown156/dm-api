@@ -58,6 +58,37 @@
    "variant": null,
    "images": [
     {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/RP09/RP09-070-Nothing-Beats-the-Galactic-Judgment.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/RP09/RP09-070-Nothing-Beats-the-Galactic-Judgment.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/RP09/RP09-070-Nothing-Beats-the-Galactic-Judgment.webp",
+     "width": 1490,
+     "height": 2080,
+     "rights": "third-party, hosted",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "embeddable": true,
+     "printing": "dmrp-09-070",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.22958694,
+       0.86040268,
+       0.36023055
+      ],
+      "focal_point": [
+       0.5,
+       0.40970221
+      ],
+      "status": "default",
+      "source": "Wolfvane (English proxies)",
+      "frame": "modern-spell"
+     },
+     "orientation": "portrait"
+    },
+    {
      "kind": "generated-translation",
      "lang": "en",
      "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
@@ -94,37 +125,6 @@
       "focal_point": null,
       "status": "unresolved",
       "source": "Duel Surfer translation",
-      "frame": "modern-spell"
-     },
-     "orientation": "portrait"
-    },
-    {
-     "kind": "translated-scan",
-     "lang": "en",
-     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
-     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/RP09/RP09-070-Nothing-Beats-the-Galactic-Judgment.webp",
-     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/RP09/RP09-070-Nothing-Beats-the-Galactic-Judgment.webp",
-     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/RP09/RP09-070-Nothing-Beats-the-Galactic-Judgment.webp",
-     "width": 1490,
-     "height": 2080,
-     "rights": "third-party, hosted",
-     "source": "Wolfvane (English proxies)",
-     "credit": "Wolfvane",
-     "embeddable": true,
-     "printing": "dmrp-09-070",
-     "art_crop": {
-      "box": [
-       0.06979866,
-       0.22958694,
-       0.86040268,
-       0.36023055
-      ],
-      "focal_point": [
-       0.5,
-       0.40970221
-      ],
-      "status": "default",
-      "source": "Wolfvane (English proxies)",
       "frame": "modern-spell"
      },
      "orientation": "portrait"
@@ -237,6 +237,28 @@
    },
    "face": {
     "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/RP09/RP09-070-Nothing-Beats-the-Galactic-Judgment.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/RP09/RP09-070-Nothing-Beats-the-Galactic-Judgment.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/RP09/RP09-070-Nothing-Beats-the-Galactic-Judgment.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "width": 1490,
+     "height": 2080
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmrp09-070.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmrp09-070.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "96suke",
+   "duelsurfer_face": {
+    "en": {
      "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmrp-09/full/dmrp-09-070-8ec63a8b.webp",
      "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmrp-09/tile/dmrp-09-070-8ec63a8b.webp",
      "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dmrp-09/thumb/dmrp-09-070-8ec63a8b.webp",
@@ -255,8 +277,7 @@
      "source": "Takara Tomy",
      "credit": "Takara Tomy"
     }
-   },
-   "illustrator": "96suke"
+   }
   },
   {
    "id": "dmex-05-068",
@@ -469,7 +490,7 @@
       "url": "https://duelmasters.fandom.com/wiki/%E2%99%AA_Nothing_Beats_the_Galactic_Judgment",
       "licence": "Duel Surfer translation of the official Japanese",
       "retrieved": "2026-11-18",
-      "credit": "Duel Surfer translation (#288)"
+      "credit": "Duel Surfer translation"
      }
     }
    },
@@ -1012,6 +1033,102 @@
  "layout": "portrait",
  "layout_basis": "image",
  "face": {
+  "img": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/RP09/RP09-070-Nothing-Beats-the-Galactic-Judgment.webp",
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/RP09/RP09-070-Nothing-Beats-the-Galactic-Judgment.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/RP09/RP09-070-Nothing-Beats-the-Galactic-Judgment.webp",
+   "width": 1490,
+   "height": 2080,
+   "rights": "third-party, hosted",
+   "source": "Wolfvane (English proxies)",
+   "credit": "Wolfvane",
+   "embeddable": true,
+   "printing": "dmrp-09-070",
+   "art_crop": {
+    "box": [
+     0.06979866,
+     0.22958694,
+     0.86040268,
+     0.36023055
+    ],
+    "focal_point": [
+     0.5,
+     0.40970221
+    ],
+    "status": "default",
+    "source": "Wolfvane (English proxies)",
+    "frame": "modern-spell"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/RP09/RP09-070-Nothing-Beats-the-Galactic-Judgment.webp",
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/RP09/RP09-070-Nothing-Beats-the-Galactic-Judgment.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/RP09/RP09-070-Nothing-Beats-the-Galactic-Judgment.webp",
+   "width": 1490,
+   "height": 2080,
+   "rights": "third-party, hosted",
+   "source": "Wolfvane (English proxies)",
+   "credit": "Wolfvane",
+   "embeddable": true,
+   "printing": "dmrp-09-070",
+   "art_crop": {
+    "box": [
+     0.06979866,
+     0.22958694,
+     0.86040268,
+     0.36023055
+    ],
+    "focal_point": [
+     0.5,
+     0.40970221
+    ],
+    "status": "default",
+    "source": "Wolfvane (English proxies)",
+    "frame": "modern-spell"
+   },
+   "orientation": "portrait"
+  },
+  "ja": {
+   "kind": "official-scan",
+   "lang": "ja",
+   "host": "dm.takaratomy.co.jp",
+   "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmrp09-070.jpg",
+   "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmrp09-070.jpg",
+   "id": "dmrp09-070",
+   "source": "Takara Tomy",
+   "credit": "Takara Tomy",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": [
+     0.07076923,
+     0.23017621,
+     0.86,
+     0.36013216
+    ],
+    "focal_point": [
+     0.50076923,
+     0.41024229
+    ],
+    "status": "default",
+    "source": "Takara Tomy",
+    "frame": "modern-spell"
+   }
+  },
+  "rarity": "Common",
+  "foil": "none",
+  "lazy": false,
+  "printing": "dmrp-09-070",
+  "jaPrinting": "dmrp-09-070"
+ },
+ "duelsurfer_face": {
   "img": {
    "kind": "generated-translation",
    "lang": "en",

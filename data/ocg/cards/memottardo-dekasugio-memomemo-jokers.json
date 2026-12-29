@@ -91,6 +91,37 @@
    "variant": "|45",
    "images": [
     {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/26RP3/26RP3-045a-Memottardo-Dekasugio-Memomemo-Jokers.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/26RP3/26RP3-045a-Memottardo-Dekasugio-Memomemo-Jokers.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/26RP3/26RP3-045a-Memottardo-Dekasugio-Memomemo-Jokers.webp",
+     "width": 1490,
+     "height": 2080,
+     "rights": "third-party, hosted",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "embeddable": true,
+     "printing": "dm26-rp3-045",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.14038462,
+       0.86040268,
+       0.20961538
+      ],
+      "focal_point": [
+       0.5,
+       0.24519231
+      ],
+      "status": "default",
+      "source": "Wolfvane (English proxies)",
+      "frame": "twinpact"
+     },
+     "orientation": "portrait"
+    },
+    {
      "kind": "generated-translation",
      "lang": "en",
      "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
@@ -131,37 +162,6 @@
       "focal_point": null,
       "status": "unresolved",
       "source": "Duel Surfer translation",
-      "frame": "twinpact"
-     },
-     "orientation": "portrait"
-    },
-    {
-     "kind": "translated-scan",
-     "lang": "en",
-     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
-     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/26RP3/26RP3-045a-Memottardo-Dekasugio-Memomemo-Jokers.webp",
-     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/26RP3/26RP3-045a-Memottardo-Dekasugio-Memomemo-Jokers.webp",
-     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/26RP3/26RP3-045a-Memottardo-Dekasugio-Memomemo-Jokers.webp",
-     "width": 1490,
-     "height": 2080,
-     "rights": "third-party, hosted",
-     "source": "Wolfvane (English proxies)",
-     "credit": "Wolfvane",
-     "embeddable": true,
-     "printing": "dm26-rp3-045",
-     "art_crop": {
-      "box": [
-       0.06979866,
-       0.14038462,
-       0.86040268,
-       0.20961538
-      ],
-      "focal_point": [
-       0.5,
-       0.24519231
-      ],
-      "status": "default",
-      "source": "Wolfvane (English proxies)",
       "frame": "twinpact"
      },
      "orientation": "portrait"
@@ -302,6 +302,28 @@
    },
    "face": {
     "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/26RP3/26RP3-045a-Memottardo-Dekasugio-Memomemo-Jokers.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/26RP3/26RP3-045a-Memottardo-Dekasugio-Memomemo-Jokers.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/26RP3/26RP3-045a-Memottardo-Dekasugio-Memomemo-Jokers.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "width": 1490,
+     "height": 2080
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm26rp3-045a.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm26rp3-045a.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "kotakan",
+   "duelsurfer_face": {
+    "en": {
      "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm26-rp3/full/dm26-rp3-045-42a8cf2e.webp",
      "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm26-rp3/tile/dm26-rp3-045-42a8cf2e.webp",
      "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm26-rp3/thumb/dm26-rp3-045-42a8cf2e.webp",
@@ -320,8 +342,7 @@
      "source": "Takara Tomy",
      "credit": "Takara Tomy"
     }
-   },
-   "illustrator": "kotakan"
+   }
   },
   {
    "id": "dm26-rp3-秘20",
@@ -521,6 +542,102 @@
  "layout": "portrait",
  "layout_basis": "image",
  "face": {
+  "img": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/26RP3/26RP3-045a-Memottardo-Dekasugio-Memomemo-Jokers.webp",
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/26RP3/26RP3-045a-Memottardo-Dekasugio-Memomemo-Jokers.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/26RP3/26RP3-045a-Memottardo-Dekasugio-Memomemo-Jokers.webp",
+   "width": 1490,
+   "height": 2080,
+   "rights": "third-party, hosted",
+   "source": "Wolfvane (English proxies)",
+   "credit": "Wolfvane",
+   "embeddable": true,
+   "printing": "dm26-rp3-045",
+   "art_crop": {
+    "box": [
+     0.06979866,
+     0.14038462,
+     0.86040268,
+     0.20961538
+    ],
+    "focal_point": [
+     0.5,
+     0.24519231
+    ],
+    "status": "default",
+    "source": "Wolfvane (English proxies)",
+    "frame": "twinpact"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/26RP3/26RP3-045a-Memottardo-Dekasugio-Memomemo-Jokers.webp",
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/26RP3/26RP3-045a-Memottardo-Dekasugio-Memomemo-Jokers.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/26RP3/26RP3-045a-Memottardo-Dekasugio-Memomemo-Jokers.webp",
+   "width": 1490,
+   "height": 2080,
+   "rights": "third-party, hosted",
+   "source": "Wolfvane (English proxies)",
+   "credit": "Wolfvane",
+   "embeddable": true,
+   "printing": "dm26-rp3-045",
+   "art_crop": {
+    "box": [
+     0.06979866,
+     0.14038462,
+     0.86040268,
+     0.20961538
+    ],
+    "focal_point": [
+     0.5,
+     0.24519231
+    ],
+    "status": "default",
+    "source": "Wolfvane (English proxies)",
+    "frame": "twinpact"
+   },
+   "orientation": "portrait"
+  },
+  "ja": {
+   "kind": "official-scan",
+   "lang": "ja",
+   "host": "dm.takaratomy.co.jp",
+   "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm26rp3-045a.jpg",
+   "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm26rp3-045a.jpg",
+   "id": "dm26rp3-045",
+   "source": "Takara Tomy",
+   "credit": "Takara Tomy",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": [
+     0.08,
+     0.14994487,
+     0.84,
+     0.19955899
+    ],
+    "focal_point": [
+     0.5,
+     0.24972437
+    ],
+    "status": "default",
+    "source": "Takara Tomy",
+    "frame": "twinpact"
+   }
+  },
+  "rarity": "Uncommon",
+  "foil": "none",
+  "lazy": false,
+  "printing": "dm26-rp3-045",
+  "jaPrinting": "dm26-rp3-045"
+ },
+ "duelsurfer_face": {
   "img": {
    "kind": "generated-translation",
    "lang": "en",

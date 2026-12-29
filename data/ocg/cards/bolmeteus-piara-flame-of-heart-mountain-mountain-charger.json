@@ -96,6 +96,37 @@
    "variant": null,
    "images": [
     {
+     "kind": "translated-scan",
+     "lang": "en",
+     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/26EX4/26EX4-071a-Bolmeteus-Piara-Flame-of-Heart-Mountain-Mountain-Charger.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/26EX4/26EX4-071a-Bolmeteus-Piara-Flame-of-Heart-Mountain-Mountain-Charger.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/26EX4/26EX4-071a-Bolmeteus-Piara-Flame-of-Heart-Mountain-Mountain-Charger.webp",
+     "width": 1490,
+     "height": 2080,
+     "rights": "third-party, hosted",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "embeddable": true,
+     "printing": "dm26-ex4-071",
+     "art_crop": {
+      "box": [
+       0.06979866,
+       0.14038462,
+       0.86040268,
+       0.20961538
+      ],
+      "focal_point": [
+       0.5,
+       0.24519231
+      ],
+      "status": "default",
+      "source": "Wolfvane (English proxies)",
+      "frame": "twinpact"
+     },
+     "orientation": "portrait"
+    },
+    {
      "kind": "generated-translation",
      "lang": "en",
      "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
@@ -138,37 +169,6 @@
       "focal_point": null,
       "status": "unresolved",
       "source": "Duel Surfer translation",
-      "frame": "twinpact"
-     },
-     "orientation": "portrait"
-    },
-    {
-     "kind": "translated-scan",
-     "lang": "en",
-     "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
-     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/26EX4/26EX4-071a-Bolmeteus-Piara-Flame-of-Heart-Mountain-Mountain-Charger.webp",
-     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/26EX4/26EX4-071a-Bolmeteus-Piara-Flame-of-Heart-Mountain-Mountain-Charger.webp",
-     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/26EX4/26EX4-071a-Bolmeteus-Piara-Flame-of-Heart-Mountain-Mountain-Charger.webp",
-     "width": 1490,
-     "height": 2080,
-     "rights": "third-party, hosted",
-     "source": "Wolfvane (English proxies)",
-     "credit": "Wolfvane",
-     "embeddable": true,
-     "printing": "dm26-ex4-071",
-     "art_crop": {
-      "box": [
-       0.06979866,
-       0.14038462,
-       0.86040268,
-       0.20961538
-      ],
-      "focal_point": [
-       0.5,
-       0.24519231
-      ],
-      "status": "default",
-      "source": "Wolfvane (English proxies)",
       "frame": "twinpact"
      },
      "orientation": "portrait"
@@ -278,6 +278,28 @@
    },
    "face": {
     "en": {
+     "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/26EX4/26EX4-071a-Bolmeteus-Piara-Flame-of-Heart-Mountain-Mountain-Charger.webp",
+     "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/26EX4/26EX4-071a-Bolmeteus-Piara-Flame-of-Heart-Mountain-Mountain-Charger.webp",
+     "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/26EX4/26EX4-071a-Bolmeteus-Piara-Flame-of-Heart-Mountain-Mountain-Charger.webp",
+     "kind": "translated-scan",
+     "lang": "en",
+     "source": "Wolfvane (English proxies)",
+     "credit": "Wolfvane",
+     "width": 1490,
+     "height": 2080
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm26ex4-071a.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm26ex4-071a.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   },
+   "illustrator": "heart",
+   "duelsurfer_face": {
+    "en": {
      "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm26-ex4/full/dm26-ex4-071-11f82a7d.webp",
      "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm26-ex4/tile/dm26-ex4-071-11f82a7d.webp",
      "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/faces/ocg/dm26-ex4/thumb/dm26-ex4-071-11f82a7d.webp",
@@ -296,8 +318,7 @@
      "source": "Takara Tomy",
      "credit": "Takara Tomy"
     }
-   },
-   "illustrator": "heart"
+   }
   }
  ],
  "related": [],
@@ -352,6 +373,102 @@
  "layout": "portrait",
  "layout_basis": "image",
  "face": {
+  "img": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/26EX4/26EX4-071a-Bolmeteus-Piara-Flame-of-Heart-Mountain-Mountain-Charger.webp",
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/26EX4/26EX4-071a-Bolmeteus-Piara-Flame-of-Heart-Mountain-Mountain-Charger.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/26EX4/26EX4-071a-Bolmeteus-Piara-Flame-of-Heart-Mountain-Mountain-Charger.webp",
+   "width": 1490,
+   "height": 2080,
+   "rights": "third-party, hosted",
+   "source": "Wolfvane (English proxies)",
+   "credit": "Wolfvane",
+   "embeddable": true,
+   "printing": "dm26-ex4-071",
+   "art_crop": {
+    "box": [
+     0.06979866,
+     0.14038462,
+     0.86040268,
+     0.20961538
+    ],
+    "focal_point": [
+     0.5,
+     0.24519231
+    ],
+    "status": "default",
+    "source": "Wolfvane (English proxies)",
+    "frame": "twinpact"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "translated-scan",
+   "lang": "en",
+   "host": "pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev",
+   "url": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/full/26EX4/26EX4-071a-Bolmeteus-Piara-Flame-of-Heart-Mountain-Mountain-Charger.webp",
+   "tile": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/tile/26EX4/26EX4-071a-Bolmeteus-Piara-Flame-of-Heart-Mountain-Mountain-Charger.webp",
+   "thumb": "https://pub-b051bc1db14049ce9b1fb898a04e4453.r2.dev/en/wolvane/thumb/26EX4/26EX4-071a-Bolmeteus-Piara-Flame-of-Heart-Mountain-Mountain-Charger.webp",
+   "width": 1490,
+   "height": 2080,
+   "rights": "third-party, hosted",
+   "source": "Wolfvane (English proxies)",
+   "credit": "Wolfvane",
+   "embeddable": true,
+   "printing": "dm26-ex4-071",
+   "art_crop": {
+    "box": [
+     0.06979866,
+     0.14038462,
+     0.86040268,
+     0.20961538
+    ],
+    "focal_point": [
+     0.5,
+     0.24519231
+    ],
+    "status": "default",
+    "source": "Wolfvane (English proxies)",
+    "frame": "twinpact"
+   },
+   "orientation": "portrait"
+  },
+  "ja": {
+   "kind": "official-scan",
+   "lang": "ja",
+   "host": "dm.takaratomy.co.jp",
+   "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm26ex4-071a.jpg",
+   "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm26ex4-071a.jpg",
+   "id": "dm26ex4-071",
+   "source": "Takara Tomy",
+   "credit": "Takara Tomy",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": [
+     0.08,
+     0.14994487,
+     0.84,
+     0.19955899
+    ],
+    "focal_point": [
+     0.5,
+     0.24972437
+    ],
+    "status": "default",
+    "source": "Takara Tomy",
+    "frame": "twinpact"
+   }
+  },
+  "rarity": "Uncommon",
+  "foil": "none",
+  "lazy": false,
+  "printing": "dm26-ex4-071",
+  "jaPrinting": "dm26-ex4-071"
+ },
+ "duelsurfer_face": {
   "img": {
    "kind": "generated-translation",
    "lang": "en",

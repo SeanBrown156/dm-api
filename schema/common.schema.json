@@ -49,7 +49,7 @@
       }
     },
     "printingFace": {
-      "description": "A printing's face in each language: the first usable image of that language in the printing's images, which hold only the printing's own scans, best first. English is an official English scan of this printing, else Duel Surfer's translation of it, else Wolfvane's card, else Lazy's scan of it; null means the printing has no English and shows Japanese only. Japanese is Takara Tomy's scan, else GeekStack's.",
+      "description": "A printing's face in each language: the first usable image of that language in the printing's images, which hold only the printing's own scans, best first. English is an official English scan of this printing, else Wolfvane's card, else Duel Surfer's translation of it, else Lazy's scan of it; null means the printing has no English and shows Japanese only. Japanese is Takara Tomy's scan, else GeekStack's.",
       "type": "object",
       "required": [
         "en",
