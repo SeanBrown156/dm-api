@@ -18,7 +18,7 @@ https://api.duelsurfer.com/v1/ocg/cards/bolshack-dragon.json
 
 | Game | In addresses | Cards | Printings | Sets |
 |---|---|---:|---:|---:|
-| OCG, the Japanese card game | `ocg` | <!--ocg.cards-->12,114<!--/--> | <!--ocg.printings-->24,937<!--/--> | <!--ocg.sets-->422<!--/--> |
+| OCG, the Japanese card game | `ocg` | <!--ocg.cards-->12,114<!--/--> | <!--ocg.printings-->24,962<!--/--> | <!--ocg.sets-->423<!--/--> |
 | TCG, the English game from 2004 | `tcg` | <!--tcg.cards-->906<!--/--> | <!--tcg.printings-->1,066<!--/--> | <!--tcg.sets-->25<!--/--> |
 | Duel Masters Play's, the phone game | `plays` | <!--plays.cards-->4,525<!--/--> | <!--plays.printings-->4,982<!--/--> | <!--plays.sets-->68<!--/--> |
 | Kaijudo | `kaijudo` | <!--kaijudo.cards-->1,139<!--/--> | <!--kaijudo.printings-->1,299<!--/--> | <!--kaijudo.sets-->27<!--/--> |

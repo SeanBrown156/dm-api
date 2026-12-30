@@ -7,7 +7,7 @@
   "licence": "Publisher Q&A; shown with credit and a link to each entry"
  },
  "note": "Official Q&A, one record per entry. q.ja and a.ja are Takara Tomy's Japanese, as published. q.en, a.en and answer_short are machine English (status machine), naming cards and keywords by their DM API English names; card names the model left in Japanese were replaced afterwards with their DM API English names, by script, not by the model. superseded_by: a newer ruling on the same question with a different answer (hidden, kept). cards: what the question is about; similar: 類似例; refs: 参照 and cards named only in the answer. verdict: yes or no when the answer opens with はい or いいえ.",
- "retrieved": "2026-12-19",
+ "retrieved": "2026-12-29",
  "coverage": {
   "entries": 4311,
   "listed": 4307,
@@ -21,7 +21,7 @@
    "no": 1437,
    "none": 1396
   },
-  "english": 4311,
+  "english": 4310,
   "superseded": 0
  },
  "unresolved": [
@@ -30,10 +30,10 @@
    "tt_id": "dm26rp4-SPR002",
    "reason": "Takara Tomy id and name not in DM API",
    "entries": [
-    "40617",
-    "40618",
+    "49933",
     "49932",
-    "49933"
+    "40618",
+    "40617"
    ]
   },
   {
@@ -52,9 +52,9 @@
    "tt_id": "dm26rp4-SPR003",
    "reason": "Takara Tomy id and name not in DM API",
    "entries": [
-    "40617",
+    "49932",
     "40618",
-    "49932"
+    "40617"
    ]
   },
   {
@@ -62,9 +62,9 @@
    "tt_id": "dm26rp4-SPR004",
    "reason": "Takara Tomy id and name not in DM API",
    "entries": [
-    "40617",
+    "49932",
     "40618",
-    "49932"
+    "40617"
    ]
   },
   {
@@ -72,9 +72,9 @@
    "tt_id": "dm26rp4-SPR005",
    "reason": "Takara Tomy id and name not in DM API",
    "entries": [
-    "40617",
+    "49932",
     "40618",
-    "49932"
+    "40617"
    ]
   },
   {
@@ -3365,24 +3365,14 @@
    "url": "https://dm.takaratomy.co.jp/rule/qa/49918/",
    "date": "2026-12-18",
    "published": "2026-12-18T00:49:00Z",
-   "modified": "2026-12-18T07:55:27Z",
+   "modified": "2026-12-21T02:47:10Z",
    "q": {
-    "ja": "自分の《秘王邪伏 メモッタ》の「出す時」の能力で《∞龍 ゲンムエンペラー》を表向きでシールド化しました。\nこの《∞龍 ゲンムエンペラー》のシールドがブレイクされた時、相手の《世界のY チャクラ・デル・フィン》や《轟腕のR ダグラジャパニカン》の「Zラッシュ」は発動しますか？\nまた、《ギガクローズ》の「ターボラッシュ」、《王道ダチ モンキッド》の「ブレイクした時」のような能力はトリガーしますか？",
-    "en": {
-     "value": "With your 《Memotta, Peace of the Abyss》's \"when you put this\" ability you turned 《Genmu Emperor, Infinite Dragon》 face up into a shield.\nWhen that 《Genmu Emperor, Infinite Dragon》 shield is broken, do your opponent's 《Chakra Del Fin, Yggdrasil Y》 or 《Dagrajapanican, Rampage R》 \"Zet Rush\" activate?\nAlso, do abilities like the \"Turbo Rush\" of 《Gigaclaws》 or the \"when broken\" ability of 《Ododachi Monkid》 trigger?",
-     "status": "machine",
-     "model": "claude-sonnet-5-5",
-     "date": "2026-12-26"
-    }
+    "ja": "自分の《秘王邪伏 メモッタ》の「出す時」の能力で《∞龍 ゲンムエンペラー》を表向きでシールド化しました。\nこの《∞龍 ゲンムエンペラー》のシールドがブレイクされた時、相手の《世界のY チャクラ・デル・フィン》や《轟腕のR ダグラジャパニカン》の「Zラッシュ」は発動しますか？\nまた、《王道ダチ モンキッド》の「ブレイクした時」のような能力はトリガーしますか？",
+    "en": null
    },
    "a": {
-    "ja": "いいえ、「Zラッシュ」は発動しませんし、ブレイクした時にトリガーする能力はトリガーしません。\n《∞龍 ゲンムエンペラー》のシールドがブレイクされても、《秘王邪伏 メモッタ》の「これを出す時にシールド化したシールドが離れた時」の能力を解決して、《秘王邪伏 メモッタ》が手札に戻るまではコスト５以下のクリーチャーの能力は無視されています。\nそのため、コスト５以下のクリーチャーの「Zラッシュ」や「ターボラッシュ」、「ブレイクした時」の能力などは発動しません。",
-    "en": {
-     "value": "No, \"Zet Rush\" does not activate, and abilities that trigger when broken do not trigger.\nEven if the 《Genmu Emperor, Infinite Dragon》 shield is broken, until the \"when the shield turned into a shield when this was put leaves\" ability of 《Memotta, Peace of the Abyss》 resolves and 《Memotta, Peace of the Abyss》 returns to your hand, the abilities of creatures with cost 5 or less are ignored.\nTherefore, the \"Zet Rush,\" \"Turbo Rush\" and \"when broken\" abilities of creatures with cost 5 or less do not activate.",
-     "status": "machine",
-     "model": "claude-sonnet-5-5",
-     "date": "2026-12-26"
-    }
+    "ja": "いいえ、「Zラッシュ」は発動しませんし、ブレイクした時にトリガーする能力はトリガーしません。\n《∞龍 ゲンムエンペラー》のシールドがブレイクされても、《秘王邪伏 メモッタ》の「これを出す時にシールド化したシールドが離れた時」の能力を解決して、《秘王邪伏 メモッタ》が手札に戻るまではコスト５以下のクリーチャーの能力は無視されています。\nそのため、コスト５以下のクリーチャーの「Zラッシュ」や「ブレイクした時」の能力などは発動しません。",
+    "en": null
    },
    "verdict": "no",
    "cards": [
@@ -3390,14 +3380,12 @@
     "ocg:genmu-emperor-infinite-dragon",
     "ocg:chakra-del-fin-yggdrasil-y",
     "ocg:dagrajapanican-rampage-r",
-    "ocg:gigaclaws",
     "ocg:ododachi-monkid"
    ],
    "similar": [],
    "refs": [],
    "unresolved": [],
    "keywords": [
-    "turbo-rush",
     "zet-rush"
    ],
    "related": [
@@ -3536,44 +3524,16 @@
      "line": 1,
      "hyper": false
     },
-    "ocg:gigaclaws": {
-     "face": 0,
-     "line": 0,
-     "hyper": false
-    },
     "ocg:ododachi-monkid": {
      "face": 0,
      "line": 2,
      "hyper": false
     }
    },
-   "answer_short": {
-    "value": "No. Until Memotta returns to hand, abilities of cost 5 or less creatures are ignored, so none of them trigger.",
-    "status": "machine",
-    "model": "claude-sonnet-5-5",
-    "date": "2026-12-26"
-   },
+   "answer_short": null,
    "source": "Takara Tomy",
-   "retrieved": "2026-12-19",
-   "superseded_by": null,
-   "translation": {
-    "status": "machine",
-    "model": "claude-sonnet-5-5",
-    "date": "2026-12-26",
-    "cards": [
-     "ocg:memotta-peace-of-the-abyss",
-     "ocg:genmu-emperor-infinite-dragon",
-     "ocg:chakra-del-fin-yggdrasil-y",
-     "ocg:dagrajapanican-rampage-r",
-     "ocg:gigaclaws",
-     "ocg:ododachi-monkid"
-    ],
-    "keywords": [
-     "turbo-rush",
-     "zet-rush"
-    ],
-    "unresolved": []
-   }
+   "retrieved": "2026-12-29",
+   "superseded_by": null
   },
   {
    "id": "49917",
