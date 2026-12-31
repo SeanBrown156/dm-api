@@ -98,6 +98,47 @@
      "orientation": "portrait"
     },
     {
+     "kind": "generated-translation",
+     "lang": "en",
+     "host": "assets.duelsurfer.com",
+     "url": "https://assets.duelsurfer.com/en/faces/ocg/dmsd-18/full/dmsd-18-006-f6f0377d.webp",
+     "thumb": "https://assets.duelsurfer.com/en/faces/ocg/dmsd-18/thumb/dmsd-18-006-f6f0377d.webp",
+     "width": 1300,
+     "height": 1816,
+     "rights": "third-party, hosted",
+     "source": "Duel Surfer translation",
+     "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+     "embeddable": true,
+     "printing": "dmsd-18-006",
+     "generated": {
+      "by": "duelsurfer-generated",
+      "method": "Duel Surfer: Japanese text removed, English set from DM API",
+      "date": "2026-12-30",
+      "from": null,
+      "fromNote": "Japanese card picture; no source address recorded",
+      "decision": "0066",
+      "issue": 362,
+      "text": [
+       {
+        "status": "community",
+        "sources": []
+       }
+      ],
+      "aiPlate": false,
+      "rightsNote": "Card art belongs to Takara Tomy, Wizards of the Coast and Shogakukan. English lettering by Duel Surfer. Taken down on request.",
+      "approvedBy": "Duel Surfer"
+     },
+     "tile": "https://assets.duelsurfer.com/en/faces/ocg/dmsd-18/tile/dmsd-18-006-f6f0377d.webp",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Surfer translation",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
      "kind": "translated-scan",
      "lang": "en",
      "host": "assets.duelsurfer.com",
@@ -224,7 +265,28 @@
      "credit": "Takara Tomy"
     }
    },
-   "illustrator": "douzen"
+   "illustrator": "douzen",
+   "duelsurfer_face": {
+    "en": {
+     "url": "https://assets.duelsurfer.com/en/faces/ocg/dmsd-18/full/dmsd-18-006-f6f0377d.webp",
+     "tile": "https://assets.duelsurfer.com/en/faces/ocg/dmsd-18/tile/dmsd-18-006-f6f0377d.webp",
+     "thumb": "https://assets.duelsurfer.com/en/faces/ocg/dmsd-18/thumb/dmsd-18-006-f6f0377d.webp",
+     "kind": "generated-translation",
+     "lang": "en",
+     "source": "Duel Surfer translation",
+     "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+     "width": 1300,
+     "height": 1816
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmsd18-006.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmsd18-006.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   }
   },
   {
    "id": "promotional-p5-y20",
@@ -409,7 +471,7 @@
   "url": "https://duelmasters.fandom.com/wiki/Dolmark-2%2C_Shadow_Warrior",
   "revid": 653382,
   "licence": "CC-BY-SA",
-  "retrieved": "2026-12-29"
+  "retrieved": "2026-12-30"
  },
  "aliases": [
   {
@@ -491,6 +553,122 @@
     ],
     "status": "default",
     "source": "Wolfvane (English proxies)",
+    "frame": "modern-creature"
+   },
+   "orientation": "portrait"
+  },
+  "ja": {
+   "kind": "official-scan",
+   "lang": "ja",
+   "host": "dm.takaratomy.co.jp",
+   "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmsd18-006.jpg",
+   "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmsd18-006.jpg",
+   "id": "dmsd18-006",
+   "source": "Takara Tomy",
+   "credit": "Takara Tomy",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": [
+     0.07076923,
+     0.17951542,
+     0.86,
+     0.39977974
+    ],
+    "focal_point": [
+     0.50076923,
+     0.37940529
+    ],
+    "status": "default",
+    "source": "Takara Tomy",
+    "frame": "modern-creature"
+   }
+  },
+  "rarity": "No Rarity",
+  "foil": "none",
+  "lazy": false,
+  "printing": "dmsd-18-006",
+  "jaPrinting": "dmsd-18-006"
+ },
+ "duelsurfer_face": {
+  "img": {
+   "kind": "generated-translation",
+   "lang": "en",
+   "host": "assets.duelsurfer.com",
+   "url": "https://assets.duelsurfer.com/en/faces/ocg/dmsd-18/full/dmsd-18-006-f6f0377d.webp",
+   "thumb": "https://assets.duelsurfer.com/en/faces/ocg/dmsd-18/thumb/dmsd-18-006-f6f0377d.webp",
+   "width": 1300,
+   "height": 1816,
+   "rights": "third-party, hosted",
+   "source": "Duel Surfer translation",
+   "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+   "embeddable": true,
+   "printing": "dmsd-18-006",
+   "generated": {
+    "by": "duelsurfer-generated",
+    "method": "Duel Surfer: Japanese text removed, English set from DM API",
+    "date": "2026-12-30",
+    "from": null,
+    "fromNote": "Japanese card picture; no source address recorded",
+    "decision": "0066",
+    "issue": 362,
+    "text": [
+     {
+      "status": "community",
+      "sources": []
+     }
+    ],
+    "aiPlate": false,
+    "rightsNote": "Card art belongs to Takara Tomy, Wizards of the Coast and Shogakukan. English lettering by Duel Surfer. Taken down on request.",
+    "approvedBy": "Duel Surfer"
+   },
+   "tile": "https://assets.duelsurfer.com/en/faces/ocg/dmsd-18/tile/dmsd-18-006-f6f0377d.webp",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Surfer translation",
+    "frame": "modern-creature"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "generated-translation",
+   "lang": "en",
+   "host": "assets.duelsurfer.com",
+   "url": "https://assets.duelsurfer.com/en/faces/ocg/dmsd-18/full/dmsd-18-006-f6f0377d.webp",
+   "thumb": "https://assets.duelsurfer.com/en/faces/ocg/dmsd-18/thumb/dmsd-18-006-f6f0377d.webp",
+   "width": 1300,
+   "height": 1816,
+   "rights": "third-party, hosted",
+   "source": "Duel Surfer translation",
+   "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+   "embeddable": true,
+   "printing": "dmsd-18-006",
+   "generated": {
+    "by": "duelsurfer-generated",
+    "method": "Duel Surfer: Japanese text removed, English set from DM API",
+    "date": "2026-12-30",
+    "from": null,
+    "fromNote": "Japanese card picture; no source address recorded",
+    "decision": "0066",
+    "issue": 362,
+    "text": [
+     {
+      "status": "community",
+      "sources": []
+     }
+    ],
+    "aiPlate": false,
+    "rightsNote": "Card art belongs to Takara Tomy, Wizards of the Coast and Shogakukan. English lettering by Duel Surfer. Taken down on request.",
+    "approvedBy": "Duel Surfer"
+   },
+   "tile": "https://assets.duelsurfer.com/en/faces/ocg/dmsd-18/tile/dmsd-18-006-f6f0377d.webp",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Surfer translation",
     "frame": "modern-creature"
    },
    "orientation": "portrait"

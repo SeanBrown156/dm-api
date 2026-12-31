@@ -33,9 +33,19 @@
      "status": "official"
     },
     "en": {
-     "value": "■ Each turn, your second and subsequent creatures cost 1 less to summon. They can't cost 0 or less.\n\n■ Each turn, your second and subsequent spells by 1 cost 1 less to cast. They can't cost 0 or less.",
+     "value": "■ Each turn, your second and subsequent creatures cost 1 less to summon. They can't cost 0 or less.\n\n■ Each turn, your second and subsequent spells cost 1 less to cast. They can't cost 0 or less.",
      "status": "community"
     }
+   },
+   "textSources": {
+    "en": [
+     {
+      "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmrp15-093",
+      "licence": "Publisher reference; card facts read from the print's scan; no redistribution licence asserted",
+      "retrieved": "2026-12-30",
+      "credit": "Takara Tomy / Wizards of the Coast"
+     }
+    ]
    }
   }
  ],
@@ -88,6 +98,49 @@
       ],
       "status": "default",
       "source": "Wolfvane (English proxies)",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "generated-translation",
+     "lang": "en",
+     "host": "assets.duelsurfer.com",
+     "url": "https://assets.duelsurfer.com/en/faces/ocg/dmrp-15/full/dmrp-15-093-41e51b1c.webp",
+     "thumb": "https://assets.duelsurfer.com/en/faces/ocg/dmrp-15/thumb/dmrp-15-093-41e51b1c.webp",
+     "width": 1300,
+     "height": 1816,
+     "rights": "third-party, hosted",
+     "source": "Duel Surfer translation",
+     "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+     "embeddable": true,
+     "printing": "dmrp-15-093",
+     "generated": {
+      "by": "duelsurfer-generated",
+      "method": "Duel Surfer: Japanese text removed, English set from DM API; edited by hand",
+      "date": "2026-12-31",
+      "from": null,
+      "fromNote": "Japanese card picture; no source address recorded",
+      "decision": "0066",
+      "issue": 362,
+      "text": [
+       {
+        "status": "community",
+        "sources": [
+         "https://dm.takaratomy.co.jp/card/detail/?id=dmrp15-093"
+        ]
+       }
+      ],
+      "aiPlate": false,
+      "rightsNote": "Card art belongs to Takara Tomy, Wizards of the Coast and Shogakukan. English lettering by Duel Surfer. Taken down on request.",
+      "approvedBy": "Duel Surfer"
+     },
+     "tile": "https://assets.duelsurfer.com/en/faces/ocg/dmrp-15/tile/dmrp-15-093-41e51b1c.webp",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Surfer translation",
       "frame": "modern-creature"
      },
      "orientation": "portrait"
@@ -219,7 +272,28 @@
      "credit": "Takara Tomy"
     }
    },
-   "illustrator": "sarmat"
+   "illustrator": "sarmat",
+   "duelsurfer_face": {
+    "en": {
+     "url": "https://assets.duelsurfer.com/en/faces/ocg/dmrp-15/full/dmrp-15-093-41e51b1c.webp",
+     "tile": "https://assets.duelsurfer.com/en/faces/ocg/dmrp-15/tile/dmrp-15-093-41e51b1c.webp",
+     "thumb": "https://assets.duelsurfer.com/en/faces/ocg/dmrp-15/thumb/dmrp-15-093-41e51b1c.webp",
+     "kind": "generated-translation",
+     "lang": "en",
+     "source": "Duel Surfer translation",
+     "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+     "width": 1300,
+     "height": 1816
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmrp15-093.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmrp15-093.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   }
   },
   {
    "id": "dmrp-15-93f",
@@ -358,7 +432,7 @@
   "url": "https://duelmasters.fandom.com/wiki/Netanaraku%2C_Geitasha",
   "revid": 668636,
   "licence": "CC-BY-SA",
-  "retrieved": "2026-12-29"
+  "retrieved": "2026-12-30"
  },
  "aliases": [
   {
@@ -444,6 +518,126 @@
     ],
     "status": "default",
     "source": "Wolfvane (English proxies)",
+    "frame": "modern-creature"
+   },
+   "orientation": "portrait"
+  },
+  "ja": {
+   "kind": "official-scan",
+   "lang": "ja",
+   "host": "dm.takaratomy.co.jp",
+   "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmrp15-093.jpg",
+   "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmrp15-093.jpg",
+   "id": "dmrp15-093",
+   "source": "Takara Tomy",
+   "credit": "Takara Tomy",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": [
+     0.07076923,
+     0.17951542,
+     0.86,
+     0.39977974
+    ],
+    "focal_point": [
+     0.50076923,
+     0.37940529
+    ],
+    "status": "default",
+    "source": "Takara Tomy",
+    "frame": "modern-creature"
+   }
+  },
+  "rarity": "Common",
+  "foil": "none",
+  "lazy": false,
+  "printing": "dmrp-15-093",
+  "jaPrinting": "dmrp-15-093"
+ },
+ "duelsurfer_face": {
+  "img": {
+   "kind": "generated-translation",
+   "lang": "en",
+   "host": "assets.duelsurfer.com",
+   "url": "https://assets.duelsurfer.com/en/faces/ocg/dmrp-15/full/dmrp-15-093-41e51b1c.webp",
+   "thumb": "https://assets.duelsurfer.com/en/faces/ocg/dmrp-15/thumb/dmrp-15-093-41e51b1c.webp",
+   "width": 1300,
+   "height": 1816,
+   "rights": "third-party, hosted",
+   "source": "Duel Surfer translation",
+   "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+   "embeddable": true,
+   "printing": "dmrp-15-093",
+   "generated": {
+    "by": "duelsurfer-generated",
+    "method": "Duel Surfer: Japanese text removed, English set from DM API; edited by hand",
+    "date": "2026-12-31",
+    "from": null,
+    "fromNote": "Japanese card picture; no source address recorded",
+    "decision": "0066",
+    "issue": 362,
+    "text": [
+     {
+      "status": "community",
+      "sources": [
+       "https://dm.takaratomy.co.jp/card/detail/?id=dmrp15-093"
+      ]
+     }
+    ],
+    "aiPlate": false,
+    "rightsNote": "Card art belongs to Takara Tomy, Wizards of the Coast and Shogakukan. English lettering by Duel Surfer. Taken down on request.",
+    "approvedBy": "Duel Surfer"
+   },
+   "tile": "https://assets.duelsurfer.com/en/faces/ocg/dmrp-15/tile/dmrp-15-093-41e51b1c.webp",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Surfer translation",
+    "frame": "modern-creature"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "generated-translation",
+   "lang": "en",
+   "host": "assets.duelsurfer.com",
+   "url": "https://assets.duelsurfer.com/en/faces/ocg/dmrp-15/full/dmrp-15-093-41e51b1c.webp",
+   "thumb": "https://assets.duelsurfer.com/en/faces/ocg/dmrp-15/thumb/dmrp-15-093-41e51b1c.webp",
+   "width": 1300,
+   "height": 1816,
+   "rights": "third-party, hosted",
+   "source": "Duel Surfer translation",
+   "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+   "embeddable": true,
+   "printing": "dmrp-15-093",
+   "generated": {
+    "by": "duelsurfer-generated",
+    "method": "Duel Surfer: Japanese text removed, English set from DM API; edited by hand",
+    "date": "2026-12-31",
+    "from": null,
+    "fromNote": "Japanese card picture; no source address recorded",
+    "decision": "0066",
+    "issue": 362,
+    "text": [
+     {
+      "status": "community",
+      "sources": [
+       "https://dm.takaratomy.co.jp/card/detail/?id=dmrp15-093"
+      ]
+     }
+    ],
+    "aiPlate": false,
+    "rightsNote": "Card art belongs to Takara Tomy, Wizards of the Coast and Shogakukan. English lettering by Duel Surfer. Taken down on request.",
+    "approvedBy": "Duel Surfer"
+   },
+   "tile": "https://assets.duelsurfer.com/en/faces/ocg/dmrp-15/tile/dmrp-15-093-41e51b1c.webp",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Surfer translation",
     "frame": "modern-creature"
    },
    "orientation": "portrait"

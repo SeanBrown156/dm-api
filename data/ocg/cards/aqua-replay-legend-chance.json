@@ -420,6 +420,51 @@
     {
      "kind": "official-scan",
      "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/promoy23-125a.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/promoy23-125a.jpg",
+     "id": "promoy23-125",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.08,
+       0.14994487,
+       0.84,
+       0.19955899
+      ],
+      "focal_point": [
+       0.5,
+       0.24972437
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "twinpact"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/promoy23/promoy23-125.webp",
+     "id": "promoy23-125",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "twinpact"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
      "source": "Duel Masters Wiki",
      "host": "duelmasters.fandom.com",
      "url": "https://static.wikia.nocookie.net/duelmasters/images/7/7e/Dm-p125-y23.jpg/revision/latest",
@@ -441,22 +486,21 @@
    "rarity_code": {
     "value": "C",
     "source": {
-     "url": "https://duelmasters.fandom.com/wiki/Aqua_Replay_%2F_Legend_Chance",
-     "revid": 691640,
-     "licence": "CC-BY-SA",
-     "retrieved": "2026-12-29",
-     "credit": "Duel Masters Wiki rarity \"Common\", read as C (5165 of 5185 printings with that rarity have C on Takara Tomy); Takara Tomy lists no code for this printing"
+     "url": "https://dm.takaratomy.co.jp/card/detail/?id=promoy23-125",
+     "licence": "Publisher reference; rarity labels only",
+     "retrieved": "2026-11-11",
+     "credit": "Takara Tomy card search, filtered by rarity"
     }
    },
    "face": {
     "en": null,
     "ja": {
-     "url": "https://static.wikia.nocookie.net/duelmasters/images/7/7e/Dm-p125-y23.jpg/revision/latest",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/promoy23-125a.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/promoy23-125a.jpg",
      "kind": "official-scan",
      "lang": "ja",
-     "source": "Duel Masters Wiki",
-     "width": 650,
-     "height": 908
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
     }
    },
    "illustrator": "tomoyo-asatani"
@@ -550,7 +594,7 @@
   "url": "https://duelmasters.fandom.com/wiki/Aqua_Replay_%2F_Legend_Chance",
   "revid": 691640,
   "licence": "CC-BY-SA",
-  "retrieved": "2026-12-29"
+  "retrieved": "2026-12-30"
  },
  "frame_classification": {
   "status": "draft",

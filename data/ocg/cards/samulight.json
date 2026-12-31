@@ -33,9 +33,19 @@
      "status": "official"
     },
     "en": {
-     "value": "■ Jokers Change 8 (When this creature attacks, you may switch this creature with a Jokers creature that costs 8 or less from your mana zone.)\n\n■ At the start of your turn, you may put a card from your mana zone on the top of your deck. If it's a creature, add that creature's power to this creature until the end of the turn.",
+     "value": "■ Jokers Change 8 (When this creature attacks, you may switch this creature with a Jokers creature that costs 8 or less from your mana zone.)\n\n■ At the start of your turn, you may put the top card of your deck into your mana zone. If it's a creature, add that creature's power to this creature until the end of the turn.",
      "status": "community"
     }
+   },
+   "textSources": {
+    "en": [
+     {
+      "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmrp08-048",
+      "licence": "Publisher reference; card facts read from the print's scan; no redistribution licence asserted",
+      "retrieved": "2026-12-30",
+      "credit": "Takara Tomy / Wizards of the Coast"
+     }
+    ]
    }
   }
  ],
@@ -79,6 +89,49 @@
       ],
       "status": "default",
       "source": "Wolfvane (English proxies)",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "generated-translation",
+     "lang": "en",
+     "host": "assets.duelsurfer.com",
+     "url": "https://assets.duelsurfer.com/en/faces/ocg/dmrp-08/full/dmrp-08-048-d9d68472.webp",
+     "thumb": "https://assets.duelsurfer.com/en/faces/ocg/dmrp-08/thumb/dmrp-08-048-d9d68472.webp",
+     "width": 1300,
+     "height": 1816,
+     "rights": "third-party, hosted",
+     "source": "Duel Surfer translation",
+     "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+     "embeddable": true,
+     "printing": "dmrp-08-048",
+     "generated": {
+      "by": "duelsurfer-generated",
+      "method": "Duel Surfer: Japanese text removed, English set from DM API; edited by hand",
+      "date": "2026-12-31",
+      "from": null,
+      "fromNote": "Japanese card picture; no source address recorded",
+      "decision": "0066",
+      "issue": 362,
+      "text": [
+       {
+        "status": "community",
+        "sources": [
+         "https://dm.takaratomy.co.jp/card/detail/?id=dmrp08-048"
+        ]
+       }
+      ],
+      "aiPlate": false,
+      "rightsNote": "Card art belongs to Takara Tomy, Wizards of the Coast and Shogakukan. English lettering by Duel Surfer. Taken down on request.",
+      "approvedBy": "Duel Surfer"
+     },
+     "tile": "https://assets.duelsurfer.com/en/faces/ocg/dmrp-08/tile/dmrp-08-048-d9d68472.webp",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Surfer translation",
       "frame": "modern-creature"
      },
      "orientation": "portrait"
@@ -210,7 +263,28 @@
      "credit": "Takara Tomy"
     }
    },
-   "illustrator": "sarmat"
+   "illustrator": "sarmat",
+   "duelsurfer_face": {
+    "en": {
+     "url": "https://assets.duelsurfer.com/en/faces/ocg/dmrp-08/full/dmrp-08-048-d9d68472.webp",
+     "tile": "https://assets.duelsurfer.com/en/faces/ocg/dmrp-08/tile/dmrp-08-048-d9d68472.webp",
+     "thumb": "https://assets.duelsurfer.com/en/faces/ocg/dmrp-08/thumb/dmrp-08-048-d9d68472.webp",
+     "kind": "generated-translation",
+     "lang": "en",
+     "source": "Duel Surfer translation",
+     "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+     "width": 1300,
+     "height": 1816
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmrp08-048.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmrp08-048.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   }
   }
  ],
  "related": [],
@@ -245,7 +319,7 @@
   "url": "https://duelmasters.fandom.com/wiki/Samulight",
   "revid": 593785,
   "licence": "CC-BY-SA",
-  "retrieved": "2026-12-29"
+  "retrieved": "2026-12-30"
  },
  "frame_classification": {
   "status": "draft",
@@ -318,6 +392,126 @@
     ],
     "status": "default",
     "source": "Wolfvane (English proxies)",
+    "frame": "modern-creature"
+   },
+   "orientation": "portrait"
+  },
+  "ja": {
+   "kind": "official-scan",
+   "lang": "ja",
+   "host": "dm.takaratomy.co.jp",
+   "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmrp08-048.jpg",
+   "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmrp08-048.jpg",
+   "id": "dmrp08-048",
+   "source": "Takara Tomy",
+   "credit": "Takara Tomy",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": [
+     0.07076923,
+     0.17951542,
+     0.86,
+     0.39977974
+    ],
+    "focal_point": [
+     0.50076923,
+     0.37940529
+    ],
+    "status": "default",
+    "source": "Takara Tomy",
+    "frame": "modern-creature"
+   }
+  },
+  "rarity": "Uncommon",
+  "foil": "none",
+  "lazy": false,
+  "printing": "dmrp-08-048",
+  "jaPrinting": "dmrp-08-048"
+ },
+ "duelsurfer_face": {
+  "img": {
+   "kind": "generated-translation",
+   "lang": "en",
+   "host": "assets.duelsurfer.com",
+   "url": "https://assets.duelsurfer.com/en/faces/ocg/dmrp-08/full/dmrp-08-048-d9d68472.webp",
+   "thumb": "https://assets.duelsurfer.com/en/faces/ocg/dmrp-08/thumb/dmrp-08-048-d9d68472.webp",
+   "width": 1300,
+   "height": 1816,
+   "rights": "third-party, hosted",
+   "source": "Duel Surfer translation",
+   "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+   "embeddable": true,
+   "printing": "dmrp-08-048",
+   "generated": {
+    "by": "duelsurfer-generated",
+    "method": "Duel Surfer: Japanese text removed, English set from DM API; edited by hand",
+    "date": "2026-12-31",
+    "from": null,
+    "fromNote": "Japanese card picture; no source address recorded",
+    "decision": "0066",
+    "issue": 362,
+    "text": [
+     {
+      "status": "community",
+      "sources": [
+       "https://dm.takaratomy.co.jp/card/detail/?id=dmrp08-048"
+      ]
+     }
+    ],
+    "aiPlate": false,
+    "rightsNote": "Card art belongs to Takara Tomy, Wizards of the Coast and Shogakukan. English lettering by Duel Surfer. Taken down on request.",
+    "approvedBy": "Duel Surfer"
+   },
+   "tile": "https://assets.duelsurfer.com/en/faces/ocg/dmrp-08/tile/dmrp-08-048-d9d68472.webp",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Surfer translation",
+    "frame": "modern-creature"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "generated-translation",
+   "lang": "en",
+   "host": "assets.duelsurfer.com",
+   "url": "https://assets.duelsurfer.com/en/faces/ocg/dmrp-08/full/dmrp-08-048-d9d68472.webp",
+   "thumb": "https://assets.duelsurfer.com/en/faces/ocg/dmrp-08/thumb/dmrp-08-048-d9d68472.webp",
+   "width": 1300,
+   "height": 1816,
+   "rights": "third-party, hosted",
+   "source": "Duel Surfer translation",
+   "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+   "embeddable": true,
+   "printing": "dmrp-08-048",
+   "generated": {
+    "by": "duelsurfer-generated",
+    "method": "Duel Surfer: Japanese text removed, English set from DM API; edited by hand",
+    "date": "2026-12-31",
+    "from": null,
+    "fromNote": "Japanese card picture; no source address recorded",
+    "decision": "0066",
+    "issue": 362,
+    "text": [
+     {
+      "status": "community",
+      "sources": [
+       "https://dm.takaratomy.co.jp/card/detail/?id=dmrp08-048"
+      ]
+     }
+    ],
+    "aiPlate": false,
+    "rightsNote": "Card art belongs to Takara Tomy, Wizards of the Coast and Shogakukan. English lettering by Duel Surfer. Taken down on request.",
+    "approvedBy": "Duel Surfer"
+   },
+   "tile": "https://assets.duelsurfer.com/en/faces/ocg/dmrp-08/tile/dmrp-08-048-d9d68472.webp",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Surfer translation",
     "frame": "modern-creature"
    },
    "orientation": "portrait"

@@ -3325,20 +3325,48 @@
    },
    "number": "11/25",
    "variant": null,
-   "images": [],
+   "images": [
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/2/25/Dmart%E6%A5%B56-11.png/revision/latest",
+     "file": "dmart極6-11.png",
+     "width": 744,
+     "height": 1039,
+     "rights": "third-party, linked",
+     "printing": "dmart極-6-fabulous-art-25th-anniversary-super-fabulous-art-011",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    }
+   ],
    "rarity_code": {
     "value": "C",
     "source": {
      "url": "https://duelmasters.fandom.com/wiki/Bolshack_Glory_Lupia",
      "revid": 718994,
      "licence": "CC-BY-SA",
-     "retrieved": "2026-12-29",
-     "credit": "Duel Masters Wiki rarity \"Common\", read as C (5165 of 5185 printings with that rarity have C on Takara Tomy); Takara Tomy lists no code for this printing"
+     "retrieved": "2026-12-30",
+     "credit": "Duel Masters Wiki rarity \"Common\", read as C (5166 of 5186 printings with that rarity have C on Takara Tomy); Takara Tomy lists no code for this printing"
     }
    },
    "face": {
     "en": null,
-    "ja": null
+    "ja": {
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/2/25/Dmart%E6%A5%B56-11.png/revision/latest",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "width": 744,
+     "height": 1039
+    }
    },
    "illustrator": "nuisuke"
   },
@@ -3703,6 +3731,24 @@
  ],
  "images": [
   {
+   "kind": "official-scan",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/2/25/Dmart%E6%A5%B56-11.png/revision/latest",
+   "file": "dmart極6-11.png",
+   "width": 744,
+   "height": 1039,
+   "rights": "third-party, linked",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Masters Wiki",
+    "frame": "unknown"
+   },
+   "orientation": "portrait"
+  },
+  {
    "kind": "artwork",
    "source": "Duel Masters Wiki",
    "host": "duelmasters.fandom.com",
@@ -3863,13 +3909,40 @@
     "frame": "artwork"
    },
    "orientation": "portrait"
+  },
+  {
+   "kind": "artwork",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/4/4d/Bolshack_Glory_Lupia_%28DMART%E6%A5%B5-6%29_artwork.jpg/revision/latest",
+   "file": "Bolshack Glory Lupia (DMART極-6) artwork.jpg",
+   "width": 640,
+   "height": 816,
+   "rights": "third-party, linked",
+   "credit": "Artwork by Adachi Yosuke",
+   "art_crop": {
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "focal_point": [
+     0.5,
+     0.5
+    ],
+    "status": "artwork",
+    "source": "Duel Masters Wiki",
+    "frame": "artwork"
+   },
+   "orientation": "portrait"
   }
  ],
  "source": {
   "url": "https://duelmasters.fandom.com/wiki/Bolshack_Glory_Lupia",
   "revid": 718994,
   "licence": "CC-BY-SA",
-  "retrieved": "2026-12-29"
+  "retrieved": "2026-12-30"
  },
  "frame_classification": {
   "status": "draft",
@@ -3906,7 +3979,7 @@
   }
  },
  "layout": "portrait",
- "layout_basis": "default",
+ "layout_basis": "image",
  "face": {
   "img": {
    "kind": "translated-scan",
@@ -4008,34 +4081,38 @@
    "kind": "generated-translation",
    "lang": "en",
    "host": "assets.duelsurfer.com",
-   "url": "https://assets.duelsurfer.com/en/faces/ocg/dm24-sp1/full/dm24-sp1-016-9ed62316.webp",
-   "thumb": "https://assets.duelsurfer.com/en/faces/ocg/dm24-sp1/thumb/dm24-sp1-016-9ed62316.webp",
+   "url": "https://assets.duelsurfer.com/en/faces/ocg/dm26-ex5/full/dm26-ex5-g20-e4629501.webp",
+   "thumb": "https://assets.duelsurfer.com/en/faces/ocg/dm26-ex5/thumb/dm26-ex5-g20-e4629501.webp",
    "width": 1300,
    "height": 1816,
    "rights": "third-party, hosted",
    "source": "Duel Surfer translation",
-   "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+   "credit": "Duel Surfer translation of the Takara Tomy card image; English text from DM API",
    "embeddable": true,
-   "printing": "dm24-sp1-016",
+   "printing": "dm26-ex5-g20",
    "generated": {
     "by": "duelsurfer-generated",
-    "method": "Duel Surfer: Japanese text removed, English set from DM API; edited by hand",
+    "method": "OCG face engine: Japanese text removed, English set from DM API; edited by hand",
+    "engine": "0.16",
     "date": "2026-12-28",
-    "from": null,
-    "fromNote": "Japanese card picture; no source address recorded",
+    "from": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm26ex5-G020.jpg",
     "decision": "0066",
-    "issue": 362,
+    "issue": 205,
+    "approvedBy": "Duel Surfer",
     "text": [
      {
       "status": "community",
       "sources": []
      }
     ],
+    "englishSource": [
+     "Duel Masters Wiki"
+    ],
+    "flavour": "our draft",
     "aiPlate": false,
-    "rightsNote": "Card art belongs to Takara Tomy, Wizards of the Coast and Shogakukan. English lettering by Duel Surfer. Taken down on request.",
-    "approvedBy": "Duel Surfer"
+    "rightsNote": "Card art belongs to Takara Tomy, Wizards of the Coast and Shogakukan. English lettering by Duel Surfer. Taken down on request."
    },
-   "tile": "https://assets.duelsurfer.com/en/faces/ocg/dm24-sp1/tile/dm24-sp1-016-9ed62316.webp",
+   "tile": "https://assets.duelsurfer.com/en/faces/ocg/dm26-ex5/tile/dm26-ex5-g20-e4629501.webp",
    "art_crop": {
     "box": null,
     "focal_point": null,
@@ -4049,34 +4126,38 @@
    "kind": "generated-translation",
    "lang": "en",
    "host": "assets.duelsurfer.com",
-   "url": "https://assets.duelsurfer.com/en/faces/ocg/dm24-sp1/full/dm24-sp1-016-9ed62316.webp",
-   "thumb": "https://assets.duelsurfer.com/en/faces/ocg/dm24-sp1/thumb/dm24-sp1-016-9ed62316.webp",
+   "url": "https://assets.duelsurfer.com/en/faces/ocg/dm26-ex5/full/dm26-ex5-g20-e4629501.webp",
+   "thumb": "https://assets.duelsurfer.com/en/faces/ocg/dm26-ex5/thumb/dm26-ex5-g20-e4629501.webp",
    "width": 1300,
    "height": 1816,
    "rights": "third-party, hosted",
    "source": "Duel Surfer translation",
-   "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+   "credit": "Duel Surfer translation of the Takara Tomy card image; English text from DM API",
    "embeddable": true,
-   "printing": "dm24-sp1-016",
+   "printing": "dm26-ex5-g20",
    "generated": {
     "by": "duelsurfer-generated",
-    "method": "Duel Surfer: Japanese text removed, English set from DM API; edited by hand",
+    "method": "OCG face engine: Japanese text removed, English set from DM API; edited by hand",
+    "engine": "0.16",
     "date": "2026-12-28",
-    "from": null,
-    "fromNote": "Japanese card picture; no source address recorded",
+    "from": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm26ex5-G020.jpg",
     "decision": "0066",
-    "issue": 362,
+    "issue": 205,
+    "approvedBy": "Duel Surfer",
     "text": [
      {
       "status": "community",
       "sources": []
      }
     ],
+    "englishSource": [
+     "Duel Masters Wiki"
+    ],
+    "flavour": "our draft",
     "aiPlate": false,
-    "rightsNote": "Card art belongs to Takara Tomy, Wizards of the Coast and Shogakukan. English lettering by Duel Surfer. Taken down on request.",
-    "approvedBy": "Duel Surfer"
+    "rightsNote": "Card art belongs to Takara Tomy, Wizards of the Coast and Shogakukan. English lettering by Duel Surfer. Taken down on request."
    },
-   "tile": "https://assets.duelsurfer.com/en/faces/ocg/dm24-sp1/tile/dm24-sp1-016-9ed62316.webp",
+   "tile": "https://assets.duelsurfer.com/en/faces/ocg/dm26-ex5/tile/dm26-ex5-g20-e4629501.webp",
    "art_crop": {
     "box": null,
     "focal_point": null,
@@ -4116,7 +4197,7 @@
   "rarity": "Common",
   "foil": "none",
   "lazy": false,
-  "printing": "dm24-sp1-016",
+  "printing": "dm26-ex5-g20",
   "jaPrinting": "dm26-ex5-g20"
  },
  "rulings": [

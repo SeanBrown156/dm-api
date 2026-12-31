@@ -257,6 +257,47 @@
    "variant": null,
    "images": [
     {
+     "kind": "generated-translation",
+     "lang": "en",
+     "host": "assets.duelsurfer.com",
+     "url": "https://assets.duelsurfer.com/en/faces/ocg/dmex-12/full/dmex-12-042-68981a2e.webp",
+     "thumb": "https://assets.duelsurfer.com/en/faces/ocg/dmex-12/thumb/dmex-12-042-68981a2e.webp",
+     "width": 1300,
+     "height": 1816,
+     "rights": "third-party, hosted",
+     "source": "Duel Surfer translation",
+     "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+     "embeddable": true,
+     "printing": "dmex-12-042",
+     "generated": {
+      "by": "duelsurfer-generated",
+      "method": "Duel Surfer: Japanese text removed, English set from DM API",
+      "date": "2026-12-31",
+      "from": null,
+      "fromNote": "Japanese card picture; no source address recorded",
+      "decision": "0066",
+      "issue": 362,
+      "text": [
+       {
+        "status": "community",
+        "sources": []
+       }
+      ],
+      "aiPlate": false,
+      "rightsNote": "Card art belongs to Takara Tomy, Wizards of the Coast and Shogakukan. English lettering by Duel Surfer. Taken down on request.",
+      "approvedBy": "Duel Surfer"
+     },
+     "tile": "https://assets.duelsurfer.com/en/faces/ocg/dmex-12/tile/dmex-12-042-68981a2e.webp",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Surfer translation",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
      "kind": "translated-scan",
      "lang": "en",
      "host": "assets.duelsurfer.com",
@@ -364,14 +405,15 @@
    },
    "face": {
     "en": {
-     "url": "https://assets.duelsurfer.com/en/lazy/full/289-DMEX-12-Super-Powerful-Strategies-Draring-Pack/Dmex12-42.webp",
-     "thumb": "https://assets.duelsurfer.com/en/lazy/thumb/289-DMEX-12-Super-Powerful-Strategies-Draring-Pack/Dmex12-42.webp",
-     "kind": "translated-scan",
+     "url": "https://assets.duelsurfer.com/en/faces/ocg/dmex-12/full/dmex-12-042-68981a2e.webp",
+     "tile": "https://assets.duelsurfer.com/en/faces/ocg/dmex-12/tile/dmex-12-042-68981a2e.webp",
+     "thumb": "https://assets.duelsurfer.com/en/faces/ocg/dmex-12/thumb/dmex-12-042-68981a2e.webp",
+     "kind": "generated-translation",
      "lang": "en",
-     "source": "Lazy (Duel Online English scans)",
-     "credit": "Lazy (Duel Online English scans)",
-     "width": 745,
-     "height": 1041
+     "source": "Duel Surfer translation",
+     "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+     "width": 1300,
+     "height": 1816
     },
     "ja": {
      "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmex12-042.jpg",
@@ -622,7 +664,7 @@
   "url": "https://duelmasters.fandom.com/wiki/Miss_Mei%2C_Forest_of_Sleeping",
   "revid": 618878,
   "licence": "CC-BY-SA",
-  "retrieved": "2026-12-29"
+  "retrieved": "2026-12-30"
  },
  "aliases": [
   {

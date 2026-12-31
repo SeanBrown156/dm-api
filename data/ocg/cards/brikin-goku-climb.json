@@ -36,9 +36,19 @@
      "status": "official"
     },
     "en": {
-     "value": "Mugen Climb 3 (You may summon this creature from your hand or graveyard by tapping 3 of your creatures and paying {darkness 3}.)\n\n■ Double breaker (This creature breaks 2 shields.)\n\n■ Whenever you put this creature into the battle zone or attacks, put a creature that costs 3 or less from your graveyard into the battle zone.",
+     "value": "Mugen Climb 3 (You may summon this creature from your hand or graveyard by tapping 3 of your creatures and paying {darkness 3}.)\n\n■ Double breaker (This creature breaks 2 shields.)\n\n■ Whenever you put this creature into the battle zone or it attacks, put a creature that costs 3 or less from your graveyard into the battle zone.",
      "status": "community"
     }
+   },
+   "textSources": {
+    "en": [
+     {
+      "url": "https://dm.takaratomy.co.jp/card/detail/?id=dmrp15-016",
+      "licence": "Publisher reference; card facts; no redistribution licence asserted",
+      "retrieved": "2026-12-30",
+      "credit": "Takara Tomy / Wizards of the Coast"
+     }
+    ]
    }
   }
  ],
@@ -91,6 +101,49 @@
       ],
       "status": "default",
       "source": "Wolfvane (English proxies)",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "generated-translation",
+     "lang": "en",
+     "host": "assets.duelsurfer.com",
+     "url": "https://assets.duelsurfer.com/en/faces/ocg/dmrp-15/full/dmrp-15-016-12fed994.webp",
+     "thumb": "https://assets.duelsurfer.com/en/faces/ocg/dmrp-15/thumb/dmrp-15-016-12fed994.webp",
+     "width": 1300,
+     "height": 1816,
+     "rights": "third-party, hosted",
+     "source": "Duel Surfer translation",
+     "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+     "embeddable": true,
+     "printing": "dmrp-15-016",
+     "generated": {
+      "by": "duelsurfer-generated",
+      "method": "Duel Surfer: Japanese text removed, English set from DM API; edited by hand",
+      "date": "2026-12-31",
+      "from": null,
+      "fromNote": "Japanese card picture; no source address recorded",
+      "decision": "0066",
+      "issue": 362,
+      "text": [
+       {
+        "status": "community",
+        "sources": [
+         "https://dm.takaratomy.co.jp/card/detail/?id=dmrp15-016"
+        ]
+       }
+      ],
+      "aiPlate": false,
+      "rightsNote": "Card art belongs to Takara Tomy, Wizards of the Coast and Shogakukan. English lettering by Duel Surfer. Taken down on request.",
+      "approvedBy": "Duel Surfer"
+     },
+     "tile": "https://assets.duelsurfer.com/en/faces/ocg/dmrp-15/tile/dmrp-15-016-12fed994.webp",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Surfer translation",
       "frame": "modern-creature"
      },
      "orientation": "portrait"
@@ -222,7 +275,28 @@
      "credit": "Takara Tomy"
     }
    },
-   "illustrator": "norikatsu-miyoshi"
+   "illustrator": "norikatsu-miyoshi",
+   "duelsurfer_face": {
+    "en": {
+     "url": "https://assets.duelsurfer.com/en/faces/ocg/dmrp-15/full/dmrp-15-016-12fed994.webp",
+     "tile": "https://assets.duelsurfer.com/en/faces/ocg/dmrp-15/tile/dmrp-15-016-12fed994.webp",
+     "thumb": "https://assets.duelsurfer.com/en/faces/ocg/dmrp-15/thumb/dmrp-15-016-12fed994.webp",
+     "kind": "generated-translation",
+     "lang": "en",
+     "source": "Duel Surfer translation",
+     "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+     "width": 1300,
+     "height": 1816
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmrp15-016.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmrp15-016.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   }
   }
  ],
  "related": [],
@@ -259,7 +333,7 @@
   "url": "https://duelmasters.fandom.com/wiki/Brikin_Goku%2C_Climb",
   "revid": 594997,
   "licence": "CC-BY-SA",
-  "retrieved": "2026-12-29"
+  "retrieved": "2026-12-30"
  },
  "aliases": [
   {
@@ -344,6 +418,126 @@
     ],
     "status": "default",
     "source": "Wolfvane (English proxies)",
+    "frame": "modern-creature"
+   },
+   "orientation": "portrait"
+  },
+  "ja": {
+   "kind": "official-scan",
+   "lang": "ja",
+   "host": "dm.takaratomy.co.jp",
+   "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmrp15-016.jpg",
+   "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmrp15-016.jpg",
+   "id": "dmrp15-016",
+   "source": "Takara Tomy",
+   "credit": "Takara Tomy",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": [
+     0.07076923,
+     0.17951542,
+     0.86,
+     0.39977974
+    ],
+    "focal_point": [
+     0.50076923,
+     0.37940529
+    ],
+    "status": "default",
+    "source": "Takara Tomy",
+    "frame": "modern-creature"
+   }
+  },
+  "rarity": "Rare",
+  "foil": "none",
+  "lazy": false,
+  "printing": "dmrp-15-016",
+  "jaPrinting": "dmrp-15-016"
+ },
+ "duelsurfer_face": {
+  "img": {
+   "kind": "generated-translation",
+   "lang": "en",
+   "host": "assets.duelsurfer.com",
+   "url": "https://assets.duelsurfer.com/en/faces/ocg/dmrp-15/full/dmrp-15-016-12fed994.webp",
+   "thumb": "https://assets.duelsurfer.com/en/faces/ocg/dmrp-15/thumb/dmrp-15-016-12fed994.webp",
+   "width": 1300,
+   "height": 1816,
+   "rights": "third-party, hosted",
+   "source": "Duel Surfer translation",
+   "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+   "embeddable": true,
+   "printing": "dmrp-15-016",
+   "generated": {
+    "by": "duelsurfer-generated",
+    "method": "Duel Surfer: Japanese text removed, English set from DM API; edited by hand",
+    "date": "2026-12-31",
+    "from": null,
+    "fromNote": "Japanese card picture; no source address recorded",
+    "decision": "0066",
+    "issue": 362,
+    "text": [
+     {
+      "status": "community",
+      "sources": [
+       "https://dm.takaratomy.co.jp/card/detail/?id=dmrp15-016"
+      ]
+     }
+    ],
+    "aiPlate": false,
+    "rightsNote": "Card art belongs to Takara Tomy, Wizards of the Coast and Shogakukan. English lettering by Duel Surfer. Taken down on request.",
+    "approvedBy": "Duel Surfer"
+   },
+   "tile": "https://assets.duelsurfer.com/en/faces/ocg/dmrp-15/tile/dmrp-15-016-12fed994.webp",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Surfer translation",
+    "frame": "modern-creature"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "generated-translation",
+   "lang": "en",
+   "host": "assets.duelsurfer.com",
+   "url": "https://assets.duelsurfer.com/en/faces/ocg/dmrp-15/full/dmrp-15-016-12fed994.webp",
+   "thumb": "https://assets.duelsurfer.com/en/faces/ocg/dmrp-15/thumb/dmrp-15-016-12fed994.webp",
+   "width": 1300,
+   "height": 1816,
+   "rights": "third-party, hosted",
+   "source": "Duel Surfer translation",
+   "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+   "embeddable": true,
+   "printing": "dmrp-15-016",
+   "generated": {
+    "by": "duelsurfer-generated",
+    "method": "Duel Surfer: Japanese text removed, English set from DM API; edited by hand",
+    "date": "2026-12-31",
+    "from": null,
+    "fromNote": "Japanese card picture; no source address recorded",
+    "decision": "0066",
+    "issue": 362,
+    "text": [
+     {
+      "status": "community",
+      "sources": [
+       "https://dm.takaratomy.co.jp/card/detail/?id=dmrp15-016"
+      ]
+     }
+    ],
+    "aiPlate": false,
+    "rightsNote": "Card art belongs to Takara Tomy, Wizards of the Coast and Shogakukan. English lettering by Duel Surfer. Taken down on request.",
+    "approvedBy": "Duel Surfer"
+   },
+   "tile": "https://assets.duelsurfer.com/en/faces/ocg/dmrp-15/tile/dmrp-15-016-12fed994.webp",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Surfer translation",
     "frame": "modern-creature"
    },
    "orientation": "portrait"

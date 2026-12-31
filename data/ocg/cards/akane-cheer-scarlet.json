@@ -104,6 +104,49 @@
      "orientation": "portrait"
     },
     {
+     "kind": "generated-translation",
+     "lang": "en",
+     "host": "assets.duelsurfer.com",
+     "url": "https://assets.duelsurfer.com/en/faces/ocg/dm23-rp1/full/dm23-rp1-s8-0148cbb0.webp",
+     "thumb": "https://assets.duelsurfer.com/en/faces/ocg/dm23-rp1/thumb/dm23-rp1-s8-0148cbb0.webp",
+     "width": 1300,
+     "height": 1816,
+     "rights": "third-party, hosted",
+     "source": "Duel Surfer translation",
+     "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+     "embeddable": true,
+     "printing": "dm23-rp1-s8",
+     "generated": {
+      "by": "duelsurfer-generated",
+      "method": "Duel Surfer: Japanese text removed, English set from DM API",
+      "date": "2026-12-31",
+      "from": null,
+      "fromNote": "Japanese card picture; no source address recorded",
+      "decision": "0066",
+      "issue": 362,
+      "text": [
+       {
+        "status": "community",
+        "sources": [
+         "https://dm.takaratomy.co.jp/card/detail/?id=dm26rp4-tr6"
+        ]
+       }
+      ],
+      "aiPlate": false,
+      "rightsNote": "Card art belongs to Takara Tomy, Wizards of the Coast and Shogakukan. English lettering by Duel Surfer. Taken down on request.",
+      "approvedBy": "Duel Surfer"
+     },
+     "tile": "https://assets.duelsurfer.com/en/faces/ocg/dm23-rp1/tile/dm23-rp1-s8-0148cbb0.webp",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Surfer translation",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
      "kind": "translated-scan",
      "lang": "en",
      "host": "assets.duelsurfer.com",
@@ -230,7 +273,28 @@
      "credit": "Takara Tomy"
     }
    },
-   "illustrator": "murakami-hisashi"
+   "illustrator": "murakami-hisashi",
+   "duelsurfer_face": {
+    "en": {
+     "url": "https://assets.duelsurfer.com/en/faces/ocg/dm23-rp1/full/dm23-rp1-s8-0148cbb0.webp",
+     "tile": "https://assets.duelsurfer.com/en/faces/ocg/dm23-rp1/tile/dm23-rp1-s8-0148cbb0.webp",
+     "thumb": "https://assets.duelsurfer.com/en/faces/ocg/dm23-rp1/thumb/dm23-rp1-s8-0148cbb0.webp",
+     "kind": "generated-translation",
+     "lang": "en",
+     "source": "Duel Surfer translation",
+     "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+     "width": 1300,
+     "height": 1816
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm23rp1-S8.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm23rp1-S8.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   }
   },
   {
    "id": "dm23-rp1-10b",
@@ -397,7 +461,7 @@
      "url": "https://duelmasters.fandom.com/wiki/Akane%2C_Cheer_Scarlet",
      "revid": 718259,
      "licence": "CC-BY-SA",
-     "retrieved": "2026-12-29",
+     "retrieved": "2026-12-30",
      "credit": "Duel Masters Wiki rarity \"Super Rare\", read as SR (2749 of 2759 printings with that rarity have SR on Takara Tomy); Takara Tomy lists no code for this printing"
     }
    },
@@ -768,6 +832,71 @@
       "frame": "modern-creature"
      },
      "orientation": "portrait"
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm26rp4-TR006.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm26rp4-TR006.jpg",
+     "id": "dm26rp4-TR006",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.07076923,
+       0.17951542,
+       0.86,
+       0.39977974
+      ],
+      "focal_point": [
+       0.50076923,
+       0.37940529
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "modern-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dm26rp4/dm26rp4-TR006.webp",
+     "id": "dm26rp4-TR006",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "modern-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/3/36/Dm26rp4-tr6.jpg/revision/latest",
+     "file": "dm26rp4-tr6.jpg",
+     "width": 650,
+     "height": 909,
+     "rights": "third-party, linked",
+     "printing": "dm26-rp4-tr6",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
     }
    ],
    "rarity_code": {
@@ -776,7 +905,7 @@
      "url": "https://duelmasters.fandom.com/wiki/Akane%2C_Cheer_Scarlet",
      "revid": 718259,
      "licence": "CC-BY-SA",
-     "retrieved": "2026-12-29",
+     "retrieved": "2026-12-30",
      "credit": "Duel Masters Wiki rarity \"Super Rare\", read as SR (2749 of 2759 printings with that rarity have SR on Takara Tomy); Takara Tomy lists no code for this printing"
     }
    },
@@ -792,7 +921,14 @@
      "width": 1300,
      "height": 1816
     },
-    "ja": null
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm26rp4-TR006.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm26rp4-TR006.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
    },
    "illustrator": "otake-okayu"
   }
@@ -808,6 +944,26 @@
   "Mana Feed"
  ],
  "images": [
+  {
+   "kind": "official-scan",
+   "lang": "ja",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/3/36/Dm26rp4-tr6.jpg/revision/latest",
+   "file": "dm26rp4-tr6.jpg",
+   "width": 650,
+   "height": 909,
+   "rights": "third-party, linked",
+   "printing": "dm26-rp4-tr6",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Masters Wiki",
+    "frame": "modern-creature"
+   },
+   "orientation": "portrait"
+  },
   {
    "kind": "artwork",
    "source": "Duel Masters Wiki",
@@ -888,13 +1044,40 @@
     "frame": "artwork"
    },
    "orientation": "portrait"
+  },
+  {
+   "kind": "artwork",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/6/6d/Akane%2C_Cheer_Scarlet_DM26-RP4_treasure_artwork.jpg/revision/latest",
+   "file": "Akane, Cheer Scarlet DM26-RP4 treasure artwork.jpg",
+   "width": 600,
+   "height": 815,
+   "rights": "third-party, linked",
+   "credit": "Artwork by Otake Okayu",
+   "art_crop": {
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "focal_point": [
+     0.5,
+     0.5
+    ],
+    "status": "artwork",
+    "source": "Duel Masters Wiki",
+    "frame": "artwork"
+   },
+   "orientation": "portrait"
   }
  ],
  "source": {
   "url": "https://duelmasters.fandom.com/wiki/Akane%2C_Cheer_Scarlet",
   "revid": 718259,
   "licence": "CC-BY-SA",
-  "retrieved": "2026-12-29"
+  "retrieved": "2026-12-30"
  },
  "frame_classification": {
   "status": "draft",
@@ -912,7 +1095,7 @@
   }
  },
  "layout": "portrait",
- "layout_basis": "default",
+ "layout_basis": "image",
  "face": {
   "img": {
    "kind": "translated-scan",
@@ -1104,9 +1287,9 @@
    "kind": "official-scan",
    "lang": "ja",
    "host": "dm.takaratomy.co.jp",
-   "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm26rp1-SP002.jpg",
-   "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm26rp1-SP002.jpg",
-   "id": "dm26rp1-SP002",
+   "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm26rp4-TR006.jpg",
+   "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm26rp4-TR006.jpg",
+   "id": "dm26rp4-TR006",
    "source": "Takara Tomy",
    "credit": "Takara Tomy",
    "rights": "third-party, linked",
@@ -1131,7 +1314,7 @@
   "foil": "foil",
   "lazy": false,
   "printing": "dm26-rp4-tr6",
-  "jaPrinting": "dm26-rp1-sp2"
+  "jaPrinting": "dm26-rp4-tr6"
  },
  "rulings": [
   {

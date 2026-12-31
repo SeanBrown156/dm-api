@@ -558,20 +558,48 @@
    "flavor": {},
    "number": "7/25",
    "variant": null,
-   "images": [],
+   "images": [
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/a/ab/Dmart%E6%A5%B56-7.png/revision/latest",
+     "file": "dmart極6-7.png",
+     "width": 744,
+     "height": 1039,
+     "rights": "third-party, linked",
+     "printing": "dmart極-6-fabulous-art-25th-anniversary-super-fabulous-art-007",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "modern-evolution"
+     },
+     "orientation": "portrait"
+    }
+   ],
    "rarity_code": {
     "value": "SR",
     "source": {
      "url": "https://duelmasters.fandom.com/wiki/Romaticdam_Alking%2C_Profane_Synthetic_King",
      "revid": 718871,
      "licence": "CC-BY-SA",
-     "retrieved": "2026-12-29",
+     "retrieved": "2026-12-30",
      "credit": "Duel Masters Wiki rarity \"Super Rare\", read as SR (2749 of 2759 printings with that rarity have SR on Takara Tomy); Takara Tomy lists no code for this printing"
     }
    },
    "face": {
     "en": null,
-    "ja": null
+    "ja": {
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/a/ab/Dmart%E6%A5%B56-7.png/revision/latest",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "width": 744,
+     "height": 1039
+    }
    },
    "illustrator": "大澤はるか"
   }
@@ -585,6 +613,24 @@
   "Galaxy Vortex Omega Evolution"
  ],
  "images": [
+  {
+   "kind": "official-scan",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/a/ab/Dmart%E6%A5%B56-7.png/revision/latest",
+   "file": "dmart極6-7.png",
+   "width": 744,
+   "height": 1039,
+   "rights": "third-party, linked",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Masters Wiki",
+    "frame": "unknown"
+   },
+   "orientation": "portrait"
+  },
   {
    "kind": "artwork",
    "source": "Duel Masters Wiki",
@@ -611,13 +657,40 @@
     "frame": "artwork"
    },
    "orientation": "portrait"
+  },
+  {
+   "kind": "artwork",
+   "source": "Duel Masters Wiki",
+   "host": "duelmasters.fandom.com",
+   "url": "https://static.wikia.nocookie.net/duelmasters/images/5/55/Romaticdam_Alking%2C_Profane_Synthetic_King_%28DMART%E6%A5%B5-6%29_artwork.jpg/revision/latest",
+   "file": "Romaticdam Alking, Profane Synthetic King (DMART極-6) artwork.jpg",
+   "width": 640,
+   "height": 816,
+   "rights": "third-party, linked",
+   "credit": "Artwork by Sansyu / 大澤はるか",
+   "art_crop": {
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "focal_point": [
+     0.5,
+     0.5
+    ],
+    "status": "artwork",
+    "source": "Duel Masters Wiki",
+    "frame": "artwork"
+   },
+   "orientation": "portrait"
   }
  ],
  "source": {
   "url": "https://duelmasters.fandom.com/wiki/Romaticdam_Alking%2C_Profane_Synthetic_King",
   "revid": 718871,
   "licence": "CC-BY-SA",
-  "retrieved": "2026-12-29"
+  "retrieved": "2026-12-30"
  },
  "aliases": [
   {
@@ -661,7 +734,7 @@
   }
  },
  "layout": "portrait",
- "layout_basis": "default",
+ "layout_basis": "image",
  "face": {
   "img": {
    "kind": "translated-scan",

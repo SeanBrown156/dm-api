@@ -1699,6 +1699,51 @@
     {
      "kind": "official-scan",
      "lang": "ja",
+     "host": "dm.takaratomy.co.jp",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm26bd1-003.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm26bd1-003.jpg",
+     "id": "dm26bd1-003",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": [
+       0.07076923,
+       0.17951542,
+       0.86,
+       0.39977974
+      ],
+      "focal_point": [
+       0.50076923,
+       0.37940529
+      ],
+      "status": "default",
+      "source": "Takara Tomy",
+      "frame": "modern-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "host": "images.geekstack.dev",
+     "url": "https://images.geekstack.dev/DMTCG/dm26bd1/dm26bd1-003.webp",
+     "id": "dm26bd1-003",
+     "source": "GeekStack",
+     "credit": "GeekStack",
+     "rights": "third-party, linked",
+     "embeddable": true,
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "GeekStack",
+      "frame": "modern-creature"
+     }
+    },
+    {
+     "kind": "official-scan",
+     "lang": "ja",
      "source": "Duel Masters Wiki",
      "host": "duelmasters.fandom.com",
      "url": "https://static.wikia.nocookie.net/duelmasters/images/8/88/Dm26bd1-3.jpg/revision/latest",
@@ -1723,19 +1768,19 @@
      "url": "https://duelmasters.fandom.com/wiki/Ater_Gorghini",
      "revid": 718674,
      "licence": "CC-BY-SA",
-     "retrieved": "2026-12-29",
+     "retrieved": "2026-12-30",
      "credit": "Duel Masters Wiki rarity \"Super Rare\", read as SR (2749 of 2759 printings with that rarity have SR on Takara Tomy); Takara Tomy lists no code for this printing"
     }
    },
    "face": {
     "en": null,
     "ja": {
-     "url": "https://static.wikia.nocookie.net/duelmasters/images/8/88/Dm26bd1-3.jpg/revision/latest",
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm26bd1-003.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm26bd1-003.jpg",
      "kind": "official-scan",
      "lang": "ja",
-     "source": "Duel Masters Wiki",
-     "width": 650,
-     "height": 908
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
     }
    },
    "illustrator": "haisiro"
@@ -1751,20 +1796,48 @@
    "flavor": {},
    "number": "P147/Y25",
    "variant": null,
-   "images": [],
+   "images": [
+    {
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "host": "duelmasters.fandom.com",
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/f/f0/Dm-p147-y25.jpg/revision/latest",
+     "file": "Dm-p147-y25.jpg",
+     "width": 650,
+     "height": 908,
+     "rights": "third-party, linked",
+     "printing": "promotional-p147",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Masters Wiki",
+      "frame": "unknown"
+     },
+     "orientation": "portrait"
+    }
+   ],
    "rarity_code": {
     "value": "SR",
     "source": {
      "url": "https://duelmasters.fandom.com/wiki/Ater_Gorghini",
      "revid": 718674,
      "licence": "CC-BY-SA",
-     "retrieved": "2026-12-29",
+     "retrieved": "2026-12-30",
      "credit": "Duel Masters Wiki rarity \"Super Rare\", read as SR (2749 of 2759 printings with that rarity have SR on Takara Tomy); Takara Tomy lists no code for this printing"
     }
    },
    "face": {
     "en": null,
-    "ja": null
+    "ja": {
+     "url": "https://static.wikia.nocookie.net/duelmasters/images/f/f0/Dm-p147-y25.jpg/revision/latest",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Duel Masters Wiki",
+     "width": 650,
+     "height": 908
+    }
    },
    "illustrator": "haisiro"
   }
@@ -2014,7 +2087,7 @@
   "url": "https://duelmasters.fandom.com/wiki/Ater_Gorghini",
   "revid": 718674,
   "licence": "CC-BY-SA",
-  "retrieved": "2026-12-29"
+  "retrieved": "2026-12-30"
  },
  "frame_classification": {
   "status": "draft",
