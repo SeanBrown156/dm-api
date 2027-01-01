@@ -287,6 +287,47 @@
    "variant": null,
    "images": [
     {
+     "kind": "generated-translation",
+     "lang": "en",
+     "host": "assets.duelsurfer.com",
+     "url": "https://assets.duelsurfer.com/en/faces/ocg/dmbd-04/full/dmbd-04-004-980d6dcf.webp",
+     "thumb": "https://assets.duelsurfer.com/en/faces/ocg/dmbd-04/thumb/dmbd-04-004-980d6dcf.webp",
+     "width": 1300,
+     "height": 1816,
+     "rights": "third-party, hosted",
+     "source": "Duel Surfer translation",
+     "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+     "embeddable": true,
+     "printing": "dmbd-04-004",
+     "generated": {
+      "by": "duelsurfer-generated",
+      "method": "Duel Surfer: Japanese text removed, English set from DM API",
+      "date": "2027-01-01",
+      "from": null,
+      "fromNote": "Japanese card picture; no source address recorded",
+      "decision": "0066",
+      "issue": 362,
+      "text": [
+       {
+        "status": "community",
+        "sources": []
+       }
+      ],
+      "aiPlate": false,
+      "rightsNote": "Card art belongs to Takara Tomy, Wizards of the Coast and Shogakukan. English lettering by Duel Surfer. Taken down on request.",
+      "approvedBy": "Duel Surfer"
+     },
+     "tile": "https://assets.duelsurfer.com/en/faces/ocg/dmbd-04/tile/dmbd-04-004-980d6dcf.webp",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Surfer translation",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
      "kind": "translated-scan",
      "lang": "en",
      "host": "assets.duelsurfer.com",
@@ -394,14 +435,15 @@
    },
    "face": {
     "en": {
-     "url": "https://assets.duelsurfer.com/en/lazy/full/229-DMBD-04-Mega-loaded-Premium-7-Decks-Justice-Spark-DG-On/Dmbd4-4.webp",
-     "thumb": "https://assets.duelsurfer.com/en/lazy/thumb/229-DMBD-04-Mega-loaded-Premium-7-Decks-Justice-Spark-DG-On/Dmbd4-4.webp",
-     "kind": "translated-scan",
+     "url": "https://assets.duelsurfer.com/en/faces/ocg/dmbd-04/full/dmbd-04-004-980d6dcf.webp",
+     "tile": "https://assets.duelsurfer.com/en/faces/ocg/dmbd-04/tile/dmbd-04-004-980d6dcf.webp",
+     "thumb": "https://assets.duelsurfer.com/en/faces/ocg/dmbd-04/thumb/dmbd-04-004-980d6dcf.webp",
+     "kind": "generated-translation",
      "lang": "en",
-     "source": "Lazy (Duel Online English scans)",
-     "credit": "Lazy (Duel Online English scans)",
-     "width": 745,
-     "height": 1041
+     "source": "Duel Surfer translation",
+     "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+     "width": 1300,
+     "height": 1816
     },
     "ja": {
      "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmbd04-004.jpg",

@@ -23,7 +23,7 @@ https://api.duelsurfer.com/v1/ocg/cards/bolshack-dragon.json
 | Duel Masters Play's, the phone game | `plays` | <!--plays.cards-->4,525<!--/--> | <!--plays.printings-->4,982<!--/--> | <!--plays.sets-->68<!--/--> |
 | Kaijudo | `kaijudo` | <!--kaijudo.cards-->1,139<!--/--> | <!--kaijudo.printings-->1,299<!--/--> | <!--kaijudo.sets-->27<!--/--> |
 
-Data version **<!--version-->2026-12-31<!--/-->**. Also included: <!--rulings-->4,311<!--/--> official OCG rulings with English translations, every Hall of Fame list since 2004, community formats, <!--keywords-->232<!--/--> keywords and <!--icons-->636<!--/--> symbols.
+Data version **<!--version-->2027-01-01<!--/-->**. Also included: <!--rulings-->4,311<!--/--> official OCG rulings with English translations, every Hall of Fame list since 2004, community formats, <!--keywords-->232<!--/--> keywords and <!--icons-->636<!--/--> symbols.
 
 The four games are kept apart. A card that exists in more than one has a record in each, because the text, cost or power can differ, and the records link to each other.
 

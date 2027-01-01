@@ -29,9 +29,18 @@
      "status": "official"
     },
     "en": {
-     "value": "■ Tap any number of cards in your mana zone.\n\n■ Destroy all creatures that don't have \"Flying\" that have power less than 1000 times the number of cards you tapped.\n\n■ For each 4 cards tapped in this way, each player breaks one of their shields.",
+     "value": "■ Tap any number of cards in your mana zone.\n\n■ Destroy all creatures that don't have \"Flying\" that have power 1000 times the number of cards you tapped or less.\n\n■ For each 4 cards tapped in this way, each player breaks one of their shields.",
      "status": "community"
     }
+   },
+   "textSources": {
+    "en": [
+     {
+      "url": "https://duelmasters.fandom.com/wiki/Earthquake",
+      "licence": "CC-BY-SA",
+      "retrieved": "2027-01-01"
+     }
+    ]
    }
   }
  ],
@@ -343,6 +352,49 @@
    "variant": "t|9",
    "images": [
     {
+     "kind": "generated-translation",
+     "lang": "en",
+     "host": "assets.duelsurfer.com",
+     "url": "https://assets.duelsurfer.com/en/faces/ocg/dm22-rp2/full/dm22-rp2-t9-fa7a127a.webp",
+     "thumb": "https://assets.duelsurfer.com/en/faces/ocg/dm22-rp2/thumb/dm22-rp2-t9-fa7a127a.webp",
+     "width": 1300,
+     "height": 1816,
+     "rights": "third-party, hosted",
+     "source": "Duel Surfer translation",
+     "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+     "embeddable": true,
+     "printing": "dm22-rp2-t9",
+     "generated": {
+      "by": "duelsurfer-generated",
+      "method": "Duel Surfer: Japanese text removed, English set from DM API; edited by hand",
+      "date": "2027-01-01",
+      "from": null,
+      "fromNote": "Japanese card picture; no source address recorded",
+      "decision": "0066",
+      "issue": 362,
+      "text": [
+       {
+        "status": "community",
+        "sources": [
+         "https://duelmasters.fandom.com/wiki/Earthquake"
+        ]
+       }
+      ],
+      "aiPlate": false,
+      "rightsNote": "Card art belongs to Takara Tomy, Wizards of the Coast and Shogakukan. English lettering by Duel Surfer. Taken down on request.",
+      "approvedBy": "Duel Surfer"
+     },
+     "tile": "https://assets.duelsurfer.com/en/faces/ocg/dm22-rp2/tile/dm22-rp2-t9-fa7a127a.webp",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Surfer translation",
+      "frame": "modern-spell"
+     },
+     "orientation": "portrait"
+    },
+    {
      "kind": "translated-scan",
      "lang": "en",
      "host": "assets.duelsurfer.com",
@@ -450,14 +502,15 @@
    },
    "face": {
     "en": {
-     "url": "https://assets.duelsurfer.com/en/lazy/full/355-DM22-RP2-Dragon-Emperor-of-Booming-Flame/Dm22rp2-t9.webp",
-     "thumb": "https://assets.duelsurfer.com/en/lazy/thumb/355-DM22-RP2-Dragon-Emperor-of-Booming-Flame/Dm22rp2-t9.webp",
-     "kind": "translated-scan",
+     "url": "https://assets.duelsurfer.com/en/faces/ocg/dm22-rp2/full/dm22-rp2-t9-fa7a127a.webp",
+     "tile": "https://assets.duelsurfer.com/en/faces/ocg/dm22-rp2/tile/dm22-rp2-t9-fa7a127a.webp",
+     "thumb": "https://assets.duelsurfer.com/en/faces/ocg/dm22-rp2/thumb/dm22-rp2-t9-fa7a127a.webp",
+     "kind": "generated-translation",
      "lang": "en",
-     "source": "Lazy (Duel Online English scans)",
-     "credit": "Lazy (Duel Online English scans)",
-     "width": 745,
-     "height": 1041
+     "source": "Duel Surfer translation",
+     "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+     "width": 1300,
+     "height": 1816
     },
     "ja": {
      "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm22rp2-T9.jpg",
@@ -785,6 +838,126 @@
   "lazy": false,
   "printing": "dmex-18-027",
   "jaPrinting": "dmex-18-027"
+ },
+ "duelsurfer_face": {
+  "img": {
+   "kind": "generated-translation",
+   "lang": "en",
+   "host": "assets.duelsurfer.com",
+   "url": "https://assets.duelsurfer.com/en/faces/ocg/dm22-rp2/full/dm22-rp2-t9-fa7a127a.webp",
+   "thumb": "https://assets.duelsurfer.com/en/faces/ocg/dm22-rp2/thumb/dm22-rp2-t9-fa7a127a.webp",
+   "width": 1300,
+   "height": 1816,
+   "rights": "third-party, hosted",
+   "source": "Duel Surfer translation",
+   "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+   "embeddable": true,
+   "printing": "dm22-rp2-t9",
+   "generated": {
+    "by": "duelsurfer-generated",
+    "method": "Duel Surfer: Japanese text removed, English set from DM API; edited by hand",
+    "date": "2027-01-01",
+    "from": null,
+    "fromNote": "Japanese card picture; no source address recorded",
+    "decision": "0066",
+    "issue": 362,
+    "text": [
+     {
+      "status": "community",
+      "sources": [
+       "https://duelmasters.fandom.com/wiki/Earthquake"
+      ]
+     }
+    ],
+    "aiPlate": false,
+    "rightsNote": "Card art belongs to Takara Tomy, Wizards of the Coast and Shogakukan. English lettering by Duel Surfer. Taken down on request.",
+    "approvedBy": "Duel Surfer"
+   },
+   "tile": "https://assets.duelsurfer.com/en/faces/ocg/dm22-rp2/tile/dm22-rp2-t9-fa7a127a.webp",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Surfer translation",
+    "frame": "modern-spell"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "generated-translation",
+   "lang": "en",
+   "host": "assets.duelsurfer.com",
+   "url": "https://assets.duelsurfer.com/en/faces/ocg/dm22-rp2/full/dm22-rp2-t9-fa7a127a.webp",
+   "thumb": "https://assets.duelsurfer.com/en/faces/ocg/dm22-rp2/thumb/dm22-rp2-t9-fa7a127a.webp",
+   "width": 1300,
+   "height": 1816,
+   "rights": "third-party, hosted",
+   "source": "Duel Surfer translation",
+   "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+   "embeddable": true,
+   "printing": "dm22-rp2-t9",
+   "generated": {
+    "by": "duelsurfer-generated",
+    "method": "Duel Surfer: Japanese text removed, English set from DM API; edited by hand",
+    "date": "2027-01-01",
+    "from": null,
+    "fromNote": "Japanese card picture; no source address recorded",
+    "decision": "0066",
+    "issue": 362,
+    "text": [
+     {
+      "status": "community",
+      "sources": [
+       "https://duelmasters.fandom.com/wiki/Earthquake"
+      ]
+     }
+    ],
+    "aiPlate": false,
+    "rightsNote": "Card art belongs to Takara Tomy, Wizards of the Coast and Shogakukan. English lettering by Duel Surfer. Taken down on request.",
+    "approvedBy": "Duel Surfer"
+   },
+   "tile": "https://assets.duelsurfer.com/en/faces/ocg/dm22-rp2/tile/dm22-rp2-t9-fa7a127a.webp",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Surfer translation",
+    "frame": "modern-spell"
+   },
+   "orientation": "portrait"
+  },
+  "ja": {
+   "kind": "official-scan",
+   "lang": "ja",
+   "host": "dm.takaratomy.co.jp",
+   "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm22rp2-T9.jpg",
+   "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm22rp2-T9.jpg",
+   "id": "dm22rp2-T9",
+   "source": "Takara Tomy",
+   "credit": "Takara Tomy",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": [
+     0.07076923,
+     0.23017621,
+     0.86,
+     0.36013216
+    ],
+    "focal_point": [
+     0.50076923,
+     0.41024229
+    ],
+    "status": "default",
+    "source": "Takara Tomy",
+    "frame": "modern-spell"
+   }
+  },
+  "rarity": "Rare",
+  "foil": "none",
+  "lazy": false,
+  "printing": "dm22-rp2-t9",
+  "jaPrinting": "dm22-rp2-t9"
  },
  "rulings": [
   {

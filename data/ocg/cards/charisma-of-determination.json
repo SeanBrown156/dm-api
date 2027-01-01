@@ -36,9 +36,18 @@
      "status": "official"
     },
     "en": {
-     "value": "Shield trigger\n\n■ Look at the top 3 cards of your deck. Shieldify a card from among them face up, put one into your hand and put the rest into your graveyard. Choose one of your opponent's creatures that costs the same as or less than the card your put into your graveyard this way and destroy it.\n\n■ When you put this card from your hand into your mana zone, you may reveal an Armored Dragon card from your hand. If you do, untap this card.",
+     "value": "Shield trigger\n\n■ Look at the top 3 cards of your deck. Shieldify a card from among them face up, put one into your hand and put the rest into your graveyard. Choose one of your opponent's creatures that costs the same as or less than the card you put into your graveyard this way and destroy it.\n\n■ When you put this card from your hand into your mana zone, you may reveal an Armored Dragon card from your hand. If you do, untap this card.",
      "status": "community"
     }
+   },
+   "textSources": {
+    "en": [
+     {
+      "url": "https://duelmasters.fandom.com/wiki/Charisma_of_Determination",
+      "licence": "CC-BY-SA",
+      "retrieved": "2027-01-01"
+     }
+    ]
    }
   }
  ],
@@ -82,6 +91,49 @@
       ],
       "status": "default",
       "source": "Wolfvane (English proxies)",
+      "frame": "modern-spell"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "generated-translation",
+     "lang": "en",
+     "host": "assets.duelsurfer.com",
+     "url": "https://assets.duelsurfer.com/en/faces/ocg/dm26-ex2/full/dm26-ex2-031-84a7173d.webp",
+     "thumb": "https://assets.duelsurfer.com/en/faces/ocg/dm26-ex2/thumb/dm26-ex2-031-84a7173d.webp",
+     "width": 1300,
+     "height": 1816,
+     "rights": "third-party, hosted",
+     "source": "Duel Surfer translation",
+     "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+     "embeddable": true,
+     "printing": "dm26-ex2-031",
+     "generated": {
+      "by": "duelsurfer-generated",
+      "method": "Duel Surfer: Japanese text removed, English set from DM API; edited by hand",
+      "date": "2027-01-01",
+      "from": null,
+      "fromNote": "Japanese card picture; no source address recorded",
+      "decision": "0066",
+      "issue": 362,
+      "text": [
+       {
+        "status": "community",
+        "sources": [
+         "https://duelmasters.fandom.com/wiki/Charisma_of_Determination"
+        ]
+       }
+      ],
+      "aiPlate": false,
+      "rightsNote": "Card art belongs to Takara Tomy, Wizards of the Coast and Shogakukan. English lettering by Duel Surfer. Taken down on request.",
+      "approvedBy": "Duel Surfer"
+     },
+     "tile": "https://assets.duelsurfer.com/en/faces/ocg/dm26-ex2/tile/dm26-ex2-031-84a7173d.webp",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Surfer translation",
       "frame": "modern-spell"
      },
      "orientation": "portrait"
@@ -241,7 +293,28 @@
      "credit": "Takara Tomy"
     }
    },
-   "illustrator": "muna-ge"
+   "illustrator": "muna-ge",
+   "duelsurfer_face": {
+    "en": {
+     "url": "https://assets.duelsurfer.com/en/faces/ocg/dm26-ex2/full/dm26-ex2-031-84a7173d.webp",
+     "tile": "https://assets.duelsurfer.com/en/faces/ocg/dm26-ex2/tile/dm26-ex2-031-84a7173d.webp",
+     "thumb": "https://assets.duelsurfer.com/en/faces/ocg/dm26-ex2/thumb/dm26-ex2-031-84a7173d.webp",
+     "kind": "generated-translation",
+     "lang": "en",
+     "source": "Duel Surfer translation",
+     "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+     "width": 1300,
+     "height": 1816
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm26ex2-031.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm26ex2-031.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   }
   }
  ],
  "related": [],
@@ -380,6 +453,126 @@
     ],
     "status": "default",
     "source": "Wolfvane (English proxies)",
+    "frame": "modern-spell"
+   },
+   "orientation": "portrait"
+  },
+  "ja": {
+   "kind": "official-scan",
+   "lang": "ja",
+   "host": "dm.takaratomy.co.jp",
+   "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm26ex2-031.jpg",
+   "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm26ex2-031.jpg",
+   "id": "dm26ex2-031",
+   "source": "Takara Tomy",
+   "credit": "Takara Tomy",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": [
+     0.07076923,
+     0.23017621,
+     0.86,
+     0.36013216
+    ],
+    "focal_point": [
+     0.50076923,
+     0.41024229
+    ],
+    "status": "default",
+    "source": "Takara Tomy",
+    "frame": "modern-spell"
+   }
+  },
+  "rarity": "Very Rare",
+  "foil": "foil",
+  "lazy": false,
+  "printing": "dm26-ex2-031",
+  "jaPrinting": "dm26-ex2-031"
+ },
+ "duelsurfer_face": {
+  "img": {
+   "kind": "generated-translation",
+   "lang": "en",
+   "host": "assets.duelsurfer.com",
+   "url": "https://assets.duelsurfer.com/en/faces/ocg/dm26-ex2/full/dm26-ex2-031-84a7173d.webp",
+   "thumb": "https://assets.duelsurfer.com/en/faces/ocg/dm26-ex2/thumb/dm26-ex2-031-84a7173d.webp",
+   "width": 1300,
+   "height": 1816,
+   "rights": "third-party, hosted",
+   "source": "Duel Surfer translation",
+   "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+   "embeddable": true,
+   "printing": "dm26-ex2-031",
+   "generated": {
+    "by": "duelsurfer-generated",
+    "method": "Duel Surfer: Japanese text removed, English set from DM API; edited by hand",
+    "date": "2027-01-01",
+    "from": null,
+    "fromNote": "Japanese card picture; no source address recorded",
+    "decision": "0066",
+    "issue": 362,
+    "text": [
+     {
+      "status": "community",
+      "sources": [
+       "https://duelmasters.fandom.com/wiki/Charisma_of_Determination"
+      ]
+     }
+    ],
+    "aiPlate": false,
+    "rightsNote": "Card art belongs to Takara Tomy, Wizards of the Coast and Shogakukan. English lettering by Duel Surfer. Taken down on request.",
+    "approvedBy": "Duel Surfer"
+   },
+   "tile": "https://assets.duelsurfer.com/en/faces/ocg/dm26-ex2/tile/dm26-ex2-031-84a7173d.webp",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Surfer translation",
+    "frame": "modern-spell"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "generated-translation",
+   "lang": "en",
+   "host": "assets.duelsurfer.com",
+   "url": "https://assets.duelsurfer.com/en/faces/ocg/dm26-ex2/full/dm26-ex2-031-84a7173d.webp",
+   "thumb": "https://assets.duelsurfer.com/en/faces/ocg/dm26-ex2/thumb/dm26-ex2-031-84a7173d.webp",
+   "width": 1300,
+   "height": 1816,
+   "rights": "third-party, hosted",
+   "source": "Duel Surfer translation",
+   "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+   "embeddable": true,
+   "printing": "dm26-ex2-031",
+   "generated": {
+    "by": "duelsurfer-generated",
+    "method": "Duel Surfer: Japanese text removed, English set from DM API; edited by hand",
+    "date": "2027-01-01",
+    "from": null,
+    "fromNote": "Japanese card picture; no source address recorded",
+    "decision": "0066",
+    "issue": 362,
+    "text": [
+     {
+      "status": "community",
+      "sources": [
+       "https://duelmasters.fandom.com/wiki/Charisma_of_Determination"
+      ]
+     }
+    ],
+    "aiPlate": false,
+    "rightsNote": "Card art belongs to Takara Tomy, Wizards of the Coast and Shogakukan. English lettering by Duel Surfer. Taken down on request.",
+    "approvedBy": "Duel Surfer"
+   },
+   "tile": "https://assets.duelsurfer.com/en/faces/ocg/dm26-ex2/tile/dm26-ex2-031-84a7173d.webp",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Surfer translation",
     "frame": "modern-spell"
    },
    "orientation": "portrait"
