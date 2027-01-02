@@ -136,6 +136,53 @@
      "orientation": "portrait"
     },
     {
+     "kind": "generated-translation",
+     "lang": "en",
+     "host": "assets.duelsurfer.com",
+     "url": "https://assets.duelsurfer.com/en/faces/ocg/dmbd-16/full/dmbd-16-009-111b01bf.webp",
+     "thumb": "https://assets.duelsurfer.com/en/faces/ocg/dmbd-16/thumb/dmbd-16-009-111b01bf.webp",
+     "width": 1300,
+     "height": 1816,
+     "rights": "third-party, hosted",
+     "source": "Duel Surfer translation",
+     "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+     "embeddable": true,
+     "printing": "dmbd-16-009",
+     "generated": {
+      "by": "duelsurfer-generated",
+      "method": "Duel Surfer: Japanese text removed, English set from DM API",
+      "date": "2027-01-01",
+      "from": null,
+      "fromNote": "Japanese card picture; no source address recorded",
+      "decision": "0066",
+      "issue": 362,
+      "text": [
+       {
+        "status": "community",
+        "sources": []
+       },
+       {
+        "status": "community",
+        "sources": [
+         "https://duelmasters.fandom.com/wiki/Bolshack_Superhero_%2F_Superhero_Time"
+        ]
+       }
+      ],
+      "aiPlate": false,
+      "rightsNote": "Card art belongs to Takara Tomy, Wizards of the Coast and Shogakukan. English lettering by Duel Surfer. Taken down on request.",
+      "approvedBy": "Duel Surfer"
+     },
+     "tile": "https://assets.duelsurfer.com/en/faces/ocg/dmbd-16/tile/dmbd-16-009-111b01bf.webp",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Surfer translation",
+      "frame": "twinpact"
+     },
+     "orientation": "portrait"
+    },
+    {
      "kind": "translated-scan",
      "lang": "en",
      "host": "assets.duelsurfer.com",
@@ -262,7 +309,28 @@
      "credit": "Takara Tomy"
     }
    },
-   "illustrator": "murakami-hisashi"
+   "illustrator": "murakami-hisashi",
+   "duelsurfer_face": {
+    "en": {
+     "url": "https://assets.duelsurfer.com/en/faces/ocg/dmbd-16/full/dmbd-16-009-111b01bf.webp",
+     "tile": "https://assets.duelsurfer.com/en/faces/ocg/dmbd-16/tile/dmbd-16-009-111b01bf.webp",
+     "thumb": "https://assets.duelsurfer.com/en/faces/ocg/dmbd-16/thumb/dmbd-16-009-111b01bf.webp",
+     "kind": "generated-translation",
+     "lang": "en",
+     "source": "Duel Surfer translation",
+     "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+     "width": 1300,
+     "height": 1816
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmbd16-009a.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmbd16-009a.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   }
   },
   {
    "id": "dm22-rp1-tf3",

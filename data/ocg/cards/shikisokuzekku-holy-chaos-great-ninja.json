@@ -479,6 +479,47 @@
    "variant": "s|1",
    "images": [
     {
+     "kind": "generated-translation",
+     "lang": "en",
+     "host": "assets.duelsurfer.com",
+     "url": "https://assets.duelsurfer.com/en/faces/ocg/dm23-rp2x/full/dm23-rp2x-s1-210c658e.webp",
+     "thumb": "https://assets.duelsurfer.com/en/faces/ocg/dm23-rp2x/thumb/dm23-rp2x-s1-210c658e.webp",
+     "width": 1300,
+     "height": 1816,
+     "rights": "third-party, hosted",
+     "source": "Duel Surfer translation",
+     "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+     "embeddable": true,
+     "printing": "dm23-rp2x-s1",
+     "generated": {
+      "by": "duelsurfer-generated",
+      "method": "Duel Surfer: Japanese text removed, English set from DM API; edited by hand",
+      "date": "2027-01-01",
+      "from": null,
+      "fromNote": "Japanese card picture; no source address recorded",
+      "decision": "0066",
+      "issue": 362,
+      "text": [
+       {
+        "status": "community",
+        "sources": []
+       }
+      ],
+      "aiPlate": false,
+      "rightsNote": "Card art belongs to Takara Tomy, Wizards of the Coast and Shogakukan. English lettering by Duel Surfer. Taken down on request.",
+      "approvedBy": "Duel Surfer"
+     },
+     "tile": "https://assets.duelsurfer.com/en/faces/ocg/dm23-rp2x/tile/dm23-rp2x-s1-210c658e.webp",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Surfer translation",
+      "frame": "modern-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
      "kind": "translated-scan",
      "lang": "en",
      "host": "assets.duelsurfer.com",
@@ -586,14 +627,15 @@
    },
    "face": {
     "en": {
-     "url": "https://assets.duelsurfer.com/en/lazy/full/374-DM23-RP2X-Chaos-of-Wicked-Ninjas-Adrenaline-Pack/Dm23rp2x-s1.webp",
-     "thumb": "https://assets.duelsurfer.com/en/lazy/thumb/374-DM23-RP2X-Chaos-of-Wicked-Ninjas-Adrenaline-Pack/Dm23rp2x-s1.webp",
-     "kind": "translated-scan",
+     "url": "https://assets.duelsurfer.com/en/faces/ocg/dm23-rp2x/full/dm23-rp2x-s1-210c658e.webp",
+     "tile": "https://assets.duelsurfer.com/en/faces/ocg/dm23-rp2x/tile/dm23-rp2x-s1-210c658e.webp",
+     "thumb": "https://assets.duelsurfer.com/en/faces/ocg/dm23-rp2x/thumb/dm23-rp2x-s1-210c658e.webp",
+     "kind": "generated-translation",
      "lang": "en",
-     "source": "Lazy (Duel Online English scans)",
-     "credit": "Lazy (Duel Online English scans)",
-     "width": 745,
-     "height": 1042
+     "source": "Duel Surfer translation",
+     "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+     "width": 1300,
+     "height": 1816
     },
     "ja": {
      "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm23rp2x-S01.jpg",
@@ -1001,9 +1043,9 @@
    "kind": "official-scan",
    "lang": "ja",
    "host": "dm.takaratomy.co.jp",
-   "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm23rp2-S01.jpg",
-   "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm23rp2-S01.jpg",
-   "id": "dm23rp2-S01",
+   "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm23rp2x-S01.jpg",
+   "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dm23rp2x-S01.jpg",
+   "id": "dm23rp2x-S01",
    "source": "Takara Tomy",
    "credit": "Takara Tomy",
    "rights": "third-party, linked",
@@ -1028,7 +1070,7 @@
   "foil": "foil",
   "lazy": false,
   "printing": "dm23-rp2-s1",
-  "jaPrinting": "dm23-rp2-s1"
+  "jaPrinting": "dm23-rp2x-s1"
  },
  "rulings": [
   {

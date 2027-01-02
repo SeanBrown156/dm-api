@@ -32,9 +32,18 @@
      "status": "official"
     },
     "en": {
-     "value": "■ When you put this creature into the battle zone, you and your opponent play Gachinko Judge, If you win, choose up to 2 creatures in the battle zone and return them to their owner's hands. (Gachinko Judge: Each player reveals the top card of their deck, then puts it on the bottom. You win if your card costs the same as or more than your opponent.)",
+     "value": "■ When you put this creature into the battle zone, you and your opponent play Gachinko Judge. If you win, choose up to 2 creatures in the battle zone and return them to their owner's hands. (Gachinko Judge: Each player reveals the top card of their deck, then puts it on the bottom. You win if your card costs the same as or more than your opponent.)",
      "status": "community"
     }
+   },
+   "textSources": {
+    "en": [
+     {
+      "url": "https://duelmasters.fandom.com/wiki/Kobolun",
+      "licence": "CC-BY-SA",
+      "retrieved": "2027-01-01"
+     }
+    ]
    }
   }
  ],
@@ -78,6 +87,49 @@
       ],
       "status": "default",
       "source": "Wolfvane (English proxies)",
+      "frame": "round-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
+     "kind": "generated-translation",
+     "lang": "en",
+     "host": "assets.duelsurfer.com",
+     "url": "https://assets.duelsurfer.com/en/faces/ocg/dmr-06/full/dmr-06-023-0f97deb2.webp",
+     "thumb": "https://assets.duelsurfer.com/en/faces/ocg/dmr-06/thumb/dmr-06-023-0f97deb2.webp",
+     "width": 1300,
+     "height": 1816,
+     "rights": "third-party, hosted",
+     "source": "Duel Surfer translation",
+     "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+     "embeddable": true,
+     "printing": "dmr-06-023",
+     "generated": {
+      "by": "duelsurfer-generated",
+      "method": "Duel Surfer: Japanese text removed, English set from DM API; edited by hand",
+      "date": "2027-01-01",
+      "from": null,
+      "fromNote": "Japanese card picture; no source address recorded",
+      "decision": "0066",
+      "issue": 362,
+      "text": [
+       {
+        "status": "community",
+        "sources": [
+         "https://duelmasters.fandom.com/wiki/Kobolun"
+        ]
+       }
+      ],
+      "aiPlate": false,
+      "rightsNote": "Card art belongs to Takara Tomy, Wizards of the Coast and Shogakukan. English lettering by Duel Surfer. Taken down on request.",
+      "approvedBy": "Duel Surfer"
+     },
+     "tile": "https://assets.duelsurfer.com/en/faces/ocg/dmr-06/tile/dmr-06-023-0f97deb2.webp",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Surfer translation",
       "frame": "round-creature"
      },
      "orientation": "portrait"
@@ -209,7 +261,28 @@
      "credit": "Takara Tomy"
     }
    },
-   "illustrator": "sarmat"
+   "illustrator": "sarmat",
+   "duelsurfer_face": {
+    "en": {
+     "url": "https://assets.duelsurfer.com/en/faces/ocg/dmr-06/full/dmr-06-023-0f97deb2.webp",
+     "tile": "https://assets.duelsurfer.com/en/faces/ocg/dmr-06/tile/dmr-06-023-0f97deb2.webp",
+     "thumb": "https://assets.duelsurfer.com/en/faces/ocg/dmr-06/thumb/dmr-06-023-0f97deb2.webp",
+     "kind": "generated-translation",
+     "lang": "en",
+     "source": "Duel Surfer translation",
+     "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+     "width": 1300,
+     "height": 1816
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmr06-023.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmr06-023.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   }
   }
  ],
  "related": [],
@@ -316,6 +389,126 @@
     ],
     "status": "default",
     "source": "Wolfvane (English proxies)",
+    "frame": "round-creature"
+   },
+   "orientation": "portrait"
+  },
+  "ja": {
+   "kind": "official-scan",
+   "lang": "ja",
+   "host": "dm.takaratomy.co.jp",
+   "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmr06-023.jpg",
+   "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmr06-023.jpg",
+   "id": "dmr06-023",
+   "source": "Takara Tomy",
+   "credit": "Takara Tomy",
+   "rights": "third-party, linked",
+   "embeddable": true,
+   "art_crop": {
+    "box": [
+     0.13076923,
+     0.15969163,
+     0.81076923,
+     0.46035242
+    ],
+    "focal_point": [
+     0.53615384,
+     0.38986784
+    ],
+    "status": "default",
+    "source": "Takara Tomy",
+    "frame": "round-creature"
+   }
+  },
+  "rarity": "Uncommon",
+  "foil": "none",
+  "lazy": false,
+  "printing": "dmr-06-023",
+  "jaPrinting": "dmr-06-023"
+ },
+ "duelsurfer_face": {
+  "img": {
+   "kind": "generated-translation",
+   "lang": "en",
+   "host": "assets.duelsurfer.com",
+   "url": "https://assets.duelsurfer.com/en/faces/ocg/dmr-06/full/dmr-06-023-0f97deb2.webp",
+   "thumb": "https://assets.duelsurfer.com/en/faces/ocg/dmr-06/thumb/dmr-06-023-0f97deb2.webp",
+   "width": 1300,
+   "height": 1816,
+   "rights": "third-party, hosted",
+   "source": "Duel Surfer translation",
+   "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+   "embeddable": true,
+   "printing": "dmr-06-023",
+   "generated": {
+    "by": "duelsurfer-generated",
+    "method": "Duel Surfer: Japanese text removed, English set from DM API; edited by hand",
+    "date": "2027-01-01",
+    "from": null,
+    "fromNote": "Japanese card picture; no source address recorded",
+    "decision": "0066",
+    "issue": 362,
+    "text": [
+     {
+      "status": "community",
+      "sources": [
+       "https://duelmasters.fandom.com/wiki/Kobolun"
+      ]
+     }
+    ],
+    "aiPlate": false,
+    "rightsNote": "Card art belongs to Takara Tomy, Wizards of the Coast and Shogakukan. English lettering by Duel Surfer. Taken down on request.",
+    "approvedBy": "Duel Surfer"
+   },
+   "tile": "https://assets.duelsurfer.com/en/faces/ocg/dmr-06/tile/dmr-06-023-0f97deb2.webp",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Surfer translation",
+    "frame": "round-creature"
+   },
+   "orientation": "portrait"
+  },
+  "en": {
+   "kind": "generated-translation",
+   "lang": "en",
+   "host": "assets.duelsurfer.com",
+   "url": "https://assets.duelsurfer.com/en/faces/ocg/dmr-06/full/dmr-06-023-0f97deb2.webp",
+   "thumb": "https://assets.duelsurfer.com/en/faces/ocg/dmr-06/thumb/dmr-06-023-0f97deb2.webp",
+   "width": 1300,
+   "height": 1816,
+   "rights": "third-party, hosted",
+   "source": "Duel Surfer translation",
+   "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+   "embeddable": true,
+   "printing": "dmr-06-023",
+   "generated": {
+    "by": "duelsurfer-generated",
+    "method": "Duel Surfer: Japanese text removed, English set from DM API; edited by hand",
+    "date": "2027-01-01",
+    "from": null,
+    "fromNote": "Japanese card picture; no source address recorded",
+    "decision": "0066",
+    "issue": 362,
+    "text": [
+     {
+      "status": "community",
+      "sources": [
+       "https://duelmasters.fandom.com/wiki/Kobolun"
+      ]
+     }
+    ],
+    "aiPlate": false,
+    "rightsNote": "Card art belongs to Takara Tomy, Wizards of the Coast and Shogakukan. English lettering by Duel Surfer. Taken down on request.",
+    "approvedBy": "Duel Surfer"
+   },
+   "tile": "https://assets.duelsurfer.com/en/faces/ocg/dmr-06/tile/dmr-06-023-0f97deb2.webp",
+   "art_crop": {
+    "box": null,
+    "focal_point": null,
+    "status": "unresolved",
+    "source": "Duel Surfer translation",
     "frame": "round-creature"
    },
    "orientation": "portrait"

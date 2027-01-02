@@ -106,6 +106,49 @@
      "orientation": "portrait"
     },
     {
+     "kind": "generated-translation",
+     "lang": "en",
+     "host": "assets.duelsurfer.com",
+     "url": "https://assets.duelsurfer.com/en/faces/ocg/dmc-46/full/dmc-46-012-fd4e647f.webp",
+     "thumb": "https://assets.duelsurfer.com/en/faces/ocg/dmc-46/thumb/dmc-46-012-fd4e647f.webp",
+     "width": 1300,
+     "height": 1816,
+     "rights": "third-party, hosted",
+     "source": "Duel Surfer translation",
+     "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+     "embeddable": true,
+     "printing": "dmc-46-012",
+     "generated": {
+      "by": "duelsurfer-generated",
+      "method": "Duel Surfer: Japanese text removed, English set from DM API; edited by hand",
+      "date": "2027-01-02",
+      "from": null,
+      "fromNote": "Japanese card picture; no source address recorded",
+      "decision": "0066",
+      "issue": 362,
+      "text": [
+       {
+        "status": "community",
+        "sources": [
+         "https://dm.takaratomy.co.jp/card/detail/?id=dmex04-060"
+        ]
+       }
+      ],
+      "aiPlate": false,
+      "rightsNote": "Card art belongs to Takara Tomy, Wizards of the Coast and Shogakukan. English lettering by Duel Surfer. Taken down on request.",
+      "approvedBy": "Duel Surfer"
+     },
+     "tile": "https://assets.duelsurfer.com/en/faces/ocg/dmc-46/tile/dmc-46-012-fd4e647f.webp",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Surfer translation",
+      "frame": "old-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
      "kind": "translated-scan",
      "lang": "en",
      "host": "assets.duelsurfer.com",
@@ -232,7 +275,28 @@
      "credit": "Takara Tomy"
     }
    },
-   "illustrator": "hippo"
+   "illustrator": "hippo",
+   "duelsurfer_face": {
+    "en": {
+     "url": "https://assets.duelsurfer.com/en/faces/ocg/dmc-46/full/dmc-46-012-fd4e647f.webp",
+     "tile": "https://assets.duelsurfer.com/en/faces/ocg/dmc-46/tile/dmc-46-012-fd4e647f.webp",
+     "thumb": "https://assets.duelsurfer.com/en/faces/ocg/dmc-46/thumb/dmc-46-012-fd4e647f.webp",
+     "kind": "generated-translation",
+     "lang": "en",
+     "source": "Duel Surfer translation",
+     "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+     "width": 1300,
+     "height": 1816
+    },
+    "ja": {
+     "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmc46-012.jpg",
+     "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmc46-012.jpg",
+     "kind": "official-scan",
+     "lang": "ja",
+     "source": "Takara Tomy",
+     "credit": "Takara Tomy"
+    }
+   }
   },
   {
    "id": "dmc-64-004",

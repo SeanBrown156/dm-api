@@ -278,6 +278,47 @@
    "variant": null,
    "images": [
     {
+     "kind": "generated-translation",
+     "lang": "en",
+     "host": "assets.duelsurfer.com",
+     "url": "https://assets.duelsurfer.com/en/faces/ocg/dmc-46/full/dmc-46-035-702ab31f.webp",
+     "thumb": "https://assets.duelsurfer.com/en/faces/ocg/dmc-46/thumb/dmc-46-035-702ab31f.webp",
+     "width": 1300,
+     "height": 1816,
+     "rights": "third-party, hosted",
+     "source": "Duel Surfer translation",
+     "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+     "embeddable": true,
+     "printing": "dmc-46-035",
+     "generated": {
+      "by": "duelsurfer-generated",
+      "method": "Duel Surfer: Japanese text removed, English set from DM API; edited by hand",
+      "date": "2027-01-02",
+      "from": null,
+      "fromNote": "Japanese card picture; no source address recorded",
+      "decision": "0066",
+      "issue": 362,
+      "text": [
+       {
+        "status": "community",
+        "sources": []
+       }
+      ],
+      "aiPlate": false,
+      "rightsNote": "Card art belongs to Takara Tomy, Wizards of the Coast and Shogakukan. English lettering by Duel Surfer. Taken down on request.",
+      "approvedBy": "Duel Surfer"
+     },
+     "tile": "https://assets.duelsurfer.com/en/faces/ocg/dmc-46/tile/dmc-46-035-702ab31f.webp",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Surfer translation",
+      "frame": "old-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
      "kind": "translated-scan",
      "lang": "en",
      "host": "assets.duelsurfer.com",
@@ -385,14 +426,15 @@
    },
    "face": {
     "en": {
-     "url": "https://assets.duelsurfer.com/en/lazy/full/052-DMC-46-Arcadias-Knights/Dmc46-35.webp",
-     "thumb": "https://assets.duelsurfer.com/en/lazy/thumb/052-DMC-46-Arcadias-Knights/Dmc46-35.webp",
-     "kind": "translated-scan",
+     "url": "https://assets.duelsurfer.com/en/faces/ocg/dmc-46/full/dmc-46-035-702ab31f.webp",
+     "tile": "https://assets.duelsurfer.com/en/faces/ocg/dmc-46/tile/dmc-46-035-702ab31f.webp",
+     "thumb": "https://assets.duelsurfer.com/en/faces/ocg/dmc-46/thumb/dmc-46-035-702ab31f.webp",
+     "kind": "generated-translation",
      "lang": "en",
-     "source": "Lazy (Duel Online English scans)",
-     "credit": "Lazy (Duel Online English scans)",
-     "width": 745,
-     "height": 1042
+     "source": "Duel Surfer translation",
+     "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+     "width": 1300,
+     "height": 1816
     },
     "ja": {
      "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmc46-035.jpg",

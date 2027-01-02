@@ -734,6 +734,47 @@
    "variant": null,
    "images": [
     {
+     "kind": "generated-translation",
+     "lang": "en",
+     "host": "assets.duelsurfer.com",
+     "url": "https://assets.duelsurfer.com/en/faces/ocg/dmd-12/full/dmd-12-c14-17ee3721.webp",
+     "thumb": "https://assets.duelsurfer.com/en/faces/ocg/dmd-12/thumb/dmd-12-c14-17ee3721.webp",
+     "width": 1300,
+     "height": 1816,
+     "rights": "third-party, hosted",
+     "source": "Duel Surfer translation",
+     "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+     "embeddable": true,
+     "printing": "dmd-12-c14",
+     "generated": {
+      "by": "duelsurfer-generated",
+      "method": "Duel Surfer: Japanese text removed, English set from DM API; edited by hand",
+      "date": "2027-01-01",
+      "from": null,
+      "fromNote": "Japanese card picture; no source address recorded",
+      "decision": "0066",
+      "issue": 362,
+      "text": [
+       {
+        "status": "community",
+        "sources": []
+       }
+      ],
+      "aiPlate": false,
+      "rightsNote": "Card art belongs to Takara Tomy, Wizards of the Coast and Shogakukan. English lettering by Duel Surfer. Taken down on request.",
+      "approvedBy": "Duel Surfer"
+     },
+     "tile": "https://assets.duelsurfer.com/en/faces/ocg/dmd-12/tile/dmd-12-c14-17ee3721.webp",
+     "art_crop": {
+      "box": null,
+      "focal_point": null,
+      "status": "unresolved",
+      "source": "Duel Surfer translation",
+      "frame": "round-creature"
+     },
+     "orientation": "portrait"
+    },
+    {
      "kind": "official-scan",
      "lang": "ja",
      "host": "dm.takaratomy.co.jp",
@@ -809,7 +850,17 @@
     }
    },
    "face": {
-    "en": null,
+    "en": {
+     "url": "https://assets.duelsurfer.com/en/faces/ocg/dmd-12/full/dmd-12-c14-17ee3721.webp",
+     "tile": "https://assets.duelsurfer.com/en/faces/ocg/dmd-12/tile/dmd-12-c14-17ee3721.webp",
+     "thumb": "https://assets.duelsurfer.com/en/faces/ocg/dmd-12/thumb/dmd-12-c14-17ee3721.webp",
+     "kind": "generated-translation",
+     "lang": "en",
+     "source": "Duel Surfer translation",
+     "credit": "Duel Surfer translation of the Japanese card image; English text from DM API",
+     "width": 1300,
+     "height": 1816
+    },
     "ja": {
      "url": "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmd12-014.jpg",
      "thumb": "https://dm.takaratomy.co.jp/wp-content/card/cardthumb/dmd12-014.jpg",
